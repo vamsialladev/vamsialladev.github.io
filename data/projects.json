@@ -215,6 +215,23 @@
           "url": "https://github.com/vamsialladev/hotel-ops-analytics-agent"
         }
       ]
+    },
+    {
+      "stage": 9,
+      "name": "Loyalty Support Modernization",
+      "status": "Built",
+      "summary": "Safe AI caching, decided by measurement: prompt caching cut cost per case by 26.0% with the same quality.",
+      "delivers": "Loyalty support three ways (legacy, improved, AI-assisted), measured on final ledger accuracy. Safe AI caching, decided by measurement: answer caching would always be wrong here, and prompt caching cut cost per case by 26.0% with the same case success.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/loyalty-safe-ai-caching.html"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/loyalty-support-modernization"
+        }
+      ]
     }
   ]
 }
