@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Safe AI caching | Case study | Vamsi Alla</title>
+<title>Safe AI caching, decided by measurement | Case study | Vamsi Alla</title>
 <meta name="description" content="Independent, simulated engagement with synthetic data: where caching is safe in an AI support workflow. Answer caching would always be wrong; provider prompt caching cut cost per case by 26.0% with the same quality.">
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://vamsialla.com/projects/loyalty-safe-ai-caching.html">
-<meta property="og:title" content="Safe AI caching | Case study | Vamsi Alla">
+<meta property="og:title" content="Safe AI caching, decided by measurement | Case study | Vamsi Alla">
 <meta property="og:description" content="Independent, simulated engagement with synthetic data: answer caching would always be wrong here; provider prompt caching cut cost per case by 26.0% with the same quality.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vamsialla.com/projects/loyalty-safe-ai-caching.html">
 <meta property="og:site_name" content="Vamsi Alla">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Safe AI caching | Case study | Vamsi Alla">
+<meta name="twitter:title" content="Safe AI caching, decided by measurement | Case study | Vamsi Alla">
 <meta name="twitter:description" content="Independent, simulated engagement with synthetic data: answer caching would always be wrong here; provider prompt caching cut cost per case by 26.0% with the same quality.">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
@@ -46,7 +46,7 @@
   <div class="narrow">
     <p class="crumb"><a href="../projects.html">Projects</a> › Safe AI caching</p>
     <span class="eyebrow">Case study · stage 9, Loyalty Support Modernization</span>
-    <h1>Safe AI caching, proven by metrics</h1>
+    <h1>Safe AI caching, decided by measurement</h1>
     <p class="lede">Where can a support workflow reuse AI work safely? Measured first: answer caching would be wrong every time here. Prompt caching was the safe win: <strong>26.0% lower cost per case, with the same quality</strong>. The recommendation is to turn it on, with four conditions.</p>
     <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties). Members, cases and messages are synthetic; there are no real customers and no production traffic. The model is Claude Haiku 5.5. One count uses public conversation data (MultiWOZ 2.2, crowd-written role-play: MIT licence per its repository, Apache-2.0 per its Hugging Face card). Money per year is a projection, not a measured saving. Built with an AI coding assistant (Claude Code), which wrote most of the code, tests and documents under my direction; I made the decisions, approved every live spend, and answer an exercise at the end of each milestone, logged apart from the assistant's work.</p>
     <div class="actions"><a class="btn primary" href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/m13-results.md" rel="noopener noreferrer">The results</a><a class="btn" href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/m13-decision-memo.md" rel="noopener noreferrer">The decision memo</a><a class="btn" href="https://github.com/vamsialladev/loyalty-support-modernization" rel="noopener noreferrer">GitHub</a></div>
@@ -111,7 +111,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">05 · How it was measured</span><h2 id="method-h">Measure, build only what's supported, then prove it</h2></div>
       <ol>
-        <li><strong>Measure first, from stored files.</strong> Split each stored live case into its model calls. On the three held-out runs, 68% of the input tokens were a re-send of the call before. No model was called.</li>
+        <li><strong>Measure first, from stored files.</strong> Split each stored live case into its model calls. On the three held-out runs, 68% of the input tokens were a re-send of the call before. This analysis made no model calls.</li>
         <li><strong>Build only that layer.</strong> One request option, off by default, with the tests written first. Cached tokens are priced at their own rates and counted against the spending caps.</li>
         <li><strong>Pre-register the comparison.</strong> Arms, cases, runs, pass marks and the cost estimate were all committed before any call. The code was frozen and checked before each run.</li>
         <li><strong>Run it, and keep what went wrong.</strong> The first attempt at one run was killed by a bug in the run script, and that partial spend is kept on the record. Live spend was $0.81 of the approved $1.55.</li>
@@ -144,7 +144,7 @@
         <li>Synthetic cases from templates, 80 per run, three runs per arm, on one laptop. No real customers, members or production traffic.</li>
         <li>The held-out cases' labels were already public, so this is a paired comparison, not a held-out claim.</li>
         <li>Latency isn't settled, and D3's invalid results are unexplained.</li>
-        <li>Not turned on anywhere real: switching it on in an environment is that environment's change.</li>
+        <li>Not deployed to any live environment. Turning it on anywhere would be a separate, reviewed change for that environment.</li>
       </ul>
     </div>
   </section>
