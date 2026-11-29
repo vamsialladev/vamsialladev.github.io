@@ -156,8 +156,7 @@
         <li>An answer cache where answers really are shared: in front of the stage 1 knowledge assistant.</li>
         <li>The operational drills: restore, incident and break-glass exercises.</li>
       </ul>
-      <!-- DRAFT (owner review): fill in from the merged Milestone 13b drills report (loyalty-support-modernization PRs #107 and #113), then drop this comment. The owner's summary to check against that report: restore time 5.5 s; a security fix found after a restore. Use only the report's own numbers. -->
-      <p class="note" id="drills"><strong>Drills (Milestone 13b):</strong> the measured database restore and the security fix it led to will be added here once their report is merged.</p>
+      <p class="note" id="drills"><strong>Drills (Milestone 13b):</strong> all seven failure drills passed in CI, each on its own throwaway stack with mock AI and synthetic data. The restore drill measured an RTO of 5.5 s and 9.2 s in two runs, with 1.2 s and 1.4 s of changes lost after the backup. These are a GitHub runner's numbers on a small synthetic database, not a production estimate; the targets stay RTO 1 hour and RPO 24 hours. The drill also found a real bug: a session revoked after the backup worked again after the restore. The fix ends every session, API token and break-glass grant after each restore (ADR-0096). <a href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/drills.md" rel="noopener noreferrer">The drills report</a></p>
       <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
     </div>
   </section>
