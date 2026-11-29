@@ -7,16 +7,21 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Safe AI caching, decided by measurement | Case study | Vamsi Alla</title>
 <meta name="description" content="Independent, simulated engagement with synthetic data: where caching is safe in an AI support workflow. Answer caching would always be wrong; provider prompt caching cut cost per case by 26.0% with the same quality.">
-<meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://vamsialla.com/projects/loyalty-safe-ai-caching.html">
 <meta property="og:title" content="Safe AI caching, decided by measurement | Case study | Vamsi Alla">
 <meta property="og:description" content="Independent, simulated engagement with synthetic data: answer caching would always be wrong here; provider prompt caching cut cost per case by 26.0% with the same quality.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vamsialla.com/projects/loyalty-safe-ai-caching.html">
 <meta property="og:site_name" content="Vamsi Alla">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://vamsialla.com/assets/og-loyalty-safe-ai-caching.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Safe AI caching case study: prompt caching cut cost per case by 26.0%, 78 of 80 cases succeeded with and without caching, 0 false approvals, 0 of 910 look-alike pairs share an answer">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Safe AI caching, decided by measurement | Case study | Vamsi Alla">
 <meta name="twitter:description" content="Independent, simulated engagement with synthetic data: answer caching would always be wrong here; provider prompt caching cut cost per case by 26.0% with the same quality.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-loyalty-safe-ai-caching.png">
+<meta name="twitter:image:alt" content="Safe AI caching case study: prompt caching cut cost per case by 26.0%, 78 of 80 cases succeeded with and without caching, 0 false approvals, 0 of 910 look-alike pairs share an answer">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -29,6 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Safe AI caching, decided by measurement", "description": "Independent, simulated engagement with synthetic data: answer caching would always be wrong here; provider prompt caching cut cost per case by 26.0% with the same quality.", "url": "https://vamsialla.com/projects/loyalty-safe-ai-caching.html", "codeRepository": "https://github.com/vamsialladev/loyalty-support-modernization", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "dateModified": "2026-11-29", "image": "https://vamsialla.com/assets/og-loyalty-safe-ai-caching.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -154,7 +160,8 @@
       <ul>
         <li>A pilot on real cases repeats the paired comparison before any claim.</li>
         <li>An answer cache where answers really are shared: in front of the stage 1 knowledge assistant.</li>
-        <li>The operational drills: restore, incident and break-glass exercises.</li>
+        <li>A test that publishes a policy whose own text carries an instruction, so the malicious-policy exercise (SEC-21) can be verified.</li>
+        <li>A longer retry window, so investigations outlast a customer-system outage longer than 16 s.</li>
       </ul>
       <p class="note" id="drills"><strong>Drills (Milestone 13b):</strong> all seven failure drills passed in CI, each on its own throwaway stack with mock AI and synthetic data. The restore drill measured an RTO of 5.5 s and 9.2 s in two runs, with 1.2 s and 1.4 s of changes lost after the backup. These are a GitHub runner's numbers on a small synthetic database, not a production estimate; the targets stay RTO 1 hour and RPO 24 hours. The drill also found a real bug: a session revoked after the backup worked again after the restore. The fix ends every session, API token and break-glass grant after each restore (ADR-0096). <a href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/drills.md" rel="noopener noreferrer">The drills report</a></p>
       <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
