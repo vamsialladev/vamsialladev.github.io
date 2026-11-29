@@ -96,7 +96,7 @@
       <div class="section-head"><span class="eyebrow">03 · Three flags</span><h2 id="flags-h">What travels with these numbers</h2></div>
       <ul>
         <li><strong>A requeued job in run A3.</strong> A database lock error made the worker retry one case's investigation. That case took 464.7 s, A3's slowest, but A3's p95 is 14.78 s with or without it. The rule for which case a requeue hit was fixed before the run. The likely cause is a SQLite lock race in the benchmark setup, since fixed with a test that reproduces it.</li>
-        <li><strong>Shared CPU in runs A3 and D3.</strong> Another batch ran on the same laptop during both: 29 CPU samples between 12% and 100%. That's why runs 1 and 2 are the clean comparison. Their load wasn't sampled either.</li>
+        <li><strong>Shared CPU in runs A3 and D3.</strong> Another batch ran on the same laptop during both: 29 CPU samples between 12% and 100%. That's why runs 1 and 2 are the clean comparison. Runs 1 and 2's CPU load wasn't sampled.</li>
         <li><strong>Invalid results in run D3.</strong> D3 had 5 rejected AI drafts, against 0 or 1 in every other run. The cause isn't established. Caching can't change what the model reads, and the two runs under load had the most fallbacks. Case success held at 78 of 80.</li>
       </ul>
     </div>
