@@ -48,7 +48,7 @@
     <span class="eyebrow">Case study · stage 9, Loyalty Support Modernization</span>
     <h1>Safe AI caching, proven by metrics</h1>
     <p class="lede">Where can a support workflow reuse AI work safely? Measured first: answer caching would be wrong every time here. Prompt caching was the safe win: <strong>26.0% lower cost per case, with the same quality</strong>. The recommendation is to turn it on, with four conditions.</p>
-    <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties). Members, cases and messages are synthetic. The model is Claude Haiku 5.5. One count uses real public conversation data (MultiWOZ 2.2: MIT licence per its repository, Apache-2.0 per its Hugging Face card). Money per month is a projection, not a measured saving.</p>
+    <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties). Members, cases and messages are synthetic; there are no real customers and no production traffic. The model is Claude Haiku 5.5. One count uses public conversation data (MultiWOZ 2.2, crowd-written role-play: MIT licence per its repository, Apache-2.0 per its Hugging Face card). Money per year is a projection, not a measured saving. Built with an AI coding assistant (Claude Code), which wrote most of the code, tests and documents under my direction; I made the decisions, approved every live spend, and answer an exercise at the end of each milestone, logged apart from the assistant's work.</p>
     <div class="actions"><a class="btn primary" href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/m13-results.md" rel="noopener noreferrer">The results</a><a class="btn" href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/m13-decision-memo.md" rel="noopener noreferrer">The decision memo</a><a class="btn" href="https://github.com/vamsialladev/loyalty-support-modernization" rel="noopener noreferrer">GitHub</a></div>
   </div>
   <section class="section" id="decision" aria-labelledby="decision-h">
@@ -77,7 +77,7 @@
           <tr><td>False approvals, each run</td><td class="n">0, 0, 0</td><td class="n">0, 0, 0</td></tr>
           <tr><td>Cost per case, all three runs</td><td class="n">$0.001723</td><td class="n">$0.001275 (−26.0%)</td></tr>
           <tr><td>Cost per case, runs 1 and 2 (the clean comparison)</td><td class="n">$0.001732</td><td class="n">$0.001205 (−30.4%)</td></tr>
-          <tr><td>Calls after a case's first that read the cache</td><td class="n">0 of 658</td><td class="n">650 of 678 (95.9%)</td></tr>
+          <tr><td>Calls after a case's first that read the cache, all three runs</td><td class="n">0 of 658</td><td class="n">650 of 678 (95.9%)</td></tr>
           <tr><td>Model calls per case, runs 1 and 2</td><td class="n">3.76</td><td class="n">3.69</td></tr>
           <tr><td>p95 time to a ready draft, runs 1 and 2</td><td class="n">12.7 s, 13.8 s</td><td class="n">11.5 s, 12.0 s</td></tr>
         </tbody>
@@ -89,7 +89,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">03 · Three flags</span><h2 id="flags-h">What travels with these numbers</h2></div>
       <ul>
-        <li><strong>A requeued job in run A3.</strong> A database lock error made the worker retry one case's investigation. That case took 464.7 s, A3's slowest, but A3's p95 is 14.78 s with or without it. The rule for which case a requeue hit was fixed before the run. The cause was a SQLite lock race, since fixed with a test that reproduces it.</li>
+        <li><strong>A requeued job in run A3.</strong> A database lock error made the worker retry one case's investigation. That case took 464.7 s, A3's slowest, but A3's p95 is 14.78 s with or without it. The rule for which case a requeue hit was fixed before the run. The likely cause is a SQLite lock race in the benchmark setup, since fixed with a test that reproduces it.</li>
         <li><strong>Shared CPU in runs A3 and D3.</strong> Another batch ran on the same laptop during both: 29 CPU samples between 12% and 100%. That's why runs 1 and 2 are the clean comparison. Their load wasn't sampled either.</li>
         <li><strong>Invalid results in run D3.</strong> D3 had 5 rejected AI drafts, against 0 or 1 in every other run. The cause isn't established. Caching can't change what the model reads, and the two runs under load had the most fallbacks. Case success held at 78 of 80.</li>
       </ul>
@@ -101,8 +101,8 @@
       <p>An answer cache reuses a reply when a new message looks like an old one. Measured on the 280 frozen cases before anything was built:</p>
       <ul>
         <li>After masking names, numbers and dates, 910 pairs of messages are word for word the same. <strong>None</strong> of those pairs shares the correct answer, and 654 even need a different next step. Each answer depends on that member's own stays and points.</li>
-        <li>Only 5 of the 280 cases contain a question at all, and none is a general policy question.</li>
-        <li>In real hotel dialogues (MultiWOZ 2.2, 1,000 test dialogues), 148 of 1,713 hotel turns ask a public question about a named hotel, and 22 of those repeat an earlier one about the same hotel. Keyed without the hotel, 106 of 109 "repeats" would have had another hotel's answer to reuse.</li>
+        <li>Only 5 of the 280 cases contain a question mark, and none is a general policy question.</li>
+        <li>In public hotel dialogues (MultiWOZ 2.2, crowd-written role-play, 1,000 test dialogues), 148 of 1,713 hotel turns ask a public question about a named hotel, and 22 of those repeat an earlier one about the same hotel. Keyed without the hotel, 106 of 109 "repeats" would have had another hotel's answer to reuse.</li>
       </ul>
       <p>So an answer cache can fit in front of a knowledge assistant for public questions, keyed by property and policy version. It doesn't fit in a claims workflow.</p>
     </div>
@@ -111,10 +111,10 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">05 · How it was measured</span><h2 id="method-h">Measure, build only what's supported, then prove it</h2></div>
       <ol>
-        <li><strong>Measure first, from stored files.</strong> Split each stored live case into its model calls. 68% of the input tokens were a re-send of the call before. No model was called.</li>
+        <li><strong>Measure first, from stored files.</strong> Split each stored live case into its model calls. On the three held-out runs, 68% of the input tokens were a re-send of the call before. No model was called.</li>
         <li><strong>Build only that layer.</strong> One request option, off by default, with the tests written first. Cached tokens are priced at their own rates and counted against the spending caps.</li>
         <li><strong>Pre-register the comparison.</strong> Arms, cases, runs, pass marks and the cost estimate were all committed before any call. The code was frozen and checked before each run.</li>
-        <li><strong>Run it, and keep what went wrong.</strong> The first attempt at one run was killed by a bug in my own run script, and that partial spend is kept on the record. Live spend was $0.81 of the approved $1.55.</li>
+        <li><strong>Run it, and keep what went wrong.</strong> The first attempt at one run was killed by a bug in the run script, and that partial spend is kept on the record. Live spend was $0.81 of the approved $1.55.</li>
       </ol>
     </div>
   </section>
@@ -122,7 +122,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">06 · What it's worth</span><h2 id="worth-h">Small dollars, a rate that scales</h2></div>
       <p>The model is cheap, so the dollar saving is small: about <strong>$101 a year at 100 properties</strong> (16,000 cases a month, runs 1–2; $86 a year from all three runs), and about $2 a year at two properties. Projections, from the measured cost per case and an assumed volume.</p>
-      <p>The point is the method and the percentage. A 26 to 30% cut at the same quality holds as volume grows, and on a dearer model or a longer prompt the same share is worth far more. And the method is what stops the costly mistake: an answer cache that looks like a win and gives members the wrong answer.</p>
+      <p>The point is the method and the percentage. A 26 to 30% cut is a share of each case's cost, so it doesn't shrink as volume grows, and on a dearer model or a longer prompt a similar share would be worth far more (a projection, not measured here). And the method is what stops the costly mistake: an answer cache that looks like a win and gives members the wrong answer.</p>
     </div>
   </section>
   <section class="section" id="engineering" aria-labelledby="eng-h">
@@ -141,7 +141,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">08 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
       <ul>
-        <li>Synthetic cases from templates, 80 per run, three runs per arm, on one laptop.</li>
+        <li>Synthetic cases from templates, 80 per run, three runs per arm, on one laptop. No real customers, members or production traffic.</li>
         <li>The held-out cases' labels were already public, so this is a paired comparison, not a held-out claim.</li>
         <li>Latency isn't settled, and D3's invalid results are unexplained.</li>
         <li>Not turned on anywhere real: switching it on in an environment is that environment's change.</li>
@@ -156,6 +156,8 @@
         <li>An answer cache where answers really are shared: in front of the stage 1 knowledge assistant.</li>
         <li>The operational drills: restore, incident and break-glass exercises.</li>
       </ul>
+      <!-- DRAFT (owner review): fill in from the merged Milestone 13b drills report (loyalty-support-modernization PRs #107 and #113), then drop this comment. The owner's summary to check against that report: restore time 5.5 s; a security fix found after a restore. Use only the report's own numbers. -->
+      <p class="note" id="drills"><strong>Drills (Milestone 13b):</strong> the measured database restore and the security fix it led to will be added here once their report is merged.</p>
       <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
     </div>
   </section>
