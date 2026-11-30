@@ -63,7 +63,7 @@
       <div class="section-head"><span class="eyebrow">02 · Approach</span><h2 id="approach-h">Approach</h2></div>
       <ul>
         <li><strong>Evidence first:</strong> I read every result, decision memo and handoff from the earlier stages and took only what a stored file supports.</li>
-        <li><strong>A registry of quotes:</strong> each number sits in a file with its source path and the exact text around it: 56 entries.</li>
+        <li><strong>A registry of quotes:</strong> each number sits in a file with its source path and the exact text around it: 57 entries.</li>
         <li><strong>A check that can fail:</strong> a script confirms each quote is still in its source file, then reads every document line. A number with a unit and no source tag fails. A line that cites an entry may only use that entry's numbers.</li>
         <li><strong>Labels for everything else:</strong> projection, assumption, or target. Projections come from a tested cost model, not from prose.</li>
         <li><strong>Written for executives:</strong> the decision first, plain language, short sections.</li>
@@ -100,7 +100,7 @@
           <tr><td>Fix the tools first; use AI for the messy remainder</td><td>On 80 held-out cases the legacy tool got 41 right, the improved tool with no AI 71, and the AI-assisted tool 78</td></tr>
           <tr><td>Switch on prompt caching; refuse answer caching in claims work</td><td>26.0% lower cost per case at the same quality (78 of 80, no false approvals). 0 of 910 look-alike request pairs share a correct answer</td></tr>
           <tr><td>No model change outside the gate</td><td>A model costing about an eighth as much, with level accuracy (96.7% against 96.9%), was rejected: 87/90 on injection cases and 83/84 on safety recall, against marks of 100%</td></tr>
-          <tr><td>Templates for routine cases, once one gap is fixed</td><td>$0.00056 a case against $0.00177, with 78/80 in every run of both arms. One gap: a question about a colleague's points was dropped, not refused</td></tr>
+          <tr><td>Templates for routine cases</td><td>$0.00056 a case against $0.00177, with 78/80 in every run of both arms. The first rule silently dropped a question about a colleague's points. A revised rule adds a privacy decline: 4/4 declines, with case success unchanged at 78/80. That was a second look at cases that had already shown the gap, not a fresh test</td></tr>
           <tr><td>Stop self-hosting</td><td>17 of 20 drafts (85%) against a 90% rule on the faster GPU, with a repeated false approval</td></tr>
           <tr><td>Agents read and recommend; people decide</td><td>Mock only, not a model: a hostile script asked for a wrong recovery in 17/18 incidents and 0/18 reached a person</td></tr>
         </tbody>
@@ -146,7 +146,7 @@
       <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
       <ul>
         <li><strong>Small tools, standard library only:</strong> the number check, the cost model, a use-case ranker and a link check, with 74 tests.</li>
-        <li><strong>The check earned its keep while I was writing.</strong> Two earlier stages published new results mid-session: a final three-run comparison, a new spend total, and a correction to how the gate's misses should be read. The check failed each time until the documents matched the published figures.</li>
+        <li><strong>The check earned its keep while I was writing.</strong> Earlier stages published new results several times while I was writing: a final three-run comparison, new spend totals, a revised routing rule, and a correction to how the gate's misses should be read. The check failed each time until the documents matched the published figures.</li>
         <li><strong>What it caught in my own writing:</strong> lines that cited a source without any of its numbers, and a regulation number that read as a fraction.</li>
         <li><strong>Generated tables:</strong> the cost model output, the ranking and the evidence register are written by scripts, and a test fails if a stored copy is stale.</li>
       </ul>
@@ -188,8 +188,8 @@
       <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
         <li>A pilot on real cases with a baseline taken first: the only thing that turns these projections into results.</li>
-        <li>Guardrails around any model, so the safety and injection marks can be met without lowering them.</li>
-        <li>The dropped-question gap in template routing fixed and tested again.</li>
+        <li>Guardrails around any model, so the safety and injection marks can be met without lowering them. The first two steps are built, against mock providers only; no real-model run has used them.</li>
+        <li>The privacy decline in template routing tested on fresh cases: so far it has only had a second look at cases that had already shown the gap.</li>
       </ul>
       <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
     </div>
