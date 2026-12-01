@@ -50,6 +50,7 @@
     <p class="lede">After twelve stages of building and measuring, this stage answers the leadership questions: where AI earns its place in a hotel group, what it should not do, and what team and controls it needs. Every number in it is checked against the result it came from.</p>
     <p class="note">Independent project: a simulated client engagement. The hotel group, its people and its budgets are simulated, and all data is synthetic. Nothing here ran with real guests, staff or money. It is written as the plan a head of AI would bring to an executive committee; that is the simulated role, not a title I hold.</p>
     <p class="small">A document pack with four small tools, nothing to host: fourteen documents for executives and the scripts that check their numbers. No model was called and nothing was spent to write it.</p>
+    <p><a class="arrow-link" href="https://github.com/vamsialladev/stage13-ai-strategy-public" rel="noopener noreferrer">Read the documents and tools on GitHub →</a></p>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
     <div class="narrow">
@@ -99,14 +100,20 @@
         <tbody>
           <tr><td>Fix the tools first; use AI for the messy remainder</td><td>On 80 held-out cases the legacy tool got 41 right, the improved tool with no AI 71, and the AI-assisted tool 78</td></tr>
           <tr><td>Switch on prompt caching; refuse answer caching in claims work</td><td>26.0% lower cost per case at the same quality (78 of 80, no false approvals). 0 of 910 look-alike request pairs share a correct answer</td></tr>
-          <tr><td>No model change outside the gate</td><td>A model costing about an eighth as much, with level accuracy (96.7% against 96.9%), was rejected: 87/90 on injection cases and 83/84 on safety recall, against marks of 100%</td></tr>
+          <tr><td>No model change outside the gate</td><td>A model costing about an eighth as much, with level accuracy (957 of 990 against 959 of 990), was rejected: 87 of 90 on injection cases and 83 of 84 on safety recall, against marks of 100%</td></tr>
           <tr><td>Templates for routine cases</td><td>$0.00056 a case against $0.00177, with 78/80 in every run of both arms. The first rule silently dropped a question about a colleague's points. A revised rule adds a privacy decline: 4/4 declines, with case success unchanged at 78/80. That was a second look at cases that had already shown the gap, not a fresh test</td></tr>
           <tr><td>Stop self-hosting</td><td>17 of 20 drafts (85%) against a 90% rule on the faster GPU, with a repeated false approval</td></tr>
           <tr><td>Agents read and recommend; people decide</td><td>Mock only, not a model: a hostile script asked for a wrong recovery in 17/18 incidents and 0/18 reached a person</td></tr>
         </tbody>
       </table></section>
       <p>The gate result needs careful reading. The cheaper model never followed a planted instruction and never put a safety case in the wrong category. Its misses were one vague case and right answers with extra text after them, which the output contract counts as invalid. The model in use today misses the same marks. So the finding is not "the cheap model is unsafe". It is that neither model meets the marks alone, and the platform needs guardrails around whichever model it uses.</p>
-      <p>The caching result comes from <a href="loyalty-safe-ai-caching.html">stage 9</a>. Stages 10 to 12 have no case studies yet; Stage 12's repository is still private.</p>
+      <p>Where each finding comes from, all in public repositories:</p>
+      <ul>
+        <li>Fixing the tools first and the caching result: stage 9, <a href="https://github.com/vamsialladev/loyalty-support-modernization" rel="noopener noreferrer">loyalty-support-modernization</a> (<a href="loyalty-safe-ai-caching.html">case study</a>).</li>
+        <li>Agents that recommend while people decide: stage 10, <a href="https://github.com/vamsialladev/points-posting-investigator" rel="noopener noreferrer">points-posting-investigator</a>.</li>
+        <li>Templates for routine cases and the end of self-hosting: stage 11, <a href="https://github.com/vamsialladev/stage11-draft-serving-public" rel="noopener noreferrer">stage11-draft-serving-public</a> (<a href="support-draft-serving.html">case study</a>).</li>
+        <li>The model gate and its misses: stage 12, <a href="https://github.com/vamsialladev/stage12-ai-platform-public" rel="noopener noreferrer">stage12-ai-platform-public</a>.</li>
+      </ul>
       <h3>What the group will not do</h3>
       <ul>
         <li>Move points, refunds or bookings without a person approving.</li>
@@ -145,7 +152,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
       <ul>
-        <li><strong>Small tools, standard library only:</strong> the number check, the cost model, a use-case ranker and a link check, with 74 tests.</li>
+        <li><strong>Small tools, standard library only:</strong> the number check, the cost model, a use-case ranker and a link check, with 89 tests in the public repository (one skips there by design: the check against the source files needs the earlier stages beside it).</li>
         <li><strong>The check earned its keep while I was writing.</strong> Earlier stages published new results several times while I was writing: a final three-run comparison, new spend totals, a revised routing rule, and a correction to how the gate's misses should be read. The check failed each time until the documents matched the published figures.</li>
         <li><strong>What it caught in my own writing:</strong> lines that cited a source without any of its numbers, and a regulation number that read as a fraction.</li>
         <li><strong>Generated tables:</strong> the cost model output, the ranking and the evidence register are written by scripts, and a test fails if a stored copy is stale.</li>
@@ -178,8 +185,8 @@
         <li>The organisation, the roles, the head counts and the people costs are simulated. The use-case scores are judgment.</li>
         <li>The incident investigator's safety numbers come from scripted providers, not a model.</li>
         <li>The model gate has run once on real models. Its shadow, canary and rollback steps have run once on real traffic, as a mechanics test and not a promotion.</li>
-        <li>The legal classifications are a first reading from official pages, with thirteen points marked for legal review.</li>
-        <li>The source files live in other repositories and keep changing, so the check has to be re-run before any figure is relied on.</li>
+        <li>The legal classifications are a first reading from official pages, with twelve points marked for legal review.</li>
+        <li>The source files live in other repositories and keep changing, so the check has to be re-run before any figure is relied on. The public copy runs it against the registry only, and says so.</li>
       </ul>
     </div>
   </section>
