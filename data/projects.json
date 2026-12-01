@@ -1,5 +1,5 @@
 {
-  "_comment": "The one place to change project status. status: Live (the card has at least one verified live link, labelled \"<name> (live)\") | Published (a document-only stage with no app) | Built (code and case study public, no live link yet) | Next | Planned. Rendered by assets/site.js on Home and Projects (site_sync.py writes the no-JavaScript copy). Stage numbers follow CLAUDE.md section 18.",
+  "_comment": "The one place to change project status. status: Live (the card has at least one verified live link, labelled \"<name> (live)\") | Published (a case study, and its code where there is some; no app) | Next | Planned. Rendered by assets/site.js on Home and Projects (site_sync.py writes the no-JavaScript copy). Stage numbers follow CLAUDE.md section 18.",
   "engagement": "One independent, simulated engagement for a fictional hotel group with two properties and synthetic data.",
   "stages": [
     {
@@ -240,7 +240,7 @@
     {
       "stage": 11,
       "name": "Support Draft Serving",
-      "status": "Built",
+      "status": "Published",
       "summary": "Self-host or API, decided by measurement: templates plus the API kept quality at a third of the cost; self-hosting was rejected.",
       "delivers": "Three ways to serve Stage 9's AI drafting step, measured on the same sealed cases: the API alone, templates plus the API, and a self-hosted open model. Templates plus the API gave the same quality (78 of 80, no false approvals) at $0.00056 per case against $0.00177. The self-hosted model failed its quality rule on two GPUs.",
       "links": [
