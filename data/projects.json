@@ -253,6 +253,23 @@
           "url": "https://github.com/vamsialladev/stage11-draft-serving-public"
         }
       ]
+    },
+    {
+      "stage": 12,
+      "name": "AI Platform: Model Gateway and Safe Model Changes",
+      "status": "Built",
+      "summary": "One gateway for every app's model calls, and a gated, reversible way to change models. The first real change was rejected at the gate.",
+      "delivers": "Apps stop calling model providers directly: one gateway checks who is calling and their budget, fails over between providers and attributes cost per team. A model change must pass a pre-registered eval gate, then shadow traffic, then a canary that rolls back by itself. The first real change (Claude Haiku 4.5 to 5.5) was rejected at the gate, so guardrails now sit around any model.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/ai-platform.html"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage12-ai-platform-public"
+        }
+      ]
     }
   ]
 }
