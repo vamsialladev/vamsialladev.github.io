@@ -4,7 +4,7 @@
   "name": "Vamsi Alla",
   "tagline": "Build · Measure · Ship · Share",
   "footer_line": "Work, writing, and the life around it.",
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "sections": [
     {
       "id": "home",
@@ -144,7 +144,8 @@
     "projects/resort-activities-concierge.html",
     "projects/fde-account-research-agent.html",
     "projects/hotel-tools-mcp-connect.html",
-    "projects/loyalty-safe-ai-caching.html"
+    "projects/loyalty-safe-ai-caching.html",
+    "projects/support-draft-serving.html"
   ],
   "note_categories": [
     "Evals",
