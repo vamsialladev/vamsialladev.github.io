@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Safe AI caching, decided by measurement", "description": "Independent, simulated engagement with synthetic data: answer caching would always be wrong here; provider prompt caching cut cost per case by 26.0% with the same quality.", "url": "https://vamsialla.com/projects/loyalty-safe-ai-caching.html", "codeRepository": "https://github.com/vamsialladev/loyalty-support-modernization", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "dateModified": "2026-11-29", "image": "https://vamsialla.com/assets/og-loyalty-safe-ai-caching.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Safe AI caching, decided by measurement", "description": "Independent, simulated engagement with synthetic data: answer caching would always be wrong here; provider prompt caching cut cost per case by 26.0% with the same quality.", "url": "https://vamsialla.com/projects/loyalty-safe-ai-caching.html", "codeRepository": "https://github.com/vamsialladev/loyalty-support-modernization", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "dateModified": "2026-12-02", "image": "https://vamsialla.com/assets/og-loyalty-safe-ai-caching.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -160,9 +160,11 @@
       <ul>
         <li>A pilot on real cases repeats the paired comparison before any claim.</li>
         <li>An answer cache where answers really are shared: in front of the stage 1 knowledge assistant.</li>
-        <li>A test that publishes a policy whose own text carries an instruction, so the malicious-policy exercise (SEC-21) can be verified.</li>
-        <li>A longer retry window, so investigations outlast a customer-system outage longer than 16 s.</li>
+        <li>Real AI for the demo's sample case is built and switched off: a $0.50 daily cap for everyone, three runs an hour per visitor, and the mock once the cap is reached. It stays off until I add a key.</li>
+        <li>The two headers the ZAP scan flagged as warnings: Permissions-Policy and Cross-Origin-Embedder-Policy.</li>
+        <li>A recorded walkthrough of the live demo, from the script in the repository.</li>
       </ul>
+      <p class="note" id="since"><strong>Done since publishing (December 2026):</strong> a test that publishes a policy carrying its own instructions, so the malicious-policy exercise (SEC-21) is verified; investigations now retry for about 8.5 minutes; and two checks run in CI on a throwaway stack with synthetic data. An OWASP ZAP baseline scan found 0 failures and 6 warnings. A small load test had 0 errors in 1,552 requests, and every read page answered in under 200 ms at p95, on a GitHub runner (not production capacity). <a href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/load-test-results.md" rel="noopener noreferrer">The results</a></p>
       <p class="note" id="drills"><strong>Drills (Milestone 13b):</strong> all seven failure drills passed in CI, each on its own throwaway stack with mock AI and synthetic data. The restore drill measured an RTO of 5.5 s and 9.2 s in two runs, with 1.2 s and 1.4 s of changes lost after the backup. These are a GitHub runner's numbers on a small synthetic database, not a production estimate; the targets stay RTO 1 hour and RPO 24 hours. The drill also found a real bug: a session revoked after the backup worked again after the restore. The fix ends every session, API token and break-glass grant after each restore (ADR-0096). <a href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/drills.md" rel="noopener noreferrer">The drills report</a></p>
       <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
     </div>
