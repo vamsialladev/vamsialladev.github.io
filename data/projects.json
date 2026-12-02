@@ -1,5 +1,5 @@
 {
-  "_comment": "The one place to change project status. status: Live (the card has at least one verified live link, labelled \"<name> (live)\") | Published (a document-only stage with no app) | Built (code and case study public, no live link yet) | Next | Planned. Rendered by assets/site.js on Home and Projects (site_sync.py writes the no-JavaScript copy). Stage numbers follow CLAUDE.md section 18.",
+  "_comment": "The one place to change project status. status: Live (the card has at least one verified live link, labelled \"<name> (live)\") | Published (a case study, and its code where there is some; no app) | Next | Planned. Rendered by assets/site.js on Home and Projects (site_sync.py writes the no-JavaScript copy). Stage numbers follow CLAUDE.md section 18.",
   "engagement": "One independent, simulated engagement for a fictional hotel group with two properties and synthetic data.",
   "stages": [
     {
@@ -240,13 +240,17 @@
     {
       "stage": 11,
       "name": "Support Draft Serving",
-      "status": "Built",
+      "status": "Live",
       "summary": "Self-host or API, decided by measurement: templates plus the API kept quality at a third of the cost; self-hosting was rejected.",
       "delivers": "Three ways to serve Stage 9's AI drafting step, measured on the same sealed cases: the API alone, templates plus the API, and a self-hosted open model. Templates plus the API gave the same quality (78 of 80, no false approvals) at $0.00056 per case against $0.00177. The self-hosted model failed its quality rule on two GPUs.",
       "links": [
         {
           "label": "Case study",
           "url": "projects/support-draft-serving.html"
+        },
+        {
+          "label": "Serving Explorer (live)",
+          "url": "https://stage11-serving-explorer.streamlit.app"
         },
         {
           "label": "GitHub",
@@ -257,9 +261,9 @@
     {
       "stage": 12,
       "name": "AI Platform: Model Gateway and Safe Model Changes",
-      "status": "Built",
+      "status": "Published",
       "summary": "One gateway for every app's model calls, and a gated, reversible way to change models. The first real change was rejected at the gate.",
-      "delivers": "Apps stop calling model providers directly: one gateway checks who is calling and their budget, fails over between providers and attributes cost per team. A model change must pass a pre-registered eval gate, then shadow traffic, then a canary that rolls back by itself. The first real change (Claude Haiku 4.5 to 5.5) was rejected at the gate, so guardrails now sit around any model.",
+      "delivers": "Apps stop calling model providers directly: one gateway checks who is calling and their budget, fails over between providers and attributes cost per team. A model change must pass a pre-registered eval gate, then shadow traffic, then a canary that rolls back by itself. The first real change (Claude Haiku 4.5 to 5.5) was rejected at the gate, so guardrails were built to sit around any model; they are tested against mocks, and their live gate is next.",
       "links": [
         {
           "label": "Case study",
@@ -268,6 +272,23 @@
         {
           "label": "GitHub",
           "url": "https://github.com/vamsialladev/stage12-ai-platform-public"
+        }
+      ]
+    },
+    {
+      "stage": 13,
+      "name": "AI Strategy & Operating Model",
+      "status": "Published",
+      "summary": "A one-year AI strategy for the hotel group, every number checked against the stage it came from.",
+      "delivers": "Fourteen documents for an executive committee: strategy memo, use-case portfolio, roadmap, operating model, governance with an EU AI Act reading, budget, team, metrics and a board pack. 57 results from earlier stages sit in a registry, and a check fails any number without a source. No model was called.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/ai-strategy.html"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage13-ai-strategy-public"
         }
       ]
     }

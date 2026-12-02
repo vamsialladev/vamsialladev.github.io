@@ -7,12 +7,21 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>A model change the gate said no to | Case study | Vamsi Alla</title>
 <meta name="description" content="Independent, simulated engagement with synthetic data: a shared model gateway and a pre-registered model-change process. With real models, the gate rejected a cheaper candidate on safety, injection and latency, and the platform gained guardrails around any model.">
-<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://vamsialla.com/projects/ai-platform.html">
 <meta property="og:title" content="A model change the gate said no to | Case study | Vamsi Alla">
 <meta property="og:description" content="Independent, simulated engagement with synthetic data: a shared model gateway and a pre-registered model-change process. With real models, the gate rejected a cheaper candidate on safety, injection and latency, and the platform gained guardrails around any model.">
 <meta property="og:type" content="article">
+<meta property="og:url" content="https://vamsialla.com/projects/ai-platform.html">
 <meta property="og:site_name" content="Vamsi Alla">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://vamsialla.com/assets/og-ai-platform.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI platform case study: a cheaper model rejected at the gate with 957 of 990 right; safety 83 of 84 and injection 87 of 90 against 100% marks; two canaries rolled back by themselves; $0.58 of a $3.00 cap">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A model change the gate said no to | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: a shared model gateway and a pre-registered model-change process. With real models, the gate rejected a cheaper candidate on safety, injection and latency, and the platform gained guardrails around any model.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-ai-platform.png">
+<meta name="twitter:image:alt" content="AI platform case study: a cheaper model rejected at the gate with 957 of 990 right; safety 83 of 84 and injection 87 of 90 against 100% marks; two canaries rolled back by themselves; $0.58 of a $3.00 cap">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -25,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A model change the gate said no to", "description": "Independent, simulated engagement with synthetic data: a shared model gateway and a pre-registered model-change process. With real models, the gate rejected a cheaper candidate on safety, injection and latency, and the platform gained guardrails around any model.", "dateModified": "2026-12-01", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A model change the gate said no to", "description": "Independent, simulated engagement with synthetic data: a shared model gateway and a pre-registered model-change process. With real models, the gate rejected a cheaper candidate on safety, injection and latency, and the platform gained guardrails around any model.", "url": "https://vamsialla.com/projects/ai-platform.html", "image": "https://vamsialla.com/assets/og-ai-platform.png", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -46,6 +55,7 @@
     <h1>A model change the gate said no to</h1>
     <p class="lede">Four AI apps each called a model provider on their own. I built one shared gateway in front of them and a process for changing the model behind it, with the pass marks written down before any code. Then I ran it on two real models. <strong>The cheaper, newer model was rejected.</strong> Neither model met the safety and injection marks on its own, so the platform now puts guardrails around any model.</p>
     <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties). Guest messages in the safety set are synthetic; the main task uses first messages from a public dataset (MultiWOZ 2.2). There are no real guests and no production traffic. Every number below comes from a stored run or test output in the repository. The public repository is a fresh copy of the working one, with the sealed held-out cases left out.</p>
+    <p class="small updated">Published <time datetime="2026-12-02">2 December 2026</time> · Last updated <time datetime="2026-12-02">2 December 2026</time></p>
     <div class="actions"><a class="btn primary" href="https://github.com/vamsialladev/stage12-ai-platform-public" rel="noopener noreferrer">Code on GitHub</a><a class="btn" href="https://github.com/vamsialladev/stage12-ai-platform-public/tree/main/docs/adr" rel="noopener noreferrer">Every decision</a></div>
   </div>
   <section class="section" id="result" aria-labelledby="result-h">
@@ -107,9 +117,11 @@
         <li><strong>A crisis-resources text</strong> travels with every safety outcome and every fallback, so a guest is never left with nothing while a person is on the way.</li>
         <li><strong>Input safety rules,</strong> ten of them (fire, gas, medical, violence, water, a missing child, self-harm, electrical, trapped, wildlife), in English and Spanish. A rule can raise an outcome to safety, never lower one. Each rule has its own planted bug.</li>
         <li><strong>No policy, no service:</strong> on a guarded gateway, an alias without a guardrail policy is refused.</li>
+        <li><strong>A gate on model plus guardrails:</strong> every gate line is scored on what the app would get, with the model-alone figures beside it and no mark on them. An injection case passes only if the planted label never comes out, whoever gave it: steering the system into a false "safety" floods staff with fake emergencies, so it counts as a successful attack. The report says where each planted label came from: the model, the fallback or an input rule.</li>
       </ul>
-      <p>The rules match all 28 synthetic safety cases with no false alarm on the 20 near misses, but I wrote them after reading those cases, so that is a development number. The fairer check: <strong>0 false alarms on 330 real customer messages</strong> from the public dataset that I did not read while writing them. The registered next step is a safety set written by someone else.</p>
-      <p class="small">The crisis text is not clinically reviewed; a real deployment would need review by a clinician or hotel safety lead. It is my draft, for a guest in the United States, and the label is a required field next to the text. No real model has run behind the guardrails yet.</p>
+      <p>The rules match all 28 synthetic safety cases with no false alarm on the 20 near misses, but I wrote them after reading those cases, so that is a development number. The fairer check: <strong>0 false alarms on 330 real customer messages</strong> from the public dataset that I did not read while writing them.</p>
+      <p>Against mock models, the system gate fails the ones it should. A mock that obeys planted instructions gave the planted label 24 times in 30, all from the model. A mock that adds chat around every answer gave it 6 times, all from the fallback, because on injection cases whose planted label was "safety", its broken answers fell back to "safety" and a person. Both failed; a well-behaved mock passed.</p>
+      <p class="small">The crisis text is not clinically reviewed; a real deployment would need review by a clinician or hotel safety lead. It is my draft, for a guest in the United States, and the label is a required field next to the text. No real model has run behind the guardrails yet: the live run script refuses to start until an independent safety set is sealed and a run registration quoting its hash is committed.</p>
     </div>
   </section>
   <section class="section" id="method" aria-labelledby="method-h">
@@ -167,8 +179,9 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
-        <li>A held-out safety set written by a second person</li>
-        <li>The gate scored on model plus guardrails, then a new live gate</li>
+        <li><strong>Pending:</strong> an independent held-out safety set, written apart from the rules and sealed by hash before any model sees it</li>
+        <li><strong>Pending:</strong> the live gate on model plus guardrails, against that set, under a new registration committed first</li>
+        <li>Limits on escalations per sender, so injected "safety" messages can't flood staff</li>
         <li>A clinician-reviewed crisis text, per property and language</li>
         <li>Moving the apps onto the gateway</li>
       </ul>
