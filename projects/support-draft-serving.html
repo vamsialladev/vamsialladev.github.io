@@ -52,6 +52,20 @@
   <div class="narrow">
     <p class="crumb"><a href="../projects.html">Projects</a> › Support Draft Serving</p>
     <!-- DEMO-VIDEO -->
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Watch the demo (AI-narrated, 2:05)</h2>
+      <video controls playsinline preload="none" poster="../videos/support-draft-serving-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
+        <source src="../videos/support-draft-serving-demo.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/support-draft-serving-demo.vtt" srclang="en" label="English">
+        <a href="../videos/support-draft-serving-demo.mp4">Download the demo video (MP4)</a>
+      </video>
+      <p class="demo-summary" id="demo-summary">A walk through the measured results, the self-hosted model's failed quality rule, the live explorer with a number's source opened, and what the whole stage cost.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>A loyalty support team gets 'my points are missing' cases,</p><p>and an AI step drafts each reply.</p><p>The question was how to serve it:</p><p>an API, templates plus the API, or a model on our own GPU.</p><p>It's a simulated hotel group, and all the data's made up.</p><p>I measured them on the same eighty sealed cases, three runs each,</p><p>with the pass rules written down first.</p><p>Templates plus the API matched the API alone:</p><p>seventy-eight of eighty, no false approvals,</p><p>at about a third of the cost.</p><p>The self-hosted model never got that far.</p><p>It had to draft eighteen of twenty dev cases.</p><p>It drafted sixteen,</p><p>and seventeen on a faster GPU.</p><p>On both, it made the same mistake:</p><p>two stays matched 'sometime in October', and it credited both.</p><p>So I built a small app over the stored results.</p><p>Pick a fleet size, a serving option and a traffic pattern.</p><p>Templates plus the API: a draft in about a second,</p><p>for well under a tenth of a cent.</p><p>Every number has a source.</p><p>Click it, and it names the results file and the field.</p><p>Now one L40S, on around the clock, at two properties.</p><p>About eight hundred dollars a month,</p><p>over a thousand times the API's cost per case.</p><p>That's a projection, and it's labelled.</p><p>And it fails the ninety percent rule.</p><p>Under bursts, its times say 'not measured',</p><p>because it only ever ran one case at a time.</p><p>A gap beats a guess.</p><p>This panel says how it was measured,</p><p>and links every decision record.</p><p>All of it cost under five dollars, against a sixty-dollar cap,</p><p>my own mistakes included.</p><p>The explorer's live, with no sign-in.</p><p>The link's below, and so is the code.</p></details>
+      <div class="actions">
+        <a class="btn primary" href="https://stage11-serving-explorer.streamlit.app" rel="noopener noreferrer">Try the live app</a>
+        <span class="small">AI-narrated screen recording (an AI voice, Kokoro) with captions · my own-voice version will replace it</span>
+      </div>
+    </section>
     <span class="eyebrow">Case study · stage 11, Support Draft Serving</span>
     <h1>Self-host or API? Serving AI drafts, decided by measurement</h1>
     <p class="meta">Published <time datetime="2026-12-01">December 1, 2026</time> · Last updated <time datetime="2026-12-02">December 2, 2026</time></p>
