@@ -240,13 +240,17 @@
     {
       "stage": 11,
       "name": "Support Draft Serving",
-      "status": "Published",
+      "status": "Live",
       "summary": "Self-host or API, decided by measurement: templates plus the API kept quality at a third of the cost; self-hosting was rejected.",
       "delivers": "Three ways to serve Stage 9's AI drafting step, measured on the same sealed cases: the API alone, templates plus the API, and a self-hosted open model. Templates plus the API gave the same quality (78 of 80, no false approvals) at $0.00056 per case against $0.00177. The self-hosted model failed its quality rule on two GPUs.",
       "links": [
         {
           "label": "Case study",
           "url": "projects/support-draft-serving.html"
+        },
+        {
+          "label": "Serving Explorer (live)",
+          "url": "https://stage11-serving-explorer.streamlit.app"
         },
         {
           "label": "GitHub",
