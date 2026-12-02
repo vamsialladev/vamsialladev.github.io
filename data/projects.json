@@ -253,6 +253,23 @@
           "url": "https://github.com/vamsialladev/stage11-draft-serving-public"
         }
       ]
+    },
+    {
+      "stage": 13,
+      "name": "AI Strategy & Operating Model",
+      "status": "Published",
+      "summary": "A one-year AI strategy for the hotel group, every number checked against the stage it came from.",
+      "delivers": "Fourteen documents for an executive committee: strategy memo, use-case portfolio, roadmap, operating model, governance with an EU AI Act reading, budget, team, metrics and a board pack. 57 results from earlier stages sit in a registry, and a check fails any number without a source. No model was called.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/ai-strategy.html"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage13-ai-strategy-public"
+        }
+      ]
     }
   ]
 }
