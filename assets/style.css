@@ -144,6 +144,7 @@ strong { font-weight: 700; }
 .btn:hover { background: var(--surface); }
 .btn.primary { background: var(--primary); color: var(--on-primary); }
 .btn.primary:hover { filter: brightness(1.1); }
+.btn[aria-disabled="true"] { opacity: .55; cursor: not-allowed; pointer-events: none; }  /* the wake page's button until the demo answers */
 
 /* ---------- cards and grids ---------- */
 .grid { display: grid; gap: var(--s3); }
