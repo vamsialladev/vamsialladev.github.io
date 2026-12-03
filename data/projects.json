@@ -1,5 +1,5 @@
 {
-  "_comment": "The one place to change project status. status: Live (the card has at least one verified live link, labelled \"<name> (live)\") | Published (a case study, and its code where there is some; no app) | Next | Planned. Rendered by assets/site.js on Home and Projects (site_sync.py writes the no-JavaScript copy). Stage numbers follow CLAUDE.md section 18.",
+  "_comment": "The one place to change project status. An optional \"wake\" replaces the standard free-hosting note under a live link (for a demo that wakes differently). status: Live (the card has at least one verified live link, labelled \"<name> (live)\") | Published (a case study, and its code where there is some; no app) | Next | Planned. Rendered by assets/site.js on Home and Projects (site_sync.py writes the no-JavaScript copy). Stage numbers follow CLAUDE.md section 18.",
   "engagement": "One independent, simulated engagement for a fictional hotel group with two properties and synthetic data.",
   "stages": [
     {
@@ -221,14 +221,15 @@
       "name": "Loyalty Support Modernization",
       "status": "Live",
       "summary": "Safe AI caching, decided by measurement: prompt caching cut cost per case by 26.0% with the same quality.",
-      "delivers": "Loyalty support three ways (legacy, improved, AI-assisted), measured on final ledger accuracy. Safe AI caching, decided by measurement: answer caching would always be wrong here, and prompt caching cut cost per case by 26.0% with the same case success.",
+      "delivers": "Loyalty support three ways (legacy, improved, AI-assisted), measured on final ledger accuracy. Safe AI caching, decided by measurement: answer caching doesn't fit here (0 of 910 look-alike pairs share a correct answer), and prompt caching cut cost per case by 26.0% with the same case success.",
+      "wake": "Mock AI, synthetic data. Free hosting: if the demo is asleep, its wake page starts it; give it about 30 seconds.",
       "links": [
         {
           "label": "Case study",
           "url": "projects/loyalty-safe-ai-caching.html"
         },
         {
-          "label": "Live demo (wakes in ~15 s)",
+          "label": "Loyalty demo (live)",
           "url": "loyalty-demo.html"
         },
         {

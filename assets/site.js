@@ -157,7 +157,7 @@
             });
             li.appendChild(links);
             if (s.links.some(function (l) { return /\(live\)$/.test(l.label) || l.label === "Live app" || l.label === "Dashboard"; })) {
-              li.appendChild(el("p", "small wake-note", "Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds."));
+              li.appendChild(el("p", "small wake-note", s.wake || "Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds."));
             }
           }
           list.appendChild(li);
