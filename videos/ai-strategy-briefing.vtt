@@ -1,0 +1,136 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:06.541
+This is a board briefing on a hotel group's AI programme.
+
+2
+00:00:07.391 --> 00:00:10.079
+The group is simulated, and the data's made up.
+
+3
+00:00:10.929 --> 00:00:13.105
+Every number is checked against its source.
+
+4
+00:00:13.718 --> 00:00:14.657
+The decision:
+
+5
+00:00:15.507 --> 00:00:18.024
+one year, a team growing from three to six,
+
+6
+00:00:18.874 --> 00:00:23.290
+three staff assistants taken from simulated cases to real ones,
+
+7
+00:00:24.140 --> 00:00:26.423
+and one platform for every model call.
+
+8
+00:00:27.031 --> 00:00:29.036
+It rests on three measured results.
+
+9
+00:00:29.886 --> 00:00:34.089
+First, on eighty held-out cases: forty-one right with the old tool,
+
+10
+00:00:34.939 --> 00:00:37.584
+seventy-one with better tools and no AI,
+
+11
+00:00:38.434 --> 00:00:40.034
+seventy-eight with AI.
+
+12
+00:00:40.884 --> 00:00:42.740
+Most of the gain came from the tools.
+
+13
+00:00:43.343 --> 00:00:47.268
+Second, our gate rejected a model at about an eighth of the cost.
+
+14
+00:00:48.118 --> 00:00:49.505
+Accuracy was level,
+
+15
+00:00:50.355 --> 00:00:55.795
+but it scored eighty-seven of ninety on injection, and eighty-three of
+eighty-four on safety,
+
+16
+00:00:56.645 --> 00:00:58.373
+against hundred percent marks.
+
+17
+00:00:59.223 --> 00:01:01.015
+Today's model misses them too,
+
+18
+00:01:01.865 --> 00:01:04.361
+so we add guardrails, not a lower mark.
+
+19
+00:01:04.968 --> 00:01:09.875
+Third, self-hosting drafted seventeen of twenty, against a ninety
+percent rule.
+
+20
+00:01:10.725 --> 00:01:11.813
+So we stop it.
+
+21
+00:01:12.437 --> 00:01:14.826
+The operating model is hub and spoke.
+
+22
+00:01:15.676 --> 00:01:20.370
+A platform team owns the gateway, the evaluation harness and the model
+gate.
+
+23
+00:01:21.220 --> 00:01:25.593
+Engineers embedded in loyalty and guest services own the use cases.
+
+24
+00:01:26.203 --> 00:01:27.611
+The first ninety days:
+
+25
+00:01:28.461 --> 00:01:30.402
+stop what the evidence rules out,
+
+26
+00:01:31.252 --> 00:01:33.684
+put the controls in and measure a baseline,
+
+27
+00:01:34.534 --> 00:01:37.372
+then one real pilot, and an honest scorecard.
+
+28
+00:01:37.984 --> 00:01:42.059
+Year one is a projection: about a million dollars at two properties,
+
+29
+00:01:42.909 --> 00:01:45.362
+and the models are ninety-eight dollars of it.
+
+30
+00:01:46.212 --> 00:01:47.705
+The team is the budget.
+
+31
+00:01:48.312 --> 00:01:51.597
+Every result here came from synthetic cases I wrote,
+
+32
+00:01:52.447 --> 00:01:54.943
+so the first real number comes from the pilot.
+
+33
+00:01:55.793 --> 00:01:58.033
+The documents and checks are on GitHub.
