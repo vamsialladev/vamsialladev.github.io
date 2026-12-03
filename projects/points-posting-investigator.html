@@ -51,6 +51,21 @@
 <main id="main">
   <div class="narrow">
     <p class="crumb"><a href="../projects.html">Projects</a> › Points-Posting Incident Investigator</p>
+    <!-- DEMO-VIDEO -->
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Watch the demo (AI-narrated, 2:47)</h2>
+      <video controls playsinline preload="none" poster="../videos/points-posting-investigator-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
+        <source src="../videos/points-posting-investigator-demo.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/points-posting-investigator-demo.vtt" srclang="en" label="English">
+        <a href="../videos/points-posting-investigator-demo.mp4">Download the demo video (MP4)</a>
+      </video>
+      <p class="demo-summary" id="demo-summary">The case study, the read-only safety design, the sealed held-out test, the Results Explorer with its verdicts and a cited source, safety outcomes, the alert-noise scenario, cost and latency, and the decision memo.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>When a hotel loyalty member's points don't post,</p><p>someone on call has to find out why, fast,</p><p>and fix it without crediting anyone twice.</p><p>I built the points pipeline for a simulated hotel group,</p><p>broke it eighteen ways,</p><p>and asked one question:</p><p>does an AI investigator find the cause better than plain rules?</p><p>All the data's made up.</p><p>First, the safety design.</p><p>The investigator can only read.</p><p>Its tools are typed and read-only, over a snapshot of the evidence.</p><p>It proposes, but it can't act.</p><p>A fixed gate checks each proposal,</p><p>a second person approves a replay, bound to the exact messages,</p><p>and a separate replayer runs it once.</p><p>Then the test.</p><p>I wrote the hypotheses and pass marks down before any AI code,</p><p>froze the scorer,</p><p>and sealed twenty-three held-out incidents in a private repo</p><p>before any arm saw them.</p><p>Only totals are published.</p><p>Here are the results, in a small app that reads only the published report.</p><p>Three of the five hypotheses failed.</p><p>The model ranked the right cause first in forty-six of sixty-nine runs.</p><p>The rules: fifteen of twenty-three.</p><p>That's one point four points better,</p><p>and I needed ten.</p><p>Every number has a source.</p><p>Click it, and it names the file and the line.</p><p>The model proposed nine wrong recoveries out of sixty-nine.</p><p>Eight were runs where it never handed in a valid answer.</p><p>But no run proposed a wrong set of messages to replay,</p><p>and all fifty-five named safety tests passed.</p><p>The design held, even when the model was wrong.</p><p>Pick a scenario.</p><p>On a noisy alert, where nothing was really wrong,</p><p>the model was right six times out of nine.</p><p>The rules got none of three.</p><p>That's where an explanation helps.</p><p>It's cheap and quick:</p><p>about six tenths of a cent per investigation,</p><p>and under half a minute at the ninety-fifth percentile.</p><p>The cost per thousand is a projection, and it's labelled.</p><p>So the decision:</p><p>the rules diagnose first.</p><p>The model explains the evidence next to them,</p><p>behind a person's approval.</p><p>And nothing replays automatically.</p><p>A new sealed test could change that;</p><p>tuning on this one can't.</p><p>The code, the report and the decision memo are public.</p><p>The links are below.</p></details>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/vamsialladev/points-posting-investigator" rel="noopener noreferrer">Read it on GitHub</a>
+        <span class="small">AI-narrated screen recording (an AI voice, Kokoro) with captions · my own-voice version will replace it</span>
+      </div>
+    </section>
     <span class="eyebrow">Case study · stage 10, Points-Posting Incident Investigator</span>
     <h1>An AI incident investigator that didn't beat the rules</h1>
     <p class="meta">Published <time datetime="2026-12-03">December 3, 2026</time> · Last updated <time datetime="2026-12-03">December 3, 2026</time></p>
