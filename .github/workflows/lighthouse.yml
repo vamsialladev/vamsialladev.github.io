@@ -37,7 +37,7 @@ jobs:
           for n in 1 2 3 4 5; do
             for target in "live https://vamsialla.com" "local http://localhost:8080"; do
               set -- $target
-              for page in "home /" "projects /projects.html"; do
+              for page in "home /" "projects /projects.html" "ai-strategy /projects/ai-strategy.html"; do
                 set -- $1 $2 $page
                 npx --yes lighthouse@13.6.0 "$2$4" --quiet --output=json \
                   --output-path="lh/$1__$3__$n.json" \
