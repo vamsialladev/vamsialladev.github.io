@@ -171,7 +171,7 @@
         <li><strong>Pre-registered:</strong> 18 failure scenarios, five hypotheses and their thresholds were committed before any arm or investigator code. Every later change was a numbered amendment, in its own commit, before the held-out run.</li>
         <li><strong>Sealed:</strong> 23 held-out incidents, every scenario at least once, generated in a private repository. Their hash was committed before any arm saw them.</li>
         <li><strong>Frozen:</strong> the scorer, the prompts and the tools were locked by a hash file before the first held-out run.</li>
-        <li><strong>Private store:</strong> the incidents and per-run scores live in a private repository, protected by secret scanning in a pre-commit hook, before every push and in CI. Only aggregates are published.</li>
+        <li><strong>Private store:</strong> the incidents and per-run scores live in a private repository, scanned by gitleaks in a pre-commit hook, before every push and in CI. Only aggregates are published.</li>
       </ul>
     </div>
   </section>
