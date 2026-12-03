@@ -176,7 +176,7 @@ def stages(root: str, compact: bool) -> str:
                 else f'<a href="{esc(root + l["url"])}">{esc(l["label"])} →</a>' for l in s["links"])
             li += f'<div class="links">{links}</div>'
             if any(is_live_link(l["label"]) for l in s["links"]):
-                li += f'<p class="small wake-note">{WAKE}</p>'
+                li += f'<p class="small wake-note">{esc(s.get("wake", WAKE))}</p>'
         items.append(li + "</li>")
     return "".join(items)
 

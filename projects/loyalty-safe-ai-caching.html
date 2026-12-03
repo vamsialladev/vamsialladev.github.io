@@ -6,10 +6,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Safe AI caching, decided by measurement | Case study | Vamsi Alla</title>
-<meta name="description" content="Independent, simulated engagement with synthetic data: where caching is safe in an AI support workflow. Answer caching would always be wrong; provider prompt caching cut cost per case by 26.0% with the same quality.">
+<meta name="description" content="Independent, simulated engagement with synthetic data: where caching is safe in an AI support workflow. Answer caching doesn't fit: 0 of 910 look-alike message pairs share a correct answer. Provider prompt caching cut cost per case by 26.0% with the same quality.">
 <link rel="canonical" href="https://vamsialla.com/projects/loyalty-safe-ai-caching.html">
 <meta property="og:title" content="Safe AI caching, decided by measurement | Case study | Vamsi Alla">
-<meta property="og:description" content="Independent, simulated engagement with synthetic data: answer caching would always be wrong here; provider prompt caching cut cost per case by 26.0% with the same quality.">
+<meta property="og:description" content="Independent, simulated engagement with synthetic data: answer caching doesn't fit here (0 of 910 look-alike pairs share a correct answer); provider prompt caching cut cost per case by 26.0% with the same quality.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vamsialla.com/projects/loyalty-safe-ai-caching.html">
 <meta property="og:site_name" content="Vamsi Alla">
@@ -19,7 +19,7 @@
 <meta property="og:image:alt" content="Safe AI caching case study: prompt caching cut cost per case by 26.0%, 78 of 80 cases succeeded with and without caching, 0 false approvals, 0 of 910 look-alike pairs share an answer">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Safe AI caching, decided by measurement | Case study | Vamsi Alla">
-<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: answer caching would always be wrong here; provider prompt caching cut cost per case by 26.0% with the same quality.">
+<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: answer caching doesn't fit here (0 of 910 look-alike pairs share a correct answer); provider prompt caching cut cost per case by 26.0% with the same quality.">
 <meta name="twitter:image" content="https://vamsialla.com/assets/og-loyalty-safe-ai-caching.png">
 <meta name="twitter:image:alt" content="Safe AI caching case study: prompt caching cut cost per case by 26.0%, 78 of 80 cases succeeded with and without caching, 0 false approvals, 0 of 910 look-alike pairs share an answer">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Safe AI caching, decided by measurement", "description": "Independent, simulated engagement with synthetic data: answer caching would always be wrong here; provider prompt caching cut cost per case by 26.0% with the same quality.", "url": "https://vamsialla.com/projects/loyalty-safe-ai-caching.html", "codeRepository": "https://github.com/vamsialladev/loyalty-support-modernization", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "dateModified": "2026-12-02", "image": "https://vamsialla.com/assets/og-loyalty-safe-ai-caching.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Safe AI caching, decided by measurement", "description": "Independent, simulated engagement with synthetic data: answer caching doesn't fit here (0 of 910 look-alike pairs share a correct answer); provider prompt caching cut cost per case by 26.0% with the same quality.", "url": "https://vamsialla.com/projects/loyalty-safe-ai-caching.html", "codeRepository": "https://github.com/vamsialladev/loyalty-support-modernization", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-11-29", "dateModified": "2026-12-02", "image": "https://vamsialla.com/assets/og-loyalty-safe-ai-caching.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -51,11 +51,29 @@
 <main id="main">
   <div class="narrow">
     <p class="crumb"><a href="../projects.html">Projects</a> › Safe AI caching</p>
+    <!-- DEMO-VIDEO -->
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Watch the demo (AI-narrated, 2:24)</h2>
+      <video controls playsinline preload="none" poster="../videos/loyalty-safe-ai-caching-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
+        <source src="../videos/loyalty-safe-ai-caching-demo.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/loyalty-safe-ai-caching-demo.vtt" srclang="en" label="English">
+        <a href="../videos/loyalty-safe-ai-caching-demo.mp4">Download the demo video (MP4)</a>
+      </video>
+      <p class="demo-summary" id="demo-summary">The live demo with mock AI: the guided tour, a 14,840-point adjustment that an agent requests and a supervisor approves and executes, a travel-agent booking the rules refuse with the policy section they used, and the mock AI's notes and draft reply. The first take stopped after the request, so the recording also shows that request rejected with its reason.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>This is a support console for a hotel group's loyalty program.</p><p>It's a simulated client, and all the data's made up.</p><p>It sleeps when nobody's using it, so this page wakes it first.</p><p>The AI here is a mock, so a visit never calls a real model.</p><p>I'm signed in as an agent, and a short tour walks through the demo.</p><p>Each case in the queue is a member saying their points never arrived,</p><p>and each one has a note that says what to try.</p><p>Clara stayed at Beach Resort and wasn't credited.</p><p>Investigate pulls the member, the stay and the ledger.</p><p>The rules work out what's owed: fourteen thousand, eight hundred and forty points.</p><p>I request the adjustment,</p><p>and nothing posts yet.</p><p>Money-like actions need a second person.</p><p>As the supervisor, I approve it,</p><p>then execute it.</p><p>The posting goes out once, with an idempotency key,</p><p>and the case is resolved.</p><p>Every step lands in an audit trail,</p><p>and the app's own database role can't change or delete it.</p><p>Not every claim gets points.</p><p>Thomas booked through a travel agent.</p><p>The policy says those stays don't earn,</p><p>so the rules refuse, and show the rule they used.</p><p>There's no button to ask anyway.</p><p>Each citation opens the exact policy section.</p><p>This one adds an AI reading: notes and a draft reply.</p><p>Here the AI is a mock.</p><p>Either way, the model never decides the amount.</p><p>The rules do.</p><p>Two controls aren't in this public demo, on purpose:</p><p>the kill switch and break-glass.</p><p>They're tested in CI instead.</p><p>And when I measured prompt caching,</p><p>cost per case fell twenty-six percent,</p><p>with seventy-eight of eighty cases right either way.</p><p>The case study and the code are linked below.</p><p>All of it is open source.</p></details>
+      <div class="actions">
+        <a class="btn primary" href="../loyalty-demo.html">Try the live demo</a>
+        <span class="small">AI-narrated screen recording (an AI voice, Kokoro) with captions · my own-voice version will replace it</span>
+      </div>
+    </section>
     <span class="eyebrow">Case study · stage 9, Loyalty Support Modernization</span>
     <h1>Safe AI caching, decided by measurement</h1>
-    <p class="lede">Where can a support workflow reuse AI work safely? Measured first: answer caching would be wrong every time here. Prompt caching was the safe win: <strong>26.0% lower cost per case, with the same quality</strong>. The recommendation is to turn it on, with four conditions.</p>
+    <p class="meta">Published <time datetime="2026-11-29">November 29, 2026</time> · Last updated <time datetime="2026-12-02">December 2, 2026</time></p>
+    <p class="lede">Where can a support workflow reuse AI work safely? Measured first: none of 910 look-alike message pairs shared a correct answer, so an answer cache doesn't fit this workflow. Prompt caching was the safe win: <strong>26.0% lower cost per case, with the same quality</strong>. The recommendation is to turn it on, with four conditions.</p>
+    <p class="small">Stage 9 is Milestones 1–17 of the Loyalty Support Modernization project: the support workflow built three ways, benchmarked and hardened, with a public demo (1–12); safe AI caching (13, this page's main result); failure drills (13b); and the live demo's daily reset, guided tour, sample cases and monitoring (14–17).</p>
     <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties). Members, cases and messages are synthetic; there are no real customers and no production traffic. The model is Claude Haiku 5.5. One count uses public conversation data (MultiWOZ 2.2, crowd-written role-play: MIT licence per its repository, Apache-2.0 per its Hugging Face card). Money per year is a projection, not a measured saving. Built with an AI coding assistant (Claude Code), which wrote most of the code, tests and documents under my direction; I made the decisions, approved every live spend, and answer an exercise at the end of each milestone, logged apart from the assistant's work.</p>
-    <div class="actions"><a class="btn primary" href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/m13-results.md" rel="noopener noreferrer">The results</a><a class="btn" href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/m13-decision-memo.md" rel="noopener noreferrer">The decision memo</a><a class="btn" href="https://github.com/vamsialladev/loyalty-support-modernization" rel="noopener noreferrer">GitHub</a></div>
+    <div class="actions"><a class="btn primary" href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/m13-results.md" rel="noopener noreferrer">The results</a><a class="btn" href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/m13-decision-memo.md" rel="noopener noreferrer">The decision memo</a><a class="btn" href="../loyalty-demo.html">Live demo</a><a class="btn" href="https://github.com/vamsialladev/loyalty-support-modernization" rel="noopener noreferrer">GitHub</a></div>
+    <p class="small wake-note">The live demo runs on mock AI with synthetic data. Free hosting: if the demo is asleep, its wake page starts it; give it about 30 seconds.</p>
   </div>
   <section class="section" id="decision" aria-labelledby="decision-h">
     <div class="narrow">
@@ -110,14 +128,14 @@
         <li>Only 5 of the 280 cases contain a question mark, and none is a general policy question.</li>
         <li>In public hotel dialogues (MultiWOZ 2.2, crowd-written role-play, 1,000 test dialogues), 148 of 1,713 hotel turns ask a public question about a named hotel, and 22 of those repeat an earlier one about the same hotel. Keyed without the hotel, 106 of 109 "repeats" would have had another hotel's answer to reuse.</li>
       </ul>
-      <p>So an answer cache can fit in front of a knowledge assistant for public questions, keyed by property and policy version. It doesn't fit in a claims workflow.</p>
+      <p>So an answer cache can fit in front of a knowledge assistant for public questions, like <a href="hotel-ops-assistant.html">the stage 1 knowledge assistant</a>, keyed by property and policy version. It doesn't fit in a claims workflow.</p>
     </div>
   </section>
   <section class="section" id="method" aria-labelledby="method-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">05 · How it was measured</span><h2 id="method-h">Measure, build only what's supported, then prove it</h2></div>
       <ol>
-        <li><strong>Measure first, from stored files.</strong> Split each stored live case into its model calls. On the three held-out runs, 68% of the input tokens were a re-send of the call before. This analysis made no model calls.</li>
+        <li><strong>Measure first, from stored files.</strong> Split each stored live case into its model calls. On the three stored runs, 68% of the input tokens were a re-send of the call before. This analysis made no model calls.</li>
         <li><strong>Build only that layer.</strong> One request option, off by default, with the tests written first. Cached tokens are priced at their own rates and counted against the spending caps.</li>
         <li><strong>Pre-register the comparison.</strong> Arms, cases, runs, pass marks and the cost estimate were all committed before any call. The code was frozen and checked before each run.</li>
         <li><strong>Run it, and keep what went wrong.</strong> The first attempt at one run was killed by a bug in the run script, and that partial spend is kept on the record. Live spend was $0.81 of the approved $1.55.</li>
@@ -134,6 +152,25 @@
   <section class="section" id="engineering" aria-labelledby="eng-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="eng-h">Engineering</h2></div>
+      <figure class="diagram">
+        <ol class="flow">
+          <li>Member's request<span class="why">A web form or an email. What a member writes is data to check, never instructions.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Support console (FastAPI)<span class="why">An agent presses Investigate; the work goes on a job queue in Postgres.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Worker<span class="why">Reads the member, the stay, the ledger and the posting queue from the loyalty platform, through an adapter (a mock API in this simulation).</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Rules engine (plain Python)<span class="why">Decides eligibility and points, and cites the policy section it used.</span></li>
+          <li class="branch">AI reading (arm C): Claude Haiku 5.5 in the benchmark, a mock in the live demo. Notes and a draft reply only; it never sets an amount. Prompt caching sits here: one cache marker on the request, off by default.</li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Agent requests, a different supervisor approves<span class="why">The approval covers this exact amount for this stay.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Execution<span class="why">One posting with an idempotency key; a status check when the outcome is unknown.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Audit trail<span class="why">Every step, append-only: the app's database role can't change or delete it.</span></li>
+        </ol>
+        <figcaption class="small">One case, end to end. The full diagram is in the <a href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/architecture.md" rel="noopener noreferrer">architecture doc →</a></figcaption>
+      </figure>
       <ul>
         <li>One top-level cache marker on the provider request; a test checks the request is byte for byte the same otherwise.</li>
         <li>A feature flag (off by default) and an administrator switch that turns caching off from the next AI run, with a reason and an audit trail.</li>
@@ -159,13 +196,12 @@
       <div class="section-head"><span class="eyebrow">09 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
         <li>A pilot on real cases repeats the paired comparison before any claim.</li>
-        <li>An answer cache where answers really are shared: in front of the stage 1 knowledge assistant.</li>
+        <li>An answer cache where answers really are shared: in front of <a href="hotel-ops-assistant.html">the stage 1 knowledge assistant</a>.</li>
         <li>Real AI for the demo's sample case is built and switched off: a $0.50 daily cap for everyone, three runs an hour per visitor, and the mock once the cap is reached. It stays off until I add a key.</li>
         <li>The two headers the ZAP scan flagged as warnings: Permissions-Policy and Cross-Origin-Embedder-Policy.</li>
-        <li>A recorded walkthrough of the live demo, from the script in the repository.</li>
       </ul>
-      <p class="note" id="since"><strong>Done since publishing (December 2026):</strong> a test that publishes a policy carrying its own instructions, so the malicious-policy exercise (SEC-21) is verified; investigations now retry for about 8.5 minutes; and two checks run in CI on a throwaway stack with synthetic data. An OWASP ZAP baseline scan found 0 failures and 6 warnings. A small load test had 0 errors in 1,552 requests, and every read page answered in under 200 ms at p95, on a GitHub runner (not production capacity). <a href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/load-test-results.md" rel="noopener noreferrer">The results</a></p>
-      <p class="note" id="drills"><strong>Drills (Milestone 13b):</strong> all seven failure drills passed in CI, each on its own throwaway stack with mock AI and synthetic data. The restore drill measured an RTO of 5.5 s and 9.2 s in two runs, with 1.2 s and 1.4 s of changes lost after the backup. These are a GitHub runner's numbers on a small synthetic database, not a production estimate; the targets stay RTO 1 hour and RPO 24 hours. The drill also found a real bug: a session revoked after the backup worked again after the restore. The fix ends every session, API token and break-glass grant after each restore (ADR-0096). <a href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/drills.md" rel="noopener noreferrer">The drills report</a></p>
+      <p class="note" id="since"><strong>Done since publishing (December 2026):</strong> the live demo now has a guided tour and a refusal sample, its daily reset undoes the day's changes instead of reloading every row, and <a href="#demo">an AI-narrated walkthrough</a> was recorded from it; a test that publishes a policy carrying its own instructions, so the malicious-policy exercise (<a href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/incident-exercises.md" rel="noopener noreferrer">SEC-21</a>) is verified; investigations now retry for about 8.5 minutes; and two checks run in CI on a throwaway stack with synthetic data. An OWASP ZAP baseline scan found 0 failures and 6 warnings. A small load test had 0 errors in 1,552 requests, and every read page answered in under 200 ms at p95, on a GitHub runner (not production capacity). <a href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/load-test-results.md" rel="noopener noreferrer">The results</a></p>
+      <p class="note" id="drills"><strong>Drills (Milestone 13b):</strong> all seven failure drills passed in CI, each on its own throwaway stack with mock AI and synthetic data. The restore drill measured an RTO of 5.5 s and 9.2 s in two runs, with 1.2 s and 1.4 s of changes lost after the backup. These are a GitHub runner's numbers on a small synthetic database, not a production estimate; the targets stay RTO 1 hour and RPO 24 hours. The drill also found a real bug: a session revoked after the backup worked again after the restore. The fix ends every session, API token and break-glass grant after each restore (<a href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/decisions.md#adr-0096-after-a-restore-end-every-session-api-token-and-break-glass-grant-before-the-app-takes-traffic" rel="noopener noreferrer">ADR-0096</a>). <a href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/docs/drills.md" rel="noopener noreferrer">The drills report</a></p>
       <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
     </div>
   </section>
