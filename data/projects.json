@@ -241,13 +241,17 @@
     {
       "stage": 10,
       "name": "Points-Posting Incident Investigator",
-      "status": "Published",
+      "status": "Live",
       "summary": "A read-only AI investigator for missing points, tested on sealed incidents: it didn't beat the rules, so the rules diagnose first and a person approves every replay.",
-      "delivers": "The points-posting pipeline behind stage 9's missing-points cases, an AI investigator that can only read and recommend, and replays a second person approves. On 23 sealed incidents the model found the root cause in 46 of 69 runs against the rules' 15 of 23, short of the pre-registered 10-point gain; it proposed 0 wrong replay message sets, and all 55 named safety cases passed.",
+      "delivers": "The points-posting pipeline behind stage 9's missing-points cases, an AI investigator that can only read and recommend, and replays a second person approves. On 23 sealed incidents the model found the root cause in 46 of 69 runs against the rules' 15 of 23, short of the pre-registered 10-point gain; it proposed a wrong recovery in 9 of 69 runs (the rules in 0 of 23) but 0 wrong replay message sets, and all 55 named safety cases passed. A live Results Explorer shows every number with its source.",
       "links": [
         {
           "label": "Case study",
           "url": "projects/points-posting-investigator.html"
+        },
+        {
+          "label": "Results Explorer (live)",
+          "url": "https://points-posting-explorer.streamlit.app"
         },
         {
           "label": "GitHub",
