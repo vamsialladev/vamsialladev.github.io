@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "AI Strategy & Operating Model", "description": "Independent, simulated engagement with synthetic data: a one-year AI strategy for a fictional hotel group, with every number checked against the measured result it came from.", "url": "https://vamsialla.com/projects/ai-strategy.html", "codeRepository": "https://github.com/vamsialladev/stage13-ai-strategy-public", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "version": "1.4.0", "dateModified": "2026-12-01", "image": "https://vamsialla.com/assets/og-ai-strategy.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "AI Strategy & Operating Model", "description": "Independent, simulated engagement with synthetic data: a one-year AI strategy for a fictional hotel group, with every number checked against the measured result it came from.", "url": "https://vamsialla.com/projects/ai-strategy.html", "codeRepository": "https://github.com/vamsialladev/stage13-ai-strategy-public", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "version": "1.5.0", "datePublished": "2026-12-01", "dateModified": "2026-12-02", "image": "https://vamsialla.com/assets/og-ai-strategy.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -51,8 +51,23 @@
 <main id="main">
   <div class="narrow">
     <p class="crumb"><a href="../projects.html">Projects</a> › AI Strategy &amp; Operating Model</p>
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Watch the briefing (1:58, AI-narrated)</h2>
+      <video controls playsinline preload="none" poster="../videos/ai-strategy-briefing-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
+        <source src="../videos/ai-strategy-briefing.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/ai-strategy-briefing.vtt" srclang="en" label="English">
+        <a href="../videos/ai-strategy-briefing.mp4">Download the briefing video (MP4)</a>
+      </video>
+      <p class="demo-summary" id="demo-summary">A two-minute board briefing: the decision asked of the executive committee, the three measured results it rests on, the operating model, the first 90 days and the year-one budget (a projection).</p>
+      <details class="transcript"><summary>Read the narration</summary><p>This is a board briefing on a hotel group's AI programme.</p><p>The group is simulated, and the data's made up.</p><p>Every number is checked against its source.</p><p>The decision:</p><p>one year, a team growing from three to six,</p><p>three staff assistants taken from simulated cases to real ones,</p><p>and one platform for every model call.</p><p>It rests on three measured results.</p><p>First, on eighty held-out cases: forty-one right with the old tool,</p><p>seventy-one with better tools and no AI,</p><p>seventy-eight with AI.</p><p>Most of the gain came from the tools.</p><p>Second, our gate rejected a model at about an eighth of the cost.</p><p>Accuracy was level,</p><p>but it scored eighty-seven of ninety on injection, and eighty-three of eighty-four on safety,</p><p>against hundred percent marks.</p><p>Today's model misses them too,</p><p>so we add guardrails, not a lower mark.</p><p>Third, self-hosting drafted seventeen of twenty, against a ninety percent rule.</p><p>So we stop it.</p><p>The operating model is hub and spoke.</p><p>A platform team owns the gateway, the evaluation harness and the model gate.</p><p>Engineers embedded in loyalty and guest services own the use cases.</p><p>The first ninety days:</p><p>stop what the evidence rules out,</p><p>put the controls in and measure a baseline,</p><p>then one real pilot, and an honest scorecard.</p><p>Year one is a projection: about a million dollars at two properties,</p><p>and the models are ninety-eight dollars of it.</p><p>The team is the budget.</p><p>Every result here came from synthetic cases I wrote,</p><p>so the first real number comes from the pilot.</p><p>The documents and checks are on GitHub.</p></details>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/vamsialladev/stage13-ai-strategy-public" rel="noopener noreferrer">Read the documents on GitHub</a>
+        <span class="small">AI-narrated screen recording (an AI voice, Kokoro) with captions · my own-voice version will replace it</span>
+      </div>
+    </section>
     <span class="eyebrow">Case study · stage 13</span>
     <h1>AI Strategy &amp; Operating Model</h1>
+    <p class="meta">Published <time datetime="2026-12-01">December 1, 2026</time> · Last updated <time datetime="2026-12-02">December 2, 2026</time></p>
     <p class="lede">After twelve stages of building and measuring, this stage answers the leadership questions: where AI earns its place in a hotel group, what it should not do, and what team and controls it needs. Every number in it is checked against the result it came from.</p>
     <p class="note">Independent project: a simulated client engagement. The hotel group, its people and its budgets are simulated, and all data is synthetic. Nothing here ran with real guests, staff or money. It is written as the plan a head of AI would bring to an executive committee; that is the simulated role, not a title I hold.</p>
     <p class="small">A document pack with four small tools, nothing to host: fourteen documents for executives and the scripts that check their numbers. No model was called and nothing was spent to write it.</p>
@@ -99,6 +114,7 @@
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">04 · What the strategy says</span><h2 id="results-h">What the strategy says</h2></div>
+      <p><strong>The decision asked of the executive committee:</strong> approve a one-year programme, with a team growing from three to six people, three staff-facing assistants taken from simulated cases to real ones, and one platform that governs every model call.</p>
       <p>Six findings from the earlier stages carry the strategy. All were measured on synthetic cases, and two of them are failures.</p>
       <section class="scroll" tabindex="0" aria-label="Table: the decisions and the evidence behind each (scrolls sideways)"><table>
         <caption>Decisions and their evidence</caption>
@@ -133,6 +149,18 @@
   <section class="section" id="operating-model" aria-labelledby="om-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">05 · Operating model and governance</span><h2 id="om-h">Operating model and governance</h2></div>
+      <figure class="diagram" id="operating-model-diagram">
+        <ol class="flow">
+          <li>Executive committee and the AI governance board<span class="why">The committee funds the year and adopts the risk appetite. The board meets monthly on the risk register, classifications, incidents and exceptions.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Hub: the AI platform team<span class="why">Owns what must be the same everywhere: the gateway (keys, quotas, cost per team), the evaluation harness, the model-change gate, the model registry and the standards.</span></li>
+          <li class="branch">Spoke: an AI engineer embedded in loyalty operations<span class="why">Owns the use case with the business owner: the workflow, prompts, evaluation cases, the non-AI baseline and the pilot.</span></li>
+          <li class="branch">Spoke: an AI engineer embedded in guest services<span class="why">The same split. Spokes grow with business units, not with properties.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Every model call through the gateway; every model change through one path<span class="why">Evaluation gate, sealed held-out cases, shadow, canary, then promotion, with automatic rollback. A person approves anything that moves money or affects a guest.</span></li>
+        </ol>
+        <figcaption class="small">Hub and spoke: the hub sets the rules of the road and the spokes drive. Roles are simulated.</figcaption>
+      </figure>
       <ul>
         <li><strong>Hub and spoke:</strong> a small platform team owns the gateway, the evaluation harness and the model-change gate. AI engineers embedded with business units own the use cases.</li>
         <li><strong>One way to change a model:</strong> evaluation gate, sealed held-out cases, shadow, canary, automatic rollback. Nobody loosens a pass mark to get a promotion.</li>
@@ -141,6 +169,16 @@
         <li><strong>EU AI Act:</strong> each use case has an article or annex basis from the official text. Screening job applicants is high-risk (Article 6(2) with Annex III point 4(a)), which is one reason it is refused. The high-risk obligations for those systems now apply from 2 December 2027, after a postponement.</li>
       </ul>
       <p class="note">Not legal advice. Classifications are my reading of the official text; a real deployment would need counsel's review.</p>
+      <h3 id="first-90-days">The first 90 days</h3>
+      <section class="scroll" tabindex="0" aria-label="Table: the first 90 days in three phases (scrolls sideways)"><table>
+        <caption>The plan a new head of AI would bring (simulated role)</caption>
+        <thead><tr><th scope="col">Days</th><th scope="col">Goal</th><th scope="col">Done when</th></tr></thead>
+        <tbody>
+          <tr><td>1 to 30</td><td>Listen, read, and stop what the evidence already rules out</td><td>Self-hosting and answer caching in claims work stopped in writing; every model call and key in an inventory; the first two hires opened</td></tr>
+          <tr><td>31 to 60</td><td>Put the controls in</td><td>A gateway with budgets, the first governance board held, a plan for the marks the current model misses (not a lower mark), and a baseline measured on real cases</td></tr>
+          <tr><td>61 to 90</td><td>One real pilot and an honest scorecard</td><td>A pilot at one property with a supervisor approving every adjustment, a kill-switch drill, and a scorecard that says "not measured yet" where that is true</td></tr>
+        </tbody>
+      </table></section>
     </div>
   </section>
   <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
