@@ -4,7 +4,7 @@
   "name": "Vamsi Alla",
   "tagline": "Build · Measure · Ship · Share",
   "footer_line": "Work, writing, and the life around it.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "sections": [
     {
       "id": "home",
@@ -147,7 +147,8 @@
     "projects/loyalty-safe-ai-caching.html",
     "projects/support-draft-serving.html",
     "projects/ai-platform.html",
-    "projects/ai-strategy.html"
+    "projects/ai-strategy.html",
+    "projects/points-posting-investigator.html"
   ],
   "note_categories": [
     "Evals",

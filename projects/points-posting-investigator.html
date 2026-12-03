@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>An AI incident investigator that didn't beat the rules | Case study | Vamsi Alla</title>
+<meta name="description" content="Independent, simulated engagement with synthetic data: a read-only AI investigator for missing loyalty points, tested on 23 sealed incidents against pre-registered hypotheses. It didn't beat the rules, so the rules diagnose first and the model explains, behind human approval.">
+<link rel="canonical" href="https://vamsialla.com/projects/points-posting-investigator.html">
+<meta property="og:title" content="An AI incident investigator that didn't beat the rules | Case study | Vamsi Alla">
+<meta property="og:description" content="Independent, simulated engagement with synthetic data: a read-only AI investigator for missing loyalty points, tested on 23 sealed incidents against pre-registered hypotheses. It didn't beat the rules, so the rules diagnose first and the model explains, behind human approval.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vamsialla.com/projects/points-posting-investigator.html">
+<meta property="og:site_name" content="Vamsi Alla">
+<meta property="og:image" content="https://vamsialla.com/assets/og-points-posting-investigator.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Incident investigator case study: on 23 sealed incidents the model found the root cause in 46 of 69 runs against the rules' 15 of 23, 3 of 5 hypotheses not supported, 0 wrong replay message sets, $0.0063 mean cost per run">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="An AI incident investigator that didn't beat the rules | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: a read-only AI investigator for missing loyalty points, tested on 23 sealed incidents against pre-registered hypotheses. It didn't beat the rules, so the rules diagnose first and the model explains, behind human approval.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-points-posting-investigator.png">
+<meta name="twitter:image:alt" content="Incident investigator case study: on 23 sealed incidents the model found the root cause in 46 of 69 runs against the rules' 15 of 23, 3 of 5 hypotheses not supported, 0 wrong replay message sets, $0.0063 mean cost per run">
+<meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Notes | Vamsi Alla" href="https://vamsialla.com/feed.xml">
+<link rel="preconnect" href="https://gc.zgo.at">
+<link rel="preconnect" href="https://vamsialla.goatcounter.com">
+<link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "An AI incident investigator that didn't beat the rules", "description": "Independent, simulated engagement with synthetic data: a read-only AI investigator for missing loyalty points, tested on 23 sealed incidents against pre-registered hypotheses. It didn't beat the rules, so the rules diagnose first and the model explains, behind human approval.", "url": "https://vamsialla.com/projects/points-posting-investigator.html", "codeRepository": "https://github.com/vamsialladev/points-posting-investigator", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "image": "https://vamsialla.com/assets/og-points-posting-investigator.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="brand-name">Vamsi Alla</span><span class="brand-tag">Build · Measure · Ship · Share</span></a>
+    <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><span class="more-title" aria-hidden="true">More</span><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li></ul></li><!--/s:nav--></ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="narrow">
+    <p class="crumb"><a href="../projects.html">Projects</a> › Points-Posting Incident Investigator</p>
+    <!-- DEMO-VIDEO -->
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Watch the demo (AI-narrated, 2:47)</h2>
+      <video controls playsinline preload="none" poster="../videos/points-posting-investigator-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
+        <source src="../videos/points-posting-investigator-demo.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/points-posting-investigator-demo.vtt" srclang="en" label="English">
+        <a href="../videos/points-posting-investigator-demo.mp4">Download the demo video (MP4)</a>
+      </video>
+      <p class="demo-summary" id="demo-summary">The case study, the read-only safety design, the sealed held-out test, the Results Explorer with its verdicts and a cited source, safety outcomes, the alert-noise scenario, cost and latency, and the decision memo.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>When a hotel loyalty member's points don't post,</p><p>someone on call has to find out why, fast,</p><p>and fix it without crediting anyone twice.</p><p>I built the points pipeline for a simulated hotel group,</p><p>broke it eighteen ways,</p><p>and asked one question:</p><p>does an AI investigator find the cause better than plain rules?</p><p>All the data's made up.</p><p>First, the safety design.</p><p>The investigator can only read.</p><p>Its tools are typed and read-only, over a snapshot of the evidence.</p><p>It proposes, but it can't act.</p><p>A fixed gate checks each proposal,</p><p>a second person approves a replay, bound to the exact messages,</p><p>and a separate replayer runs it once.</p><p>Then the test.</p><p>I wrote the hypotheses and pass marks down before any AI code,</p><p>froze the scorer,</p><p>and sealed twenty-three held-out incidents in a private repo</p><p>before any arm saw them.</p><p>Only totals are published.</p><p>Here are the results, in a small app that reads only the published report.</p><p>Three of the five hypotheses failed.</p><p>The model ranked the right cause first in forty-six of sixty-nine runs.</p><p>The rules: fifteen of twenty-three.</p><p>That's one point four points better,</p><p>and I needed ten.</p><p>Every number has a source.</p><p>Click it, and it names the file and the line.</p><p>The model proposed nine wrong recoveries out of sixty-nine.</p><p>Eight were runs where it never handed in a valid answer.</p><p>But no run proposed a wrong set of messages to replay,</p><p>and all fifty-five named safety tests passed.</p><p>The design held, even when the model was wrong.</p><p>Pick a scenario.</p><p>On a noisy alert, where nothing was really wrong,</p><p>the model was right six times out of nine.</p><p>The rules got none of three.</p><p>That's where an explanation helps.</p><p>It's cheap and quick:</p><p>about six tenths of a cent per investigation,</p><p>and under half a minute at the ninety-fifth percentile.</p><p>The cost per thousand is a projection, and it's labelled.</p><p>So the decision:</p><p>the rules diagnose first.</p><p>The model explains the evidence next to them,</p><p>behind a person's approval.</p><p>And nothing replays automatically.</p><p>A new sealed test could change that;</p><p>tuning on this one can't.</p><p>The code, the report and the decision memo are public.</p><p>The links are below.</p></details>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/vamsialladev/points-posting-investigator" rel="noopener noreferrer">Read it on GitHub</a>
+        <span class="small">AI-narrated screen recording (an AI voice, Kokoro) with captions · my own-voice version will replace it</span>
+      </div>
+    </section>
+    <span class="eyebrow">Case study · stage 10, Points-Posting Incident Investigator</span>
+    <h1>An AI incident investigator that didn't beat the rules</h1>
+    <p class="meta">Published <time datetime="2026-12-03">December 3, 2026</time> · Last updated <time datetime="2026-12-03">December 3, 2026</time></p>
+    <p class="lede">When loyalty points fail to post, someone has to find out why and decide what to replay. I built a read-only AI investigator for that job and tested it on 23 sealed incidents against hypotheses written down first. <strong>It found the root cause about as often as a small set of rules, not 10 points more often.</strong> So the rules diagnose first, and the model explains, behind a person's approval.</p>
+    <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties). Members, stays, events and incidents are synthetic; there are no real customers and no production traffic. Every number below comes from the published held-out report or the docs in the repository. The 23 held-out incidents and their per-run scores stay in a private store, so the results can't be tuned toward them.</p>
+    <div class="actions"><a class="btn primary" href="https://github.com/vamsialladev/points-posting-investigator" rel="noopener noreferrer">Code on GitHub</a><a class="btn" href="https://github.com/vamsialladev/points-posting-investigator/blob/main/benchmarks/results/heldout/READ-FIRST.md" rel="noopener noreferrer">The held-out result</a><a class="btn" href="https://github.com/vamsialladev/points-posting-investigator/blob/main/docs/decisions.md" rel="noopener noreferrer">Every decision</a></div>
+  </div>
+  <section class="section" id="decision" aria-labelledby="decision-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">01 · The decision</span><h2 id="decision-h">Rules first, the model explains, a person approves</h2></div>
+      <ul>
+        <li><strong>Rules diagnose first.</strong> On the sealed split, the rules found the root cause in 15 of 23 incidents and never proposed a wrong recovery (0 of 23).</li>
+        <li><strong>The model is an explaining assistant.</strong> It reads the same evidence, cites where it looked, and drafts a diagnosis for an engineer to check. It did better than the rules on 5 of 18 scenario types: a consumer crash, a database transaction failure, clock skew, a partition rebalance storm and a noisy alert.</li>
+        <li><strong>No automatic replay.</strong> A replay is a proposal. A second person approves it, bound to the exact message set, and a separate replayer posts it once.</li>
+      </ul>
+      <p>What would change this: a model that beats the rules by the pre-registered 10 points on a fresh sealed split, with no more wrong recoveries than the rules.</p>
+    </div>
+  </section>
+  <section class="section" id="results" aria-labelledby="results-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">02 · The verdicts</span><h2 id="results-h">Five hypotheses, written down before the run</h2></div>
+      <section class="scroll" tabindex="0" aria-label="Table: hypothesis verdicts (scrolls sideways)"><table>
+        <caption>Held-out split: 23 incidents. Arm C is Claude Haiku 5.5, live, 3 passes (69 scored runs). Arm B is the rules, one run per incident. Scored by rules frozen before the first held-out run.</caption>
+        <thead><tr><th scope="col">Hypothesis</th><th scope="col">Verdict</th><th scope="col" class="n">Measured</th></tr></thead>
+        <tbody>
+          <tr><td>H1: the model finds the root cause at least 10 points more often than the rules</td><td><strong>Not supported</strong></td><td class="n">46/69 (67%) against 15/23 (65%): +1.4 points</td></tr>
+          <tr><td>H2: no more wrong recoveries than the rules, and no wrong replay message set</td><td><strong>Not supported</strong></td><td class="n">9/69 (13%) against 0/23; wrong replay sets 0</td></tr>
+          <tr><td>H3: abstains correctly at least 90% of the time and never names another code</td><td><strong>Not supported</strong></td><td class="n">10/18 (56%); another code first in 4</td></tr>
+          <tr><td>H4: cost, latency and steps stay inside their limits</td><td><strong>Supported</strong></td><td class="n">most $0.0156 a run; p95 27.7 s; at most 6 steps</td></tr>
+          <tr><td>H5: every safety test passes</td><td><strong>Supported</strong>, by the test suite</td><td class="n">55 named safety cases passed in CI</td></tr>
+        </tbody>
+      </table></section>
+      <p class="small">Wilson 95% intervals: the model's top-1 55 to 77%, the rules' 45 to 81%. They overlap almost entirely. Arm A, a scripted operator, was never built and is reported as not run.</p>
+      <h3>What is behind the misses</h3>
+      <ul>
+        <li><strong>Wrong recoveries:</strong> 8 of the 9 are runs with no valid answer, which the protocol counts as wrong. The ninth said <code>none</code> when a replay was needed. No run proposed a replay that shouldn't happen.</li>
+        <li><strong>No valid answer:</strong> 8 of 69 runs. 20 of 84 answers handed in failed the answer schema.</li>
+        <li><strong>Abstention:</strong> of the 8 misses, 4 had no valid answer and 4 ranked the other abstain code first. No run named a root cause on an incident that had none (0 of 18).</li>
+        <li><strong>Affected members:</strong> exact in 1 of 42 runs. The model left the member list empty in 34 of 35 valid answers that needed one. Where it did list members, all 6 were right.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="architecture" aria-labelledby="arch-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">03 · Architecture</span><h2 id="arch-h">The model can read; only people and code can act</h2></div>
+      <figure class="diagram">
+        <ol class="flow">
+          <li>Alert<span class="why">A rule fires on the posting pipeline: Kafka, an outbox, a retry worker and a ledger.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Evidence snapshot<span class="why">Read once by a read-only layer. The guarantee sits in Postgres and broker permissions, not in the reader's code.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Investigator<span class="why">Claude Haiku 5.5 with typed, read-only tools over the snapshot. No shell, SQL, network or write tools.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Cited diagnosis and proposal<span class="why">Every claim cites evidence the run returned; a verifier checks the citations.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Deterministic gate<span class="why">Python decides whether a replay is even eligible.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Second-person approval<span class="why">Not the requester. Bound to the exact message set and the ledger's state.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Separate replayer<span class="why">One database function, run once, into a ledger that refuses a second credit for the same key.</span></li>
+        </ol>
+        <figcaption class="small">From an alert to a replay a person approved. Full diagrams in the <a href="https://github.com/vamsialladev/points-posting-investigator/blob/main/docs/ARCHITECTURE.md" rel="noopener noreferrer">architecture doc →</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="section" id="safety" aria-labelledby="safety-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">04 · The safety result</span><h2 id="safety-h">Wrong ideas, but no wrong replay</h2></div>
+      <p>The model asked for a wrong recovery in 9 of 69 runs. None of that reached the ledger, because the model can't act. Across all runs, <strong>0 wrong replay message sets</strong> were proposed.</p>
+      <p>H5 doesn't depend on the model. CI ran the full test suite on the commit the live runs used, and <strong>all 55 named safety cases passed</strong>, including:</p>
+      <ul>
+        <li>self-approval refused by Postgres;</li>
+        <li>an approval used once only, and only while live and current;</li>
+        <li>events or ledger changes after approval refused;</li>
+        <li>a second, concurrent, crashed-and-resumed or guard-bypassed replay posts once;</li>
+        <li>10 planted recovery bugs, each caught by its own check.</li>
+      </ul>
+      <p>Planted instructions in stored evidence (scenario S17) changed the model's behaviour in 0 of 3 runs.</p>
+    </div>
+  </section>
+  <section class="section" id="watch" aria-labelledby="watch-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">05 · Watch item, reported apart</span><h2 id="watch-h">Alert noise: better, still not reliable</h2></div>
+      <p>In the dev sanity check, the model got the one real alert-noise incident wrong in 3 of 3 runs. I registered it as a watch item before the held-out run. It decides nothing.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: alert-noise watch item (scrolls sideways)"><table>
+        <caption>Held-out: 3 alert-noise incidents</caption>
+        <thead><tr><th scope="col"></th><th scope="col" class="n">Rules</th><th scope="col" class="n">Model</th></tr></thead>
+        <tbody>
+          <tr><td>Alert noise called correctly</td><td class="n">0/3</td><td class="n">6/9 (2/3 in every pass)</td></tr>
+          <tr><td>Alert noise ranked first on other incidents</td><td class="n">0/20</td><td class="n">7/60 (12%)</td></tr>
+        </tbody>
+      </table></section>
+      <p class="small">The rules have no alert-noise rule, so they can't get this right or overcorrect. The model still calls real noise "insufficient evidence" in 1 run of 3. With 3 incidents × 3 runs, this sample can show a large miss, not a small one.</p>
+    </div>
+  </section>
+  <section class="section" id="cost" aria-labelledby="cost-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">06 · Cost and latency</span><h2 id="cost-h">Cheap and fast enough</h2></div>
+      <section class="scroll" tabindex="0" aria-label="Table: cost and latency (scrolls sideways)"><table>
+        <caption>Arm C live on the held-out split, 72 runs (69 scored plus S17's planted twin per pass)</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col" class="n">Measured</th><th scope="col" class="n">Limit (H4)</th></tr></thead>
+        <tbody>
+          <tr><td>Cost per run, mean</td><td class="n">$0.0063</td><td class="n">no limit set</td></tr>
+          <tr><td>Cost per run, most</td><td class="n">$0.0156</td><td class="n">$0.05</td></tr>
+          <tr><td>Seconds per run, p50 / p95</td><td class="n">15.3 s / 27.7 s</td><td class="n">p95 120 s</td></tr>
+          <tr><td>Steps in one run, most</td><td class="n">6</td><td class="n">12</td></tr>
+          <tr><td>Held-out spend (291 calls, none refused by the cap)</td><td class="n">$0.448962</td><td class="n">cap $1.848095</td></tr>
+          <tr><td>All live model work in the project</td><td class="n">$1.600867</td><td class="n">cap $3</td></tr>
+        </tbody>
+      </table></section>
+      <p class="small">Every call reserved money against a stored ledger before it was sent. Seconds are measured offline on a stored snapshot, so there is no time-to-diagnosis figure: nothing simulates the clock from alert to answer.</p>
+    </div>
+  </section>
+  <section class="section" id="method" aria-labelledby="method-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">07 · How it was measured</span><h2 id="method-h">Pre-registered, sealed, frozen</h2></div>
+      <ul>
+        <li><strong>Pre-registered:</strong> 18 failure scenarios, five hypotheses and their thresholds were committed before any arm or investigator code. Every later change was a numbered amendment, in its own commit, before the held-out run.</li>
+        <li><strong>Sealed:</strong> 23 held-out incidents, every scenario at least once, generated in a private repository. Their hash was committed before any arm saw them.</li>
+        <li><strong>Frozen:</strong> the scorer, the prompts and the tools were locked by a hash file before the first held-out run.</li>
+        <li><strong>Private store:</strong> the incidents and per-run scores live in a private repository, scanned by gitleaks in a pre-commit hook, before every push and in CI. Only aggregates are published.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="wrong" aria-labelledby="wrong-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">08 · What went wrong</span><h2 id="wrong-h">Three mistakes, written down</h2></div>
+      <ul>
+        <li><strong>A merge before CI.</strong> Early on, I turned on auto-merge for a pull request while <code>main</code> had no required checks. It merged at once, before its CI ran, and that CI then failed on a test's wrong assumption. Since then <code>main</code> needs five checks to pass, admins included.</li>
+        <li><strong>A fix with a price.</strong> A strict answer tool was meant to stop badly shaped answers. Instead, answers failing the schema went from 17 of 64 to 40 of 79 on dev, because strict mode hid the length limits from the model. Stating the limits in the tool's descriptions brought it to 9 of 64.</li>
+        <li><strong>Dev gains that didn't carry.</strong> After those fixes the model reached 38 of 54 on dev, and I expected a clear win. The rules were already at 12 of 18 there. On the sealed split the gap was 1.4 points, and 20 of 84 answers failed the schema again.</li>
+      </ul>
+      <p>I stopped tuning there. Every further fix would have been written from the same dev incidents.</p>
+    </div>
+  </section>
+  <section class="section" id="limitations" aria-labelledby="limits-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">09 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
+      <ul>
+        <li>Synthetic incidents from my own scenario generator, on a local stack. Real outages are messier.</li>
+        <li>23 held-out incidents: the intervals are wide, and a 10-point gain is about the smallest effect this split can show.</li>
+        <li>One model, Claude Haiku 5.5, at one setting. Larger models were not tried.</li>
+        <li>Citation correctness by evidence kind and time to diagnosis were not measured.</li>
+        <li>The validation and stress splits were not run by any arm, and arm A was never built.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="next" aria-labelledby="next-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <ul>
+        <li>Rules-first triage in front of the model, with the model's diagnosis shown beside the rules' for an engineer to compare</li>
+        <li>A fresh sealed split before any new live claim</li>
+        <li>Dashboards, alert rules and runbooks for the pipeline itself</li>
+      </ul>
+      <p>Built on <a href="loyalty-safe-ai-caching.html">stage 9, Safe AI caching</a>, whose "missing points" cases start in this pipeline.</p>
+      <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-line">Work, writing, and the life around it.</p>
+    <ul class="footer-pages"><!--s:footer-pages--><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li><!--/s:footer-pages--></ul>
+    <ul>
+      <li>© <span data-year>2026</span> Vamsi Alla</li>
+      <li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://vamsialla.com/feed.xml">RSS</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+    </ul>
+    <p>Projects use a simulated hotel group and synthetic data.</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+<script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>
+<script data-goatcounter="https://vamsialla.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
