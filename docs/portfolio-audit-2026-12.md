@@ -19,8 +19,8 @@ Every row below was checked by a script or by hand against the live site, GitHub
 | 1.6 | Link-preview image (1200×630) on every case study | ✅ pass | every `og:image` file exists | |
 | 1.7 | Meta and social descriptions don't overclaim | ✅ pass | all 14 say "simulated" and name the result honestly; "twelve of them live" on Projects matches the 12 Live cards; titles say Senior Software Engineer, FDE only as "Open to" | |
 | 1.8 | No broken links (lychee) | ✅ pass | main, run 47233621322: 1,439 links, 0 errors (internal must pass; external warn) | |
-| 1.9 | Lighthouse in CI, mobile, median of 5, on Home, Projects and every case study | ❌ fail → fixed | CI measured only 4 pages (Home, Projects, stages 10 and 13); all 4 scored 100/100/100/100 live | #38 |
-| 1.10 | Accessibility (axe) clean | ⚠️ not in CI → fixed | no axe job existed; new browser check: 124/124 page checks, 0 violations (31 pages × 375/1280 px × light/dark) | #38 |
+| 1.9 | Lighthouse in CI, mobile, median of 5, on Home, Projects and every case study | ❌ fail → fixed | CI measured only 4 pages (Home, Projects, stages 10 and 13); all 4 scored 100/100/100/100 live. After #38 CI measures Home, Projects, Start here and all 15 case-study pages: live medians 100/100/100/100 on all 17 live pages (2026-12-04; Start here measured locally before it went live: 100/100/81/100, the 81 is the local server) | #38 (merged) |
+| 1.10 | Accessibility (axe) clean | ⚠️ not in CI → fixed | no axe job existed; new browser check: 124/124 page checks, 0 violations (31 pages × 375/1280 px × light/dark); on the live site after the merges, 128/128 (32 pages, Start here included) | #38 (merged) |
 | 1.11 | Works at 375 px | ✅ pass | 0 pages with horizontal scroll at 375 px; Start here screenshots reviewed | #38 adds it to CI |
 | 1.12 | Same wording for "simulated hotel group" and "synthetic data" | ✅ pass | every case study's note and the site footer | |
 | 1.13 | Same wording for "AI-narrated" | ❌ fail → fixed | two captions: "My own-voice recording will replace the generated narration." (PS, 0–8) vs "AI-narrated screen recording (an AI voice, Kokoro) with captions · …" (9–13) | #40 |
@@ -33,7 +33,7 @@ Every row below was checked by a script or by hand against the live site, GitHub
 
 | # | Check | Result | Fix |
 |---|---|---|---|
-| 2.1 | A one-page overview from Home that explains every stage in about 60 seconds | ❌ missing → built | #39: `start-here.html` |
+| 2.1 | A one-page overview from Home that explains every stage in about 60 seconds | ❌ missing → built | #39 (merged): `start-here.html`, live at vamsialla.com/start-here.html; linked from Home, Projects and the GitHub profile README (vamsialladev #3, merged) |
 | 2.2 | The three strongest case studies first | built | Stage 10 (pre-registered, honest negative result), Stage 9 (production-shaped system, live demo, measured caching decision), Stage 1 (live app, tested like a first-time visitor). Decided while the owner was away |
 | 2.3 | Reachable from Home | built | Home hero link and the Recruiters card; top of Projects |
 | 2.4 | Statuses can't drift | built | `site_sync.py --validate` fails if Start here disagrees with `data/projects.json` |
@@ -74,6 +74,8 @@ Pass/fail on `main` as of 2026-12-03 (GitHub API plus a full clone of every publ
 | python-fluency-drills | private | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | n/a | ❌ | ✅ green | n/a (private, free plan) | ✅ gitleaks | config ❌, alerts off | 0 (0) | 0 |
 
 Notes:
+- "❌ → #n" means the gap was found here and fixed by that PR in the same repo; all of them were merged on green on
+  2026-12-04.
 - The standard files apply to the stage repos. The site, the profile README and the private tools (keep-awake,
   video-kit, the held-out store, the drills) are outside that standard; their ❌ are listed, not counted as gaps.
 - Docker "n/a" = a documents-only or tooling repo with nothing to run as a service.
