@@ -43,7 +43,9 @@ Experience page doesn't link the engagement. Both are fine as they are; Start he
 
 ## 3. Repos
 
-Pass/fail on `main` as of 2026-12-03 (GitHub API plus a full clone of every public repo).
+Pass/fail on `main` as of 2026-12-03 (GitHub API plus a full clone of every public repo). This table is the
+snapshot before the owner's decisions. Branch protection, Dependabot alerts, open PRs and merged branches changed on
+2026-12-04 (section 8).
 
 | Repo | Stage | README | LICENSE | SECURITY | CHANGELOG | ARCHITECTURE | ADR index | Docker | Interview notes | CI on main | Branch protection | Secrets | Dependabot | Open PRs (> 30 days) | Merged branches left |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -103,9 +105,9 @@ Two groups, both from Run 4 (2026-10-24/27) and never merged:
 - **Dependabot (36):** mostly pytest, ruff, pip-audit and action bumps; also anthropic 1.x → 2.x in stages 1 and 3,
   pypdf, a2a-sdk, uvicorn 0.54 (breaks acp-sdk in the lab: don't merge, per the October notes).
 
-None was merged or closed in this audit (section 8).
+On 2026-12-04 the owner decided what to do with both groups (section 8).
 
-### 3.2 Merged branches still on GitHub (listed, not deleted)
+### 3.2 Merged branches still on GitHub (as of 2026-12-03; deleted 2026-12-04, section 8)
 
 | Repo | Count | Branches |
 |---|---|---|
@@ -178,6 +180,27 @@ never values) is in the owner's private notes, outside every repo. GitHub Action
 Listed in the owner's private report with a recommendation each: key deletions, branch deletions, the October PRs
 and Dependabot PRs, branch protection and Dependabot alerts on the public repos, the hosting decision, the Stage 12
 safety set, the Now page, the Start here picks and the AI-assisted wording.
+
+**Carried out on 2026-12-04, on the owner's answers:**
+
+- **Merged branches:** 208 deleted across 23 repos. Each was logged first with its tip commit, so any can be restored.
+  Kept: Stage 10's `m3/phase7-sanity-check-and-freeze` and `m3/rules-baseline` (cited in its PRs), and every branch
+  with an open PR.
+- **October Run-4 PRs (22):** closed with a short note. Their branches are kept, so any can be reopened.
+- **Dependabot:** 46 tool bumps merged (tests, lint, audit, SBOM, Playwright, Actions, uv). Each was merged only when
+  every check was green and the PR included the current `main`. uvicorn 0.54 in agent-protocols-lab was closed with
+  the reason (it breaks acp-sdk). Left open on purpose: every anthropic bump (1.x → 2.x in stages 1, 2 and 3, to go
+  with a future eval re-run) and runtime libraries (streamlit, pypdf, sqlglot, a2a-sdk and others), which need their
+  own test pass.
+- **Branch protection:** turned on for the 12 public stage repos that lacked it, set up like Stage 10's: the CI checks
+  that run on every PR are required and must be up to date, admins included, with no force-push or deletion.
+- **Dependabot alerts:** turned on in the 8 public repos where they were off.
+- **Keep-awake:** streamlit-keep-awake #5 now visits all eight live Streamlit apps (PS, 1, 2, 3, 6, 8 and the Stage
+  10 and 11 explorers). First run: all eight awake.
+- **Start here:** leads with stages 9, 11 and 13 (product, platform decision, leadership), then 10.
+- **Now page:** a December draft is in a draft PR for the owner to rewrite. It isn't published.
+- **Not decided yet:** keys (the owner handles them), the Stage 12 safety set, Stage 9 real AI and hosting, Stage 10's
+  Dependabot config, Stage 11's public history, Stage 13's public Dependabot, a site SECURITY.md.
 
 ## 9. Decided while the owner was away
 
