@@ -48,15 +48,15 @@ Pass/fail on `main` as of 2026-12-03 (GitHub API plus a full clone of every publ
 | Repo | Stage | README | LICENSE | SECURITY | CHANGELOG | ARCHITECTURE | ADR index | Docker | Interview notes | CI on main | Branch protection | Secrets | Dependabot | Open PRs (> 30 days) | Merged branches left |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | vamsialladev.github.io | site | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ | n/a | ❌ | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ❌ → #38, alerts off | 1 (1) | 35 |
-| fde-account-research-agent | PS | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts on (0 open) | 5 (2) | 5 |
+| fde-account-research-agent | PS | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ → #14 | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts on (0 open) | 5 (2) | 5 |
 | hotel-ai-discovery | 0 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts off | 8 (7) | 0 |
-| hotel-ops-assistant | 1, 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts on (0 open) | 10 (10) | 2 |
-| guest-request-agent | 2, 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts on (0 open) | 10 (5) | 1 |
-| eval-harness | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts on (0 open) | 9 (5) | 2 |
-| hotel-ai-handoff | 5 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | ❌ | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts on (0 open) | 6 (4) | 1 |
-| resort-activities-concierge | 6 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts on (0 open) | 6 (6) | 5 |
-| hotel-tools-mcp | 7 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts off | 5 (4) | 6 |
-| hotel-ops-analytics-agent | 8 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts off | 5 (3) | 6 |
+| hotel-ops-assistant | 1, 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ → #19 | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts on (0 open) | 10 (10) | 2 |
+| guest-request-agent | 2, 4 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ → #28 | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts on (0 open) | 10 (5) | 1 |
+| eval-harness | 3 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ → #23 | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts on (0 open) | 9 (5) | 2 |
+| hotel-ai-handoff | 5 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | ❌ → #13 | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts on (0 open) | 6 (4) | 1 |
+| resort-activities-concierge | 6 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ → #14 | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts on (0 open) | 6 (6) | 5 |
+| hotel-tools-mcp | 7 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ → #13 | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts off | 5 (4) | 6 |
+| hotel-ops-analytics-agent | 8 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ → #14 | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts off | 5 (3) | 6 |
 | loyalty-support-modernization | 9 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ green | ✅ 8 required | ✅ scanning + push protection, gitleaks | config ✅, alerts off | 10 (0) | 90 |
 | points-posting-investigator | 10 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ green | ✅ 6 required | ✅ scanning + push protection, gitleaks | config ❌, alerts off | 0 (0) | 8 |
 | stage11-draft-serving-public | 11 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ green | ❌ none | ✅ scanning + push protection, gitleaks | config ✅, alerts on (0 open) | 0 (0) | 4 |
@@ -88,7 +88,7 @@ Notes:
   plan. Turning it on for the other public repos is a settings change (section 8).
 - **Secrets:** all 19 public repos have secret scanning with push protection; 21 of 25 repos run gitleaks (missing:
   keep-awake and the profile, which hold no code that reads secrets). 0 open secret-scanning alerts.
-- **Dependabot:** config missing in Stage 10 and Stage 13 public; alerts are off in 7 public repos. 0 open alerts
+- **Dependabot:** config missing in Stage 10 and Stage 13 public; alerts are off in 8 public repos. 0 open alerts
   where they are on.
 
 ### 3.1 Open PRs older than 30 days (58)
@@ -186,6 +186,8 @@ safety set, the Now page, the Start here picks and the AI-assisted wording.
 | One narration caption for every video | the newer wording says "AI-narrated" first; the voice name is kept where it was given | one line per case study |
 | Old test counts kept beside the new ones | the case studies describe a release; both numbers are true | |
 | Keys and billing kept out of this public file | Stage 12's earlier owner decision | |
+| Interview notes (`docs/INTERVIEW_NOTES.md`) added to the eight public stage repos that had none and aren't exported from a private repo or under their own process (Stage 9); each cited path checked on `main` | the brief lists interview notes per repo; stages 9 and 11–13 go through their own repos' process | one file per repo |
+| Stage 6 README's first screen now leads with the final run (43/45, $0.76; resort-activities-concierge #15) | its results table and the case study already quoted the final run; the first run stays beside it | two table cells |
 | Nothing merged or closed in other repos' October PRs | they change live apps; "MERGE" was never given | |
 
 ## 10. Method and reproducibility
