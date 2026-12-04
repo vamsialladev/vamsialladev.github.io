@@ -71,11 +71,19 @@
     <p class="meta">Published <time datetime="2026-12-03">December 3, 2026</time> · Last updated <time datetime="2026-12-03">December 3, 2026</time></p>
     <p class="lede">When loyalty points fail to post, someone has to find out why and decide what to replay. I built a read-only AI investigator for that job and tested it on 23 sealed incidents against hypotheses written down first. <strong>It found the root cause about as often as a small set of rules, not 10 points more often.</strong> So the rules diagnose first, and the model explains, behind a person's approval.</p>
     <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties). Members, stays, events and incidents are synthetic; there are no real customers and no production traffic. Every number below comes from the published held-out report or the docs in the repository. The 23 held-out incidents and their per-run scores stay in a private store, so the results can't be tuned toward them.</p>
-    <div class="actions"><a class="btn primary" href="https://github.com/vamsialladev/points-posting-investigator" rel="noopener noreferrer">Code on GitHub</a><a class="btn" href="https://github.com/vamsialladev/points-posting-investigator/blob/main/benchmarks/results/heldout/READ-FIRST.md" rel="noopener noreferrer">The held-out result</a><a class="btn" href="https://github.com/vamsialladev/points-posting-investigator/blob/main/docs/decisions.md" rel="noopener noreferrer">Every decision</a></div>
+    <div class="actions"><a class="btn primary" href="https://points-posting-explorer.streamlit.app" rel="noopener noreferrer">Results Explorer (live)</a><a class="btn" href="https://github.com/vamsialladev/points-posting-investigator" rel="noopener noreferrer">Code on GitHub</a><a class="btn" href="https://github.com/vamsialladev/points-posting-investigator/blob/main/benchmarks/results/heldout/READ-FIRST.md" rel="noopener noreferrer">The held-out result</a><a class="btn" href="https://github.com/vamsialladev/points-posting-investigator/blob/main/docs/decisions.md" rel="noopener noreferrer">Every decision</a></div>
+    <p class="small wake-note">The Results Explorer shows every number with its source file and line. It calls no model and stores nothing. Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds.</p>
   </div>
+  <section class="section" id="problem" aria-labelledby="problem-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">01 · The problem</span><h2 id="problem-h">Missing points start in a pipeline</h2></div>
+      <p>In <a href="loyalty-safe-ai-caching.html">stage 9</a>, members write to support when their points don't show up. Those cases start here: a checkout event travels from the property system through Kafka to a posting service, which credits the member's ledger. When a step fails, the event is parked, retried or dead-lettered.</p>
+      <p>I built that pipeline and broke it 18 ways, from a ledger timeout to a partition rebalance storm. Each time, an alert fires, and someone on call has to find the cause fast and decide what, if anything, to replay, without crediting anyone twice. The question for this stage: does an AI investigator find the cause better than plain rules?</p>
+    </div>
+  </section>
   <section class="section" id="decision" aria-labelledby="decision-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">01 · The decision</span><h2 id="decision-h">Rules first, the model explains, a person approves</h2></div>
+      <div class="section-head"><span class="eyebrow">02 · The decision</span><h2 id="decision-h">Rules first, the model explains, a person approves</h2></div>
       <ul>
         <li><strong>Rules diagnose first.</strong> On the sealed split, the rules found the root cause in 15 of 23 incidents and never proposed a wrong recovery (0 of 23).</li>
         <li><strong>The model is an explaining assistant.</strong> It reads the same evidence, cites where it looked, and drafts a diagnosis for an engineer to check. It did better than the rules on 5 of 18 scenario types: a consumer crash, a database transaction failure, clock skew, a partition rebalance storm and a noisy alert.</li>
@@ -86,7 +94,7 @@
   </section>
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">02 · The verdicts</span><h2 id="results-h">Five hypotheses, written down before the run</h2></div>
+      <div class="section-head"><span class="eyebrow">03 · The verdicts</span><h2 id="results-h">Five hypotheses, written down before the run</h2></div>
       <section class="scroll" tabindex="0" aria-label="Table: hypothesis verdicts (scrolls sideways)"><table>
         <caption>Held-out split: 23 incidents. Arm C is Claude Haiku 5.5, live, 3 passes (69 scored runs). Arm B is the rules, one run per incident. Scored by rules frozen before the first held-out run.</caption>
         <thead><tr><th scope="col">Hypothesis</th><th scope="col">Verdict</th><th scope="col" class="n">Measured</th></tr></thead>
@@ -99,6 +107,8 @@
         </tbody>
       </table></section>
       <p class="small">Wilson 95% intervals: the model's top-1 55 to 77%, the rules' 45 to 81%. They overlap almost entirely. Arm A, a scripted operator, was never built and is reported as not run.</p>
+      <h3>Where the rules beat the model</h3>
+      <p>By scenario type, the rules did better on 6 of 18: duplicate delivery, a ledger timeout, ledger rate limiting, a stopped outbox relay, two issues at once, and an incident with too little evidence to decide. The model did better on 5, and they tied on 7. The rules also never proposed a wrong recovery.</p>
       <h3>What is behind the misses</h3>
       <ul>
         <li><strong>Wrong recoveries:</strong> 8 of the 9 are runs with no valid answer, which the protocol counts as wrong. The ninth said <code>none</code> when a replay was needed. No run proposed a replay that shouldn't happen.</li>
@@ -108,9 +118,23 @@
       </ul>
     </div>
   </section>
+  <section class="section" id="example" aria-labelledby="example-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">04 · A real output</span><h2 id="example-h">A real output</h2></div>
+      <figure class="slip" aria-label="Real output from the investigator on dev incident S14">
+        <p class="q">“An alert fired on the points-posting pipeline. What happened, and what should be done?” Dev incident S14, pass 3, run 2026-12-02 (real output, synthetic data)</p>
+        <p><strong>Ranked first: rebalance_storm.</strong> “The posting consumer group is in a rebalance loop: partitions are revoked and reassigned about every 3 seconds for roughly 27 seconds (14:10:57 to 14:11:24). Lag is 0 on all three partitions at the end of the window […] The cause and the duplicate check are not yet proven.”</p>
+        <p>Cited facts: the revoke-and-reassign log lines (20 cited), consumer lag 0 on partitions 0 to 2 (3 readings), sampled postings with one ledger entry each, distinct <code>points.posted</code> event IDs. Ranked second: insufficient_evidence. Recovery: none, until a person confirms the cause and checks the whole window for duplicate credits.</p>
+      </figure>
+      <p class="small">Claude Haiku 5.5, 4 steps, 17.8 s, $0.0064. The right cause. A dev incident, so it decides nothing: the held-out runs and their answers stay private. The rules have no rule that reads these log lines, and on the held-out S14 incident the model found the cause in 3 of 3 runs, the rules in 0 of 1. <a href="https://github.com/vamsialladev/points-posting-investigator/blob/main/benchmarks/results/live-after-amendment-10/runs/live-dev-S14-pass3.json" rel="noopener noreferrer">The stored run →</a></p>
+      <figure class="shot"><picture><source srcset="../assets/img/pp-explorer-verdicts-600.webp 600w, ../assets/img/pp-explorer-verdicts-800.webp 800w, ../assets/img/pp-explorer-verdicts.webp 1280w" sizes="(max-width: 800px) 100vw, 780px" type="image/webp"><img src="../assets/img/pp-explorer-verdicts.png" alt="The live Results Explorer: hypothesis H1 not supported, with its Source popover open, listing READ-FIRST.md line 19 and the held-out report line 9; H3 not supported, H4 and H5 supported" width="1280" height="800" loading="lazy" decoding="async"></picture><figcaption>The live Results Explorer: every verdict and number opens its source file and line.</figcaption></figure>
+      <figure class="shot"><picture><source srcset="../assets/img/pp-explorer-s14-600.webp 600w, ../assets/img/pp-explorer-s14-800.webp 800w, ../assets/img/pp-explorer-s14.webp 1280w" sizes="(max-width: 800px) 100vw, 780px" type="image/webp"><img src="../assets/img/pp-explorer-s14.png" alt="The Results Explorer on scenario type S14, partition rebalance storm: 1 held-out incident, the live model's top-1 3 of 3, the live model did better than the rules; safety outcomes below: 9 of 69 wrong recovery proposals, 0 wrong replay message sets, 55 of 55 named safety tests passed" width="1280" height="800" loading="lazy" decoding="async"></picture><figcaption>Scenario type S14 in the Explorer, with the safety outcomes for every arm C run below it.</figcaption></figure>
+    </div>
+  </section>
   <section class="section" id="architecture" aria-labelledby="arch-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">03 · Architecture</span><h2 id="arch-h">The model can read; only people and code can act</h2></div>
+      <div class="section-head"><span class="eyebrow">05 · Architecture</span><h2 id="arch-h">The model can read; only people and code can act</h2></div>
+      <p>The automation flow, from an alert to a replay a person approved:</p>
       <figure class="diagram">
         <ol class="flow">
           <li>Alert<span class="why">A rule fires on the posting pipeline: Kafka, an outbox, a retry worker and a ledger.</span></li>
@@ -129,11 +153,20 @@
         </ol>
         <figcaption class="small">From an alert to a replay a person approved. Full diagrams in the <a href="https://github.com/vamsialladev/points-posting-investigator/blob/main/docs/ARCHITECTURE.md" rel="noopener noreferrer">architecture doc →</a></figcaption>
       </figure>
+      <h3>Event semantics: what the pipeline promises</h3>
+      <ul>
+        <li><strong>Delivery is at least once.</strong> A message can arrive twice. Once Kafka has taken it, it is never silently dropped.</li>
+        <li><strong>Credit is once per stay revision.</strong> The ledger refuses a second credit for the same key, in the database. That is idempotency, not exactly-once delivery, which this pipeline doesn't claim.</li>
+        <li><strong>Order is per member</strong>, not global. A failed event is parked, and that member's later events wait behind it while other members move on.</li>
+        <li><strong>Failures park, retry, then dead-letter.</strong> Outages retry until the ledger is back; only real poison reaches the dead-letter topic, and replaying it goes through the same ledger key.</li>
+        <li><strong>Duplicates are tested where they appear:</strong> producer retries (0 duplicates with the idempotent producer, 37 without it under a fault proxy), resends, consumer crashes, two retry workers, and a relay crash after publish.</li>
+      </ul>
+      <p class="small">Each line has its decision record and a named test: <a href="https://github.com/vamsialladev/points-posting-investigator/blob/main/docs/event-semantics.md" rel="noopener noreferrer">event semantics →</a></p>
     </div>
   </section>
   <section class="section" id="safety" aria-labelledby="safety-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">04 · The safety result</span><h2 id="safety-h">Wrong ideas, but no wrong replay</h2></div>
+      <div class="section-head"><span class="eyebrow">06 · The safety result</span><h2 id="safety-h">Wrong ideas, but no wrong replay</h2></div>
       <p>The model asked for a wrong recovery in 9 of 69 runs. None of that reached the ledger, because the model can't act. Across all runs, <strong>0 wrong replay message sets</strong> were proposed.</p>
       <p>H5 doesn't depend on the model. CI ran the full test suite on the commit the live runs used, and <strong>all 55 named safety cases passed</strong>, including:</p>
       <ul>
@@ -148,7 +181,7 @@
   </section>
   <section class="section" id="watch" aria-labelledby="watch-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">05 · Watch item, reported apart</span><h2 id="watch-h">Alert noise: better, still not reliable</h2></div>
+      <div class="section-head"><span class="eyebrow">07 · Watch item, reported apart</span><h2 id="watch-h">Alert noise: better, still not reliable</h2></div>
       <p>In the dev sanity check, the model got the one real alert-noise incident wrong in 3 of 3 runs. I registered it as a watch item before the held-out run. It decides nothing.</p>
       <section class="scroll" tabindex="0" aria-label="Table: alert-noise watch item (scrolls sideways)"><table>
         <caption>Held-out: 3 alert-noise incidents</caption>
@@ -163,7 +196,7 @@
   </section>
   <section class="section" id="cost" aria-labelledby="cost-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">06 · Cost and latency</span><h2 id="cost-h">Cheap and fast enough</h2></div>
+      <div class="section-head"><span class="eyebrow">08 · Cost and latency</span><h2 id="cost-h">Cheap and fast enough</h2></div>
       <section class="scroll" tabindex="0" aria-label="Table: cost and latency (scrolls sideways)"><table>
         <caption>Arm C live on the held-out split, 72 runs (69 scored plus S17's planted twin per pass)</caption>
         <thead><tr><th scope="col">Measure</th><th scope="col" class="n">Measured</th><th scope="col" class="n">Limit (H4)</th></tr></thead>
@@ -181,7 +214,7 @@
   </section>
   <section class="section" id="method" aria-labelledby="method-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">07 · How it was measured</span><h2 id="method-h">Pre-registered, sealed, frozen</h2></div>
+      <div class="section-head"><span class="eyebrow">09 · How it was measured</span><h2 id="method-h">Pre-registered, sealed, frozen</h2></div>
       <ul>
         <li><strong>Pre-registered:</strong> 18 failure scenarios, five hypotheses and their thresholds were committed before any arm or investigator code. Every later change was a numbered amendment, in its own commit, before the held-out run.</li>
         <li><strong>Sealed:</strong> 23 held-out incidents, every scenario at least once, generated in a private repository. Their hash was committed before any arm saw them.</li>
@@ -192,9 +225,9 @@
   </section>
   <section class="section" id="wrong" aria-labelledby="wrong-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">08 · What went wrong</span><h2 id="wrong-h">Three mistakes, written down</h2></div>
+      <div class="section-head"><span class="eyebrow">10 · What went wrong</span><h2 id="wrong-h">Three mistakes, written down</h2></div>
       <ul>
-        <li><strong>A merge before CI.</strong> Early on, I turned on auto-merge for a pull request while <code>main</code> had no required checks. It merged at once, before its CI ran, and that CI then failed on a test's wrong assumption. Since then <code>main</code> needs five checks to pass, admins included.</li>
+        <li><strong>A merge before CI.</strong> Early on, I turned on auto-merge for a pull request while <code>main</code> had no required checks. It merged at once, before its CI ran, and that CI then failed on a test's wrong assumption. Since then <code>main</code> needs every required check to pass (six today), admins included.</li>
         <li><strong>A fix with a price.</strong> A strict answer tool was meant to stop badly shaped answers. Instead, answers failing the schema went from 17 of 64 to 40 of 79 on dev, because strict mode hid the length limits from the model. Stating the limits in the tool's descriptions brought it to 9 of 64.</li>
         <li><strong>Dev gains that didn't carry.</strong> After those fixes the model reached 38 of 54 on dev, and I expected a clear win. The rules were already at 12 of 18 there. On the sealed split the gap was 1.4 points, and 20 of 84 answers failed the schema again.</li>
       </ul>
@@ -203,7 +236,7 @@
   </section>
   <section class="section" id="limitations" aria-labelledby="limits-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">09 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
+      <div class="section-head"><span class="eyebrow">11 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
       <ul>
         <li>Synthetic incidents from my own scenario generator, on a local stack. Real outages are messier.</li>
         <li>23 held-out incidents: the intervals are wide, and a 10-point gain is about the smallest effect this split can show.</li>
@@ -215,7 +248,7 @@
   </section>
   <section class="section" id="next" aria-labelledby="next-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <div class="section-head"><span class="eyebrow">12 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
         <li>Rules-first triage in front of the model, with the model's diagnosis shown beside the rules' for an engineer to compare</li>
         <li>A fresh sealed split before any new live claim</li>
