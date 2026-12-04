@@ -234,6 +234,13 @@ def validate() -> list[str]:
                 parsedate_to_datetime(item.findtext("pubDate"))
             except (TypeError, ValueError):
                 problems.append(f"feed: bad pubDate {item.findtext('pubDate')}")
+    start = ROOT / "start-here.html"
+    if start.exists():
+        rows = dict(re.findall(r'data-stage="([^"]+)" data-status="([^"]+)"', start.read_text(encoding="utf-8")))
+        for s in PROJECTS["stages"]:
+            if rows.get(str(s["stage"])) != s["status"]:
+                problems.append(f"start-here.html: stage {s['stage']} shows {rows.get(str(s['stage']))!r}, "
+                                f"data/projects.json says {s['status']!r}")
     hidden = [s["url"] for s in DATA["sections"] if not s["published"]]
     texts = {"sitemap.xml": (ROOT / "sitemap.xml").read_text(encoding="utf-8"),
              "feed.xml": (ROOT / "feed.xml").read_text(encoding="utf-8")}
