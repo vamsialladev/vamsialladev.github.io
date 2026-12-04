@@ -34,7 +34,7 @@ Every row below was checked by a script or by hand against the live site, GitHub
 | # | Check | Result | Fix |
 |---|---|---|---|
 | 2.1 | A one-page overview from Home that explains every stage in about 60 seconds | ❌ missing → built | #39 (merged): `start-here.html`, live at vamsialla.com/start-here.html; linked from Home, Projects and the GitHub profile README (vamsialladev #3, merged) |
-| 2.2 | The three strongest case studies first | built | Stage 10 (pre-registered, honest negative result), Stage 9 (production-shaped system, live demo, measured caching decision), Stage 1 (live app, tested like a first-time visitor). Decided while the owner was away |
+| 2.2 | The strongest case studies first | built | First pick (decided while the owner was away): stages 10, 9 and 1. Owner's order (2026-12-04): Stage 9 (product), Stage 11 (platform decision), Stage 13 (leadership), then Stage 10 (honest negative result) |
 | 2.3 | Reachable from Home | built | Home hero link and the Recruiters card; top of Projects |
 | 2.4 | Statuses can't drift | built | `site_sync.py --validate` fails if Start here disagrees with `data/projects.json` |
 
@@ -206,7 +206,7 @@ safety set, the Now page, the Start here picks and the AI-assisted wording.
 
 | Decision | Why | Easy to undo |
 |---|---|---|
-| Start here picks stages 10, 9 and 1 | the three with the strongest evidence of judgment: a pre-registered negative result, a production-shaped system with a measured decision, a live app tested like a first-time visitor | one section in `start-here.html` |
+| Start here picks stages 10, 9 and 1 (replaced by the owner on 2026-12-04 with 9, 11, 13, then 10) | the three with the strongest evidence of judgment: a pre-registered negative result, a production-shaped system with a measured decision, a live app tested like a first-time visitor | one section in `start-here.html` |
 | The AI-assisted sentence: "Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions." | shorter than Stage 9's and true of every stage | one sentence per case study |
 | One narration caption for every video | the newer wording says "AI-narrated" first; the voice name is kept where it was given | one line per case study |
 | Old test counts kept beside the new ones | the case studies describe a release; both numbers are true | |
