@@ -54,6 +54,14 @@
       }
     },
     {
+      "id": "start-here",
+      "title": "Start here",
+      "url": "start-here.html",
+      "nav": "none",
+      "published": true,
+      "description": "The whole engagement in 60 seconds: every stage in one line, the three strongest case studies first."
+    },
+    {
       "id": "about",
       "title": "About",
       "url": "about.html",
