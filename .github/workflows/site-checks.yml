@@ -34,6 +34,36 @@ jobs:
           args: --no-progress --root-dir "${{ github.workspace }}" --scheme https --cookie-jar lychee-cookies.json --max-retries 3 --accept "200..=299,403,429,503,999" --exclude "^https://(www\.)?linkedin\.com" --exclude "^https://vamsialla\.com" --exclude "^https://loyalty-demo-[0-9]+\.us-east5\.run\.app" "*.html" "projects/*.html" "notes/*.html"
           fail: false
 
+  browser:
+    name: Browser check (axe, 375 and 1280 px, light and dark)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Playwright and axe-core (pinned)
+        run: |
+          pip install playwright==1.64.1
+          python -m playwright install --with-deps chromium
+          npm install --no-save --no-audit --no-fund axe-core@4.14.1
+      - name: Serve this checkout
+        run: |
+          python -m http.server 8080 --bind 127.0.0.1 > /tmp/serve.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf -o /dev/null http://127.0.0.1:8080/ && break; sleep 1; done
+      - name: Every page, axe clean, no horizontal scroll, no console or CSP errors
+        run: python scripts/browser_check.py --base http://127.0.0.1:8080 --axe node_modules/axe-core/axe.min.js --json browser-check.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-check
+          path: browser-check.json
+          retention-days: 14
+
   secrets:
     name: Secret scan (gitleaks)
     runs-on: ubuntu-latest
