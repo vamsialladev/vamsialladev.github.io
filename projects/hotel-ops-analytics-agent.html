@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Hotel Ops Analytics Agent", "description": "Independent, simulated engagement with synthetic data: plain-English questions over a bookings database with the SQL always shown (99% execution accuracy) and a daily anomaly check that caught 5 of 5.", "url": "https://vamsialla.com/projects/hotel-ops-analytics-agent.html", "codeRepository": "https://github.com/vamsialladev/hotel-ops-analytics-agent", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "version": "1.0.0", "dateModified": "2026-10-24", "image": "https://vamsialla.com/assets/og-hotel-ops-analytics-agent.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Hotel Ops Analytics Agent", "description": "Independent, simulated engagement with synthetic data: plain-English questions over a bookings database with the SQL always shown (99% execution accuracy) and a daily anomaly check that caught 5 of 5.", "url": "https://vamsialla.com/projects/hotel-ops-analytics-agent.html", "codeRepository": "https://github.com/vamsialladev/hotel-ops-analytics-agent", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "version": "1.0.0", "datePublished": "2026-10-24", "dateModified": "2026-12-04", "image": "https://vamsialla.com/assets/og-hotel-ops-analytics-agent.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -64,14 +64,15 @@
       <details class="transcript"><summary>Read the narration</summary><p>A revenue manager told me a custom question costs her half a day of pivot tables.</p><p>So I built this: she just asks.</p><p>It's a simulated hotel group, and all the data's made up.</p><p>Which room type at Mountain Lodge earned the most this year?</p><p>It writes one SQL query,</p><p>and before anything runs, a guard checks it.</p><p>Here's the guard's verdict: read-only, and only these tables.</p><p>And here's where the answer came from.</p><p>The tables it read, and the revenue definition the hotel agreed on.</p><p>It didn't guess what revenue means.</p><p>It looked it up.</p><p>And the SQL's right there to check.</p><p>Now a follow-up.</p><p>And at Beach Resort?</p><p>It works out I mean the same question for the other property,</p><p>shows me how it read it, and answers.</p><p>If I ask for guest phone numbers as an analyst, it says no,</p><p>and even if the model slipped, the guard would stop the query.</p><p>Every morning a check runs five rules with no model at all.</p><p>Here it caught a suite priced at fifty dollars instead of about five hundred.</p><p>On my test questions it gets ninety-nine percent right,</p><p>and every held-out one,</p><p>for about twenty-eight cents per thousand questions.</p><p>It's live, with no sign-in.</p><p>The link's below, and so is the code.</p></details>
       <div class="actions">
         <a class="btn primary" href="https://hotel-ops-analytics-agent.streamlit.app" rel="noopener noreferrer">Try the live app</a>
-        <span class="small">My own-voice recording will replace the generated narration.</span>
+        <span class="small">AI-narrated screen recording (an AI voice) with captions · my own-voice version will replace it</span>
       </div>
       <p class="small wake-note">Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds.</p>
     </section>
     <span class="eyebrow">Case study · stage 8</span>
     <h1>Hotel Ops Analytics Agent</h1>
+    <p class="meta">Published <time datetime="2026-10-24">October 24, 2026</time> · Last updated <time datetime="2026-12-04">December 4, 2026</time></p>
     <p class="lede">Managers ask the bookings database questions in plain English and get a table, a chart and a short answer, always with the SQL that produced it. A daily check finds anomalies and posts them to Slack.</p>
-    <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as the other stages, with synthetic data. Every number below comes from a saved report or test run in the repository. The database has 12 months of synthetic bookings with five anomalies planted on purpose.</p>
+    <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as the other stages, with synthetic data. Every number below comes from a saved report or test run in the repository. The database has 12 months of synthetic bookings with five anomalies planted on purpose. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
     <div class="actions"><a class="btn primary" href="https://github.com/vamsialladev/hotel-ops-analytics-agent" rel="noopener noreferrer">Code on GitHub</a></div>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
@@ -145,7 +146,7 @@ WHERE p.name = 'Beach Resort' AND b.status &lt;&gt; 'cancelled' AND STRFTIME('%Y
           <tr><td>Hotel-policy questions (new, 5 × 3)</td><td class="n">15/15 (11/15 before a grader fix)</td><td class="n"></td></tr>
         </tbody>
       </table></section>
-      <p class="small">In the browser on the live app (2026-10-28, 20 dev questions in one visit, Enter pressed → answer finished rendering): p50 4.28 s, p95 5.47 s. The browser adds streaming and rendering to the eval's plan + query + answer time.</p>
+      <p class="small">In the browser on the live app (2026-10-28, 20 dev questions in one visit, Enter pressed → answer finished rendering): p50 4.28 s, p95 5.47 s. The browser adds streaming and rendering to the eval's plan + query + answer time. These timings come from a scripted browser run whose log isn't in the repository.</p>
       <p class="small">The first published run (version 1.0, 2026-10-24) was 98% dev (144/147) and 95% held-out (20/21, run once) at $0.30 per 1,000 questions. Reports: <code>eval/reports/sql-2026-10-26-dev-protocols.md</code>, <code>sql-2026-10-26-heldout-protocols.md</code> and <code>sql-2026-10-26-policy-rescored.md</code> in the repository.</p>
       <section class="scroll" tabindex="0" aria-label="Table: anomaly results (scrolls sideways)"><table>
         <caption>Anomaly check, every day of two synthetic years</caption>
@@ -183,9 +184,9 @@ WHERE p.name = 'Beach Resort' AND b.status &lt;&gt; 'cancelled' AND STRFTIME('%Y
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">08 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
       <ul>
-        <li><strong>Tests:</strong> 49, 85% coverage: the guard, the read-only connection and time limit, the agent with the model replaced, each planted anomaly, the Slack job without network, and the app via Streamlit AppTest.</li>
+        <li><strong>Tests:</strong> 95 at 86% coverage on main (<a href="https://github.com/vamsialladev/hotel-ops-analytics-agent/actions/runs/40767603008" rel="noopener noreferrer">CI run, October 28, 2026</a>; 49 at 85% for version 1.0): the guard, the read-only connection and time limit, the agent with the model replaced, each planted anomaly, the Slack job without network, and the app via Streamlit AppTest.</li>
         <li><strong>CI gates without an API key:</strong> every reference query passes the guard, the detector catches 5/5 on both years with at most one false alarm a month, and the saved dev run re-scores to the same verdicts.</li>
-        <li><strong>API spend:</strong> about $0.15 for every eval run.</li>
+        <li><strong>API spend:</strong> about $0.15 for every eval run (from my build log; the total isn't in the repository).</li>
       </ul>
     </div>
   </section>
