@@ -187,7 +187,7 @@ safety set, the Now page, the Start here picks and the AI-assisted wording.
   Kept: Stage 10's `m3/phase7-sanity-check-and-freeze` and `m3/rules-baseline` (cited in its PRs), and every branch
   with an open PR.
 - **October Run-4 PRs (22):** closed with a short note. Their branches are kept, so any can be reopened.
-- **Dependabot:** 46 tool bumps merged (tests, lint, audit, SBOM, Playwright, Actions, uv). Each was merged only when
+- **Dependabot:** 50 tool bumps merged (tests, lint, audit, SBOM, Playwright, Actions, uv). Each was merged only when
   every check was green and the PR included the current `main`. uvicorn 0.54 in agent-protocols-lab was closed with
   the reason (it breaks acp-sdk). Left open on purpose: every anthropic bump (1.x → 2.x in stages 1, 2 and 3, to go
   with a future eval re-run) and runtime libraries (streamlit, pypdf, sqlglot, a2a-sdk and others), which need their
