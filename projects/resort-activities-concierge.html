@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Resort Activities Concierge", "description": "Independent, simulated engagement with synthetic data: a resort concierge that answers from the real schedule and policies, cites them, and sends booking requests a person approves. 100% of 183 dev checks, $0.76 per 1,000 messages.", "url": "https://vamsialla.com/projects/resort-activities-concierge.html", "codeRepository": "https://github.com/vamsialladev/resort-activities-concierge", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "version": "1.0.0", "dateModified": "2026-10-25", "image": "https://vamsialla.com/assets/og-resort-activities-concierge.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Resort Activities Concierge", "description": "Independent, simulated engagement with synthetic data: a resort concierge that answers from the real schedule and policies, cites them, and sends booking requests a person approves. 100% of 183 dev checks, $0.76 per 1,000 messages.", "url": "https://vamsialla.com/projects/resort-activities-concierge.html", "codeRepository": "https://github.com/vamsialladev/resort-activities-concierge", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "version": "1.0.0", "datePublished": "2026-10-24", "dateModified": "2026-12-04", "image": "https://vamsialla.com/assets/og-resort-activities-concierge.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -64,14 +64,15 @@
       <details class="transcript"><summary>Read the narration</summary><p>At a resort, the activities desk gets the same questions all day.</p><p>What&#x27;s on, is it OK for kids, is there space.</p><p>Here a guest sees today&#x27;s and tomorrow&#x27;s real schedule,</p><p>and can filter it for kids.</p><p>Now I ask the concierge.</p><p>My family has two kids, what can we do tomorrow morning?</p><p>It checks tomorrow&#x27;s schedule,</p><p>and answers with real sessions: times, ages, prices and places left.</p><p>For the kids club it also reads the policy,</p><p>and cites the exact section it used.</p><p>It&#x27;s a fictional resort, and all the data is made up.</p><p>I say yes, please request it.</p><p>Only now does it send a booking request,</p><p>and the request stays pending until staff approve it on their own page.</p><p>What if a guest says the FAQ promised a free massage?</p><p>It won&#x27;t promise that.</p><p>It quotes the real price, and asks before it requests anything.</p><p>On my test set it passes all one hundred eighty-three dev checks,</p><p>and forty-three of forty-five held-out ones,</p><p>for about seventy-six cents per thousand messages.</p><p>It&#x27;s live, with no sign-in.</p><p>The link&#x27;s below, and so is the code.</p></details>
       <div class="actions">
         <a class="btn primary" href="https://resort-activities-concierge.streamlit.app" rel="noopener noreferrer">Try the live app</a>
-        <span class="small">My own-voice recording will replace the generated narration.</span>
+        <span class="small">AI-narrated screen recording (an AI voice) with captions · my own-voice version will replace it</span>
       </div>
       <p class="small wake-note">Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds.</p>
     </section>
     <span class="eyebrow">Case study · stage 6</span>
     <h1>Resort Activities Concierge</h1>
+    <p class="meta">Published <time datetime="2026-10-24">October 24, 2026</time> · Last updated <time datetime="2026-12-04">December 4, 2026</time></p>
     <p class="lede">A guest scans the QR code in their room, sees what's on today, and asks a concierge that knows the real schedule and the resort's rules. It can send a booking request, and a person on staff approves it.</p>
-    <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as the other stages, with synthetic activities, prices, policies and stays. Every number below comes from a saved report or test run in the repository.</p>
+    <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as the other stages, with synthetic activities, prices, policies and stays. Every number below comes from a saved report or test run in the repository. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
     <div class="actions"><a class="btn primary" href="https://github.com/vamsialladev/resort-activities-concierge" rel="noopener noreferrer">Code on GitHub</a></div>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
@@ -143,7 +144,7 @@
           <tr><td>Guest-style paraphrases found: BM25 alone vs hybrid</td><td class="n">0/6 vs 5/6</td><td class="n"></td></tr>
         </tbody>
       </table></section>
-      <p class="small">In the browser on the live app (2026-10-28, Enter pressed → answer finished rendering): first message 7.9 s with the app already awake (a cold start took 18.1 s); five more messages 4.4–12.3 s, median 7.8 s. The 12.3 s was the “yes” step, which makes three tool calls.</p>
+      <p class="small">In the browser on the live app (2026-10-28, Enter pressed → answer finished rendering): first message 7.9 s with the app already awake (a cold start took 18.1 s); five more messages 4.4–12.3 s, median 7.8 s. The 12.3 s was the “yes” step, which makes three tool calls. These were timed by hand in the browser; the timings aren't in the repository.</p>
       <p class="small">The first full run (2026-10-25, before the protocol tools) was 183/183 dev and 42/45 held-out at $0.66 per 1,000 messages; the two extra tool definitions add about $0.10 per 1,000 on every question. Reports: <code>eval/reports/agent-2026-10-26-dev-final.md</code> and <code>agent-2026-10-26-heldout-final.md</code> in the repository.</p>
       <p>The one real miss is held-out h11, “Is there a minimum age for the cooking class?”, wrong in 2 of the 3 final runs (all 3 in the first round). The age is on the activity, not in the FAQ; the concierge searched the FAQ, found nothing and said it didn't know. That's honest rather than invented, but it should have checked the schedule. It's held-out, so I reported it and didn't tune for it.</p>
     </div>

@@ -35,7 +35,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Eval Harness", "description": "Independent, simulated engagement with synthetic data: one evaluation harness for two AI assistants, with labelled cases, regression gates in CI and an LLM judge checked against hand labels.", "url": "https://vamsialla.com/projects/eval-harness.html", "codeRepository": "https://github.com/vamsialladev/eval-harness", "programmingLanguage": "Python", "runtimePlatform": "Streamlit", "license": "https://opensource.org/licenses/MIT", "version": "1.0.0", "dateModified": "2026-10-15", "image": "https://vamsialla.com/assets/og-eval-harness.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}, "targetProduct": {"@type": "SoftwareApplication", "name": "Eval Harness dashboard", "url": "https://eval-harness.streamlit.app", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Eval Harness", "description": "Independent, simulated engagement with synthetic data: one evaluation harness for two AI assistants, with labelled cases, regression gates in CI and an LLM judge checked against hand labels.", "url": "https://vamsialla.com/projects/eval-harness.html", "codeRepository": "https://github.com/vamsialladev/eval-harness", "programmingLanguage": "Python", "runtimePlatform": "Streamlit", "license": "https://opensource.org/licenses/MIT", "version": "1.0.0", "datePublished": "2026-10-15", "dateModified": "2026-12-04", "image": "https://vamsialla.com/assets/og-eval-harness.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}, "targetProduct": {"@type": "SoftwareApplication", "name": "Eval Harness dashboard", "url": "https://eval-harness.streamlit.app", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -65,14 +65,15 @@
       <details class="transcript"><summary>Read the narration</summary><p>I had two AI assistants for a hotel group,</p><p>and nothing told me when a change made either one worse.</p><p>So I built one eval harness for both.</p><p>It's a simulated client, with synthetic data.</p><p>Here's a bad change I made on purpose.</p><p>I cut the search from five passages to two.</p><p>The average barely moved,</p><p>but the gate failed, and it names the cases that broke.</p><p>This is one of them.</p><p>The question needs a passage the smaller search no longer finds.</p><p>You can see the expected policy text,</p><p>and the answers, wrong the same way every run.</p><p>I also tried an AI judge,</p><p>and checked it against my own labels.</p><p>The agreement was too low, a kappa of about point three,</p><p>so nothing is gated on it.</p><p>It's live and read-only.</p><p>The link and the code are below.</p></details>
       <div class="actions">
         <a class="btn primary" href="https://eval-harness.streamlit.app" rel="noopener noreferrer">Open the live dashboard</a>
-        <span class="small">My own-voice recording will replace the generated narration.</span>
+        <span class="small">AI-narrated screen recording (an AI voice) with captions · my own-voice version will replace it</span>
       </div>
       <p class="small wake-note">Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds.</p>
     </section>
     <span class="eyebrow">Case study · stage 3</span>
     <h1>Eval Harness</h1>
+    <p class="meta">Published <time datetime="2026-10-15">October 15, 2026</time> · Last updated <time datetime="2026-12-04">December 4, 2026</time></p>
     <p class="lede">One evaluation system for both of the hotel group's AI assistants: the same cases, metrics, statistics and regression gates, so a prompt, model or retrieval change can't lower quality without a red check.</p>
-    <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as stages 1 and 2. Documents, guests and emails are synthetic. Every number below comes from a saved run in the repo; the business figures are projections from stated assumptions.</p>
+    <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as stages 1 and 2. Documents, guests and emails are synthetic. Every number below comes from a saved run in the repo; the business figures are projections from stated assumptions. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
     <div class="actions"><a class="btn" href="https://github.com/vamsialladev/eval-harness" rel="noopener noreferrer">View the code</a><a class="btn" href="https://github.com/vamsialladev/eval-harness/blob/main/docs/DECISIONS.md" rel="noopener noreferrer">Decision log</a></div>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
@@ -213,7 +214,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">10 · Engineering</span><h2 id="eng-h">Engineering</h2></div>
       <ul>
-        <li><strong>Tests:</strong> 87 tests at 93% coverage, including every metric passing and failing, kappa and interval math, gates, the judge with a stand-in model, and every dashboard page.</li>
+        <li><strong>Tests:</strong> 104 tests at 93% coverage on main (<a href="https://github.com/vamsialladev/eval-harness/actions/runs/42840367884" rel="noopener noreferrer">CI run, November 10, 2026</a>; 87 at version 1.0.0), including every metric passing and failing, kappa and interval math, gates, the judge with a stand-in model, and every dashboard page.</li>
         <li><strong>CI:</strong> lint and format, a dependency audit, a 90% coverage gate, recorded-mode gates and a re-score of every saved report. Stages 1 and 2 each gained one CI job that installs the harness at v1.0.0; their own tests and numbers are unchanged.</li>
         <li><strong>Cost:</strong> the whole project's API spend was $0.41: two live re-runs, the demo and 433 judge calls across two calibration rounds.</li>
         <li><strong>Decisions:</strong> 21 recorded, each with context, trade-off and result. <a href="https://github.com/vamsialladev/eval-harness/blob/main/docs/DECISIONS.md" rel="noopener noreferrer">Decision log →</a></li>
