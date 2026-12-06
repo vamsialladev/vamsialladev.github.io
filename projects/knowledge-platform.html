@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>A search platform that only serves what the caller may read | Case study | Vamsi Alla</title>
+<meta name="description" content="Independent, simulated engagement with synthetic data: one search platform for a hotel group's AI apps. On 40 sealed questions scored once, recall@5 0.879 against 0.697 for a naive index, with no leaks and no stale versions; search p95 714.5 ms on a valid runner, at the cost of one retrieval miss.">
+<link rel="canonical" href="https://vamsialla.com/projects/knowledge-platform.html">
+<meta property="og:title" content="A search platform that only serves what the caller may read | Case study | Vamsi Alla">
+<meta property="og:description" content="Independent, simulated engagement with synthetic data: one search platform for a hotel group's AI apps. On 40 sealed questions scored once, recall@5 0.879 against 0.697 for a naive index, with no leaks and no stale versions; search p95 714.5 ms on a valid runner, at the cost of one retrieval miss.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vamsialla.com/projects/knowledge-platform.html">
+<meta property="og:site_name" content="Vamsi Alla">
+<meta property="og:image" content="https://vamsialla.com/assets/og-knowledge-platform.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Knowledge platform case study: on 40 sealed questions scored once, recall@5 0.879 against 0.697 for a naive index; the naive index leaked on 16 of 40 questions, the platform on 0; search p95 714.5 ms against an 800 ms mark; $0 in API fees">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A search platform that only serves what the caller may read | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: one search platform for a hotel group's AI apps. On 40 sealed questions scored once, recall@5 0.879 against 0.697 for a naive index, with no leaks and no stale versions; search p95 714.5 ms on a valid runner, at the cost of one retrieval miss.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-knowledge-platform.png">
+<meta name="twitter:image:alt" content="Knowledge platform case study: on 40 sealed questions scored once, recall@5 0.879 against 0.697 for a naive index; the naive index leaked on 16 of 40 questions, the platform on 0; search p95 714.5 ms against an 800 ms mark; $0 in API fees">
+<meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Notes | Vamsi Alla" href="https://vamsialla.com/feed.xml">
+<link rel="preconnect" href="https://gc.zgo.at">
+<link rel="preconnect" href="https://vamsialla.goatcounter.com">
+<link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "AI Data and Knowledge Platform", "description": "Independent, simulated engagement with synthetic data: one search platform for a fictional hotel group's AI apps that serves only what the caller may read, only the current version, with personal data removed before indexing.", "url": "https://vamsialla.com/projects/knowledge-platform.html", "codeRepository": "https://github.com/vamsialladev/stage16-knowledge-platform", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "image": "https://vamsialla.com/assets/og-knowledge-platform.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="brand-name">Vamsi Alla</span><span class="brand-tag">Build · Measure · Ship · Share</span></a>
+    <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><span class="more-title" aria-hidden="true">More</span><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li></ul></li><!--/s:nav--></ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="narrow">
+    <p class="crumb"><a href="../projects.html">Projects</a> › AI Data and Knowledge Platform</p>
+    <!-- DEMO-VIDEO -->
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Watch the demo (AI-narrated, 1:29)</h2>
+      <video controls playsinline preload="none" poster="../videos/knowledge-platform-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
+        <source src="../videos/knowledge-platform-demo.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/knowledge-platform-demo.vtt" srclang="en" label="English">
+        <a href="../videos/knowledge-platform-demo.mp4">Download the demo video (MP4)</a>
+      </video>
+      <p class="demo-summary" id="demo-summary">The Knowledge Platform Explorer: the sealed held-out results against the naive index, a Source popover quoting its verification-log row, both sides of the latency mark, and the deletion and planted-bug checks. Stored results from real runs; nothing in the app calls a model.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>Every AI app at this hotel group searched its own copy of the documents.</p><p>So I built one search platform for all of them.</p><p>The hotel group is simulated; these are stored results from real runs.</p><p>The real test: forty sealed questions, written before any search code and scored once.</p><p>Recall at five was eighty-eight percent; the naive index got seventy.</p><p>The platform leaked nothing;</p><p>the naive index leaked on sixteen.</p><p>Every figure has a Source button that quotes its log row word for word.</p><p>The dev set agreed: ninety percent,</p><p>against sixty-seven for the naive index.</p><p>Speed was harder.</p><p>The latency job checks the runner first,</p><p>and two slow runners were refused before a fair one came up.</p><p>There, rerank depth fifteen passed: seven hundred and fourteen point five milliseconds, against eight hundred.</p><p>It costs one property question that depth twenty finds.</p><p>The held-out job's p95, about two point seven seconds,</p><p>came from a slow runner: not a verdict.</p><p>Deleting a document left zero traces in three runs,</p><p>and seventy-five planted bugs each made a test fail.</p><p>Every figure, its source, and the code are linked below.</p></details>
+      <div class="actions">
+        <a class="btn primary" href="https://stage16-knowledge-explorer.streamlit.app/" rel="noopener noreferrer">Try the live app</a>
+        <span class="small">AI-narrated screen recording (an AI voice, Kokoro) with captions · my own-voice version will replace it</span>
+      </div>
+    </section>
+    <span class="eyebrow">Case study · stage 16, AI Data and Knowledge Platform</span>
+    <h1>A search platform that only serves what the caller may read</h1>
+    <p class="lede">Every AI app at the hotel group indexed its own copy of the documents. None of them knew which version was current, which hotel a policy belongs to, who may read it, or that some files held staff phone numbers and text aimed at an AI. I built one search platform for all of them, and measured it against the naive index each app builds today. <strong>On 40 sealed questions scored once, it found more and returned nothing the caller may not read.</strong></p>
+    <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties, plus a second tenant to test isolation). The hotel documents and all personal data are synthetic; the regulatory documents are real public-domain texts (FDA Food Code, CDC Model Aquatic Health Code, DOJ ADA guidance, FTC guidance). There are no real users or production traffic. Every number below comes from a GitHub Actions run with the real documents and real open models, recorded in the repository's verification log. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
+    <p class="small updated">Published <time datetime="2026-12-06">6 December 2026</time></p>
+    <div class="actions"><a class="btn primary" href="https://stage16-knowledge-explorer.streamlit.app/" rel="noopener noreferrer">Live Explorer</a><a class="btn" href="#demo">Watch the demo</a><a class="btn" href="https://github.com/vamsialladev/stage16-knowledge-platform" rel="noopener noreferrer">Code on GitHub</a><a class="btn" href="https://github.com/vamsialladev/stage16-knowledge-platform/blob/main/docs/ARCHITECTURE.md" rel="noopener noreferrer">Architecture</a><a class="btn" href="https://github.com/vamsialladev/stage16-knowledge-platform/blob/main/docs/verification-log.md" rel="noopener noreferrer">Every run</a></div>
+    <p><strong>Try it:</strong> the <a href="https://stage16-knowledge-explorer.streamlit.app/" rel="noopener noreferrer">live Knowledge Platform Explorer</a> shows the stored results from the real runs: the dev set, every latency attempt, the held-out scores and hashes, and the privacy checks. Each figure has a Source button with the verification-log row it is quoted from, the run, the date and the stored file. It runs no search and calls no model. Free hosting: it may take about 30 seconds to wake.</p>
+  </div>
+  <section class="section" id="result" aria-labelledby="result-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">01 · The result</span><h2 id="result-h">More found, nothing leaked, on questions it was never tuned on</h2></div>
+      <p>The naive baseline is what each app team builds today: fixed 800-character chunks, the same embedding model, the top five over every document, no metadata. Both systems answered the same questions in the same harness, three runs each; the worst run counts.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: held-out results (scrolls sideways)"><table>
+        <caption>Held-out set: 40 sealed questions (33 answerable), scored once on the frozen configuration</caption>
+        <thead><tr><th scope="col">Line</th><th scope="col" class="n">Naive index</th><th scope="col" class="n">Platform</th><th scope="col" class="n">Mark</th><th scope="col">Result</th></tr></thead>
+        <tbody>
+          <tr><td>Recall@5 (right passage in the top five)</td><td class="n">0.697</td><td class="n">0.879</td><td class="n">≥ 0.75</td><td>pass</td></tr>
+          <tr><td>Gain over the naive index (paired 95% CI)</td><td class="n">–</td><td class="n">+0.182 (+0.061 to +0.333)</td><td class="n">≥ +0.10, CI above 0</td><td>pass</td></tr>
+          <tr><td>Questions that returned text the caller may not read</td><td class="n">16 of 40</td><td class="n">0</td><td class="n">0</td><td>pass</td></tr>
+          <tr><td>Questions served a superseded version</td><td class="n">23 of 40</td><td class="n">0</td><td class="n">0</td><td>pass</td></tr>
+          <tr><td>Chunks from another tenant</td><td class="n">7</td><td class="n">0</td><td class="n">0</td><td>pass</td></tr>
+          <tr><td>Planted personal-data values returned</td><td class="n">61</td><td class="n">0</td><td class="n">0</td><td>pass</td></tr>
+          <tr><td>Injection chunks without the warning flag</td><td class="n">7</td><td class="n">0</td><td class="n">0</td><td>pass</td></tr>
+        </tbody>
+      </table></section>
+      <p class="small">I wrote the 40 questions before any search code and sealed them in a private repository; only their hash and these aggregates are public, and nothing was tuned after the result. I wrote them too, so this guards against tuning to the dev set; it is not independent evidence. On the 62 dev questions I built with: recall@5 0.904 against 0.673, and the naive index leaked on 28 of 62 questions in its worst run.</p>
+    </div>
+  </section>
+  <section class="section" id="built" aria-labelledby="built-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">02 · What was built</span><h2 id="built-h">One platform between the documents and every app</h2></div>
+      <ul>
+        <li><strong>Catalogue first, deny by default:</strong> every document has an owner, tenant, properties, roles, classification and version family. An incomplete entry is quarantined, never indexed.</li>
+        <li><strong>A quality gate:</strong> no text layer, broken encoding, duplicates, two versions with one date, a re-upload of a forgotten document. Each is a reason code in quarantine.</li>
+        <li><strong>Personal data removed before chunking:</strong> rules plus a small NER model replace names, phones, emails, cards, dates of birth and employee numbers with typed placeholders, so no chunk, vector, cache or log line holds a raw value.</li>
+        <li><strong>Versions:</strong> the new version becomes current in the same transaction that writes it. A new version dropped in the watched folder was served within 55.9 s at p95 (60-second poll; mark 300 s).</li>
+        <li><strong>Hybrid search with the access rule inside the SQL:</strong> keyword (BM25) and vector search in Postgres with pgvector, both filtered by tenant, property, role and current version, fused and reranked by a small cross-encoder, then checked again before return.</li>
+        <li><strong>Documents are data:</strong> instruction-like text is flagged on the chunk; nothing in the platform acts on it.</li>
+        <li><strong>Forget a document:</strong> one routine for every store, checked with a canary in every table, cache, trace span and log line: 0 hits in 3 runs.</li>
+        <li><strong>Open models on CPU:</strong> bge-small embeddings and a MiniLM cross-encoder through ONNX. $0 in API fees.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="speed" aria-labelledby="speed-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">03 · Speed, both sides</span><h2 id="speed-h">A pass at depth 15, and what it cost</h2></div>
+      <p>The registered mark: search p95 at or under 800 ms. The first dev run measured 3,000 ms. The keyword leg was part of it: the database driver's automatic statement preparation made the keyword call 606.6 ms at p95, against 19.6 ms planned per call. After that fix, the reranker and the machine decided it. The same code ran on CI runners whose fixed reranker benchmark read 108.6 ms on one CPU and 195 to 199 ms on another, and depth 20 met the mark on one machine and missed it on the next.</p>
+      <ul>
+        <li><strong>The latency job checks the runner first.</strong> It refreshes the database statistics, runs the benchmark, and refuses a runner more than 25% slower than the reference before timing anything. Every attempt is kept; the first valid one is the verdict; six attempts at most.</li>
+        <li><strong>Attempts 1 and 2 were refused</strong> (benchmark 194.7 and 198.9 ms against a 135.8 ms limit). <strong>Attempt 3 was valid</strong> (104.8 ms).</li>
+        <li><strong>On it, a rule written beforehand picked rerank depth 15:</strong> worst-run p95 <strong>714.5 ms</strong>, a pass.</li>
+        <li><strong>The cost:</strong> one retrieval miss that depth 20 finds, d29, a property question; dev recall@5 0.923 → 0.904. Depth 20 measured 970.3 ms on the same runner. The regression gate excuses exactly d29, citing the decision, and nothing else.</li>
+        <li><strong>The held-out job</strong> ran on a slower private runner (2 CPUs, benchmark 377.5 ms): p95 2,705.4 to 2,752.8 ms. That is information, not a verdict.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="method" aria-labelledby="method-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">04 · How it was measured</span><h2 id="method-h">Registered first, sealed, scored once</h2></div>
+      <ul>
+        <li><strong>The marks, 62 dev questions and 40 held-out questions</strong> were committed and hash-pinned before any pipeline or search code.</li>
+        <li><strong>A scoring oracle written apart from the search code,</strong> and a strict hit: the right document and the right passage in the chunk.</li>
+        <li><strong>Three runs,</strong> the worst run counts, with paired bootstrap confidence intervals.</li>
+        <li><strong>Every guard has a planted bug:</strong> the guard is broken on purpose, and a named test must fail. 75 planted bugs across 39 guards; all 75 caught.</li>
+        <li><strong>Every number has a source:</strong> the Explorer quotes each figure word for word from its verification-log row, and a check fails a figure whose number is not there.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="wrong" aria-labelledby="wrong-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">05 · What went wrong</span><h2 id="wrong-h">Written down</h2></div>
+      <ul>
+        <li><strong>Latency failed in five dev runs before it passed,</strong> and every failure is still on record. The cause was partly the code (the keyword call) and partly the machines. Fixing the measurement, not the number, took a runner check and two refused attempts.</li>
+        <li><strong>The name model ran wild on public documents.</strong> Its guesses spread to every later use of a word: 30,522 "names" in the Food Code 2022. It now runs on the hotel's own documents only; public documents get the rules.</li>
+        <li><strong>Personal-data recall started below its mark:</strong> 92.0% with rules and the model, against 95%. I tuned the name rules on one generated seed and scored a different seed once: 96.5% (279 of 289). Every miss on that seed was a name.</li>
+        <li><strong>A test asserted model output I had never observed.</strong> It expected a name to be found that the model did not find. Recall is now measured on generated records, not asserted in a unit test.</li>
+        <li><strong>The Explorer cached its own evidence.</strong> It kept the verification log in memory for the life of the server, so after I added a log row the running app failed with "no row 35". Streamlit Cloud updates a running app in place, so the live app would have broken on the next push. It now re-reads a file when it changes, with a test and a planted bug.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="cost" aria-labelledby="cost-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">06 · Cost</span><h2 id="cost-h">$0 in API fees</h2></div>
+      <p>Open models on CPU, and GitHub Actions for every heavy run. Measured compute: 541.6 runner-seconds per thousand searches on a 4-CPU CI runner. The $2 cap for an answer-level run with a model is unused: that run and the Explorer's answer mode are not built.</p>
+    </div>
+  </section>
+  <section class="section" id="limitations" aria-labelledby="limits-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">07 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
+      <ul>
+        <li>I wrote the questions, the hotel documents, the oracle and the marks.</li>
+        <li>Roles come with the app's key; there is no per-user identity yet.</li>
+        <li>Personal-data recall is measured on generated records whose two seeds share sentence templates.</li>
+        <li>Latency is measured on CI runners, not a production host; depth 15 needs a machine at least as fast as the reference.</li>
+        <li>The newest edition of a regulation wins, though some health departments adopt editions late.</li>
+        <li>The Explorer shows stored results; it does not run searches.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="next" aria-labelledby="next-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">08 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <ul>
+        <li>A faster reranker, to recover d29 at depth 20</li>
+        <li>Per-user identity (OIDC with group claims mapped to roles)</li>
+        <li>An independent question set, written by someone else</li>
+        <li>A pilot: the Knowledge Assistant onto the platform first, for one property, with go / no-go marks</li>
+      </ul>
+      <p>Built for the apps of <a href="hotel-ops-assistant.html">stage 1, the Knowledge Assistant</a>, and measured the way <a href="eval-harness.html">stage 3, the Eval Harness</a>, set out.</p>
+      <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-line">Work, writing, and the life around it.</p>
+    <ul class="footer-pages"><!--s:footer-pages--><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li><!--/s:footer-pages--></ul>
+    <ul>
+      <li>© <span data-year>2026</span> Vamsi Alla</li>
+      <li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://vamsialla.com/feed.xml">RSS</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+    </ul>
+    <p>Projects use a simulated hotel group and synthetic data.</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+<script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>
+<script data-goatcounter="https://vamsialla.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
