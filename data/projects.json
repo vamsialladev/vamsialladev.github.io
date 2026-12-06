@@ -329,6 +329,31 @@
           "url": "https://github.com/vamsialladev/stage13-ai-strategy-public"
         }
       ]
+    },
+    {
+      "stage": 16,
+      "name": "AI Data and Knowledge Platform",
+      "status": "Live",
+      "summary": "One search platform for every AI app: only what the caller may read, only the current version, personal data removed first.",
+      "delivers": "Catalogue, quality gate, PII redaction before indexing, versions, hybrid search with the access rule inside the SQL, verified deletion and one API, measured against the naive index each app builds today. On 40 sealed questions scored once: recall@5 0.879 against 0.697, and 0 questions with text the caller may not read against 16 of 40. A read-only explorer shows every stored result with its source.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/knowledge-platform.html"
+        },
+        {
+          "label": "Results Explorer (live)",
+          "url": "https://stage16-knowledge-explorer.streamlit.app/"
+        },
+        {
+          "label": "Watch the demo (1:29, AI-narrated)",
+          "url": "projects/knowledge-platform.html#demo"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage16-knowledge-platform"
+        }
+      ]
     }
   ]
 }
