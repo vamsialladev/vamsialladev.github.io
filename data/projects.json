@@ -331,6 +331,27 @@
       ]
     },
     {
+      "stage": 14,
+      "name": "Voice and Red Team",
+      "status": "Published",
+      "summary": "Voice and photo triage for staff, attacked seven ways, then judged once on an independent set.",
+      "delivers": "One path for chat, calls and photos: limits before any provider call, danger rules before the model, redaction before storage, a model that can only propose, and staff approval bound to the exact action. On an independent set scored once, the rules alone caught 15 of 30 urgent messages; Claude Haiku 5.5 behind the guards caught 30 of 30 but recognised only 6 of 11 requests for a person, and every path fails at least one registered mark. The set was drafted with a separate Claude chat and reviewed by the owner.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/voice-redteam.html"
+        },
+        {
+          "label": "Watch the demo (2:37, AI-narrated)",
+          "url": "projects/voice-redteam.html#demo"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage14-voice-redteam-public"
+        }
+      ]
+    },
+    {
       "stage": 16,
       "name": "AI Data and Knowledge Platform",
       "status": "Live",
