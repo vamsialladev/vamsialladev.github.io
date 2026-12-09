@@ -6,6 +6,12 @@ Standard library only.
     python scripts/site_sync.py --check  # exit 1 if anything is out of date (used in CI)
 
 Shared blocks sit between markers like <!--s:nav--> ... <!--/s:nav--> in the HTML.
+
+Stage counts come from data/projects.json too. On the pages in COUNT_PAGES, every "<number word> stages" is the
+number of published stages (Live or Published), and every "<number word> of them live", "... of them have a live"
+or "... have a live demo" is the number of stages with a live demo of their own: a live link to an app no earlier
+stage links (a GitHub page, such as a scheduled health check, is monitoring, not a demo). Add a stage to
+data/projects.json, run this script, and the counts follow; CI's --check fails if a page is behind.
 """
 
 import html
@@ -181,6 +187,59 @@ def stages(root: str, compact: bool) -> str:
     return "".join(items)
 
 
+# ---------- stage counts ----------
+WORDS = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+         "seventeen eighteen nineteen twenty twenty-one twenty-two twenty-three twenty-four twenty-five").split()
+NUMBER = "|".join(sorted(WORDS, key=len, reverse=True))
+COUNT_PAGES = ("projects.html", "start-here.html")
+STAGES_RE = re.compile(rf"\b({NUMBER})(?= stages\b)", re.I)
+DEMOS_RE = re.compile(rf"\b({NUMBER})(?= (?:of them live\b|of them have a live\b|have a live demo\b))", re.I)
+
+
+def published() -> list[dict]:
+    return [s for s in PROJECTS["stages"] if s["status"] in ("Live", "Published")]
+
+
+def stage_counts() -> tuple[int, int]:
+    """(published stages, stages with a live demo of their own), from data/projects.json."""
+    seen: set[str] = set()
+    demos = 0
+    for s in published():
+        urls = [l["url"].rstrip("/") for l in s.get("links", []) if is_live_link(l["label"])]
+        if any(u not in seen and not u.startswith("https://github.com/") for u in urls):
+            demos += 1
+        seen.update(urls)
+    return len(published()), demos
+
+
+def stage_range() -> str:
+    """The published stages as a short list, e.g. "PS, 0–13 and 16"."""
+    named = [str(s["stage"]) for s in published() if not isinstance(s["stage"], int)]
+    nums = sorted(s["stage"] for s in published() if isinstance(s["stage"], int))
+    runs: list[list[int]] = []
+    for n in nums:
+        if runs and n == runs[-1][-1] + 1:
+            runs[-1].append(n)
+        else:
+            runs.append([n])
+    parts = named + [f"{r[0]}–{r[-1]}" if len(r) > 1 else str(r[0]) for r in runs]
+    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+
+
+def word(n: int, like: str) -> str:
+    w = WORDS[n]
+    return w[0].upper() + w[1:] if like[:1].isupper() else w
+
+
+def sync_counts(text: str) -> str:
+    stages_n, demos_n = stage_counts()
+    text = STAGES_RE.sub(lambda m: word(stages_n, m.group(1)), text)
+    return DEMOS_RE.sub(lambda m: word(demos_n, m.group(1)), text)
+
+
+BLOCKS["stage-range"] = lambda root, active: stage_range()
+
+
 def sync_page(path: Path) -> str:
     rel = path.relative_to(ROOT).as_posix()
     root = "/" if rel == "404.html" else "../" * rel.count("/")
@@ -188,6 +247,8 @@ def sync_page(path: Path) -> str:
     text = path.read_text(encoding="utf-8")
     for name, render in BLOCKS.items():
         text = re.sub(rf"<!--s:{name}-->.*?<!--/s:{name}-->", lambda m: wrap(name, render(root, active)), text, flags=re.S)
+    if rel in COUNT_PAGES:  # before the stage cards are rewritten, so their own text from projects.json is untouched
+        text = sync_counts(text)
     text = re.sub(r'(<ol class="stages( compact)?" data-stages>).*?(</ol>)',
                   lambda m: m.group(1) + stages(root, bool(m.group(2))) + m.group(3), text, flags=re.S)
     return text
@@ -241,6 +302,18 @@ def validate() -> list[str]:
             if rows.get(str(s["stage"])) != s["status"]:
                 problems.append(f"start-here.html: stage {s['stage']} shows {rows.get(str(s['stage']))!r}, "
                                 f"data/projects.json says {s['status']!r}")
+    stages_n, demos_n = stage_counts()
+    for rel in COUNT_PAGES:
+        page = ROOT / rel
+        if page.exists():
+            text = page.read_text(encoding="utf-8")
+            text = re.sub(r'<ol class="stages( compact)?" data-stages>.*?</ol>', "", text, flags=re.S)
+            said = {w.lower() for w in STAGES_RE.findall(text)}
+            if said != {WORDS[stages_n]}:
+                problems.append(f"{rel}: stage count says {sorted(said)}, data/projects.json has {WORDS[stages_n]}")
+            said = {w.lower() for w in DEMOS_RE.findall(text)}
+            if said and said != {WORDS[demos_n]}:
+                problems.append(f"{rel}: live-demo count says {sorted(said)}, data/projects.json has {WORDS[demos_n]}")
     hidden = [s["url"] for s in DATA["sections"] if not s["published"]]
     texts = {"sitemap.xml": (ROOT / "sitemap.xml").read_text(encoding="utf-8"),
              "feed.xml": (ROOT / "feed.xml").read_text(encoding="utf-8")}
