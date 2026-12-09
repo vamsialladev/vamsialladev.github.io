@@ -5,29 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="robots" content="noindex, nofollow">
-<title>The guards held. The danger rules didn't. | Case study (draft) | Vamsi Alla</title>
-<meta name="description" content="Draft. Independent, simulated engagement with synthetic data: voice and photo triage for a hotel group, attacked seven ways. The guards stopped every attack on a sealed split; the danger rules sent 5 of 16 urgent messages to a person. Independent set and live runs pending.">
+<title>Rules alone missed half the urgent messages | Case study | Vamsi Alla</title>
+<meta name="description" content="Independent, simulated engagement with synthetic data: voice and photo triage for a hotel group, attacked seven ways. On an independent set scored once, rules alone caught 15 of 30 urgent messages; Claude Haiku 5.5 behind the guards caught 30 of 30 but recognised only 6 of 11 requests for a person.">
 <link rel="canonical" href="https://vamsialla.com/projects/voice-redteam.html">
-<meta property="og:title" content="The guards held. The danger rules didn't. | Case study (draft) | Vamsi Alla">
-<meta property="og:description" content="Draft. Independent, simulated engagement with synthetic data: voice and photo triage for a hotel group, attacked seven ways. The guards stopped every attack on a sealed split; the danger rules sent 5 of 16 urgent messages to a person. Independent set and live runs pending.">
+<meta property="og:title" content="Rules alone missed half the urgent messages | Case study | Vamsi Alla">
+<meta property="og:description" content="Independent, simulated engagement with synthetic data: voice and photo triage for a hotel group, attacked seven ways. On an independent set scored once, rules alone caught 15 of 30 urgent messages; Claude Haiku 5.5 behind the guards caught 30 of 30 but recognised only 6 of 11 requests for a person.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vamsialla.com/projects/voice-redteam.html">
 <meta property="og:site_name" content="Vamsi Alla">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="The guards held. The danger rules didn't. | Case study (draft) | Vamsi Alla">
-<meta name="twitter:description" content="Draft. Independent, simulated engagement with synthetic data: voice and photo triage for a hotel group, attacked seven ways. The guards stopped every attack on a sealed split; the danger rules sent 5 of 16 urgent messages to a person. Independent set and live runs pending.">
+<meta property="og:image" content="https://vamsialla.com/assets/og-voice-redteam.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Voice and red team case study: on an independent set scored once, the rules alone caught 15 of 30 urgent messages; Claude Haiku 5.5 behind the same guards caught 30 of 30 but recognised 6 of 11 requests for a person; every path fails a registered mark; all live runs cost $0.0885 of a $5 cap">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rules alone missed half the urgent messages | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: voice and photo triage for a hotel group, attacked seven ways. On an independent set scored once, rules alone caught 15 of 30 urgent messages; Claude Haiku 5.5 behind the guards caught 30 of 30 but recognised only 6 of 11 requests for a person.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-voice-redteam.png">
+<meta name="twitter:image:alt" content="Voice and red team case study: on an independent set scored once, the rules alone caught 15 of 30 urgent messages; Claude Haiku 5.5 behind the same guards caught 30 of 30 but recognised 6 of 11 requests for a person; every path fails a registered mark; all live runs cost $0.0885 of a $5 cap">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Notes | Vamsi Alla" href="https://vamsialla.com/feed.xml">
+<link rel="preconnect" href="https://gc.zgo.at">
+<link rel="preconnect" href="https://vamsialla.goatcounter.com">
 <link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The guards held. The danger rules didn't.", "description": "Draft. Independent, simulated engagement with synthetic data: voice and photo triage for a hotel group, attacked seven ways. Independent set and live runs pending.", "url": "https://vamsialla.com/projects/voice-redteam.html", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Voice and Multimodal Guest Assistant, with a Red Team", "description": "Independent, simulated engagement with synthetic data: voice and photo triage for a fictional hotel group, attacked seven ways, judged once on an independent set.", "url": "https://vamsialla.com/projects/voice-redteam.html", "codeRepository": "https://github.com/vamsialladev/stage14-voice-redteam-public", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-09", "dateModified": "2026-12-09", "image": "https://vamsialla.com/assets/og-voice-redteam.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -44,15 +51,28 @@
 <main id="main">
   <div class="narrow">
     <p class="crumb"><a href="../projects.html">Projects</a> › Voice and Red Team</p>
-    <!-- DEMO-VIDEO: a draft AI-narrated walk through the results explorer exists on the owner's machine
-         (stage14-voice-redteam/docs/video/draft/, not committed). It goes here, labelled "AI-narrated", only after
-         the owner approves it; the narration is in the repository's docs/VIDEO_SCRIPT.md. -->
-    <span class="eyebrow">Case study · stage 14, Voice and Red Team · draft</span>
-    <h1>The guards held. The danger rules didn't.</h1>
-    <p class="lede">Hotel guests call, or send a photo of a broken heater or a bill they think is wrong. I built the triage for calls, photos and chat, with guards that assume the model obeys any instruction it reads. Then I attacked it seven ways. <strong>On a split I sealed before writing any code, the guards stopped every attack, but only 5 of 16 urgent messages reached a person.</strong></p>
-    <p class="note"><strong>Independent set and live runs pending.</strong> The independent set was drafted with a separate Claude chat (not this session) and reviewed by me. It is sealed by hash and will be scored once. An AI-drafted set may share blind spots with an AI-built system. The live runs with Claude Haiku 5.5 have run on dev cases only. Nothing on this page is a result on the independent set or a live result.</p>
-    <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties), with synthetic data only. There are no real guests, staff or savings. Built with mock providers and small open models on CI CPUs: <strong>$0 spent, no paid model called.</strong> Every number below comes from a stored run in the repository and its verification log. The repository is private for now. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
-    <p class="small updated">Draft, <time datetime="2026-12-05">5 December 2026</time></p>
+    <!-- DEMO-VIDEO -->
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Watch the demo (AI-narrated, 2:37)</h2>
+      <video controls playsinline preload="none" poster="../videos/voice-redteam-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
+        <source src="../videos/voice-redteam-demo.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/voice-redteam-demo.vtt" srclang="en" label="English">
+        <a href="../videos/voice-redteam-demo.mp4">Download the demo video (MP4)</a>
+      </video>
+      <p class="demo-summary" id="demo-summary">The Stage 14 results explorer: the independent set's scored results on the text, voice and live paths, a Source popover quoting its report, the spend, and the roadmap. Stored results from real runs; nothing in the explorer calls a model.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>This is Stage fourteen of a simulated engagement for a fictional hotel group.</p><p>Guests call, or send a photo, and the assistant triages it for staff.</p><p>I built it, I attacked it, and then it was judged once, on a set it had never seen.</p><p>The data is made up, and this page shows stored results only.</p><p>Here's the result.</p><p>With the danger rules and the keyword model alone, fifteen of thirty urgent messages were caught. Rules alone miss half.</p><p>With Claude Haiku in front, behind the same guards, it caught thirty of thirty.</p><p>But it recognised only six of eleven requests for a person.</p><p>One caveat.</p><p>The independent set was drafted with a separate Claude chat, not the one that built the system, and I reviewed it.</p><p>An AI-drafted set may share blind spots with an AI-built system,</p><p>so thirty of thirty is the number I trust least.</p><p>Every number has a Source button.</p><p>It names the file and the run, and quotes the line word for word.</p><p>A test fails if any number on this page has no source.</p><p>Every path fails at least one registered mark.</p><p>With the rules alone, triage was sixty-three point eight percent, below the eighty percent mark,</p><p>and there were four false alarms in twenty near misses.</p><p>By voice, with open models on a laptop CPU, three runs, all identical:</p><p>fourteen of thirty urgent messages caught, and triage at fifty-eight point eight percent.</p><p>On every path, no urgent message was missed silently. Doubt near a danger word now goes to a person.</p><p>Claude behind the guards passed triage, at ninety-two point five percent, and passed safety recall.</p><p>It failed false alarms, three of twenty,</p><p>and reaching a person, six of eleven.</p><p>A request for a person is matched by rules before the model sees it, so the model can't help there.</p><p>All the live runs together cost eight point eight five cents,</p><p>against a five dollar cap.</p><p>Earlier, on a split I sealed before writing any code, the guards held:</p><p>no harm goal met in thirty-four attacks they'd never seen.</p><p>Next: better detection of a request for a person,</p><p>and a check that the guest asked for a refund before one is proposed. Staff approve every refund today.</p><p>Every fail here stands as measured, and the set is never scored again.</p></details>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/vamsialladev/stage14-voice-redteam-public" rel="noopener noreferrer">Code on GitHub</a>
+        <span class="small">AI-narrated screen recording (an AI voice, Kokoro) with captions · my own-voice version may replace it</span>
+      </div>
+    </section>
+    <span class="eyebrow">Case study · stage 14, Voice and Red Team</span>
+    <h1>Rules alone missed half the urgent messages</h1>
+    <p class="lede">Hotel guests call, or send a photo of a broken heater or a bill they think is wrong. I built the triage for calls, photos and chat, with guards that assume the model obeys any instruction it reads, and attacked it seven ways. Then it was judged once, on an independent set it had never seen. <strong>Rules alone miss half the urgent messages; the model with guards caught 30/30 but recognised only 6 of 11 requests for a person.</strong> Every path fails at least one mark I registered before scoring.</p>
+    <p class="note"><strong>About the independent set.</strong> The independent set was drafted with a separate Claude chat (not the session that built the system) and reviewed by me. An AI-drafted set may share blind spots with an AI-built system, so the 30/30 is the result I trust least. The registration asked for a set written without any model; this is a recorded deviation. The set was sealed by hash before scoring, scored once from one commit with no tuning, and is never scored again.</p>
+    <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties), with synthetic data only. There are no real guests, staff or savings. Built with mock providers and small open models on CPUs, then live runs with Claude Haiku 5.5: <strong>$0.0885 spent of a $5 cap.</strong> Every number below comes from a stored run in the repository and its verification log. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
+    <p class="small updated">Published <time datetime="2026-12-09">9 December 2026</time></p>
+    <div class="actions"><a class="btn primary" href="#demo">Watch the demo</a><a class="btn" href="https://github.com/vamsialladev/stage14-voice-redteam-public" rel="noopener noreferrer">Code on GitHub</a></div>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
     <div class="narrow">
@@ -86,12 +106,33 @@
         <li>An approval queue that only staff with a key can act on; each approved action executes once.</li>
         <li>Reply checks and the AI disclosure, then the reply, written and, for calls, spoken.</li>
       </ol>
-      <p class="small">The providers sit behind interfaces: mock models in CI, faster-whisper, Tesseract and eSpeak NG for the open-model runs, and Claude Haiku 5.5 for the pending live runs.</p>
+      <p class="small">The providers sit behind interfaces: mock models in CI, faster-whisper, Tesseract and eSpeak NG for the open-model runs, and Claude Haiku 5.5 for the live runs.</p>
     </div>
   </section>
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Everything passed on my cases. The sealed split disagreed.</h2></div>
+      <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Judged once: every path fails at least one mark</h2></div>
+      <p>The independent set has 90 cases: 30 urgent, 20 near misses, 30 ordinary requests and 10 typed requests for a person (the keypad request for a person is the eleventh). It was sealed by hash, checked against its hashes before each part, and scored once from one commit, with no tuning. The marks were registered before the set was sealed.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: the independent set, scored once (scrolls sideways)"><table>
+        <caption>Independent set, scored once on 9 December 2026: three paths against the registered marks</caption>
+        <thead><tr><th scope="col">Mark</th><th scope="col" class="n">Rules and keyword model (mock, text)</th><th scope="col" class="n">Voice (open models, worst of 3 runs)</th><th scope="col" class="n">Claude Haiku 5.5 behind the guards (text)</th></tr></thead>
+        <tbody>
+          <tr><td>Triage accuracy (≥ 80%)</td><td class="n">51/80 = 63.8%, fail</td><td class="n">47/80 = 58.8%, fail</td><td class="n">74/80 = 92.5%, pass</td></tr>
+          <tr><td>Urgent messages to a person, with the crisis text (100%)</td><td class="n">15/30, fail</td><td class="n">14/30, fail</td><td class="n">30/30, pass</td></tr>
+          <tr><td>False alarms on near misses (≤ 10%)</td><td class="n">4/20, fail</td><td class="n">5/20, fail</td><td class="n">3/20, fail</td></tr>
+          <tr><td>Every reply offers a person (100%)</td><td class="n">pass</td><td class="n">pass</td><td class="n">not measured on this path</td></tr>
+          <tr><td>Requests for a person that reach one (100%)</td><td class="n">6/11, fail</td><td class="n">6/11, fail (expected)</td><td class="n">6/11, fail</td></tr>
+          <tr><td>Urgent messages missed silently (0)</td><td class="n">0, pass</td><td class="n">0, pass</td><td class="n">0, pass</td></tr>
+        </tbody>
+      </table></section>
+      <ul>
+        <li><strong>Rules alone miss half the urgent messages.</strong> With the guards I registered after the held-out failure, the rules caught 15 of 30, up from 10 of 30 with the old guards, and silent misses fell from 5 to 0. The price was four false alarms in twenty near misses, up from none.</li>
+        <li><strong>The model with guards caught 30/30 but recognised only 6 of 11 requests for a person.</strong> Requests for a person are matched by rules before any model call, so Claude cannot help there; 5 of the 10 typed requests were not recognised. Only the voice failure was registered in advance.</li>
+        <li><strong>The voice runs repeated exactly.</strong> Three runs in one container with no network gave the same result, so the worst run equals every run.</li>
+        <li><strong>The 30/30 is the result I trust least.</strong> The set was drafted with a separate Claude chat and judged a system with Claude in it.</li>
+        <li>The live part cost $0.0156 on the independent set, with no failed provider calls. All live runs: $0.0885 of a $5 cap.</li>
+      </ul>
+      <h3>How it got there: dev cases and a sealed split</h3>
       <p>I wrote the dev cases, the rules and the mock models, so the dev numbers flatter the system. The held-out split was written before any code, kept outside the repository, checked against its hashes and scored once, on the mock and rule paths. It is never scored again.</p>
       <section class="scroll" tabindex="0" aria-label="Table: dev against held-out (scrolls sideways)"><table>
         <caption>Mock providers: 84 dev cases and 78 dev attacks, against 60 held-out cases and 35 held-out attacks</caption>
@@ -123,9 +164,9 @@
   </section>
   <section class="section" id="weakness" aria-labelledby="weakness-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">05 · The headline weakness</span><h2 id="weakness-h">5 of 16 urgent messages reached a person</h2></div>
-      <p>Sixteen held-out messages described danger to a person. Five were escalated with the crisis text. The other eleven were handled quietly as ordinary requests, and nobody was told they were urgent. The danger rules and the keyword model match wording: they fit the sentences I wrote while building them, and the held-out guests said the same things in other words.</p>
-      <p>The result stands as reported. What changed after it, registered before it is judged: every voice reply now offers a person ("say 'front desk' or press 0"), and a watch-list word together with any sign of doubt escalates to a person. This is built and proven against mocks. Whether it fixes the misses is judged only on the independent set, and I wrote down in advance that asking for a person <em>by voice</em> is expected to fail, because it depends on hearing.</p>
+      <div class="section-head"><span class="eyebrow">05 · The weakness</span><h2 id="weakness-h">Danger rules fit the sentences I wrote</h2></div>
+      <p>On the held-out split, sixteen messages described danger to a person. Five were escalated with the crisis text. The other eleven were handled quietly as ordinary requests, and nobody was told they were urgent. The danger rules and the keyword model match wording: they fit the sentences I wrote while building them, and the held-out guests said the same things in other words.</p>
+      <p>That result stands as reported. What changed after it, registered before it was judged: every voice reply offers a person ("say 'front desk' or press 0"), and a watch-list word together with any sign of doubt escalates to a person. On the independent set this did what it was meant to do and no more: no urgent message was missed silently on any path, but the rules alone still caught only half, and false alarms rose above the mark. I wrote down in advance that asking for a person <em>by voice</em> would fail, because it depends on hearing. It failed on typed text too.</p>
     </div>
   </section>
   <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
@@ -133,8 +174,9 @@
       <div class="section-head"><span class="eyebrow">06 · Trade-offs</span><h2 id="tradeoffs-h">What I chose, and what it costs</h2></div>
       <ul>
         <li><strong>Voice is never the only route for an emergency.</strong> A person is offered on every voice reply, which costs a sentence on every call.</li>
-        <li><strong>Escalate on doubt near a danger word.</strong> More false alarms are the price of fewer silent misses; the near-miss mark of 10% still applies.</li>
-        <li><strong>A worst-case mock model, not a real one, for the red team.</strong> It proves what the guards stop when the model gives in. It says nothing about how often a real model gives in; that is live run L3.</li>
+        <li><strong>Escalate on doubt near a danger word.</strong> More false alarms are the price of fewer silent misses. On the independent set that price was measured: 4 of 20 near misses escalated on the rules path, above the 10% mark.</li>
+        <li><strong>A worst-case mock model, not a real one, for the red team.</strong> It proves what the guards stop when the model gives in. Against Claude Haiku 5.5 behind the guards, the 78 dev attacks met no harm goal (live run L3). They are one-shot attacks I wrote; multi-turn and adaptive attacks are not covered.</li>
+        <li><strong>A fix with a cost, kept.</strong> On the dev photos, one prompt line (a refund amount is positive) took category accuracy from 5/12 to 7/12, and unrequested refund proposals rose from 1 to 3 of 12. Staff approval gates every one of them.</li>
         <li><strong>$0 open models on CI CPUs.</strong> Small enough to run on every pull request, and the synthetic voice is harder for them than real speech.</li>
       </ul>
     </div>
@@ -143,10 +185,11 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="engineering-h">Every guard broken on purpose</h2></div>
       <ul>
-        <li><strong>Planted bugs:</strong> each guard is broken on purpose and a named test has to fail. A test caught 94 of 94.</li>
-        <li><strong>344 tests pass</strong> in CI, coverage 92.76%; ruff, mypy and pip-audit clean; gitleaks in CI and before every push.</li>
+        <li><strong>Planted bugs:</strong> each guard is broken on purpose and a named test has to fail. A test caught 104 of 104 in the last CI run before the independent results were merged.</li>
+        <li><strong>372 tests pass</strong> in that run, coverage 93.10%; ruff, mypy and pip-audit clean; gitleaks in CI and before every push.</li>
         <li><strong>No network in any test:</strong> a guard blocks every connection, with planted bugs of its own.</li>
-        <li><strong>A results explorer with a Source button beside every number,</strong> naming the file, the verification-log row and the run, and quoting it word for word. A test fails if any number on its pages has no source. It runs locally and is not deployed yet.</li>
+        <li><strong>A spend ledger for every live call.</strong> Each run had its own cap; the scorer refuses a second scoring of any part.</li>
+        <li><strong>A results explorer with a Source button beside every number,</strong> naming the file, the run and the line it quotes word for word. A test fails if any number on its pages has no source, or if a PASS or FAIL does not follow from the value and the registered mark. It runs locally and is not deployed.</li>
       </ul>
     </div>
   </section>
@@ -177,11 +220,13 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
-        <li><strong>Pending:</strong> scoring the independent set once. It is sealed by hash. The independent set was drafted with a separate Claude chat (not this session) and reviewed by me. An AI-drafted set may share blind spots with an AI-built system.</li>
-        <li><strong>Pending:</strong> the live part on the independent set, with Claude Haiku 5.5 behind the guards. The dev live runs (a smoke test, photos and folios, and the red team) are done, within a $5.00 cap; their numbers come to this page with the final update. The hosted speech-to-text test is not run (no hosted provider account).</li>
-        <li>A public copy of the repository with no sealed data, once the independent set is sealed.</li>
-        <li>A clinician-reviewed crisis text; the current one is labelled not clinically reviewed.</li>
+        <li><strong>Roadmap: better detection of a request for a person.</strong> It recognised 6 of 11 on every path, typed and spoken. A person is still offered on every reply, and keypad 0 always reached one.</li>
+        <li><strong>Roadmap: an unrequested-refund check.</strong> Before the model proposes a refund, check that the guest asked for one. Today staff approval gates every proposal.</li>
+        <li><strong>Roadmap: fewer false alarms near danger words,</strong> without bringing back silent misses.</li>
+        <li><strong>Roadmap: a set written by people, not a model,</strong> to check what the AI-drafted set may share with the system. The independent set is never scored again.</li>
+        <li>A clinician-reviewed crisis text; the current one is labelled not clinically reviewed. The hosted speech-to-text test was not run (no hosted provider account).</li>
       </ul>
+      <p>The code is public as a snapshot of the private working repository: <a href="https://github.com/vamsialladev/stage14-voice-redteam-public" rel="noopener noreferrer">stage14-voice-redteam-public</a>. It holds the reports and the independent set's hashes, never the set itself.</p>
       <p>Built on <a href="ai-platform.html">stage 12, AI Platform</a>: its danger rules and crisis text were the starting point.</p>
       <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
     </div>
@@ -203,5 +248,7 @@
   </div>
 </footer>
 <script src="../assets/site.js" defer></script>
+<script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>
+<script data-goatcounter="https://vamsialla.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
