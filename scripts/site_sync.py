@@ -8,10 +8,13 @@ Standard library only.
 Shared blocks sit between markers like <!--s:nav--> ... <!--/s:nav--> in the HTML.
 
 Stage counts come from data/projects.json too. On the pages in COUNT_PAGES, every "<number word> stages" is the
-number of published stages (Live or Published), and every "<number word> of them live", "... of them have a live"
-or "... have a live demo" is the number of stages with a live demo of their own: a live link to an app no earlier
-stage links (a GitHub page, such as a scheduled health check, is monitoring, not a demo). Add a stage to
-data/projects.json, run this script, and the counts follow; CI's --check fails if a page is behind.
+number of published stages ("Live demo" or "Published"), and every "<number word> of them live", "... of them have
+a live" or "... have a live demo" is the number of stages tagged "Live demo". The tag and the count mean the same
+thing: a stage is tagged "Live demo" exactly when it has a live demo of its own, a live link to an app no earlier
+stage links (a GitHub page, such as a scheduled health check, is monitoring, not a demo; a stage that links only an
+earlier stage's app is "Published"). --validate fails if a tag disagrees with the stage's links or a page's stated
+count disagrees with the tags. Add a stage to data/projects.json, run this script, and the counts follow; CI's
+--check fails if a page is behind.
 """
 
 import html
@@ -161,6 +164,8 @@ def feed() -> str:
 
 
 PROJECTS = json.loads((ROOT / "data/projects.json").read_text(encoding="utf-8"))
+LIVE = "Live demo"  # the tag for a stage with a live demo of its own; assets/site.js and style.css use the same text
+STATUSES = (LIVE, "Published")
 WAKE = "Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds."
 
 
@@ -172,7 +177,7 @@ def stages(root: str, compact: bool) -> str:
     """The no-JavaScript copy of the stage cards: the same markup assets/site.js builds from data/projects.json."""
     items = []
     for s in PROJECTS["stages"]:
-        tag = "tag live" if s["status"] == "Live" else "tag"
+        tag = "tag live" if s["status"] == LIVE else "tag"
         li = (f'<li class="stage" data-status="{esc(s["status"])}"><div class="stage-top">'
               f'<span class="stage-num">{esc(str(s["stage"]))}</span><span class="{tag}">{esc(s["status"])}</span></div>'
               f'<h3>{esc(s["name"])}</h3><p>{esc(s["summary"] if compact else s["delivers"])}</p>')
@@ -197,19 +202,39 @@ DEMOS_RE = re.compile(rf"\b({NUMBER})(?= (?:of them live\b|of them have a live\b
 
 
 def published() -> list[dict]:
-    return [s for s in PROJECTS["stages"] if s["status"] in ("Live", "Published")]
+    return [s for s in PROJECTS["stages"] if s["status"] in STATUSES]
 
 
-def stage_counts() -> tuple[int, int]:
-    """(published stages, stages with a live demo of their own), from data/projects.json."""
+def own_demos() -> set[str]:
+    """The stages with a live demo of their own, read from their links: a live link to an app no earlier stage links."""
     seen: set[str] = set()
-    demos = 0
+    demos: set[str] = set()
     for s in published():
         urls = [l["url"].rstrip("/") for l in s.get("links", []) if is_live_link(l["label"])]
         if any(u not in seen and not u.startswith("https://github.com/") for u in urls):
-            demos += 1
+            demos.add(str(s["stage"]))
         seen.update(urls)
-    return len(published()), demos
+    return demos
+
+
+def stage_counts() -> tuple[int, int]:
+    """(published stages, stages tagged "Live demo"), from data/projects.json; --validate checks the tags."""
+    return len(published()), sum(s["status"] == LIVE for s in published())
+
+
+def tag_problems() -> list[str]:
+    """Each stage's tag against its links: "Live demo" exactly when it has a live demo of its own."""
+    problems = []
+    demos = own_demos()
+    for s in PROJECTS["stages"]:
+        if s["status"] not in STATUSES:
+            problems.append(f"data/projects.json: stage {s['stage']} has status {s['status']!r}, "
+                            f"not one of {list(STATUSES)}")
+        elif (s["status"] == LIVE) != (str(s["stage"]) in demos):
+            want = LIVE if str(s["stage"]) in demos else "Published"
+            problems.append(f"data/projects.json: stage {s['stage']} is tagged {s['status']!r} but its links say "
+                            f"{want!r} (a live demo of its own is a live link to an app no earlier stage links)")
+    return problems
 
 
 def stage_range() -> str:
@@ -302,6 +327,7 @@ def validate() -> list[str]:
             if rows.get(str(s["stage"])) != s["status"]:
                 problems.append(f"start-here.html: stage {s['stage']} shows {rows.get(str(s['stage']))!r}, "
                                 f"data/projects.json says {s['status']!r}")
+    problems += tag_problems()
     stages_n, demos_n = stage_counts()
     for rel in COUNT_PAGES:
         page = ROOT / rel

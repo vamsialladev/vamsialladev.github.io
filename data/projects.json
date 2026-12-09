@@ -5,7 +5,7 @@
     {
       "stage": "PS",
       "name": "Account Research Agent (pre-sales)",
-      "status": "Live",
+      "status": "Live demo",
       "summary": "A cited brief for a first client meeting; every quote re-checked on its page.",
       "delivers": "Before the first meeting: a brief on a hotel company from public web pages, where every line has a source and every quote was checked on its page, plus ten questions, three use-case guesses and a short email.",
       "links": [
@@ -43,7 +43,7 @@
     {
       "stage": 1,
       "name": "Hotel Operations Knowledge Assistant",
-      "status": "Live",
+      "status": "Live demo",
       "summary": "Cited, property-specific policy answers for front-desk staff.",
       "delivers": "Front-desk staff ask policy questions and get cited, property-specific answers, or an honest \"check with a manager\".",
       "links": [
@@ -64,7 +64,7 @@
     {
       "stage": 2,
       "name": "Guest Request Agent",
-      "status": "Live",
+      "status": "Live demo",
       "summary": "Drafts cited replies to guest emails; staff approve every send.",
       "delivers": "An agent that reads guest emails, checks bookings and policy (using stage 1 as a tool) and drafts a reply that staff approve before anything is sent.",
       "links": [
@@ -85,7 +85,7 @@
     {
       "stage": 3,
       "name": "Eval Harness",
-      "status": "Live",
+      "status": "Live demo",
       "summary": "One eval harness for both assistants: 195 cases, gates in CI, a judge checked against hand labels.",
       "delivers": "One evaluation system for stages 1 and 2: 195 labelled cases (181, plus 14 added in stage 4), the projects' own metrics, regression gates in both repos' CI, and an LLM judge that counts only once it agrees with hand labels.",
       "links": [
@@ -106,7 +106,7 @@
     {
       "stage": 4,
       "name": "Production Deployment",
-      "status": "Live",
+      "status": "Published",
       "summary": "Eval-found gaps fixed, redacted persistent logs, budgets in CI, monitoring.",
       "delivers": "Both live apps hardened: four gaps the evals found fixed and measured, personal data redacted before storage, a staff role, latency and cost budgets gated in CI, a kill switch and an Operations page.",
       "links": [
@@ -127,7 +127,7 @@
     {
       "stage": 5,
       "name": "Client Handoff",
-      "status": "Live",
+      "status": "Published",
       "summary": "Runbooks, SLOs and guides the team can own.",
       "delivers": "A handoff package for the hotel group's IT and operations teams: architecture, decision index, eight runbooks, SLOs and budgets, staff and admin guides, a readiness checklist, a 30/60/90-day plan and a daily health check.",
       "links": [
@@ -156,7 +156,7 @@
     {
       "stage": 6,
       "name": "Resort Activities Concierge",
-      "status": "Live",
+      "status": "Live demo",
       "summary": "Guests ask about today's activities; the agent sends booking requests that staff approve.",
       "delivers": "A schedule page and a concierge that answers from the real schedule and policies with citations, sends a booking request only after the guest says yes, and waits for staff to approve it.",
       "links": [
@@ -177,7 +177,7 @@
     {
       "stage": 7,
       "name": "Hotel Tools MCP Server",
-      "status": "Live",
+      "status": "Live demo",
       "summary": "The group's tools for any MCP client, with roles, tenant isolation and an audit log.",
       "delivers": "An MCP server where an API key's role decides which tools exist and which fields come back, hotel groups can't see each other's data, and every call is audited.",
       "links": [
@@ -198,7 +198,7 @@
     {
       "stage": 8,
       "name": "Ops Analytics Agent",
-      "status": "Live",
+      "status": "Live demo",
       "summary": "Plain-English questions over the bookings database, SQL always shown; a daily anomaly check.",
       "delivers": "Managers ask the bookings database in plain English and see the SQL behind every answer; a daily check posts anomalies to Slack.",
       "links": [
@@ -219,7 +219,7 @@
     {
       "stage": 9,
       "name": "Loyalty Support Modernization",
-      "status": "Live",
+      "status": "Live demo",
       "summary": "Safe AI caching, decided by measurement: prompt caching cut cost per case by 26.0% with the same quality.",
       "delivers": "Loyalty support three ways (legacy, improved, AI-assisted), measured on final ledger accuracy. Safe AI caching, decided by measurement: answer caching doesn't fit here (0 of 910 look-alike pairs share a correct answer), and prompt caching cut cost per case by 26.0% with the same case success.",
       "wake": "Mock AI, synthetic data. Free hosting: if the demo is asleep, its wake page starts it; give it about 30 seconds.",
@@ -241,7 +241,7 @@
     {
       "stage": 10,
       "name": "Points-Posting Incident Investigator",
-      "status": "Live",
+      "status": "Live demo",
       "summary": "A read-only AI investigator for missing points, tested on sealed incidents: it didn't beat the rules, so the rules diagnose first and a person approves every replay.",
       "delivers": "The points-posting pipeline behind stage 9's missing-points cases, an AI investigator that can only read and recommend, and replays a second person approves. On 23 sealed incidents the model found the root cause in 46 of 69 runs against the rules' 15 of 23, short of the pre-registered 10-point gain; it proposed a wrong recovery in 9 of 69 runs (the rules in 0 of 23) but 0 wrong replay message sets, and all 55 named safety cases passed. A live Results Explorer shows every number with its source.",
       "links": [
@@ -262,7 +262,7 @@
     {
       "stage": 11,
       "name": "Support Draft Serving",
-      "status": "Live",
+      "status": "Live demo",
       "summary": "Self-host or API, decided by measurement: templates plus the API kept quality at a third of the cost; self-hosting was rejected.",
       "delivers": "Three ways to serve Stage 9's AI drafting step, measured on the same sealed cases: the API alone, templates plus the API, and a self-hosted open model. Templates plus the API gave the same quality (78 of 80, no false approvals) at $0.00056 per case against $0.00177. The self-hosted model failed its quality rule on two GPUs.",
       "links": [
@@ -283,7 +283,7 @@
     {
       "stage": 12,
       "name": "AI Platform: Model Gateway and Safe Model Changes",
-      "status": "Live",
+      "status": "Live demo",
       "summary": "One gateway for every app's model calls, and a gated, reversible way to change models. The first real change was rejected at the gate.",
       "delivers": "Apps stop calling model providers directly: one gateway checks who is calling and their budget, fails over between providers and attributes cost per team. A model change must pass a pre-registered eval gate, then shadow traffic, then a canary that rolls back by itself. The first real change (Claude Haiku 4.5 to 5.5) was rejected at the gate, so guardrails were built to sit around any model; they are tested against mocks, and their live gate is next.",
       "links": [
@@ -308,7 +308,7 @@
     {
       "stage": 13,
       "name": "AI Strategy & Operating Model",
-      "status": "Live",
+      "status": "Live demo",
       "summary": "A one-year AI strategy for the hotel group, every number checked against the stage it came from.",
       "delivers": "Fourteen documents for an executive committee: strategy memo, use-case portfolio, roadmap, operating model, governance with an EU AI Act reading, budget, team, metrics and a board pack. 57 results from earlier stages sit in a registry, and a check fails any number without a source. A read-only explorer app lets a visitor reweight the portfolio and resize the budget. No model was called.",
       "links": [
@@ -333,13 +333,17 @@
     {
       "stage": 14,
       "name": "Voice and Red Team",
-      "status": "Published",
+      "status": "Live demo",
       "summary": "Voice and photo triage for staff, attacked seven ways, then judged once on an independent set.",
       "delivers": "One path for chat, calls and photos: limits before any provider call, danger rules before the model, redaction before storage, a model that can only propose, and staff approval bound to the exact action. On an independent set scored once, the rules alone caught 15 of 30 urgent messages; Claude Haiku 5.5 behind the guards caught 30 of 30 but recognised only 6 of 11 requests for a person, and every path fails at least one registered mark. The set was drafted with a separate Claude chat and reviewed by the owner.",
       "links": [
         {
           "label": "Case study",
           "url": "projects/voice-redteam.html"
+        },
+        {
+          "label": "Results Explorer (live)",
+          "url": "https://stage14-voice-explorer.streamlit.app"
         },
         {
           "label": "Watch the demo (2:37, AI-narrated)",
@@ -354,7 +358,7 @@
     {
       "stage": 16,
       "name": "AI Data and Knowledge Platform",
-      "status": "Live",
+      "status": "Live demo",
       "summary": "One search platform for every AI app: only what the caller may read, only the current version, personal data removed first.",
       "delivers": "Catalogue, quality gate, PII redaction before indexing, versions, hybrid search with the access rule inside the SQL, verified deletion and one API, measured against the naive index each app builds today. On 40 sealed questions scored once: recall@5 0.879 against 0.697, and 0 questions with text the caller may not read against 16 of 40. A read-only explorer shows every stored result with its source.",
       "links": [
