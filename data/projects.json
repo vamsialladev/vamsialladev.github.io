@@ -379,6 +379,27 @@
           "url": "https://github.com/vamsialladev/stage16-knowledge-platform"
         }
       ]
+    },
+    {
+      "stage": 17,
+      "name": "Gateway Observability and Traffic Control",
+      "status": "Live demo",
+      "summary": "One gateway, traced end to end and load-tested against targets written first: met at the check-in peak, two targets missed.",
+      "delivers": "One trace per request with no prompt text stored, an admission queue that refuses with a retry time instead of failing silently, a token-cost study with each lever tested live against a quality rule, and a template for new AI use cases. Every target met at the check-in peak; at three times the peak the strict error rate was 2.03% against 0.1%, and prompt caching cut cost 25.8–26.7% against a 30% target. Both stand as missed. A read-only explorer shows every stored result with its source.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/gateway-observability.html"
+        },
+        {
+          "label": "Results Explorer (live)",
+          "url": "https://stage17-gateway-explorer.streamlit.app/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage17-gateway-observability-public"
+        }
+      ]
     }
   ]
 }
