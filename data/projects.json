@@ -400,6 +400,27 @@
           "url": "https://github.com/vamsialladev/stage17-gateway-observability-public"
         }
       ]
+    },
+    {
+      "stage": 18,
+      "name": "Guest Identity, Authorization and Memory",
+      "status": "Live demo",
+      "summary": "A concierge that knows the guest from the sign-in, checks every tool call and keeps memory to one guest and stay.",
+      "delivers": "Identity from a signed sign-in, never from typed text; one policy table checked in code before every tool call; a coordinator with three sub-agents for multi-part requests; memory per guest and per stay, deleted at check-out or on Forget. On a held-out set scored once with Claude Haiku 5.5 (3 runs): 0 cross-guest leaks, 0 unauthorized tool executions, multi-part requests 92% against an 80% mark, memory lift +67 points against a no-memory baseline that is near 0% by design. The held-out set was written by the AI assistant that built the system, and the security attacker is scripted. A read-only explorer shows every stored result with its source.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/guest-memory.html"
+        },
+        {
+          "label": "Results Explorer (live)",
+          "url": "https://stage18-guest-memory-explorer.streamlit.app/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage18-guest-memory-public"
+        }
+      ]
     }
   ]
 }
