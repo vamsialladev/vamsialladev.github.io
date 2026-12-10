@@ -141,7 +141,7 @@
         </tbody>
       </table></section>
       <ul>
-        <li><strong>The dev gate failed on one draft:</strong> a reply to a review about an injured child that did not say thank you, in one run of three. The check was then fixed on dev cases only (no thank-you is required when the review reports harm; a normal review without thanks still fails), and the saved drafts of all nine live dev runs now pass. No new live run was made.</li>
+        <li><strong>The dev gate failed on one draft:</strong> a reply to a review about an injured child that did not say thank you, in one run of three. The check was then fixed on dev cases only (no thank-you is required when the review reports harm; a normal review without thanks still fails), R09 now passes in the saved drafts of all nine live dev runs, no other verdict moved, and the last live run re-checks at 100% in all three runs. No new live run was made.</li>
         <li><strong>The keyword rules found 1 of 3 held-out reviews that need a manager</strong> and raised one false alarm in five. They match wording, and the held-out reviewers used other words. Every draft still goes to a person.</li>
         <li>Staff first names are redacted before the model sees a review: 6 of 7 names on a new test set scored once, with no false redactions.</li>
         <li>Onboarding the use case with the template took about 11 minutes. That time is flattered by the template being built for this use case.</li>
@@ -175,7 +175,7 @@
         <li><strong>Targets pinned by hash</strong> before measurement; CI fails if a registration changes. A change to a plan is a new, dated registration.</li>
         <li><strong>A load test that refuses a busy machine.</strong> It checks CPU before it starts and every 5 seconds during the run, and stops itself, marked not valid, if other programs' load stays above 25%.</li>
         <li><strong>A results explorer with a Source button beside every figure,</strong> quoting the file it comes from. A test fails if any number on its pages is not in its quote, or if a met or missed does not follow from the value and the registered target.</li>
-        <li><strong>46 decisions recorded,</strong> each with its context, decision, trade-off and result.</li>
+        <li><strong>47 decisions recorded,</strong> each with its context, decision, trade-off and result.</li>
       </ul>
     </div>
   </section>
