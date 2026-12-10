@@ -143,7 +143,7 @@
           li.dataset.status = s.status;
           var top = el("div", "stage-top");
           top.appendChild(el("span", "stage-num", String(s.stage)));
-          top.appendChild(el("span", "tag" + (s.status === "Live" ? " live" : ""), s.status));
+          top.appendChild(el("span", "tag" + (s.status === "Live demo" ? " live" : ""), s.status));
           li.appendChild(top);
           li.appendChild(el("h3", null, s.name));
           li.appendChild(el("p", null, compact ? s.summary : s.delivers));

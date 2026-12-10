@@ -1,0 +1,150 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:08.013
+This is Stage fourteen of a simulated engagement for a fictional hotel
+group.
+
+2
+00:00:08.863 --> 00:00:13.109
+Guests call, or send a photo, and the assistant triages it for staff.
+
+3
+00:00:13.959 --> 00:00:18.759
+I built it, I attacked it, and then it was judged once, on a set it
+had never seen.
+
+4
+00:00:19.609 --> 00:00:23.150
+The data is made up, and this page shows stored results only.
+
+5
+00:00:23.781 --> 00:00:24.933
+Here's the result.
+
+6
+00:00:25.783 --> 00:00:31.522
+With the danger rules and the keyword model alone, fifteen of thirty
+urgent messages were caught.
+
+7
+00:00:32.372 --> 00:00:33.844
+Rules alone miss half.
+
+8
+00:00:34.694 --> 00:00:39.259
+With Claude Haiku in front, behind the same guards, it caught thirty
+of thirty.
+
+9
+00:00:40.109 --> 00:00:43.650
+But it recognised only six of eleven requests for a person.
+
+10
+00:00:44.281 --> 00:00:45.326
+One caveat.
+
+11
+00:00:46.176 --> 00:00:52.619
+The independent set was drafted with a separate Claude chat, not the
+one that built the system, and I reviewed it.
+
+12
+00:00:53.469 --> 00:00:57.906
+An AI-drafted set may share blind spots with an AI-built system,
+
+13
+00:00:58.756 --> 00:01:01.594
+so thirty of thirty is the number I trust least.
+
+14
+00:01:02.203 --> 00:01:04.123
+Every number has a Source button.
+
+15
+00:01:04.973 --> 00:01:08.685
+It names the file and the run, and quotes the line word for word.
+
+16
+00:01:09.535 --> 00:01:12.906
+A test fails if any number on this page has no source.
+
+17
+00:01:13.531 --> 00:01:16.304
+Every path fails at least one registered mark.
+
+18
+00:01:17.154 --> 00:01:22.701
+With the rules alone, triage was sixty-three point eight percent,
+below the eighty percent mark,
+
+19
+00:01:23.551 --> 00:01:26.580
+and there were four false alarms in twenty near misses.
+
+20
+00:01:27.219 --> 00:01:32.232
+By voice, with open models on a laptop CPU, three runs, all identical:
+
+21
+00:01:33.082 --> 00:01:38.394
+fourteen of thirty urgent messages caught, and triage at fifty-eight
+point eight percent.
+
+22
+00:01:39.244 --> 00:01:42.487
+On every path, no urgent message was missed silently.
+
+23
+00:01:43.337 --> 00:01:46.260
+Doubt near a danger word now goes to a person.
+
+24
+00:01:46.875 --> 00:01:52.976
+Claude behind the guards passed triage, at ninety-two point five
+percent, and passed safety recall.
+
+25
+00:01:53.826 --> 00:01:56.173
+It failed false alarms, three of twenty,
+
+26
+00:01:57.023 --> 00:01:59.348
+and reaching a person, six of eleven.
+
+27
+00:02:00.198 --> 00:02:05.702
+A request for a person is matched by rules before the model sees it,
+so the model can't help there.
+
+28
+00:02:06.312 --> 00:02:09.725
+All the live runs together cost eight point eight five cents,
+
+29
+00:02:10.575 --> 00:02:12.154
+against a five dollar cap.
+
+30
+00:02:12.766 --> 00:02:16.819
+Earlier, on a split I sealed before writing any code, the guards held:
+
+31
+00:02:17.669 --> 00:02:21.211
+no harm goal met in thirty-four attacks they'd never seen.
+
+32
+00:02:21.828 --> 00:02:24.857
+Next: better detection of a request for a person,
+
+33
+00:02:25.707 --> 00:02:29.633
+and a check that the guest asked for a refund before one is proposed.
+
+34
+00:02:30.483 --> 00:02:32.467
+Staff approve every refund today.
+
+35
+00:02:33.317 --> 00:02:37.285
+Every fail here stands as measured, and the set is never scored again.
