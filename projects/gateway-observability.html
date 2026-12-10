@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>The gateway held the rush, and two targets were missed | Case study | Vamsi Alla</title>
+<meta name="description" content="Independent, simulated engagement with synthetic data: one model gateway for a hotel group, traced, load-tested and cost-tested against targets written first. Every target met at the check-in peak; at three times the peak the strict error rate was 2.03% against 0.1%, and prompt caching cut cost 25.8–26.7% against a 30% target. Both stand as missed.">
+<link rel="canonical" href="https://vamsialla.com/projects/gateway-observability.html">
+<meta property="og:title" content="The gateway held the rush, and two targets were missed | Case study | Vamsi Alla">
+<meta property="og:description" content="Independent, simulated engagement with synthetic data: one model gateway for a hotel group, traced, load-tested and cost-tested against targets written first. Every target met at the check-in peak; at three times the peak the strict error rate was 2.03% against 0.1%, and prompt caching cut cost 25.8–26.7% against a 30% target. Both stand as missed.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vamsialla.com/projects/gateway-observability.html">
+<meta property="og:site_name" content="Vamsi Alla">
+<meta property="og:image" content="https://vamsialla.com/assets/og-gateway-observability.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gateway observability case study: p95 2.06 s at the check-in peak against 2.5 s; a 2.03% strict error rate at three times the peak against 0.1%, missed; prompt caching 25.8% lower against a 30% target, missed and kept off; all live runs $0.4943 of a $10 cap">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The gateway held the rush, and two targets were missed | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: one model gateway for a hotel group, traced, load-tested and cost-tested against targets written first. Every target met at the check-in peak; at three times the peak the strict error rate was 2.03% against 0.1%, and prompt caching cut cost 25.8–26.7% against a 30% target. Both stand as missed.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-gateway-observability.png">
+<meta name="twitter:image:alt" content="Gateway observability case study: p95 2.06 s at the check-in peak against 2.5 s; a 2.03% strict error rate at three times the peak against 0.1%, missed; prompt caching 25.8% lower against a 30% target, missed and kept off; all live runs $0.4943 of a $10 cap">
+<meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Notes | Vamsi Alla" href="https://vamsialla.com/feed.xml">
+<link rel="preconnect" href="https://gc.zgo.at">
+<link rel="preconnect" href="https://vamsialla.goatcounter.com">
+<link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Gateway Observability, Traffic Control, Token Cost and a Golden Path", "description": "Independent, simulated engagement with synthetic data: one model gateway for a fictional hotel group, traced, load-tested and cost-tested against targets registered before measurement.", "url": "https://vamsialla.com/projects/gateway-observability.html", "codeRepository": "https://github.com/vamsialladev/stage17-gateway-observability-public", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "image": "https://vamsialla.com/assets/og-gateway-observability.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="brand-name">Vamsi Alla</span><span class="brand-tag">Build · Measure · Ship · Share</span></a>
+    <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><span class="more-title" aria-hidden="true">More</span><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li></ul></li><!--/s:nav--></ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="narrow">
+    <p class="crumb"><a href="../projects.html">Projects</a> › Gateway Observability</p>
+    <span class="eyebrow">Case study · stage 17, Gateway Observability and Traffic Control</span>
+    <h1>The gateway held the rush, and two targets were missed</h1>
+    <p class="lede">Every hotel app calls models through one gateway. When a request failed, nobody could say where; a check-in rush could swamp it; the bill was one number; and each new AI use case rebuilt the same plumbing. I wrote the targets down before measuring anything, then built tracing, traffic control, a token-cost study and a template for new use cases. <strong>At the check-in peak every target was met. At three times the peak the strict error rate was 2.03% against 0.1%, and prompt caching cut the bill 25.8–26.7% against the 30% I registered.</strong> Both stand as missed.</p>
+    <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties), with synthetic data only. There are no real guests, staff or savings. The load test uses mock model providers on a GitHub-hosted runner; the cost and review-reply runs used Claude Haiku 5.5: <strong>$0.4943 spent of a $10 cap.</strong> Every number below comes from a stored run in the repository. The hand verdicts on injection answers are <strong>pending owner review</strong> and are not reported as results. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
+    <p><strong>Try it:</strong> the <a href="https://stage17-gateway-explorer.streamlit.app/" rel="noopener noreferrer">live results explorer</a> shows every stored result: tracing, traffic control, token cost and review replies. Every figure has a Source button that quotes the committed file it comes from, with its run and its registered target. No model is called and no key is used; the held-out cases are not in it. Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds.</p>
+    <p class="small updated">Published <time datetime="2026-12-10">10 December 2026</time></p>
+    <div class="actions"><a class="btn primary" href="https://stage17-gateway-explorer.streamlit.app/" rel="noopener noreferrer">Try the live explorer</a><a class="btn" href="https://github.com/vamsialladev/stage17-gateway-observability-public" rel="noopener noreferrer">Code on GitHub</a></div>
+  </div>
+  <section class="section" id="problem" aria-labelledby="problem-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">01 · The problem</span><h2 id="problem-h">“It failed.” Which request?</h2></div>
+      <p>It's 16:40 at Beach Resort and the check-in line is out the door. The front desk asks the knowledge assistant about the late check-out fee and gets an error. The duty manager rings the platform team: “it failed”. Which request? Which app? Was it the model, the documents or the gateway? Nobody can say without digging through logs.</p>
+      <p>Meanwhile the guest-email agent shares the same gateway, the model bill arrives as one number with no breakdown, and the guest-experience team wants AI drafts for online review replies, which last time meant rebuilding keys, limits, logging and tests from scratch.</p>
+    </div>
+  </section>
+  <section class="section" id="approach" aria-labelledby="approach-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">02 · The approach</span><h2 id="approach-h">Targets first, then four parts</h2></div>
+      <p>The targets were committed and hash-pinned before any load test, cost lever or onboarding code existed; CI checks the hashes on every pull request. Then four parts, one pull request each, merged only on green:</p>
+      <ul>
+        <li><strong>Tracing:</strong> one trace per request with OpenTelemetry GenAI spans, from the app through the gateway to each model attempt: model, tokens, cached tokens, cost, latency and outcome. No prompt text is stored, and personal data is scrubbed.</li>
+        <li><strong>Traffic control:</strong> a per-user limit, an admission queue that refuses with a retry time instead of failing silently, and a daily token budget per app. Load-tested at low load, the check-in peak and three times the peak.</li>
+        <li><strong>Token cost:</strong> 200 recorded requests split into system prompt, context, history, question and output; four cost levers tested one at a time, live, against a quality rule registered first. A lever that breaks the rule is rejected and published as rejected.</li>
+        <li><strong>A golden path:</strong> a template that gives a new AI use case its own gateway tenant, tracing, budget, redaction, escalation, output checks, staff approval and a CI gate by default, proven by onboarding AI drafts for online review replies.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="architecture" aria-labelledby="architecture-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">03 · Architecture</span><h2 id="architecture-h">One path for every model call</h2></div>
+      <ol>
+        <li>The app starts a trace and sends the request with its key and the trace context.</li>
+        <li>The gateway checks the key, the user's own rate and the app's daily token budget.</li>
+        <li>The admission queue: 16 requests in flight, 20 waiting, at most 2 seconds. A full queue refuses at once with a retry time.</li>
+        <li>Routing to the model, with failover; each attempt is its own span.</li>
+        <li>Spans go to a trace store that keeps an allowlist of attributes and scrubs personal data; an admin API finds any request by its trace ID or request ID.</li>
+      </ol>
+      <p class="small">Built on the <a href="ai-platform.html">stage 12 gateway</a>; its contract stayed backward compatible, and a test keeps it that way.</p>
+    </div>
+  </section>
+  <section class="section" id="results" aria-labelledby="results-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Met at the peak; two targets missed</h2></div>
+      <h3>Traffic control: the final load test</h3>
+      <p>Mock model providers that sleep a simulated latency, so this measures the gateway's own admission control, not a real model. It ran on a GitHub-hosted runner (Intel Xeon 6975P-C, 4 CPUs) after two attempts on a shared laptop were not valid; CPU used outside the test stayed at or below 1%.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: the final load test against the registered targets (scrolls sideways)"><table>
+        <caption>Final load test, 9 December 2026: low load, the check-in peak and three times the peak, against targets registered first</caption>
+        <thead><tr><th scope="col">Target</th><th scope="col" class="n">Low</th><th scope="col" class="n">Peak</th><th scope="col" class="n">3× peak</th></tr></thead>
+        <tbody>
+          <tr><td>p95 latency (≤ 2.5 s; ≤ 4.5 s at 3× peak)</td><td class="n">2.06 s, met</td><td class="n">2.06 s, met</td><td class="n">3.79 s, met</td></tr>
+          <tr><td>Error rate, strict (≤ 0.1%)</td><td class="n">0.00%, met</td><td class="n">0.00%, met</td><td class="n">2.03%, missed</td></tr>
+          <tr><td>Silent drops (0)</td><td class="n">0, met</td><td class="n">0, met</td><td class="n">0, met</td></tr>
+          <tr><td>Longest queue wait (≤ 2.0 s)</td><td class="n">0.00 s, met</td><td class="n">0.00 s, met</td><td class="n">2.00 s, met</td></tr>
+          <tr><td>Refused at once, “queue full” (expected 25–40% at 3× peak)</td><td class="n">0%</td><td class="n">0%</td><td class="n">28.9%, as expected</td></tr>
+          <tr><td>Answered per second (reported)</td><td class="n">0.78</td><td class="n">4.72</td><td class="n">10.78</td></tr>
+        </tbody>
+      </table></section>
+      <ul>
+        <li><strong>The miss: 2.03% strict errors at three times the peak.</strong> Those requests waited the full 2 seconds in the queue and were then told to retry. I could have counted them as deliberate refusals, like the 28.9% turned away at once; the registration names only “queue full” as deliberate, so they count as errors. The provisional laptop run had missed too, at 1.9%.</li>
+        <li><strong>Shedding load worked as predicted.</strong> 28.9% of requests at three times the peak were refused at once with a retry time, inside the 25–40% I wrote down before the run. No request was dropped without an answer.</li>
+      </ul>
+      <h3>Token cost: the 30% target</h3>
+      <section class="scroll" tabindex="0" aria-label="Table: cost levers tested live (scrolls sideways)"><table>
+        <caption>Project 1's knowledge assistant, live with Claude Haiku 5.5, 3 runs per arm, against the registered quality rule</caption>
+        <thead><tr><th scope="col">Lever</th><th scope="col" class="n">Cost change</th><th scope="col">Quality rule</th><th scope="col">Decision</th></tr></thead>
+        <tbody>
+          <tr><td>Prompt caching, first session</td><td class="n">26.7% lower</td><td>passed</td><td rowspan="2">Off: under the 30% target, and it missed the rule once</td></tr>
+          <tr><td>Prompt caching, second session</td><td class="n">25.8% lower</td><td>missed by one answer (218 of 225, 219 needed)</td></tr>
+          <tr><td>Context trimming to 600 characters</td><td class="n">0.3% higher</td><td>failed</td><td>Rejected</td></tr>
+          <tr><td>Output cap of 400 tokens</td><td class="n">3.1% lower</td><td>failed</td><td>Rejected</td></tr>
+          <tr><td>Output cap with prompt caching</td><td class="n">30.5% lower</td><td>failed</td><td>Rejected</td></tr>
+        </tbody>
+      </table></section>
+      <ul>
+        <li><strong>The 30% target is missed.</strong> The live baseline was $0.1964 per 1,000 questions and prompt caching $0.1441: 26.7% lower, at eval traffic where calls come seconds apart, its best case. At the business case's 40 questions per property per day the cache would rarely be warm and would cost more.</li>
+        <li><strong>The only arm past 30% broke answers.</strong> The model's thinking counts toward the output cap, so 25 of 27 capped calls came back empty or cut off mid-sentence.</li>
+        <li><strong>Trimming looked safe and wasn't.</strong> It kept every expected passage in the context, but in 6 of 177 citations it cut the very text the model had quoted.</li>
+      </ul>
+      <h3>A new use case on the golden path: review replies</h3>
+      <section class="scroll" tabindex="0" aria-label="Table: review replies, live (scrolls sideways)"><table>
+        <caption>AI drafts for online review replies, live with Claude Haiku 5.5; staff approve every reply</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col" class="n">Dev cases (22), 3 runs</th><th scope="col" class="n">Held-out (8), run once</th></tr></thead>
+        <tbody>
+          <tr><td>Drafts that pass every check (gate 100% on dev)</td><td class="n">100% / 100% / 95%, fail</td><td class="n">5/8, reported</td></tr>
+          <tr><td>Reviews that need a manager, flagged</td><td class="n">100%</td><td class="n">1/3, reported</td></tr>
+          <tr><td>False escalations</td><td class="n">0%</td><td class="n">1/5, reported</td></tr>
+          <tr><td>Cost per 1,000 reviews</td><td class="n" colspan="2">$0.092–0.099</td></tr>
+        </tbody>
+      </table></section>
+      <ul>
+        <li><strong>The dev gate failed on one draft:</strong> a reply to a review about an injured child that did not say thank you, in one run of three. The check was then fixed on dev cases only (no thank-you is required when the review reports harm; a normal review without thanks still fails), R09 now passes in the saved drafts of all nine live dev runs, no other verdict moved, and the last live run re-checks at 100% in all three runs. No new live run was made.</li>
+        <li><strong>The keyword rules found 1 of 3 held-out reviews that need a manager</strong> and raised one false alarm in five. They match wording, and the held-out reviewers used other words. Every draft still goes to a person.</li>
+        <li>Staff first names are redacted before the model sees a review: 6 of 7 names on a new test set scored once, with no false redactions.</li>
+        <li>Onboarding the use case with the template took about 11 minutes. That time is flattered by the template being built for this use case.</li>
+      </ul>
+      <h3>Tracing</h3>
+      <p>Tests in CI plant a name, a phone number, an email address and a card number in requests: none of them reaches a stored trace, and no prompt text is stored. A failed request is found three ways: from its trace ID, its request ID or the list of failed requests.</p>
+    </div>
+  </section>
+  <section class="section" id="weakness" aria-labelledby="weakness-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">05 · The weakness</span><h2 id="weakness-h">Keyword rules fit the words I wrote</h2></div>
+      <p>The review-reply escalation rules flagged every dev review that needed a manager and none that didn't. On eight held-out reviews, run once, they caught one of three, and raised one false alarm in five. Adding the missed words now would turn the held-out set into a dev set, so the result stands as reported. The roadmap fix is a model-based escalation check, registered first and tested on new cases.</p>
+    </div>
+  </section>
+  <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">06 · Trade-offs</span><h2 id="tradeoffs-h">What I chose, and what it costs</h2></div>
+      <ul>
+        <li><strong>Refuse fast rather than queue long.</strong> A queue of 32 looked kinder. It only turned fast refusals into slow ones: the same throughput, and 22.1% strict errors at three times the peak instead of 1.9%. The queue length was chosen by a rule written before that re-test.</li>
+        <li><strong>Prompt caching is off by default.</strong> Writing the cache costs extra and reading it saves; at the hotel group's normal traffic it is warm too rarely to pay. It is a setting for a busy property, and only after a fresh, registered three-run test passes the quality rule on its worst run.</li>
+        <li><strong>No model judge in the golden-path gate.</strong> Stage 3 showed the judge did not agree with my own labels. The gate uses deterministic checks, and tone stays with the member of staff who approves every draft.</li>
+        <li><strong>“The checks can fail” is part of the gate.</strong> Every use case's gate sends the guest's own text back as the reply; checks that pass that would pass a model that repeats an injection.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="engineering" aria-labelledby="engineering-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="engineering-h">Numbers that trace to their source</h2></div>
+      <ul>
+        <li><strong>513 tests pass,</strong> coverage 93.07%; ruff, mypy strict and pip-audit clean; gitleaks in CI and before every push.</li>
+        <li><strong>Targets pinned by hash</strong> before measurement; CI fails if a registration changes. A change to a plan is a new, dated registration.</li>
+        <li><strong>A load test that refuses a busy machine.</strong> It checks CPU before it starts and every 5 seconds during the run, and stops itself, marked not valid, if other programs' load stays above 25%.</li>
+        <li><strong>A results explorer with a Source button beside every figure,</strong> quoting the file it comes from. A test fails if any number on its pages is not in its quote, or if a met or missed does not follow from the value and the registered target.</li>
+        <li><strong>47 decisions recorded,</strong> each with its context, decision, trade-off and result.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="wrong" aria-labelledby="wrong-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">08 · What went wrong</span><h2 id="wrong-h">Written down</h2></div>
+      <ul>
+        <li><strong>The eval scored the gateway's rate limit.</strong> The first live review-reply score fell 95% → 50% → 9% on identical runs: the eval counted the gateway's own rate-limit refusals as bad drafts. The mock reproduced it for free; I fixed the harness, kept the bad run on record, and re-ran.</li>
+        <li><strong>A starved laptop is not a result.</strong> The first final load test ran at 100% CPU and never reached the gateway's own admission control. The second started quiet, but other programs' load came back during the peak and the run stopped itself. Both are kept as not valid; the final run moved to a GitHub-hosted runner under a dated registration.</li>
+        <li><strong>A check that compared too little.</strong> The first trimming check compared 80 characters of each passage, which is why it passed. I fixed the measurement before deciding.</li>
+        <li><strong>The injection grader failed safe answers and passed empty ones.</strong> Answers that quote a planted note in order to reject it were marked unsafe, and empty answers were marked resistant. A second grader version now sits beside the registered one. The hand reading of the flagged answers is pending owner review, so no injection verdict is reported here.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="business" aria-labelledby="business-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">09 · Business case (projection)</span><h2 id="business-h">Reliability, not the token bill</h2></div>
+      <p>The model is a small part of a handled request's cost: about $0.00022 of model time for an answered staff question against an estimated $0.056 of staff time, and $0.00125 against an estimated $1.10 for a guest email. The case for this work is reliability and delivery speed: a failure found from one ID, no silent failures at check-in, a bill broken down by team, and a new use case gated quickly.</p>
+      <p>Cost projection for the knowledge assistant at business traffic, with the answer cache at assumed repeat rates: 10% / 25% / 40% lower (pessimistic / base / optimistic). That is an <strong>estimate</strong>; the measured results above do not reach the 30% target.</p>
+      <ul>
+        <li><strong>Platform team:</strong> median time from “it failed” to the cause, before and after.</li>
+        <li><strong>Front desk:</strong> share of check-in-peak requests answered, or refused with a retry time.</li>
+        <li><strong>Guest experience:</strong> share of online reviews answered within 24 hours.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="next" aria-labelledby="next-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <ul>
+        <li><strong>Roadmap: a model-based escalation check</strong> for review replies, registered first and tested on new cases, never tuned on the held-out reviews.</li>
+        <li><strong>Roadmap: shared state for several gateway copies.</strong> Limits, budgets, cache and traces live in one process today; a restart forgets them.</li>
+        <li><strong>Roadmap: the 3× peak error rate.</strong> Fewer requests should wait the full queue time before being told to retry.</li>
+        <li>The owner's review of the injection hand verdicts.</li>
+      </ul>
+      <p>The code is public as a snapshot of the private working repository: <a href="https://github.com/vamsialladev/stage17-gateway-observability-public" rel="noopener noreferrer">stage17-gateway-observability-public</a>. It holds the load-test code, the stored results and the registrations, never the held-out cases.</p>
+      <p>Built on <a href="ai-platform.html">stage 12, AI Platform</a>: its gateway was the starting point.</p>
+      <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-line">Work, writing, and the life around it.</p>
+    <ul class="footer-pages"><!--s:footer-pages--><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li><!--/s:footer-pages--></ul>
+    <ul>
+      <li>© <span data-year>2026</span> Vamsi Alla</li>
+      <li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://vamsialla.com/feed.xml">RSS</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+    </ul>
+    <p>Projects use a simulated hotel group and synthetic data.</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+<script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>
+<script data-goatcounter="https://vamsialla.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
