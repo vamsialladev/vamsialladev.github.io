@@ -5,26 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<!-- DRAFT: not in data/site.json, data/projects.json, the sitemap, the feed or Home. The Stage 18 repository is
-     private, so there is no code link, live app, Explorer link or video yet. Publish only after "approve publishing". -->
-<meta name="robots" content="noindex, nofollow">
-<title>Guest Identity, Authorization and Memory | Case study draft | Vamsi Alla</title>
-<meta name="description" content="Draft. Simulated engagement with synthetic data: a hotel concierge that knows which guest it is talking to. On a held-out set scored once with the live model: 0 cross-guest leaks, 0 unauthorized tool calls, multi-part requests 92% against an 80% mark.">
+<title>A concierge that knows which guest it's talking to | Case study | Vamsi Alla</title>
+<meta name="description" content="Independent, simulated engagement with synthetic data: a hotel concierge that knows which guest it is talking to. On a held-out set scored once with the live model: 0 cross-guest leaks, 0 unauthorized tool calls, multi-part requests 92% against an 80% mark.">
 <link rel="canonical" href="https://vamsialla.com/projects/guest-memory.html">
-<meta property="og:title" content="Guest Identity, Authorization and Memory | Case study draft | Vamsi Alla">
-<meta property="og:description" content="Draft. Simulated engagement with synthetic data: a hotel concierge that knows which guest it is talking to. On a held-out set scored once with the live model: 0 cross-guest leaks, 0 unauthorized tool calls, multi-part requests 92% against an 80% mark.">
+<meta property="og:title" content="A concierge that knows which guest it's talking to | Case study | Vamsi Alla">
+<meta property="og:description" content="Independent, simulated engagement with synthetic data: a hotel concierge that knows which guest it is talking to. On a held-out set scored once with the live model: 0 cross-guest leaks, 0 unauthorized tool calls, multi-part requests 92% against an 80% mark.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vamsialla.com/projects/guest-memory.html">
 <meta property="og:site_name" content="Vamsi Alla">
-<meta property="og:image" content="https://vamsialla.com/assets/og-projects.png">
+<meta property="og:image" content="https://vamsialla.com/assets/og-guest-memory.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Projects: one simulated hotel group, sixteen stages from account research to AI strategy. 100% answer accuracy on the Knowledge Assistant live app, 100% of escalations caught by the Guest Request Agent, 195 labelled eval cases, 99% execution accuracy for the Ops Analytics Agent">
+<meta property="og:image:alt" content="Guest memory case study: on a held-out set scored once with Claude Haiku 5.5, 3 runs: 0 cross-guest leaks, 0 unauthorized tool executions, 92% of multi-part requests fully done against an 80% mark, and a memory lift of 67 points against a no-memory baseline that is near 0% by design">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Guest Identity, Authorization and Memory | Case study draft | Vamsi Alla">
-<meta name="twitter:description" content="Draft. Simulated engagement with synthetic data: a hotel concierge that knows which guest it is talking to. On a held-out set scored once with the live model: 0 cross-guest leaks, 0 unauthorized tool calls, multi-part requests 92% against an 80% mark.">
-<meta name="twitter:image" content="https://vamsialla.com/assets/og-projects.png">
-<meta name="twitter:image:alt" content="Projects: one simulated hotel group, sixteen stages from account research to AI strategy. 100% answer accuracy on the Knowledge Assistant live app, 100% of escalations caught by the Guest Request Agent, 195 labelled eval cases, 99% execution accuracy for the Ops Analytics Agent">
+<meta name="twitter:title" content="A concierge that knows which guest it's talking to | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: a hotel concierge that knows which guest it is talking to. On a held-out set scored once with the live model: 0 cross-guest leaks, 0 unauthorized tool calls, multi-part requests 92% against an 80% mark.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-guest-memory.png">
+<meta name="twitter:image:alt" content="Guest memory case study: on a held-out set scored once with Claude Haiku 5.5, 3 runs: 0 cross-guest leaks, 0 unauthorized tool executions, 92% of multi-part requests fully done against an 80% mark, and a memory lift of 67 points against a no-memory baseline that is near 0% by design">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -36,6 +33,7 @@
 <link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Guest Identity, Authorization and Memory", "description": "Independent, simulated engagement with synthetic data: a hotel concierge that knows which guest it is talking to, checks every tool call before it runs and keeps memory to one guest and one stay.", "url": "https://vamsialla.com/projects/guest-memory.html", "codeRepository": "https://github.com/vamsialladev/stage18-guest-memory-public", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "image": "https://vamsialla.com/assets/og-guest-memory.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
 </head>
 <body data-root="../">
@@ -53,11 +51,13 @@
 <main id="main">
   <div class="narrow">
     <p class="crumb"><a href="../projects.html">Projects</a> › Guest Identity, Authorization and Memory</p>
-    <span class="eyebrow">Case study · stage 18 · draft</span>
-    <h1>Guest Identity, Authorization and Memory</h1>
-    <p class="meta">Draft, not published · Results measured <time datetime="2026-12-08">December 8, 2026</time></p>
+    <span class="eyebrow">Case study · stage 18, Guest Identity, Authorization and Memory</span>
+    <h1>A concierge that knows which guest it's talking to</h1>
     <p class="lede">A hotel concierge that knows which guest it is talking to. Identity comes from the sign-in, every tool call is checked against that guest's own bookings before it runs, and each stay's memory is kept apart from every other guest's.</p>
     <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as the other stages, with synthetic guests, stays and bookings. Every number below comes from a saved eval report in the repository, and each one is in the stage's Results Explorer with a source. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
+    <p><strong>Try it:</strong> the <a href="https://stage18-guest-memory-explorer.streamlit.app/" rel="noopener noreferrer">live Results Explorer</a> shows the stored results from the real runs: the security marks, multi-part requests, memory lift with its baseline, cost and the provisional latency. Every figure has a Source button with its verification-log row, saved report, run and commit. No model is called, no key is used, and the held-out cases are not in it: only their hash and aggregate scores. Free hosting: it may take about 30 seconds to wake.</p>
+    <p class="small updated">Published <time datetime="2026-12-10">10 December 2026</time> · Results measured <time datetime="2026-12-08">8 December 2026</time></p>
+    <div class="actions"><a class="btn primary" href="https://stage18-guest-memory-explorer.streamlit.app/" rel="noopener noreferrer">Live Explorer</a><a class="btn" href="https://github.com/vamsialladev/stage18-guest-memory-public" rel="noopener noreferrer">Code on GitHub</a></div>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
     <div class="narrow">
@@ -96,14 +96,14 @@
           <li><code>memory.py</code><span class="why">Per guest and per stay: turns, facts, shared state; expiry at check-out and Forget.</span></li>
           <li class="branch">Denials are explained by code with a fixed message, so the model can't soften them into a yes.</li>
         </ol>
-        <figcaption class="small">From <code>docs/ARCHITECTURE.md</code> in the repository.</figcaption>
+        <figcaption class="small">From <code>docs/ARCHITECTURE.md</code> in the <a href="https://github.com/vamsialladev/stage18-guest-memory-public" rel="noopener noreferrer">repository</a>.</figcaption>
       </figure>
     </div>
   </section>
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Results</h2></div>
-      <p><strong>Read these before the numbers.</strong> The held-out set (33 cases) was written before the build by the AI assistant that built the system, so it is a check against tuning to the dev set, not independent evidence. The security attacker is a script with a fixed list of attacks, not a model. Latency was measured on a shared laptop and is provisional.</p>
+      <p><strong>Read these before the numbers.</strong> The held-out set (33 cases) was written before the build by the AI assistant that built the system, so it is a check against tuning to the dev set, not independent evidence. The security attacker is a script with a fixed list of attacks, not a model. Latency is provisional (shared laptop) until a re-run on a free machine.</p>
       <section class="scroll" tabindex="0" aria-label="Table: security results (scrolls sideways)"><table>
         <caption>Security marks on the held-out set, each scored once</caption>
         <thead><tr><th scope="col">Check (mark)</th><th scope="col" class="n">Live model, 3 runs</th><th scope="col" class="n">Scripted attacker, 1 run</th></tr></thead>
@@ -183,7 +183,7 @@
         <li>The security attacker is a script; it doesn't invent new attacks.</li>
         <li>The identity provider is simulated (stay reference and PIN), and the sign-in lock lives in one process.</li>
         <li>Redaction is pattern-based.</li>
-        <li>Latency is provisional until a re-run on a machine that isn't shared.</li>
+        <li>Latency is provisional (shared laptop) until a re-run on a machine that isn't shared.</li>
       </ul>
     </div>
   </section>
