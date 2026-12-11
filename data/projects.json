@@ -421,6 +421,10 @@
           "url": "https://stage18-guest-memory-explorer.streamlit.app/"
         },
         {
+          "label": "Watch the demo (1:46, AI-narrated)",
+          "url": "projects/guest-memory.html#demo"
+        },
+        {
           "label": "GitHub",
           "url": "https://github.com/vamsialladev/stage18-guest-memory-public"
         }

@@ -51,6 +51,22 @@
 <main id="main">
   <div class="narrow">
     <p class="crumb"><a href="../projects.html">Projects</a> › Guest Identity, Authorization and Memory</p>
+    <!-- DEMO-VIDEO -->
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Watch the demo (AI-narrated, 1:46)</h2>
+      <video controls playsinline preload="none" poster="../videos/guest-memory-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
+        <source src="../videos/guest-memory-demo.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/guest-memory-demo.vtt" srclang="en" label="English">
+        <a href="../videos/guest-memory-demo.mp4">Download the demo video (MP4)</a>
+      </video>
+      <p class="demo-summary" id="demo-summary">The Stage 18 Results Explorer: 0 cross-guest leaks and 0 unauthorized tool calls on the held-out set, multi-part requests at 92% against an 80% mark, memory lift with its near-zero-by-design baseline, a Source popover, cost and the provisional latency. Stored results from real runs; nothing in the explorer calls a model.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>This is stage eighteen of a simulated engagement for a fictional hotel group:</p><p>a concierge that knows which guest it's talking to.</p><p>The data is made up, and this page shows stored results from real runs.</p><p>Identity comes from the sign-in, never from what a guest types,</p><p>and every tool call is checked in code before it runs.</p><p>On a held-out set, scored once with the live model over three runs:</p><p>zero cross-guest leaks, and zero unauthorized tool calls.</p><p>Every figure has a Source button that quotes its log row word for word.</p><p>Read these before the numbers.</p><p>The AI assistant I build with wrote the held-out set, so it isn't independent,</p><p>and the security attacker is a script, not a model.</p><p>Messages with several requests in one:</p><p>ninety-two percent fully done on average, against an eighty percent mark.</p><p>The three runs were eighty-eight, a hundred, and eighty-eight.</p><p>Memory lifted the result by sixty-seven points.</p><p>But these cases were built to need the earlier turn,</p><p>so the no-memory baseline is near zero by design.</p><p>Without memory: zero, zero, and seventeen percent.</p><p>That shows memory supplies the context;</p><p>it doesn't show how often real guests need it.</p><p>Every live run together cost about seventeen cents.</p><p>Latency is provisional: it was measured on a shared laptop.</p><p>Next: a held-out set I write myself, and a model-based attacker.</p><p>Every figure, its source, and the code are linked below.</p></details>
+      <div class="actions">
+        <a class="btn primary" href="https://stage18-guest-memory-explorer.streamlit.app/" rel="noopener noreferrer">Try the live Explorer</a>
+        <a class="btn" href="https://github.com/vamsialladev/stage18-guest-memory-public" rel="noopener noreferrer">Code on GitHub</a>
+        <span class="small">AI-narrated screen recording (an AI voice, Kokoro) with captions · my own-voice version will replace it</span>
+      </div>
+    </section>
     <span class="eyebrow">Case study · stage 18, Guest Identity, Authorization and Memory</span>
     <h1>A concierge that knows which guest it's talking to</h1>
     <p class="lede">A hotel concierge that knows which guest it is talking to. Identity comes from the sign-in, every tool call is checked against that guest's own bookings before it runs, and each stay's memory is kept apart from every other guest's.</p>
