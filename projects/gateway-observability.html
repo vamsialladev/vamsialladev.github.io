@@ -51,13 +51,29 @@
 <main id="main">
   <div class="narrow">
     <p class="crumb"><a href="../projects.html">Projects</a> › Gateway Observability</p>
+    <!-- DEMO-VIDEO -->
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Watch the demo (AI-narrated, 1:45)</h2>
+      <video controls playsinline preload="none" poster="../videos/gateway-observability-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
+        <source src="../videos/gateway-observability-demo.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/gateway-observability-demo.vtt" srclang="en" label="English">
+        <a href="../videos/gateway-observability-demo.mp4">Download the demo video (MP4)</a>
+      </video>
+      <p class="demo-summary" id="demo-summary">The Stage 17 results explorer: the final load test against the registered targets, a Source popover quoting its result file, prompt caching missing the 30% cost target, and the review-reply keyword rules on held-out cases. Stored results from real runs; nothing in the explorer calls a model.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>Every app at this hotel group calls models through one gateway.</p><p>I wrote the targets down before measuring anything.</p><p>The hotel group is simulated; these are stored results from real runs.</p><p>The load test ran on a GitHub runner with a mock model.</p><p>At the check-in peak, p95 was two point oh six seconds, against two and a half.</p><p>Every target was met.</p><p>At three times the peak, the strict error rate was two point oh three percent, against zero point one.</p><p>Missed. Those requests waited the full queue time, then were told to retry.</p><p>Every figure has a Source button that quotes its file word for word.</p><p>Twenty-eight point nine percent were refused at once with a retry time, as I predicted.</p><p>Nothing was dropped silently.</p><p>Two laptop runs were thrown out as not valid.</p><p>On the runner, other load stayed at one percent.</p><p>For cost, prompt caching came in at twenty-six point seven and twenty-five point eight percent lower,</p><p>against the thirty I registered. Missed.</p><p>In the second session it was one answer short of the quality rule, so it stays off.</p><p>The only setting past thirty percent was an output cap, at thirty point five,</p><p>and it broke answers.</p><p>The hand check of the injection answers is still pending my review.</p><p>For review replies, the keyword rules caught one of three held-out reviews that need a manager.</p><p>So every draft still goes to a person.</p><p>Every figure, its source, and the code are linked below.</p></details>
+      <div class="actions">
+        <a class="btn primary" href="https://stage17-gateway-explorer.streamlit.app/" rel="noopener noreferrer">Try the live explorer</a>
+        <a class="btn" href="https://github.com/vamsialladev/stage17-gateway-observability-public" rel="noopener noreferrer">Code on GitHub</a>
+        <span class="small">AI-narrated screen recording (an AI voice, Kokoro) with captions · my own-voice version may replace it</span>
+      </div>
+    </section>
     <span class="eyebrow">Case study · stage 17, Gateway Observability and Traffic Control</span>
     <h1>The gateway held the rush, and two targets were missed</h1>
     <p class="lede">Every hotel app calls models through one gateway. When a request failed, nobody could say where; a check-in rush could swamp it; the bill was one number; and each new AI use case rebuilt the same plumbing. I wrote the targets down before measuring anything, then built tracing, traffic control, a token-cost study and a template for new use cases. <strong>At the check-in peak every target was met. At three times the peak the strict error rate was 2.03% against 0.1%, and prompt caching cut the bill 25.8–26.7% against the 30% I registered.</strong> Both stand as missed.</p>
     <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties), with synthetic data only. There are no real guests, staff or savings. The load test uses mock model providers on a GitHub-hosted runner; the cost and review-reply runs used Claude Haiku 5.5: <strong>$0.4943 spent of a $10 cap.</strong> Every number below comes from a stored run in the repository. The hand verdicts on injection answers are <strong>pending owner review</strong> and are not reported as results. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
     <p><strong>Try it:</strong> the <a href="https://stage17-gateway-explorer.streamlit.app/" rel="noopener noreferrer">live results explorer</a> shows every stored result: tracing, traffic control, token cost and review replies. Every figure has a Source button that quotes the committed file it comes from, with its run and its registered target. No model is called and no key is used; the held-out cases are not in it. Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds.</p>
     <p class="small updated">Published <time datetime="2026-12-10">10 December 2026</time></p>
-    <div class="actions"><a class="btn primary" href="https://stage17-gateway-explorer.streamlit.app/" rel="noopener noreferrer">Try the live explorer</a><a class="btn" href="https://github.com/vamsialladev/stage17-gateway-observability-public" rel="noopener noreferrer">Code on GitHub</a></div>
+    <div class="actions"><a class="btn primary" href="#demo">Watch the demo</a><a class="btn" href="https://stage17-gateway-explorer.streamlit.app/" rel="noopener noreferrer">Try the live explorer</a></div>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
     <div class="narrow">

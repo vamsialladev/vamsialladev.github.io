@@ -396,6 +396,10 @@
           "url": "https://stage17-gateway-explorer.streamlit.app/"
         },
         {
+          "label": "Watch the demo (1:45, AI-narrated)",
+          "url": "projects/gateway-observability.html#demo"
+        },
+        {
           "label": "GitHub",
           "url": "https://github.com/vamsialladev/stage17-gateway-observability-public"
         }
