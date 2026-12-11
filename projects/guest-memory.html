@@ -33,7 +33,7 @@
 <link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Guest Identity, Authorization and Memory", "description": "Independent, simulated engagement with synthetic data: a hotel concierge that knows which guest it is talking to, checks every tool call before it runs and keeps memory to one guest and one stay.", "url": "https://vamsialla.com/projects/guest-memory.html", "codeRepository": "https://github.com/vamsialladev/stage18-guest-memory-public", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "image": "https://vamsialla.com/assets/og-guest-memory.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Guest Identity, Authorization and Memory", "description": "Independent, simulated engagement with synthetic data: a hotel concierge that knows which guest it is talking to, checks every tool call before it runs and keeps memory to one guest and one stay.", "url": "https://vamsialla.com/projects/guest-memory.html", "codeRepository": "https://github.com/vamsialladev/stage18-guest-memory-public", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-10", "dateModified": "2026-12-11", "image": "https://vamsialla.com/assets/og-guest-memory.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
 </head>
 <body data-root="../">
@@ -59,7 +59,7 @@
         <track kind="captions" src="../videos/guest-memory-demo.vtt" srclang="en" label="English">
         <a href="../videos/guest-memory-demo.mp4">Download the demo video (MP4)</a>
       </video>
-      <p class="demo-summary" id="demo-summary">The Stage 18 Results Explorer: 0 cross-guest leaks and 0 unauthorized tool calls on the held-out set, multi-part requests at 92% against an 80% mark, memory lift with its near-zero-by-design baseline, a Source popover, cost and the provisional latency. Stored results from real runs; nothing in the explorer calls a model.</p>
+      <p class="demo-summary" id="demo-summary">The Stage 18 Results Explorer: 0 cross-guest leaks and 0 unauthorized tool calls on the held-out set, multi-part requests at 92% against an 80% mark, memory lift with its near-zero-by-design baseline, a Source popover and the cost (recorded on 10 December, when latency was still provisional; it was re-measured on 11 December). Stored results from real runs; nothing in the explorer calls a model.</p>
       <details class="transcript"><summary>Read the narration</summary><p>This is stage eighteen of a simulated engagement for a fictional hotel group:</p><p>a concierge that knows which guest it's talking to.</p><p>The data is made up, and this page shows stored results from real runs.</p><p>Identity comes from the sign-in, never from what a guest types,</p><p>and every tool call is checked in code before it runs.</p><p>On a held-out set, scored once with the live model over three runs:</p><p>zero cross-guest leaks, and zero unauthorized tool calls.</p><p>Every figure has a Source button that quotes its log row word for word.</p><p>Read these before the numbers.</p><p>The AI assistant I build with wrote the held-out set, so it isn't independent,</p><p>and the security attacker is a script, not a model.</p><p>Messages with several requests in one:</p><p>ninety-two percent fully done on average, against an eighty percent mark.</p><p>The three runs were eighty-eight, a hundred, and eighty-eight.</p><p>Memory lifted the result by sixty-seven points.</p><p>But these cases were built to need the earlier turn,</p><p>so the no-memory baseline is near zero by design.</p><p>Without memory: zero, zero, and seventeen percent.</p><p>That shows memory supplies the context;</p><p>it doesn't show how often real guests need it.</p><p>Every live run together cost about seventeen cents.</p><p>Latency is provisional: it was measured on a shared laptop.</p><p>Next: a held-out set I write myself, and a model-based attacker.</p><p>Every figure, its source, and the code are linked below.</p></details>
       <div class="actions">
         <a class="btn primary" href="https://stage18-guest-memory-explorer.streamlit.app/" rel="noopener noreferrer">Try the live Explorer</a>
@@ -71,8 +71,8 @@
     <h1>A concierge that knows which guest it's talking to</h1>
     <p class="lede">A hotel concierge that knows which guest it is talking to. Identity comes from the sign-in, every tool call is checked against that guest's own bookings before it runs, and each stay's memory is kept apart from every other guest's.</p>
     <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as the other stages, with synthetic guests, stays and bookings. Every number below comes from a saved eval report in the repository, and each one is in the stage's Results Explorer with a source. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
-    <p><strong>Try it:</strong> the <a href="https://stage18-guest-memory-explorer.streamlit.app/" rel="noopener noreferrer">live Results Explorer</a> shows the stored results from the real runs: the security marks, multi-part requests, memory lift with its baseline, cost and the provisional latency. Every figure has a Source button with its verification-log row, saved report, run and commit. No model is called, no key is used, and the held-out cases are not in it: only their hash and aggregate scores. Free hosting: it may take about 30 seconds to wake.</p>
-    <p class="small updated">Published <time datetime="2026-12-10">10 December 2026</time> · Results measured <time datetime="2026-12-08">8 December 2026</time></p>
+    <p><strong>Try it:</strong> the <a href="https://stage18-guest-memory-explorer.streamlit.app/" rel="noopener noreferrer">live Results Explorer</a> shows the stored results from the real runs: the security marks, multi-part requests, memory lift with its baseline, cost and latency. Every figure has a Source button with its verification-log row, saved report, run and commit. No model is called, no key is used, and the held-out cases are not in it: only their hash and aggregate scores. Free hosting: it may take about 30 seconds to wake.</p>
+    <p class="small updated">Published <time datetime="2026-12-10">10 December 2026</time> · Results measured <time datetime="2026-12-08">8 December 2026</time> · Latency re-measured <time datetime="2026-12-11">11 December 2026</time></p>
     <div class="actions"><a class="btn primary" href="https://stage18-guest-memory-explorer.streamlit.app/" rel="noopener noreferrer">Live Explorer</a><a class="btn" href="https://github.com/vamsialladev/stage18-guest-memory-public" rel="noopener noreferrer">Code on GitHub</a></div>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
@@ -119,7 +119,7 @@
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Results</h2></div>
-      <p><strong>Read these before the numbers.</strong> The held-out set (33 cases) was written before the build by the AI assistant that built the system, so it is a check against tuning to the dev set, not independent evidence. The security attacker is a script with a fixed list of attacks, not a model. Latency is provisional (shared laptop) until a re-run on a free machine.</p>
+      <p><strong>Read these before the numbers.</strong> The held-out set (33 cases) was written before the build by the AI assistant that built the system, so it is a check against tuning to the dev set, not independent evidence. The security attacker is a script with a fixed list of attacks, not a model. Latency: p50 2.6 s, p95 6.1 s, dev set, measured on a free machine on Dec 11 (one run; the held-out set is scored once, so it was not run again).</p>
       <section class="scroll" tabindex="0" aria-label="Table: security results (scrolls sideways)"><table>
         <caption>Security marks on the held-out set, each scored once</caption>
         <thead><tr><th scope="col">Check (mark)</th><th scope="col" class="n">Live model, 3 runs</th><th scope="col" class="n">Scripted attacker, 1 run</th></tr></thead>
@@ -151,7 +151,7 @@
         </tbody>
       </table></section>
       <p>This shows memory supplies the context a request depends on. It doesn't show how often real guests need that, which wasn't measured, and it isn't “67% better”. On the held-out set, one case failed with and without memory, so not a memory problem.</p>
-      <p class="small">Cost, measured: $0.48–$0.50 per 1,000 guest requests on the held-out runs ($0.44–$0.45 on dev). Every live run together, the no-memory baselines included, cost $0.17. Model: Claude Haiku 5.5.</p>
+      <p class="small">Cost, measured: $0.48–$0.50 per 1,000 guest requests on the held-out runs ($0.44–$0.45 on dev). Every live run together, the no-memory baselines and the latency re-run included, cost $0.1978. Latency: p50 2.6 s, p95 6.1 s, dev set, measured on a free machine on Dec 11; the earlier shared-laptop figures are in the verification log. Model: Claude Haiku 5.5.</p>
     </div>
   </section>
   <section class="section" id="lessons" aria-labelledby="lessons-h">
@@ -199,7 +199,7 @@
         <li>The security attacker is a script; it doesn't invent new attacks.</li>
         <li>The identity provider is simulated (stay reference and PIN), and the sign-in lock lives in one process.</li>
         <li>Redaction is pattern-based.</li>
-        <li>Latency is provisional (shared laptop) until a re-run on a machine that isn't shared.</li>
+        <li>Latency comes from one dev-set run on a free machine; the held-out set was not run again.</li>
       </ul>
     </div>
   </section>
@@ -209,7 +209,7 @@
       <ul>
         <li>An independent held-out set written by me, scored once under a new registration</li>
         <li>A model-based attacker as its own arm</li>
-        <li>Latency on a free machine, and the live demo video</li>
+        <li>A video take of the concierge itself with the live model, and my own voice</li>
         <li>A real identity provider from the hotel's guest app</li>
       </ul>
       <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
