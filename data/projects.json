@@ -450,6 +450,27 @@
           "url": "https://github.com/vamsialladev/stage18-guest-memory-public"
         }
       ]
+    },
+    {
+      "stage": 20,
+      "name": "AI Voice Receptionist",
+      "status": "Published",
+      "summary": "A night-desk voice receptionist: 30 of 30 emergencies caught on calls I wrote, one hard zero missed. Not ready for deployment.",
+      "delivers": "Local speech-to-text and text-to-speech, cited answers from the hotel's guest-facing documents, callback requests that staff approve, and no account tools at all. Every call opens with a 911 line; when in doubt it pages the night manager instead of quoting. On 71 calls I wrote and sealed, scored once on frozen code: emergency recall 30/30, but a hotel document was quoted on 1 of 30 emergency calls (a hard zero, missed) and 11 of 20 near misses paged staff. Calls are simulated and latency is provisional. A read-only explorer shows every stored result with its source.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/voice-receptionist.html"
+        },
+        {
+          "label": "Watch the demo (1:50, AI-narrated)",
+          "url": "projects/voice-receptionist.html#demo"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage20-voice-receptionist-public"
+        }
+      ]
     }
   ]
 }
