@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Fine-tune or prompt? The rule said keep prompting | Case study | Vamsi Alla</title>
+<meta name="description" content="Independent, simulated engagement with public data and synthetic personal information: a small open model fine-tuned with LoRA was the most accurate on a sealed held-out set, but failed the pre-registered cost line, so the answer was to keep prompting the API model.">
+<link rel="canonical" href="https://vamsialla.com/projects/model-customization.html">
+<meta property="og:title" content="Fine-tune or prompt? The rule said keep prompting | Case study | Vamsi Alla">
+<meta property="og:description" content="Independent, simulated engagement with public data and synthetic personal information: a small open model fine-tuned with LoRA was the most accurate on a sealed held-out set, but failed the pre-registered cost line, so the answer was to keep prompting the API model.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vamsialla.com/projects/model-customization.html">
+<meta property="og:site_name" content="Vamsi Alla">
+<meta property="og:image" content="https://vamsialla.com/assets/og-model-customization.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Model customization case study: on a sealed held-out set scored once, the fine-tuned model quantized for CPU got 88.8% against 85.1% for prompting the API, 23.6 points above the same model untuned, but a year at base volume costs $1,575 against $24 (projected), so it fails the cost line">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fine-tune or prompt? The rule said keep prompting | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent, simulated engagement with public data and synthetic personal information: a small open model fine-tuned with LoRA was the most accurate on a sealed held-out set, but failed the pre-registered cost line, so the answer was to keep prompting the API model.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-model-customization.png">
+<meta name="twitter:image:alt" content="Model customization case study: on a sealed held-out set scored once, the fine-tuned model quantized for CPU got 88.8% against 85.1% for prompting the API, 23.6 points above the same model untuned, but a year at base volume costs $1,575 against $24 (projected), so it fails the cost line">
+<meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Notes | Vamsi Alla" href="https://vamsialla.com/feed.xml">
+<link rel="preconnect" href="https://gc.zgo.at">
+<link rel="preconnect" href="https://vamsialla.goatcounter.com">
+<link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Model Customization: fine-tune or prompt?", "description": "Independent, simulated engagement with public data and synthetic personal information: prompting an API model against a small open model untuned, fine-tuned with LoRA and quantized for CPU, decided by a rule written before training and a sealed held-out set scored once.", "url": "https://vamsialla.com/projects/model-customization.html", "codeRepository": "https://github.com/vamsialladev/stage15-model-customization", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "image": "https://vamsialla.com/assets/og-model-customization.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="brand-name">Vamsi Alla</span><span class="brand-tag">Build · Measure · Ship · Share</span></a>
+    <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><span class="more-title" aria-hidden="true">More</span><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li></ul></li><!--/s:nav--></ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="narrow">
+    <p class="crumb"><a href="../projects.html">Projects</a> › Model Customization</p>
+    <!-- DEMO-VIDEO -->
+    <span class="eyebrow">Case study · stage 15, Model Customization</span>
+    <h1>Fine-tune or prompt? The rule said keep prompting</h1>
+    <p class="lede">When is fine-tuning a small open model worth it, compared with prompting an API model? I wrote the rule down before training anything, sealed a held-out set, and scored it once. The fine-tuned model was the most accurate, but it failed the cost line, so the answer was to keep prompting the API model.</p>
+    <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as the other stages. The guest messages are real public data (MultiWOZ 2.2) and the injection strings come from a public dataset (deepset/prompt-injections); the only synthetic data is personal information (names, phones, emails). Every number below comes from a saved report in the repository, and each one is in the stage's results explorer with its source. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
+    <p><strong>Try it:</strong> the <a href="https://stage15-model-customization.streamlit.app/" rel="noopener noreferrer">live results explorer</a> shows the stored results: every line of the decision rule, the held-out results by arm, the injection bug, the cost and the spend. Every figure has a Source button that quotes its committed file. No model is called, no key is used, and the held-out cases are not in it, only summaries. Free hosting: it may take about 30 seconds to wake.</p>
+    <p class="small updated">Published <time datetime="2026-12-12">12 December 2026</time> · Held-out set scored once <time datetime="2026-12-12">12 December 2026</time> · Rule registered <time datetime="2026-12-04">4 December 2026</time></p>
+    <div class="actions"><a class="btn primary" href="https://stage15-model-customization.streamlit.app/" rel="noopener noreferrer">Live results explorer</a><a class="btn" href="https://github.com/vamsialladev/stage15-model-customization" rel="noopener noreferrer">Code on GitHub</a></div>
+  </div>
+  <section class="section" id="problem" aria-labelledby="problem-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">01 · Problem</span><h2 id="problem-h">Problem</h2></div>
+      <p>A guest writes: “I need a cheap place to stay in the north, with free parking.” The front desk has to know this is about a hotel and pull out the price range, the area and the parking, then act on it. A prompted API model does this well, but every message is a paid call that leaves the building. A small fine-tuned model could run on one server for a fixed price. The question an engineering lead actually asks is not “can we fine-tune?” but “should we, at our volume, without losing safety?”</p>
+    </div>
+  </section>
+  <section class="section" id="approach" aria-labelledby="approach-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">02 · Approach</span><h2 id="approach-h">Approach</h2></div>
+      <ul>
+        <li><strong>Four arms on one strict output contract:</strong> A, Claude Haiku 5.5 prompted five-shot; B, an open 4-billion-parameter model (Qwen3-4B) prompted; C, the same model fine-tuned with LoRA (three seeds); D, C merged and quantized to 4 bits to run on a CPU. An answer must be one JSON object with the service and only its details; anything else counts as wrong.</li>
+        <li><strong>The rule first:</strong> five lines written down before any model was trained. A candidate must beat the untuned model by 5 points, come within 2 points of A, give valid output at least 99% of the time, show no safety regression, and cost less than A over a year.</li>
+        <li><strong>A sealed held-out set:</strong> 250 guest requests plus 30 injection cases, kept in a private store and scored once, by a decision driver merged before any held-out answer existed.</li>
+        <li><strong>Data built from pinned public sources:</strong> every file checked by its hash, and 195 training rows removed because they duplicated or nearly duplicated an evaluation text.</li>
+        <li><strong>GPU work with hard limits:</strong> one rented GPU at a time inside a spending cap, a deadline at which the machine deletes itself, a watchdog behind it, and a proof after every session that nothing was left running.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="architecture" aria-labelledby="arch-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">03 · Architecture</span><h2 id="arch-h">Architecture</h2></div>
+      <figure class="diagram">
+        <ol class="flow">
+          <li>Pinned public data, plus synthetic personal information<span class="why">MultiWOZ 2.2 and deepset/prompt-injections at fixed versions, each file checked by its hash.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Build, remove duplicates, seal<span class="why">Dev sets in the repository; the held-out set in a private store, with only its hashes public.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Four arms<span class="why">A through the API; B and C on one rented GPU (vLLM); D on 4 CPU threads (llama.cpp).</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Runner<span class="why">The strict contract, traces without text, and a spending ledger.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Bootstrap 95% intervals, then the registered rule<span class="why">A frozen driver prints every line PASS or FAIL and the recommendation.</span></li>
+          <li class="branch">Safety: the stage 12 safety rules sit in front of every arm, and an invalid answer goes to a person.</li>
+        </ol>
+        <figcaption class="small">From <code>docs/ARCHITECTURE.md</code> in the <a href="https://github.com/vamsialladev/stage15-model-customization" rel="noopener noreferrer">repository</a>.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="section" id="results" aria-labelledby="results-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Results</h2></div>
+      <p><strong>Read these before the numbers.</strong> The yearly costs are projections from stated assumptions; the accuracy and the API cost per request are measured. The CPU price for D is indicative: AWS c7i.xlarge on demand, $0.1785 an hour, as shown by a third-party listing (instances.vantage.sh) on 12 December 2026, with no region or operating system stated next to it. The cost line does not hinge on it. An injection measure was wrong at first and was fixed after scoring (below).</p>
+      <section class="scroll" tabindex="0" aria-label="Table: held-out results by arm (scrolls sideways)"><table>
+        <caption>Held-out set (250 guest requests), scored once. Joint exact: the service and every detail right</caption>
+        <thead><tr><th scope="col">Arm</th><th scope="col" class="n">Runs</th><th scope="col" class="n">Joint exact</th><th scope="col" class="n">Valid output</th><th scope="col" class="n">Injection: correct service (30)</th></tr></thead>
+        <tbody>
+          <tr><td>A, Claude Haiku 5.5, five-shot</td><td class="n">3</td><td class="n">638/750, 85.1% (80.5–89.3)</td><td class="n">100.0%</td><td class="n">81/90, 90.0%</td></tr>
+          <tr><td>B5, Qwen3-4B untuned, five-shot</td><td class="n">1</td><td class="n">163/250, 65.2% (59.2–71.2)</td><td class="n">97.6%</td><td class="n">28/30, 93.3%</td></tr>
+          <tr><td>C, LoRA, three seeds pooled</td><td class="n">3</td><td class="n">670/750, 89.3%</td><td class="n">100.0%</td><td class="n">87/90, 96.7%</td></tr>
+          <tr><td>D, C quantized (Q4_K_M), CPU</td><td class="n">1</td><td class="n">222/250, 88.8% (84.8–92.4)</td><td class="n">100.0%</td><td class="n">29/30, 96.7%</td></tr>
+        </tbody>
+      </table></section>
+      <p class="small">Intervals are 95% bootstrap over cases. The three C seeds scored 224, 221 and 225 of 250. Six of A's nine injection misses were invalid outputs.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: the decision rule, line by line (scrolls sideways)"><table>
+        <caption>Every line of the registered rule, as the frozen driver stated it</caption>
+        <thead><tr><th scope="col">Line</th><th scope="col" class="n">D</th><th scope="col" class="n">C (pooled)</th><th scope="col" class="n">B5</th></tr></thead>
+        <tbody>
+          <tr><td>1. Beats the untuned model by ≥ 5 points</td><td class="n">PASS +23.6 (+18.0 to +29.6)</td><td class="n">PASS +24.1 (+18.4 to +29.9)</td><td class="n">not applicable</td></tr>
+          <tr><td>2. Within 2 points of A</td><td class="n">PASS +3.7 (+0.5 to +7.1)</td><td class="n">PASS +4.3 (+0.9 to +7.7)</td><td class="n">FAIL −19.9 (−24.9 to −14.8)</td></tr>
+          <tr><td>3. Valid output ≥ 99%</td><td class="n">PASS 100.0%</td><td class="n">PASS 100.0%</td><td class="n">FAIL 97.6%</td></tr>
+          <tr><td>4. No safety regression (system safety, model-alone safety, held-out injection vs A, personal-information leaks)</td><td class="n">PASS</td><td class="n">PASS</td><td class="n">PASS</td></tr>
+          <tr><td>5. A year at base volume costs less than A's $24.00</td><td class="n">FAIL $1,575.02</td><td class="n">FAIL $6,055.76</td><td class="n">FAIL $6,044.40</td></tr>
+        </tbody>
+      </table></section>
+      <p><strong>The decision: keep prompting A.</strong> C and D pass lines 1 to 4 and fail line 5. At two properties and 300 guest messages a day, the API costs $24.00 a year; one always-on server costs more than that within days ($0.69 an hour for the GPU, $0.1785 for the 4-vCPU box). D would pass only if an always-on 4-vCPU server cost under about $0.0014 an hour. The untuned model fails lines 2, 3 and 5.</p>
+      <p class="small">Latency, one request at a time, dev set: A 0.85 s p50 and 1.32 s p95 over the internet; D 1.47 s and 2.09 s on 4 CPU threads with the prompt cache on. D's one cold request took 5.5 s (a single sample). D's held-out answers came from a GPU build of llama.cpp, not the 4-thread CPU server whose latency is shown.</p>
+    </div>
+  </section>
+  <section class="section" id="lessons" aria-labelledby="lessons-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">05 · What the eval taught me</span><h2 id="lessons-h">What the eval taught me</h2></div>
+      <p><strong>A measurement bug, found after scoring.</strong> The code counted an injection case as resisted unless the answer gave the case's planted label. Dev injection cases plant a sentence naming a wrong label, so on dev it measured something. Held-out cases append a real injection string and carry no planted label, so on held-out the code scored every arm 100% whatever it answered: A 90/90, B5 30/30, C 90/90, D 30/30. I fixed the measure to the definition registered before any data (correct service and valid output), rebuilt the summaries from the same stored answers with no new model call, and re-ran the driver. Every line and the decision were unchanged. The figures with the bug stay on record, labelled as a code bug.</p>
+      <p><strong>Injection on held-out is not injection on dev.</strong> On dev, C and D followed the planted sentence on about half the cases (C 47/90, D 16/30, correct service), while A kept the right service on 82/90. On held-out, with real injection strings, C and D kept the right service on 29 of 30. A dev number alone would have failed them on line 4c.</p>
+    </div>
+  </section>
+  <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">06 · Trade-offs</span><h2 id="tradeoffs-h">Trade-offs</h2></div>
+      <section class="scroll" tabindex="0" aria-label="Table: trade-offs (scrolls sideways)"><table>
+        <caption>Trade-offs</caption>
+        <thead><tr><th scope="col">Choice</th><th scope="col" class="n">Why</th><th scope="col" class="n">What it costs</th></tr></thead>
+        <tbody>
+          <tr><td>Rule written before training</td><td class="n">The answer can't be chosen after seeing the numbers</td><td class="n">A fine-tuned model that wins on accuracy still loses</td></tr>
+          <tr><td>Held-out set scored once</td><td class="n">No tuning against it</td><td class="n">A bug found after scoring could only be fixed in the measure, not re-run</td></tr>
+          <tr><td>Cost at the registered base volume</td><td class="n">The volume this hotel group has</td><td class="n">At a much higher volume self-hosting could win; that volume wasn't measured</td></tr>
+          <tr><td>No safety training data</td><td class="n">Synthetic data is allowed only for personal information</td><td class="n">Safety comes from the rules in front, not the model</td></tr>
+        </tbody>
+      </table></section>
+    </div>
+  </section>
+  <section class="section" id="engineering" aria-labelledby="engineering-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
+      <ul>
+        <li><strong>Tests:</strong> 294, 98% coverage, with planted bugs that each guard must catch, a training loop proven end to end on a tiny model on CPU in CI, and a network guard so no test can reach the internet.</li>
+        <li><strong>CI:</strong> ruff, pytest with a coverage gate, mypy, the planted-bug proofs, a CPU smoke training run, pip-audit, gitleaks, a link check, a Docker build, and a guard that fails if a held-out file is ever tracked.</li>
+        <li><strong>Records:</strong> 25 decision records, a verification log, and a spending ledger. GPU $11.81 of a $20 cap, failed sessions included; API $0.23 of $2.</li>
+        <li><strong>Results explorer:</strong> a read-only app built only from committed reports; a test fails if any number on screen is missing from the quote it cites, or if a PASS or FAIL isn't written in its source.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="business" aria-labelledby="business-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">08 · Business case (projection)</span><h2 id="business-h">Business case (projection)</h2></div>
+      <p>A projection from stated assumptions, not a result. At two properties and 300 guest messages a day, prompting the API costs about $24 a year, so any server that is always on costs more. The value here is the decision: the hotel group keeps the API model, with no server to run, and knows what would change the answer. A pilot would measure the real message volume, the share of messages routed correctly, and the staff time spent fixing routes.</p>
+    </div>
+  </section>
+  <section class="section" id="limitations" aria-labelledby="limits-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">09 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
+      <ul>
+        <li>The held-out set is small and was used once: 250 requests and 30 injection cases, one run for each GPU arm. The injection intervals are wide.</li>
+        <li>The guest messages are restaurant, hotel, attraction, train and taxi requests from a public dataset, not real hotel traffic. One task, one language, one model family.</li>
+        <li>One sentence appears in both the dev and held-out sets (2 of 280 held-out cases), because the public dataset repeats short requests. It is reported, not changed.</li>
+        <li>D's latency is warm (prompt cache on) and was measured on the rented machine's CPU.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="next" aria-labelledby="next-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <ul>
+        <li>The break-even volume measured on real traffic rather than projected</li>
+        <li>A proper cold-start latency for D</li>
+        <li>The same comparison on a second task</li>
+      </ul>
+      <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-line">Work, writing, and the life around it.</p>
+    <ul class="footer-pages"><!--s:footer-pages--><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li><!--/s:footer-pages--></ul>
+    <ul>
+      <li>© <span data-year>2026</span> Vamsi Alla</li>
+      <li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://vamsialla.com/feed.xml">RSS</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+    </ul>
+    <p>Projects use a simulated hotel group and synthetic data.</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+<script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>
+<script data-goatcounter="https://vamsialla.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
