@@ -161,7 +161,8 @@
     "projects/voice-redteam.html",
     "projects/guest-memory.html",
     "projects/gateway-observability.html",
-    "projects/model-customization.html"
+    "projects/model-customization.html",
+    "projects/voice-receptionist.html"
   ],
   "note_categories": [
     "Evals",
