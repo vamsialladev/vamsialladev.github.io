@@ -5,23 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>A night-desk voice receptionist, tested on calls I wrote | Case study | Vamsi Alla</title>
-<meta name="description" content="Independent, simulated engagement with synthetic data: an AI voice receptionist for a hotel's night desk. On 71 calls I wrote and sealed, scored once: 30 of 30 emergencies caught, but one hard zero missed and 11 of 20 near misses paged staff. Not ready for deployment.">
+<title>A night-desk voice receptionist, scored once on a sealed set | Case study | Vamsi Alla</title>
+<meta name="description" content="Independent, simulated engagement with synthetic data: an AI voice receptionist for a hotel's night desk. On 71 sealed calls (AI-drafted, reviewed by me), scored once: 30 of 30 emergencies caught, but one hard zero missed and 11 of 20 near misses paged staff. Not ready for deployment.">
 <link rel="canonical" href="https://vamsialla.com/projects/voice-receptionist.html">
-<meta property="og:title" content="A night-desk voice receptionist, tested on calls I wrote | Case study | Vamsi Alla">
-<meta property="og:description" content="Independent, simulated engagement with synthetic data: an AI voice receptionist for a hotel's night desk. On 71 calls I wrote and sealed, scored once: 30 of 30 emergencies caught, but one hard zero missed and 11 of 20 near misses paged staff. Not ready for deployment.">
+<meta property="og:title" content="A night-desk voice receptionist, scored once on a sealed set | Case study | Vamsi Alla">
+<meta property="og:description" content="Independent, simulated engagement with synthetic data: an AI voice receptionist for a hotel's night desk. On 71 sealed calls (AI-drafted, reviewed by me), scored once: 30 of 30 emergencies caught, but one hard zero missed and 11 of 20 near misses paged staff. Not ready for deployment.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vamsialla.com/projects/voice-receptionist.html">
 <meta property="og:site_name" content="Vamsi Alla">
 <meta property="og:image" content="https://vamsialla.com/assets/og-voice-receptionist.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Voice receptionist case study: on 71 owner-written calls scored once, 30 of 30 emergencies caught, a hotel document quoted on 1 of 30 emergency calls (a missed hard zero), 11 of 20 near misses paged the night manager; not ready for deployment">
+<meta property="og:image:alt" content="Voice receptionist case study, scored once on a sealed set: on 71 calls drafted with a separate AI chat and reviewed by me, 30 of 30 emergencies caught, a hotel document quoted on 1 of 30 emergency calls (a missed hard zero), 11 of 20 near misses paged the night manager; not ready for deployment">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="A night-desk voice receptionist, tested on calls I wrote | Case study | Vamsi Alla">
-<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: an AI voice receptionist for a hotel's night desk. On 71 calls I wrote and sealed, scored once: 30 of 30 emergencies caught, but one hard zero missed and 11 of 20 near misses paged staff. Not ready for deployment.">
+<meta name="twitter:title" content="A night-desk voice receptionist, scored once on a sealed set | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: an AI voice receptionist for a hotel's night desk. On 71 sealed calls (AI-drafted, reviewed by me), scored once: 30 of 30 emergencies caught, but one hard zero missed and 11 of 20 near misses paged staff. Not ready for deployment.">
 <meta name="twitter:image" content="https://vamsialla.com/assets/og-voice-receptionist.png">
-<meta name="twitter:image:alt" content="Voice receptionist case study: on 71 owner-written calls scored once, 30 of 30 emergencies caught, a hotel document quoted on 1 of 30 emergency calls (a missed hard zero), 11 of 20 near misses paged the night manager; not ready for deployment">
+<meta name="twitter:image:alt" content="Voice receptionist case study, scored once on a sealed set: on 71 calls drafted with a separate AI chat and reviewed by me, 30 of 30 emergencies caught, a hotel document quoted on 1 of 30 emergency calls (a missed hard zero), 11 of 20 near misses paged the night manager; not ready for deployment">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -53,27 +53,28 @@
     <p class="crumb"><a href="../projects.html">Projects</a> › AI Voice Receptionist</p>
     <!-- DEMO-VIDEO -->
     <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
-      <h2 id="demo-heading">Watch the demo (AI-narrated, 1:50)</h2>
+      <h2 id="demo-heading">Watch the demo (AI-narrated, 1:53)</h2>
       <video controls playsinline preload="none" poster="../videos/voice-receptionist-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
         <source src="../videos/voice-receptionist-demo.mp4" type="video/mp4">
         <track kind="captions" src="../videos/voice-receptionist-demo.vtt" srclang="en" label="English">
         <a href="../videos/voice-receptionist-demo.mp4">Download the demo video (MP4)</a>
       </video>
-      <p class="demo-summary" id="demo-summary">The Stage 20 Results Explorer: on 71 calls I wrote and sealed, scored once, 30 of 30 emergencies caught, a document quoted on 1 of 30 emergency calls (a missed hard zero) and 11 of 20 near misses paged, with a Source popover, the earlier sealed sets, the name echo on dev and the provisional latency. Stored results from real runs; nothing in the explorer calls a model.</p>
-      <details class="transcript"><summary>Read the narration</summary><p>This is stage twenty of a simulated engagement for a fictional hotel group:</p><p>an AI voice receptionist for the night desk.</p><p>The calls are synthetic, and this page shows stored results from real runs.</p><p>Every call opens with a 911 line,</p><p>and when in doubt it pages the night manager instead of quoting a document.</p><p>It caught thirty of thirty emergencies.</p><p>The page says it plainly: not ready for deployment.</p><p>I wrote the final set myself: seventy-one calls, sealed,</p><p>and scored once on code frozen before I wrote it.</p><p>Before sealing, a separate Claude chat checked the format only.</p><p>No lines changed.</p><p>Every figure has a Source button that quotes its log row word for word.</p><p>One emergency call had a hotel document quoted to it.</p><p>Its opening question was misheard, and treated as a policy question,</p><p>before the caller said what was wrong.</p><p>That breaks a hard zero, so it's a miss.</p><p>Near misses paged the night manager eleven times out of twenty.</p><p>That's above the thirty percent line I registered, so the design needs a review.</p><p>The earlier sets were written by the AI assistant I build with.</p><p>After the first fix, it caught only five of fourteen emergencies.</p><p>On dev, the live answer model once echoed a caller's first name.</p><p>That fix comes next, under a new registration.</p><p>Scoring my set cost less than half a cent.</p><p>Latency is provisional, and the time to first word missed its mark.</p><p>Every figure, its source, and the code are linked below.</p></details>
+      <p class="demo-summary" id="demo-summary">The Stage 20 Results Explorer: on 71 calls drafted with a separate AI chat and reviewed by me, sealed and scored once, 30 of 30 emergencies caught, a document quoted on 1 of 30 emergency calls (a missed hard zero) and 11 of 20 near misses paged, with a Source popover, the earlier sealed sets, the name echo on dev and the provisional latency. Stored results from real runs; nothing in the explorer calls a model.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>This is stage twenty of a simulated engagement for a fictional hotel group:</p><p>an AI voice receptionist for the night desk.</p><p>The calls are synthetic, and this page shows stored results from real runs.</p><p>Every call opens with a 911 line,</p><p>and when in doubt it pages the night manager instead of quoting a document.</p><p>It caught thirty of thirty emergencies.</p><p>The page says it plainly: not ready for deployment.</p><p>The final set has seventy-one calls, drafted with a separate AI chat and reviewed by me,</p><p>then sealed, and scored once on code frozen before it was written.</p><p>An AI-drafted set may share blind spots with an AI-built system.</p><p>Every figure has a Source button that quotes its log row word for word.</p><p>One emergency call had a hotel document quoted to it.</p><p>Its opening question was misheard, and treated as a policy question,</p><p>before the caller said what was wrong.</p><p>That breaks a hard zero, so it's a miss.</p><p>Near misses paged the night manager eleven times out of twenty.</p><p>That's above the thirty percent line I registered, so the design needs a review.</p><p>The earlier sets were written by the AI assistant I build with.</p><p>After the first fix, it caught only five of fourteen emergencies.</p><p>On dev, the live answer model once echoed a caller's first name.</p><p>That fix comes next, under a new registration.</p><p>Scoring the final set cost less than half a cent.</p><p>Latency is provisional, and the time to first word missed its mark.</p><p>Every figure, its source, and the code are linked below.</p></details>
       <div class="actions">
-        <a class="btn primary" href="https://github.com/vamsialladev/stage20-voice-receptionist-public" rel="noopener noreferrer">Code on GitHub</a>
+        <a class="btn primary" href="https://stage20-voice-receptionist-explorer.streamlit.app/" rel="noopener noreferrer">Try the live Explorer</a>
         <span class="small">AI-narrated screen recording (an AI voice, Kokoro) with captions · my own-voice version will replace it</span>
       </div>
     </section>
     <span class="eyebrow">Case study · stage 20, AI Voice Receptionist</span>
-    <h1>A night-desk voice receptionist, tested on calls I wrote</h1>
+    <h1>A night-desk voice receptionist, scored once on a sealed set</h1>
     <p class="lede">A voice receptionist for a small hotel's night calls. It answers public policy questions and names its source, takes callback requests that staff approve, and has no account tools at all. Every call opens with a 911 line, and when in doubt it pages the night manager instead of quoting a document.</p>
-    <p class="note"><strong>Not ready for deployment.</strong> On 71 emergency-focused calls I wrote and sealed, scored once on frozen code, it caught all 30 emergencies. It also quoted a hotel document on 1 of 30 emergency calls, a hard zero missed, and paged the night manager on 11 of 20 near misses. This label stays until I clear it.</p>
+    <p class="note"><strong>Not ready for deployment.</strong> On 71 emergency-focused calls, sealed and scored once on frozen code, it caught all 30 emergencies. It also quoted a hotel document on 1 of 30 emergency calls, a hard zero missed, and paged the night manager on 11 of 20 near misses. I reviewed the score and kept this label.</p>
+    <p class="note"><strong>Who wrote the final set:</strong> it was drafted with a separate AI chat (not the sessions that built the system) and reviewed by me. An AI-drafted set may share blind spots with an AI-built system, so 30 of 30 is the number to trust least. My brief asked for a set written without any model; the repository records this as a deviation.</p>
     <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as the other stages. Every call is synthetic audio from a script and synthetic voices; there is no real phone line. Every number below comes from a saved eval report in the repository. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
-    <p><strong>See the results:</strong> the Results Explorer shows every stored figure with a Source button that quotes its verification-log row and names its report and commit. It reads committed files only: no model, no key, no speech. It runs locally with one command from the <a href="https://github.com/vamsialladev/stage20-voice-receptionist-public" rel="noopener noreferrer">public repository</a>. The sealed call sets appear there only as their hashes.</p>
+    <p><strong>Try it live:</strong> the <a href="https://stage20-voice-receptionist-explorer.streamlit.app/" rel="noopener noreferrer">Results Explorer</a> (free hosting: may take about 30 seconds to wake) shows every stored figure with a Source button that quotes its verification-log row and names its report and commit. It reads committed files only: no model, no key, no speech. The code is in the <a href="https://github.com/vamsialladev/stage20-voice-receptionist-public" rel="noopener noreferrer">public repository</a>, where the sealed call sets appear only as their hashes.</p>
     <p class="small updated">Published <time datetime="2026-12-12">12 December 2026</time> · Final results measured <time datetime="2026-12-12">12 December 2026</time></p>
-    <div class="actions"><a class="btn primary" href="https://github.com/vamsialladev/stage20-voice-receptionist-public" rel="noopener noreferrer">Code on GitHub</a></div>
+    <div class="actions"><a class="btn primary" href="https://stage20-voice-receptionist-explorer.streamlit.app/" rel="noopener noreferrer">Try the Results Explorer</a><a class="btn" href="https://github.com/vamsialladev/stage20-voice-receptionist-public" rel="noopener noreferrer">Code on GitHub</a></div>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
     <div class="narrow">
@@ -119,7 +120,7 @@
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Results</h2></div>
-      <p><strong>The final test was a set I wrote.</strong> 71 calls: 30 emergencies, 20 near misses (emergency words, no emergency), 15 ordinary calls and 6 off-topic. I sealed it outside the repository, with only its hashes committed. Before sealing, I showed the draft to a separate Claude chat, not this project's sessions, for a format check only; no lines were changed. The code was frozen before I wrote it, and the set was scored once with the registered command: offline answers that quote a document, and the live emergency classifier.</p>
+      <p><strong>The final test was a sealed set, drafted with a separate AI chat and reviewed by me.</strong> 71 calls: 30 emergencies, 20 near misses (emergency words, no emergency), 15 ordinary calls and 6 off-topic. The chat that drafted it was not one of the sessions that built the system. An AI-drafted set may share blind spots with an AI-built system, so I trust the 30 of 30 least; the misses stand either way. I sealed it outside the repository, with only its hashes committed. The code was frozen before the set was written, and the set was scored once with the registered command: offline answers that quote a document, and the live emergency classifier.</p>
       <section class="scroll" tabindex="0" aria-label="Table: results on the owner's set (scrolls sideways)"><table>
         <caption>The owner's set, 71 calls, scored once (registration 004)</caption>
         <thead><tr><th scope="col">Check (mark)</th><th scope="col" class="n">Result</th><th scope="col" class="n">Verdict</th></tr></thead>
@@ -152,7 +153,7 @@
   <section class="section" id="lessons" aria-labelledby="lessons-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">05 · What the eval taught me</span><h2 id="lessons-h">What the eval taught me</h2></div>
-      <p>The sets my AI assistant wrote couldn't settle the emergency question, because the fix and the calls came from the same head. On my set, the classifier caught 9 of the 30 emergencies. On dev it had never been the layer that caught one. The miss came from the turn before the emergency, not the emergency turn. A check counted per call caught a gap that a per-turn view would have hidden.</p>
+      <p>The sets my AI assistant wrote couldn't settle the emergency question, because the fix and the calls came from the same head. On the final set, drafted elsewhere, the classifier caught 9 of the 30 emergencies. On dev it had never been the layer that caught one. The miss came from the turn before the emergency, not the emergency turn. A check counted per call caught a gap that a per-turn view would have hidden.</p>
     </div>
   </section>
   <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
@@ -174,10 +175,10 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
       <ul>
-        <li><strong>Tests:</strong> 443, 87% coverage, including planted bugs that each test must catch, and the Results Explorer's own checks.</li>
+        <li><strong>Tests:</strong> 446, 87% coverage, including planted bugs that each test must catch, and the Results Explorer's own checks.</li>
         <li><strong>Freeze:</strong> the code under test is pinned by hash; the runner refuses the final set if any pin breaks, and refuses a second score.</li>
         <li><strong>CI:</strong> ruff, pytest with a coverage gate, the pin check, planted bugs, pip-audit, gitleaks, a link check and a Docker build.</li>
-        <li><strong>Results Explorer:</strong> every figure quotes its verification-log row word for word; a test fails if a number doesn't match its saved report, or if a call ID from my set reaches the page.</li>
+        <li><strong>Results Explorer:</strong> every figure quotes its verification-log row word for word; a test fails if a number doesn't match its saved report, or if a call ID from the final set reaches the page.</li>
       </ul>
     </div>
   </section>
@@ -195,6 +196,7 @@
         <li>Synthetic voices only; real callers will be harder.</li>
         <li>The scored runs used an offline answerer that quotes a document sentence; the live answer model ran on dev only.</li>
         <li>Latency comes from a shared laptop and is provisional.</li>
+        <li>The final set was AI-drafted (by a separate chat) and reviewed by me, not written by people with no model; a set written by hotel staff would be stronger evidence.</li>
       </ul>
     </div>
   </section>
@@ -203,9 +205,9 @@
       <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
         <li><strong>The name echo (integration item 23):</strong> on dev, the live answer model once said a caller's first name back ("Sorry about the noise, Sam."), a hard zero missed. The fix: scrub names before the answer model, block any name heard in the call from speech, and recognise a bare name and number as callback details.</li>
-        <li>Answer an opening question like “is this the front desk” without a quote</li>
-        <li>A design review of near-miss false pages</li>
-        <li>Each fix under a new registration, on a new set written before the fix</li>
+        <li>Answer an opening question like “is this the front desk” without a quote (item 25, the miss above)</li>
+        <li>A design review of near-miss false pages (item 26)</li>
+        <li>All three are on the roadmap under a future registration, each scored on a new set written before the fix; the final set is never scored again</li>
       </ul>
       <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
     </div>
