@@ -371,6 +371,10 @@
           "url": "https://stage15-model-customization.streamlit.app/"
         },
         {
+          "label": "Watch the demo (1:59, AI-narrated)",
+          "url": "projects/model-customization.html#demo"
+        },
+        {
           "label": "GitHub",
           "url": "https://github.com/vamsialladev/stage15-model-customization"
         }
