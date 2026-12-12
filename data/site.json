@@ -160,7 +160,8 @@
     "projects/knowledge-platform.html",
     "projects/voice-redteam.html",
     "projects/guest-memory.html",
-    "projects/gateway-observability.html"
+    "projects/gateway-observability.html",
+    "projects/model-customization.html"
   ],
   "note_categories": [
     "Evals",

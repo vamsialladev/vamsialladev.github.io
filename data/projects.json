@@ -356,6 +356,27 @@
       ]
     },
     {
+      "stage": 15,
+      "name": "Model Customization",
+      "status": "Live demo",
+      "summary": "Fine-tune or prompt? The fine-tuned model was the most accurate, but failed the cost line: keep prompting the API.",
+      "delivers": "Prompting Claude Haiku 5.5 against a small open model untuned, fine-tuned with LoRA and quantized for CPU, decided by a rule written before training and a sealed held-out set scored once. The quantized fine-tune got 88.8% against the API's 85.1% and passed accuracy, valid output and safety, but a year at base volume costs $1,575.02 against $24.00 (projected), so it fails the cost line. An injection-measure bug found after scoring was fixed to the registered definition; the decision did not change. A read-only explorer shows every stored result with its source.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/model-customization.html"
+        },
+        {
+          "label": "Results Explorer (live)",
+          "url": "https://stage15-model-customization.streamlit.app/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage15-model-customization"
+        }
+      ]
+    },
+    {
       "stage": 16,
       "name": "AI Data and Knowledge Platform",
       "status": "Live demo",
