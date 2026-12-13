@@ -87,6 +87,7 @@
 
 <h2>The real problems were elsewhere</h2>
 <p>Reading every failure also surfaced the things that were actually wrong, and none of them tripped a gate. I had cut the policy search from five passages to three to save tokens, and “Is there a resort fee?” lost its answer. A guest booked at the mountain lodge wrote to the beach resort about the pool, and in all three final runs the agent answered for the wrong hotel because it skipped the booking lookup. That one is still open, and it's in the README as a known miss.</p>
+<p class="note"><strong>Update, 15 October 2026:</strong> fixed in stage 4. The sender's booking is now looked up before the model and pins the hotel; this wrong-inbox email (E12, b10) went from 0/6 to 6/6 runs answered for the right hotel. <a href="../projects/production-and-handoff.html#changes">What changed in production →</a></p>
 <p>And the held-out set, eight emails I wrote after all the tuning, showed something I didn't expect. My escalation rules caught every one of the labelled cases, which proved little because I wrote both. On the held-out emails, a burn at a walk-in clinic and a security guard who grabbed a guest's arm, the rules caught neither. The model escalated both. Running the rules <em>or</em> the model is the only reason recall stayed at 100%.</p>
 
 <h2>Three takeaways</h2>

@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Hotel Ops Analytics Agent", "description": "Independent, simulated engagement with synthetic data: plain-English questions over a bookings database with the SQL always shown (99% execution accuracy) and a daily anomaly check that caught 5 of 5.", "url": "https://vamsialla.com/projects/hotel-ops-analytics-agent.html", "codeRepository": "https://github.com/vamsialladev/hotel-ops-analytics-agent", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "version": "1.0.0", "datePublished": "2026-10-24", "dateModified": "2026-12-04", "image": "https://vamsialla.com/assets/og-hotel-ops-analytics-agent.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Hotel Ops Analytics Agent", "description": "Independent, simulated engagement with synthetic data: plain-English questions over a bookings database with the SQL always shown (99% execution accuracy) and a daily anomaly check that caught 5 of 5.", "url": "https://vamsialla.com/projects/hotel-ops-analytics-agent.html", "codeRepository": "https://github.com/vamsialladev/hotel-ops-analytics-agent", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "version": "1.0.0", "datePublished": "2026-10-24", "dateModified": "2026-12-13", "image": "https://vamsialla.com/assets/og-hotel-ops-analytics-agent.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -70,7 +70,7 @@
     </section>
     <span class="eyebrow">Case study · stage 8</span>
     <h1>Hotel Ops Analytics Agent</h1>
-    <p class="meta">Published <time datetime="2026-10-24">October 24, 2026</time> · Last updated <time datetime="2026-12-04">December 4, 2026</time></p>
+    <p class="meta">Published <time datetime="2026-10-24">October 24, 2026</time> · Last updated <time datetime="2026-12-13">December 13, 2026</time></p>
     <p class="lede">Managers ask the bookings database questions in plain English and get a table, a chart and a short answer, always with the SQL that produced it. A daily check finds anomalies and posts them to Slack.</p>
     <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as the other stages, with synthetic data. Every number below comes from a saved report or test run in the repository. The database has 12 months of synthetic bookings with five anomalies planted on purpose. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
     <div class="actions"><a class="btn primary" href="https://github.com/vamsialladev/hotel-ops-analytics-agent" rel="noopener noreferrer">Code on GitHub</a></div>
@@ -212,7 +212,7 @@ WHERE p.name = 'Beach Resort' AND b.status &lt;&gt; 'cancelled' AND STRFTIME('%Y
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">11 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
-        <li>Deploy on Streamlit Community Cloud and connect a Slack channel</li>
+        <li>Connect a Slack channel (the app is already live on Streamlit Community Cloud)</li>
         <li>Postgres with a read-only role per hotel group</li>
         <li>Questions written by a real revenue manager, not by me</li>
       </ul>

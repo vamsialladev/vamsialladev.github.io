@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "AI Strategy & Operating Model", "description": "Independent, simulated engagement with synthetic data: a one-year AI strategy for a fictional hotel group, with every number checked against the measured result it came from.", "url": "https://vamsialla.com/projects/ai-strategy.html", "codeRepository": "https://github.com/vamsialladev/stage13-ai-strategy-public", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "version": "1.5.0", "datePublished": "2026-12-01", "dateModified": "2026-12-08", "image": "https://vamsialla.com/assets/og-ai-strategy.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "AI Strategy & Operating Model", "description": "Independent, simulated engagement with synthetic data: a one-year AI strategy for a fictional hotel group, with every number checked against the measured result it came from.", "url": "https://vamsialla.com/projects/ai-strategy.html", "codeRepository": "https://github.com/vamsialladev/stage13-ai-strategy-public", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "version": "1.5.0", "datePublished": "2026-12-01", "dateModified": "2026-12-13", "image": "https://vamsialla.com/assets/og-ai-strategy.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -68,7 +68,7 @@
     </section>
     <span class="eyebrow">Case study · stage 13</span>
     <h1>AI Strategy &amp; Operating Model</h1>
-    <p class="meta">Published <time datetime="2026-12-01">December 1, 2026</time> · Last updated <time datetime="2026-12-08">December 8, 2026</time></p>
+    <p class="meta">Published <time datetime="2026-12-01">December 1, 2026</time> · Last updated <time datetime="2026-12-13">December 13, 2026</time></p>
     <p class="lede">After twelve stages of building and measuring, this stage answers the leadership questions: where AI earns its place in a hotel group, what it should not do, and what team and controls it needs. Every number in it is checked against the result it came from.</p>
     <p class="note">Independent project: a simulated client engagement. The hotel group, its people and its budgets are simulated, and all data is synthetic. Nothing here ran with real guests, staff or money. It is written as the plan a head of AI would bring to an executive committee; that is the simulated role, not a title I hold. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
     <p class="small">A document pack with four small tools and a read-only explorer app: fourteen documents for executives, the scripts that check their numbers, and an app that reads the same checked files. No model was called and nothing was spent to write it.</p>
@@ -79,7 +79,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">01 · Problem</span><h2 id="problem-h">Problem</h2></div>
       <p>By this point the simulated hotel group had working assistants, an evaluation harness, a model gateway and a gate for changing models, each with measured results. Nobody had answered what an executive committee asks: what do we fund, what do we refuse, who owns it, what does it cost, and how will we know it is working?</p>
-      <p>A strategy document is also the easiest place to overstate. Fourteen documents repeat figures from four earlier stages, and one wrong digit in a board pack undoes the rest.</p>
+      <p>A strategy document is also the easiest place to overstate. Fourteen documents repeat figures from six earlier stages, and one wrong digit in a board pack undoes the rest.</p>
     </div>
   </section>
   <section class="section" id="approach" aria-labelledby="approach-h">
@@ -198,7 +198,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
       <ul>
-        <li><strong>Small tools, standard library only:</strong> the number check, the cost model, a use-case ranker and a link check, with 141 tests in the public repository, the app's included (<a href="https://github.com/vamsialladev/stage13-ai-strategy-public/actions/runs/47276443828" rel="noopener noreferrer">CI run, December 4, 2026</a>: 140 pass and one skips there by design: the check against the source files needs the earlier stages beside it).</li>
+        <li><strong>Small tools, standard library only:</strong> the number check, the cost model, a use-case ranker and a link check, with 142 tests in the public repository, the app's included (<a href="https://github.com/vamsialladev/stage13-ai-strategy-public/actions/runs/48229987081" rel="noopener noreferrer">CI run, December 9, 2026</a>: 141 pass and one skips there by design: the check against the source files needs the earlier stages beside it).</li>
         <li><strong>The explorer app types no figure.</strong> It reads the same data files, document tables and tools the number check uses. An audit compares what it shows with the stored cost model and ranking; the tests read every number on every page, across every choice a visitor can make, and fail on one with no source. Sixteen planted bugs were all caught in the end, but three got past the first versions of the checks. One was a per-property figure doubled at two properties, which equals the total, so a check that only asked "is this number in the sources?" passed it. Each figure is now also checked in its own place.</li>
         <li><strong>The check earned its keep while I was writing.</strong> Earlier stages published new results several times while I was writing: a final three-run comparison, new spend totals, a revised routing rule, and a correction to how the gate's misses should be read. The check failed each time until the documents matched the published figures.</li>
         <li><strong>What it caught in my own writing:</strong> lines that cited a source without any of its numbers, and a regulation number that read as a fraction.</li>
