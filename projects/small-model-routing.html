@@ -72,7 +72,7 @@
     <p class="lede">Could a small open model, fine-tuned and run on a CPU, sort a hotel's guest emails by intent and urgency instead of a large API model? The fine-tuned small model overfit: 100% on familiar phrasing, 80% on new phrasing, 46.6% on real-style email. The decision rule I wrote before training says API-only, and the personal-data lane is not ready.</p>
     <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as the other stages, with synthetic emails. Every number below comes from a scored report in the repository, and each one is in the stage's Results Explorer with a source. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
     <p><strong>Try it:</strong> the <a href="https://stage19-small-model-routing-explorer.streamlit.app/" rel="noopener noreferrer">live Results Explorer</a> shows the stored results: the marks, the four arms, the cascade, batch, cost and latency. Every figure has a Source button that quotes its verification-log row and names its stored file. No model is called, no key is used, and the held-out emails are not in it: only their hashes and the aggregate scores. Free hosting: it may take about 30 seconds to wake.</p>
-    <p class="small updated">Published <time datetime="2026-12-12">12 December 2026</time> · Held-out set scored <time datetime="2026-12-12">12 December 2026</time> · Latency measured on a free machine <time datetime="2026-12-12">12 December 2026</time></p>
+    <p class="small updated">Published <time datetime="2026-12-12">12 December 2026</time> · Held-out set scored <time datetime="2026-12-12">12 December 2026</time> · Latency measured on a free machine <time datetime="2026-12-12">12 December 2026</time> · Updated <time datetime="2026-12-13">13 December 2026</time> (hard calls, links)</p>
     <div class="actions"><a class="btn primary" href="https://stage19-small-model-routing-explorer.streamlit.app/" rel="noopener noreferrer">Live Explorer</a><a class="btn" href="https://github.com/vamsialladev/stage19-small-model-routing-public" rel="noopener noreferrer">Code on GitHub</a></div>
   </div>
   <section class="section" id="safety-miss" aria-labelledby="miss-h">
@@ -157,6 +157,7 @@
           <tr><td>M7 Batch is worth it</td><td class="n">PASS: half the real-time price, 600 emails back in 138 s, no urgent email held back</td></tr>
         </tbody>
       </table></section>
+      <p class="small">M6 stays provisional: it was timed during the held-out runs, and the pre-registration forbids running the held-out set again, so it is not re-measured and no other number replaces it.</p>
       <p><strong>Decision rule:</strong> API-only for non-personal emails. The small model was meant for the personal-data lane, and on real-style email that lane failed its mark, so it is not ready.</p>
       <p class="small">Latency per classification on a laptop CPU, one email at a time, measured on a free machine on 12 December: the 4-bit model p50 313 ms, p95 449 ms; the full-precision fine-tuned model p50 1,625 ms, p95 2,052 ms. Spend for the whole stage: $0.6242 of a $10 cap (API $0.4404, GPU $0.1838 estimated). Model: Claude Haiku 5.5.</p>
     </div>
@@ -182,11 +183,23 @@
       </table></section>
     </div>
   </section>
+  <section class="section" id="hard-calls" aria-labelledby="hard-calls-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">07 · Hard calls</span><h2 id="hard-calls-h">Hard calls</h2></div>
+      <p>Each of these is in the repository's decision log, with its number.</p>
+      <ul>
+        <li><strong>I did not check the 100% early.</strong> The fine-tuned model scored 100% on validation, and validation shares its phrasing with training. I reported that overlap but did not run the model on the held-out or real-style sets to check, because both are scored once, after the freeze. The overfitting stayed hidden until that single scoring. (Decision 31.)</li>
+        <li><strong>I did not tune the API arm on its mistakes.</strong> The pre-registration fixed its prompt and settings; validation chose only the threshold and the small arm. (Decision 14.)</li>
+        <li><strong>Batch was measured on the routing the rule recommends.</strong> The frozen cascade never escalates, so its batch workload would have been empty and mark M7 would have said nothing. The amendment that set this up says the small model's answers had already been scored. (Decision 37, amendment 005.)</li>
+        <li><strong>I published the slower latency.</strong> The free-machine runs were 7% to 17% slower than the shared-laptop ones, and I did not find why. Both sets are kept as measured, the published figures are the free-machine ones, and M6 stays provisional. (Decisions 32 and 43.)</li>
+      </ul>
+    </div>
+  </section>
   <section class="section" id="engineering" aria-labelledby="engineering-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
+      <div class="section-head"><span class="eyebrow">08 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
       <ul>
-        <li><strong>Training:</strong> one rented L4 GPU, 2,000 examples, 500 steps in 210 seconds; the adapter fetched and checked by hash before the pod was torn down, with proof of 0 pods afterwards.</li>
+        <li><strong>Training:</strong> a rented L4 GPU, 2,000 examples, 500 steps in 210 seconds; the adapter fetched and checked by hash before the pod was torn down, with proof of 0 pods afterwards. A second short session re-ran the training to recover a lost training log; its weights are byte-identical.</li>
         <li><strong>On a CPU:</strong> the merged model quantized to 4-bit (397 MB) and served by llama.cpp on loopback only; constrained decoding, so every answer is a valid label with a confidence.</li>
         <li><strong>Guards:</strong> spend caps before every call, settings frozen by hash, a held-out guard in code (one scoring per arm), answer-file hashes, a strict pre-commit hook. Each one is tested with a planted bug.</li>
         <li><strong>Tests and CI:</strong> 363 tests in the public snapshot, ruff, pip-audit, gitleaks, a link check, a pin check and a Docker build of the Explorer.</li>
@@ -195,13 +208,13 @@
   </section>
   <section class="section" id="business" aria-labelledby="business-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">08 · Business case (projection)</span><h2 id="business-h">Business case (projection)</h2></div>
+      <div class="section-head"><span class="eyebrow">09 · Business case (projection)</span><h2 id="business-h">Business case (projection)</h2></div>
       <p>A projection from stated assumptions, not a result. Per 1,000 emails, the API alone costs $0.17 (measured tokens, listed prices); the cascade's CPU host costs $8.89, $1.33 or $0.22 (pessimistic, base, optimistic). At these volumes the API is cheaper in every scenario. The small model would pay for itself only at several thousand emails a day, and only if its quality held, which it did not. Its real value would be keeping personal data in-house. A pilot would measure time to first response on urgent emails, the share of emails needing a person, and mislabelled urgent emails.</p>
     </div>
   </section>
   <section class="section" id="limitations" aria-labelledby="limits-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">09 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
+      <div class="section-head"><span class="eyebrow">10 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
       <ul>
         <li>Training, validation and held-out emails are synthetic, from one generator; the real-style set is 58 emails.</li>
         <li>The API arm was not run on the real-style emails.</li>
@@ -212,12 +225,14 @@
   </section>
   <section class="section" id="next" aria-labelledby="next-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <div class="section-head"><span class="eyebrow">11 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
         <li>Train on more varied, real-style phrasing and test on a new sealed set</li>
         <li>A safety check that does not rely on the model's confidence</li>
         <li>Re-run the personal-data lane on real-style emails labelled for redaction</li>
       </ul>
+      <p>Builds on <a href="support-draft-serving.html">stage 11, Support Draft Serving</a> (a self-hosted GPU model did not pay off there, so this stage tried a small model on a CPU) and <a href="ai-platform.html">stage 12, the AI platform</a> (the API baseline: Claude Haiku 5.5's request settings and measured latency).</p>
+      <p>Next: <a href="voice-receptionist.html">stage 20, AI Voice Receptionist</a>.</p>
       <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
     </div>
   </section>
