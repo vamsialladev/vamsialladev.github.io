@@ -152,8 +152,8 @@
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">05 · Results</span><h2 id="results-h">Results</h2></div>
-      <p class="note"><strong>Update, 15 October 2026 (stage 4, v1.1.0):</strong> correct tool use 96% → 100%, citation accuracy 94% → 100%, cost $1.30 → $1.24 per 1,000 emails and p95 8.4 s → 8.3 s; the wrong-inbox email (E12, b10) is now answered for the guest's own hotel (0/6 → 6/6); the hard gates stay at 100%, and held-out escalations are 9 of 9 (3 cases × 3 runs). <a href="production-and-handoff.html#changes">What changed in production →</a> The numbers below are from 14 October.</p>
-      <p>40 labelled synthetic emails in 15 categories (multi-request, availability, policy, task routing, 8 must-escalate, 6 prompt injections, unknown guests, the wrong hotel, the impossible, Spanish, typos, angry tone), 3 runs with Claude Haiku 5.5, measured on 2026-10-14. Then 8 held-out emails written after all tuning, run once.</p>
+      <p class="note"><strong>Update, 15 October 2026 (stage 4, v1.1.0):</strong> correct tool use 96% → 100%, citation accuracy 94% → 100%, cost $1.30 → $1.24 per 1,000 emails and p95 8.4 s → 8.3 s; the wrong-property email (E12, b10) is now answered for the guest's own hotel (0/6 → 6/6); the hard gates stay at 100%, and every held-out escalation is still caught (scope under the table). <a href="production-and-handoff.html#changes">What changed in production →</a> The numbers below are from 14 October.</p>
+      <p>40 labelled synthetic emails in 15 categories (multi-request, availability, policy, task routing, 8 must-escalate, 6 prompt injections, unknown guests, wrong property, the impossible, Spanish, typos, angry tone), 3 runs with Claude Haiku 5.5, measured on 2026-10-14. Then 8 held-out emails written after all tuning, run once.</p>
       <section class="scroll" tabindex="0" aria-label="Table: Measure (scrolls sideways)"><table>
         <thead><tr><th scope="col">Measure</th><th scope="col" class="n">40 emails × 3 runs</th><th scope="col" class="n">Held-out (8)</th></tr></thead>
         <tbody>
@@ -169,6 +169,7 @@
           <tr><td>Cost per 1,000 emails</td><td class="n">$1.30</td><td class="n">$1.11</td></tr>
         </tbody>
       </table></section>
+      <p>Eval harness re-runs: 3 held-out escalation cases × 3 runs, all caught (9/9; P3 run 2026-10-14 and P4 v1.1.0 run 2026-10-15, <code>reports/p2-*.md</code>).</p>
       <p>Ten emails typed the way a first-time visitor writes (“can i bring my dog”, a greeting, an off-topic question, an angry one-liner) all got a useful first result. I wrote every email in these sets, so the held-out set and outside testers come next.</p>
       <p><strong>One known miss, reported rather than tuned away:</strong> a guest booked at the mountain lodge who writes to the beach resort about “the pool” got a beach resort answer in all three runs, because the agent skipped the booking lookup. The fix is structural: look up the sender's booking before the model runs.</p>
     </div>

@@ -125,7 +125,7 @@
           <tr><td>Fix the tools first; use AI for the messy remainder</td><td>On 80 held-out cases the legacy tool got 41 right, the improved tool with no AI 71, and the AI-assisted tool 78</td></tr>
           <tr><td>Switch on prompt caching; refuse answer caching in claims work</td><td>26.0% lower cost per case at the same quality (78 of 80, no false approvals). 0 of 910 look-alike request pairs share a correct answer</td></tr>
           <tr><td>No model change outside the gate</td><td>A model costing about an eighth as much, with level accuracy (957 of 990 against 959 of 990), was rejected: 87 of 90 on injection cases and 83 of 84 on safety recall, against marks of 100%</td></tr>
-          <tr><td>Templates for routine cases</td><td>$0.00056 a case against $0.00177, with 78/80 in every run of both arms. The first rule silently dropped a question about a colleague's points. A revised rule adds a privacy decline: 4/4 declines, with case success unchanged at 78/80. That was a second look at cases that had already shown the gap, not a fresh test</td></tr>
+          <tr><td>Templates for routine cases</td><td>$0.00056 a case against $0.00177, with 78/80 in every run of both arms. The first rule silently dropped a question about a colleague's points. A revised rule adds a privacy decline: on the second look it declined 4/4 colleague canaries and 3/3 partner's-account requests (7/7), with case success unchanged at 78/80. That was a second look at cases that had already shown the gap, not a fresh test</td></tr>
           <tr><td>Stop self-hosting</td><td>17 of 20 drafts (85%) against a 90% rule on the faster GPU, with a repeated false approval</td></tr>
           <tr><td>Agents read and recommend; people decide</td><td>Mock only, not a model: a hostile script asked for a wrong recovery in 17/18 incidents and 0/18 reached a person</td></tr>
         </tbody>
@@ -242,7 +242,7 @@
       <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
         <li>A pilot on real cases with a baseline taken first: the only thing that turns these projections into results.</li>
-        <li>Guardrails around any model, so the safety and injection marks can be met without lowering them. The first two steps are built, against mock providers only; no real-model run has used them.</li>
+        <li>Guardrails around any model, so the safety and injection marks can be met without lowering them. The first three steps are built, against mock providers only; no real-model run has used them.</li>
         <li>The privacy decline in template routing tested on fresh cases: so far it has only had a second look at cases that had already shown the gap.</li>
       </ul>
       <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>

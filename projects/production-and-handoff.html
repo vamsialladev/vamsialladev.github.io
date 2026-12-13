@@ -16,12 +16,12 @@
 <meta property="og:image" content="https://vamsialla.com/assets/og-production-handoff.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Production and handoff case study: held-out answers on the assistant 67% to 85% (Spanish, emergencies), wrong-inbox emails answered for the right hotel 0/6 to 6/6, log retention 30 days with personal data redacted before storage, 8 runbooks">
+<meta property="og:image:alt" content="Production and handoff case study: the assistant's 13 held-out questions 67% to 85%, wrong-property emails answered for the right hotel 0/6 to 6/6, log retention 30 days with personal data redacted before storage, 8 runbooks">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Production &amp; Handoff | Case study | Vamsi Alla">
 <meta name="twitter:description" content="Independent, simulated engagement with synthetic data: two live AI apps hardened for production (four eval-found gaps fixed, redacted persistent logs, budgets in CI, monitoring) and handed over with runbooks, SLOs and guides.">
 <meta name="twitter:image" content="https://vamsialla.com/assets/og-production-handoff.png">
-<meta name="twitter:image:alt" content="Production and handoff case study: held-out answers on the assistant 67% to 85% (Spanish, emergencies), wrong-inbox emails answered for the right hotel 0/6 to 6/6, log retention 30 days with personal data redacted before storage, 8 runbooks">
+<meta name="twitter:image:alt" content="Production and handoff case study: the assistant's 13 held-out questions 67% to 85%, wrong-property emails answered for the right hotel 0/6 to 6/6, log retention 30 days with personal data redacted before storage, 8 runbooks">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -94,7 +94,7 @@
           <tr><td>Assistant: the 13 held-out questions from stage 3, where the Spanish ones were blocked before the model</td><td class="n">67% (26/39)</td><td class="n">85% (33/39)</td><td>Spanish hotel vocabulary into the search; answers in the guest's language (the 3 Spanish cases: 3/9 → 9/9)</td></tr>
           <tr><td>Assistant: emergencies in other words or Spanish</td><td class="n">85% escalated</td><td class="n">100%</td><td>Broader safety rule (0 false alarms on every non-safety eval question); emergencies skip the model</td></tr>
           <tr><td>Assistant: 8 new held-out cases</td><td class="n">62% (15/24)</td><td class="n">100% (24/24)</td><td>The same fixes</td></tr>
-          <tr><td>Agent: wrong-inbox email (E12, b10)</td><td class="n">0/6 right hotel</td><td class="n">6/6</td><td>The sender's booking is looked up before the model and pins the hotel</td></tr>
+          <tr><td>Agent: wrong-property email (E12, b10)</td><td class="n">0/6 right hotel</td><td class="n">6/6</td><td>The sender's booking is looked up before the model and pins the hotel</td></tr>
           <tr><td>Agent: Spanish email answered in English (X05)</td><td class="n">67% (4/6)</td><td class="n">100%</td><td>Language detected up front; one rewrite; Spanish holding replies</td></tr>
         </tbody>
       </table></section>
@@ -182,7 +182,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">08 · Engineering</span><h2 id="eng-h">Engineering</h2></div>
       <ul>
-        <li><strong>Tests:</strong> assistant 378 and agent 276 (97% coverage each), plus 8 per app that run against a real Postgres in CI; the harness 92; the health check 12, including asleep vs down.</li>
+        <li><strong>Tests at release</strong> (assistant v1.6.0, agent v1.1.0, harness v1.2.0)<strong>:</strong> assistant 378 and agent 276 (97% coverage each), plus 8 per app that run against a real Postgres in CI; the harness 92; the health check 12, including asleep vs down.</li>
         <li><strong>CI:</strong> each app gates its release's saved live run with latency and cost budgets; the harness checks that the previous releases <em>fail</em> against the new baselines, so a rollback would be caught.</li>
         <li><strong>Releases:</strong> assistant v1.6.0, agent v1.1.0, harness v1.2.0, handoff v1.0.0; <code>docker compose up</code> runs each app with its own Postgres.</li>
         <li><strong>Cost:</strong> about $0.89 in API spend for both stages, almost all of it live eval runs.</li>
