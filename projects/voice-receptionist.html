@@ -186,6 +186,12 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">08 · Business case (projection)</span><h2 id="business-h">Business case (projection)</h2></div>
       <p>A projection from stated assumptions, not a result: about $11,200 a year net for two properties in the base case, from a loss of about $1,500 (pessimistic: at 10 night calls, hosting costs more than the time saved) to about $59,600 (optimistic). A pilot would measure night calls answered, callbacks approved, staff minutes per call and false pages per night.</p>
+      <ul>
+        <li><strong>Cost per handled call, incl. human review: $0.38 (estimate, base case)</strong>; $0.93 pessimistic, $0.28 optimistic.</li>
+        <li><strong>Cost per completed workflow: $0.33 (estimate)</strong> on the first sealed set (a correct answer, or a callback request with 2 min of staff review at $25/h; 10 workflows).</li>
+        <li><strong>Front-desk minutes saved: 22 min on 28 calls (estimate)</strong>, the first sealed set (3 min per call a person would have taken).</li>
+      </ul>
+      <p class="small">Speech runs locally at $0 in cash. Model cost measured on dev (28 calls, 3 runs, live answers plus the emergency classifier): $0.12 per 1,000 calls.</p>
     </div>
   </section>
   <section class="section" id="limitations" aria-labelledby="limits-h">
@@ -197,6 +203,7 @@
         <li>The scored runs used an offline answerer that quotes a document sentence; the live answer model ran on dev only.</li>
         <li>Latency comes from a shared laptop and is provisional.</li>
         <li>The final set was AI-drafted (by a separate chat) and reviewed by me, not written by people with no model; a set written by hotel staff would be stronger evidence.</li>
+        <li>On dev, the live answer model once said a caller's first name back, a personal-data hard zero missed (integration item 23). The fix is on the roadmap under a future registration (see What's next).</li>
       </ul>
     </div>
   </section>
