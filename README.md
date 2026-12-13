@@ -1,8 +1,12 @@
 # vamsialla.com
 
-The portfolio of Vamsi Alla, Senior Software Engineer: experience, the hotel operations case study, notes, and the
-life around the work (Now, Life, Learning, Uses).
+The portfolio of Vamsi Alla, Senior Software Engineer: experience, the project case studies, notes, and the life
+around the work (Now, Life, Learning, Uses).
 Live at **https://vamsialla.com**.
+
+> Every project is a stage of one **simulated client engagement** for a fictional hotel group, and the data is
+> **synthetic**. The one exception is the pre-sales research agent, which reads real public web pages about real
+> companies. No real clients, users or savings are claimed.
 
 ## Stack
 Plain HTML, CSS and a small amount of JavaScript, served by GitHub Pages. No framework, no build step, no
