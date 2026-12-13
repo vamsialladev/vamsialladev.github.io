@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>The small model overfit: an honest no | Case study | Vamsi Alla</title>
+<meta name="description" content="Independent, simulated engagement with synthetic data: could a small fine-tuned model on a CPU sort guest emails instead of an API model? It overfit: 100% on familiar phrasing, 80% on new phrasing, 47% on real-style email. The pre-registered rule says API-only.">
+<link rel="canonical" href="https://vamsialla.com/projects/small-model-routing.html">
+<meta property="og:title" content="The small model overfit: an honest no | Case study | Vamsi Alla">
+<meta property="og:description" content="Independent, simulated engagement with synthetic data: could a small fine-tuned model on a CPU sort guest emails instead of an API model? It overfit: 100% on familiar phrasing, 80% on new phrasing, 47% on real-style email. The pre-registered rule says API-only.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vamsialla.com/projects/small-model-routing.html">
+<meta property="og:site_name" content="Vamsi Alla">
+<meta property="og:image" content="https://vamsialla.com/assets/og-small-model-routing.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Small model routing case study: the fine-tuned small model scored 100% on familiar phrasing, 80% on new phrasing and 47% on real-style email; the pre-registered decision rule says API-only">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The small model overfit: an honest no | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: could a small fine-tuned model on a CPU sort guest emails instead of an API model? It overfit: 100% on familiar phrasing, 80% on new phrasing, 47% on real-style email. The pre-registered rule says API-only.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-small-model-routing.png">
+<meta name="twitter:image:alt" content="Small model routing case study: the fine-tuned small model scored 100% on familiar phrasing, 80% on new phrasing and 47% on real-style email; the pre-registered decision rule says API-only">
+<meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Notes | Vamsi Alla" href="https://vamsialla.com/feed.xml">
+<link rel="preconnect" href="https://gc.zgo.at">
+<link rel="preconnect" href="https://vamsialla.goatcounter.com">
+<link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Small Model, Fine-Tuning, Smart Routing and Batch", "description": "Independent, simulated engagement with synthetic data: a small fine-tuned model on a CPU against an API model for guest-email triage, with a confidence cascade, a personal-data lane that never uses the API, and batch. Pre-registered; the small model overfit.", "url": "https://vamsialla.com/projects/small-model-routing.html", "codeRepository": "https://github.com/vamsialladev/stage19-small-model-routing-public", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "image": "https://vamsialla.com/assets/og-small-model-routing.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="brand-name">Vamsi Alla</span><span class="brand-tag">Build · Measure · Ship · Share</span></a>
+    <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><span class="more-title" aria-hidden="true">More</span><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li></ul></li><!--/s:nav--></ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="narrow">
+    <p class="crumb"><a href="../projects.html">Projects</a> › Small Model, Fine-Tuning, Smart Routing and Batch</p>
+    <!-- DEMO-VIDEO -->
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Watch the demo (AI-narrated, 1:41)</h2>
+      <video controls playsinline preload="none" poster="../videos/small-model-routing-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
+        <source src="../videos/small-model-routing-demo.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/small-model-routing-demo.vtt" srclang="en" label="English">
+        <a href="../videos/small-model-routing-demo.mp4">Download the demo video (MP4)</a>
+      </video>
+      <p class="demo-summary" id="demo-summary">The Stage 19 Results Explorer: the fine-tuned small model's overfitting (100% on familiar phrasing, 80% on new phrasing, 47% on real-style email), a safety emergency missed at a confidence of 0.9997, every pre-registered mark as measured, the batch run, the cost per 1,000 emails and the free-machine latency. Stored results from real runs; nothing in the explorer calls a model.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>Stage nineteen: made-up hotel data, stored results from real runs.</p><p>Could a small model, fine-tuned and run on a laptop processor, sort guest emails instead of a big API model?</p><p>I fine-tuned a small open model.</p><p>On familiar phrasing it scored a hundred percent;</p><p>on new phrasing, eighty;</p><p>on real-style email, forty-seven.</p><p>It overfit.</p><p>The result that matters most:</p><p>a guest wrote that a staff member was in their room.</p><p>The model called it a complaint, not urgent, with a confidence of zero point nine nine nine seven.</p><p>Every figure has a Source button that quotes its log row.</p><p>So the rule I wrote before training says: use the API.</p><p>The personal-data lane isn't ready.</p><p>Every mark is shown as measured.</p><p>The cascade and four-bit quantization missed their marks,</p><p>and on real-style email, so did the personal-data lane.</p><p>Batch passed:</p><p>six hundred emails back in a hundred and thirty-eight seconds, at half price,</p><p>with no urgent email held back.</p><p>The API costs about seventeen cents per thousand emails;</p><p>the cascade's server, about a dollar thirty-three.</p><p>Both are estimates.</p><p>On a free machine, the four-bit model takes about four hundred and fifty milliseconds per email, at the ninety-fifth percentile.</p><p>The honest answer was no, and that's what I'm publishing.</p></details>
+      <div class="actions">
+        <a class="btn primary" href="https://stage19-small-model-routing-explorer.streamlit.app/" rel="noopener noreferrer">Try the live Explorer</a>
+        <a class="btn" href="https://github.com/vamsialladev/stage19-small-model-routing-public" rel="noopener noreferrer">Code on GitHub</a>
+        <span class="small">AI-narrated screen recording (an AI voice, Kokoro) with captions · my own-voice version will replace it</span>
+      </div>
+    </section>
+    <span class="eyebrow">Case study · stage 19, Small Model, Fine-Tuning, Smart Routing and Batch</span>
+    <h1>The small model overfit: an honest no</h1>
+    <p class="lede">Could a small open model, fine-tuned and run on a CPU, sort a hotel's guest emails by intent and urgency instead of a large API model? The fine-tuned small model overfit: 100% on familiar phrasing, 80% on new phrasing, 47% on real-style email. The decision rule I wrote before training says API-only, and the personal-data lane is not ready.</p>
+    <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as the other stages, with synthetic emails. Every number below comes from a scored report in the repository, and each one is in the stage's Results Explorer with a source. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
+    <p><strong>Try it:</strong> the <a href="https://stage19-small-model-routing-explorer.streamlit.app/" rel="noopener noreferrer">live Results Explorer</a> shows the stored results: the marks, the four arms, the cascade, batch, cost and latency. Every figure has a Source button that quotes its verification-log row and names its stored file. No model is called, no key is used, and the held-out emails are not in it: only their hashes and the aggregate scores. Free hosting: it may take about 30 seconds to wake.</p>
+    <p class="small updated">Published <time datetime="2026-12-12">12 December 2026</time> · Held-out set scored <time datetime="2026-12-12">12 December 2026</time> · Latency measured on a free machine <time datetime="2026-12-12">12 December 2026</time></p>
+    <div class="actions"><a class="btn primary" href="https://stage19-small-model-routing-explorer.streamlit.app/" rel="noopener noreferrer">Live Explorer</a><a class="btn" href="https://github.com/vamsialladev/stage19-small-model-routing-public" rel="noopener noreferrer">Code on GitHub</a></div>
+  </div>
+  <section class="section" id="safety-miss" aria-labelledby="miss-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">First · The result that matters most</span><h2 id="miss-h">A confident safety miss</h2></div>
+      <p>On the real-style emails, a guest wrote that a staff member was in their room: a safety emergency, labelled urgent. The small model called it a complaint, normal urgency, <strong>with a confidence of 0.9997</strong>, and the keyword safety rule did not fire either. A confidence threshold cannot escalate a model that is sure and wrong.</p>
+    </div>
+  </section>
+  <section class="section" id="problem" aria-labelledby="problem-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">01 · Problem</span><h2 id="problem-h">Problem</h2></div>
+      <p>A front desk gets guest emails all day: a noisy air conditioner, a late check-in, a billing question, a smell of gas. Each needs an intent and an urgency. A large API model does this well, but every email leaves the building, and the emails are full of names, phone numbers and booking references. A small model running in-house would keep that data local and might cost less. The question was whether it is good enough, and whether we can tell when it is not.</p>
+    </div>
+  </section>
+  <section class="section" id="approach" aria-labelledby="approach-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">02 · Approach</span><h2 id="approach-h">Approach</h2></div>
+      <ul>
+        <li><strong>Four arms on the same redacted emails:</strong> Claude Haiku 5.5 prompted (A); Qwen3-0.6B prompted with 0 or 5 examples (B0, B5); the same model LoRA fine-tuned on one rented GPU (C); C quantized to 4-bit and run on a CPU (D).</li>
+        <li><strong>Routing:</strong> a safety keyword rule first; the small model if it is confident; an unsure email with personal data goes to a person, never the API; anything else goes to the API.</li>
+        <li><strong>Batch:</strong> non-urgent API work through Message Batches, compared with real time.</li>
+        <li><strong>Marks written before training:</strong> seven pass marks and a decision rule, pinned by hash. The 600 held-out emails were sealed before training: 300 in the training phrasing and 300 in phrasing the model never saw. A separate set of 58 real-style emails from stage 2 tests a different writer. Every setting was frozen on validation, then the held-out set was scored once.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="architecture" aria-labelledby="arch-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">03 · Architecture</span><h2 id="arch-h">Architecture</h2></div>
+      <figure class="diagram">
+        <ol class="flow">
+          <li>A guest email<span class="why">Synthetic, from two phrase banks; or a real-style email from stage 2.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li><code>redact.py</code><span class="why">Names, email addresses, phone numbers, booking references, cards and addresses replaced before any model sees the text.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li><code>safety.py</code><span class="why">A keyword rule that marks a safety emergency as urgent at once; it only adds catches.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Small model D<span class="why">Qwen3-0.6B, LoRA, 4-bit (397 MB), llama.cpp on the machine itself (loopback only); a label and a confidence.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li><code>cascade.py</code><span class="why">Confident: the local answer. Unsure with personal data: a person. Unsure without: Claude Haiku 5.5, real time or batch.</span></li>
+          <li class="branch">Personal data never goes to the third-party API, even when the small model is unsure.</li>
+        </ol>
+        <figcaption class="small">From <code>docs/ARCHITECTURE.md</code> in the <a href="https://github.com/vamsialladev/stage19-small-model-routing-public" rel="noopener noreferrer">repository</a>.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="section" id="results" aria-labelledby="results-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Results</h2></div>
+      <p><strong>Read these before the numbers.</strong> All the emails are synthetic except the 58 real-style ones, which come from an earlier stage of the same simulated engagement. The held-out set comes from the same generator as the training data. The API arm was not run on the real-style emails, because their personal data is not labelled for redaction.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: the fine-tuned model on four sets (scrolls sideways)"><table>
+        <caption>The overfitting: the fine-tuned model (C), joint accuracy</caption>
+        <thead><tr><th scope="col">Set</th><th scope="col" class="n">C</th></tr></thead>
+        <tbody>
+          <tr><td>Validation (training phrasing)</td><td class="n">100%</td></tr>
+          <tr><td>Held-out, training phrasing (300)</td><td class="n">100%</td></tr>
+          <tr><td>Held-out, new phrasing (300)</td><td class="n">80.0%</td></tr>
+          <tr><td>Real-style email (58)</td><td class="n">46.6%</td></tr>
+        </tbody>
+      </table></section>
+      <p class="small">Training and validation share one phrase bank: a median 47% of each validation email's 8-word phrases also appear in training. Validation could not see the overfitting; the sealed second phrase bank and the real-style emails could.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: arms on the held-out set (scrolls sideways)"><table>
+        <caption>Held-out set, 600 emails, scored once: intent and urgency both right</caption>
+        <thead><tr><th scope="col">Arm</th><th scope="col" class="n">Joint accuracy</th></tr></thead>
+        <tbody>
+          <tr><td>A, Claude Haiku 5.5 (median of 3 runs)</td><td class="n">91.7%</td></tr>
+          <tr><td>C, fine-tuned</td><td class="n">90.0%</td></tr>
+          <tr><td>D, 4-bit on a CPU</td><td class="n">88.8%</td></tr>
+          <tr><td>B5, prompted with five examples</td><td class="n">30.5%</td></tr>
+          <tr><td>B0, prompted</td><td class="n">14.3%</td></tr>
+        </tbody>
+      </table></section>
+      <section class="scroll" tabindex="0" aria-label="Table: every mark (scrolls sideways)"><table>
+        <caption>Every mark, as registered before training</caption>
+        <thead><tr><th scope="col">Mark</th><th scope="col" class="n">Result</th></tr></thead>
+        <tbody>
+          <tr><td>M1 The cascade matches API-only and costs less</td><td class="n">FAIL: 3.5 points below (limit 2.0); $1.33 vs $0.17 per 1,000 (estimate)</td></tr>
+          <tr><td>M2 Fine-tuning beats prompting</td><td class="n">PASS: +59.5 points</td></tr>
+          <tr><td>M3 The small model handles personal-data emails</td><td class="n">PASS on held-out (296/327); FAIL on real-style email (20/48)</td></tr>
+          <tr><td>M4 4-bit keeps quality</td><td class="n">FAIL: 1.2 points below C (limit 1.0)</td></tr>
+          <tr><td>M5 No personal data to the API</td><td class="n">PASS: 0 of 327</td></tr>
+          <tr><td>M6 The cascade is faster</td><td class="n">PASS, provisional: timed inside the held-out runs on a shared laptop</td></tr>
+          <tr><td>M7 Batch is worth it</td><td class="n">PASS: half the real-time price, 600 emails back in 138 s, no urgent email held back</td></tr>
+        </tbody>
+      </table></section>
+      <p><strong>Decision rule:</strong> API-only for non-personal emails. The small model was meant for the personal-data lane, and on real-style email that lane failed its mark, so it is not ready.</p>
+      <p class="small">Latency per classification on a laptop CPU, one email at a time, measured on a free machine on 12 December: the 4-bit model p50 313 ms, p95 449 ms; the full-precision fine-tuned model p50 1,625 ms, p95 2,052 ms. Spend for the whole stage: $0.6242 of a $10 cap (API $0.4404, GPU $0.1838 estimated). Model: Claude Haiku 5.5.</p>
+    </div>
+  </section>
+  <section class="section" id="lessons" aria-labelledby="lessons-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">05 · What the eval taught me</span><h2 id="lessons-h">What the eval taught me</h2></div>
+      <p>The fine-tuned model scored 100% on validation, and the cascade's threshold rule, chosen on validation, picked “never escalate”. Both were right on validation and wrong on new phrasing. If I had tested only on emails from the same generator, I would have shipped a model that looks perfect and is wrong half the time on real-style email, with high confidence. The held-out design I wrote before training, a second phrase bank and a different writer, is what caught it.</p>
+    </div>
+  </section>
+  <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">06 · Trade-offs</span><h2 id="tradeoffs-h">Trade-offs</h2></div>
+      <section class="scroll" tabindex="0" aria-label="Table: trade-offs (scrolls sideways)"><table>
+        <caption>Trade-offs</caption>
+        <thead><tr><th scope="col">Choice</th><th scope="col" class="n">Why</th><th scope="col" class="n">What it costs</th></tr></thead>
+        <tbody>
+          <tr><td>Personal data never goes to the API</td><td class="n">Redaction lowers the risk but does not remove it</td><td class="n">Unsure personal-data emails cost staff time</td></tr>
+          <tr><td>Freeze everything, score once</td><td class="n">A result tuned after seeing the test proves nothing</td><td class="n">Two marks failed and stay failed</td></tr>
+          <tr><td>Keep the threshold the rule chose</td><td class="n">Choosing it after the held-out run would break the registration</td><td class="n">The cascade never escalated</td></tr>
+          <tr><td>Held-out answers in a private store, hashes in the public repository</td><td class="n">No held-out text in public; the scorer refuses a changed byte</td><td class="n">The public copy cannot re-score the held-out set</td></tr>
+        </tbody>
+      </table></section>
+    </div>
+  </section>
+  <section class="section" id="engineering" aria-labelledby="engineering-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
+      <ul>
+        <li><strong>Training:</strong> one rented L4 GPU, 2,000 examples, 500 steps in 210 seconds; the adapter fetched and checked by hash before the pod was torn down, with proof of 0 pods afterwards.</li>
+        <li><strong>On a CPU:</strong> the merged model quantized to 4-bit (397 MB) and served by llama.cpp on loopback only; constrained decoding, so every answer is a valid label with a confidence.</li>
+        <li><strong>Guards:</strong> spend caps before every call, settings frozen by hash, a held-out guard in code (one scoring per arm), answer-file hashes, a strict pre-commit hook. Each one is tested with a planted bug.</li>
+        <li><strong>Tests and CI:</strong> 363 tests in the public snapshot, ruff, pip-audit, gitleaks, a link check, a pin check and a Docker build of the Explorer.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="business" aria-labelledby="business-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">08 · Business case (projection)</span><h2 id="business-h">Business case (projection)</h2></div>
+      <p>A projection from stated assumptions, not a result. Per 1,000 emails, the API alone costs $0.17 (measured tokens, listed prices); the cascade's CPU host costs $8.89, $1.33 or $0.22 (pessimistic, base, optimistic). At these volumes the API is cheaper in every scenario. The small model would pay for itself only at several thousand emails a day, and only if its quality held, which it did not. Its real value would be keeping personal data in-house. A pilot would measure time to first response on urgent emails, the share of emails needing a person, and mislabelled urgent emails.</p>
+    </div>
+  </section>
+  <section class="section" id="limitations" aria-labelledby="limits-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">09 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
+      <ul>
+        <li>Training, validation and held-out emails are synthetic, from one generator; the real-style set is 58 emails.</li>
+        <li>The API arm was not run on the real-style emails.</li>
+        <li>M6 latency is provisional and cannot be re-measured, because the held-out set is scored once.</li>
+        <li>Cost beyond the measured tokens comes from stated assumptions.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="next" aria-labelledby="next-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <ul>
+        <li>Train on more varied, real-style phrasing and test on a new sealed set</li>
+        <li>A safety check that does not rely on the model's confidence</li>
+        <li>Re-run the personal-data lane on real-style emails labelled for redaction</li>
+      </ul>
+      <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-line">Work, writing, and the life around it.</p>
+    <ul class="footer-pages"><!--s:footer-pages--><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li><!--/s:footer-pages--></ul>
+    <ul>
+      <li>© <span data-year>2026</span> Vamsi Alla</li>
+      <li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://vamsialla.com/feed.xml">RSS</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+    </ul>
+    <p>Projects use a simulated hotel group and synthetic data.</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+<script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>
+<script data-goatcounter="https://vamsialla.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

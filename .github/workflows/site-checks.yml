@@ -27,6 +27,15 @@ jobs:
         with:
           args: --offline --no-progress --include-fragments --root-dir "${{ github.workspace }}" "*.html" "projects/*.html" "notes/*.html"
           fail: true
+      # Streamlit Community Cloud answers an anonymous checker at an app's page with 303 to its sign-in page, while a
+      # browser gets the app. So every *.streamlit.app link is checked at that app's status API instead, which answers
+      # 200 while the app exists and is public (awake or asleep) and 404 once it is deleted or private. Only these
+      # links are checked here, and a deleted or hidden app fails the job.
+      - name: Live Streamlit apps exist and are public (status API, must pass)
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --root-dir "${{ github.workspace }}" --scheme https --max-retries 3 --exclude '.*' --include '\.streamlit\.app' --remap '^(https://[a-z0-9-]+\.streamlit\.app)(/.*)?$ $1/api/v2/app/status' "*.html" "projects/*.html" "notes/*.html"
+          fail: true
       - name: External links (warning only)
         uses: lycheeverse/lychee-action@v2
         continue-on-error: true

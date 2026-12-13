@@ -162,7 +162,8 @@
     "projects/guest-memory.html",
     "projects/gateway-observability.html",
     "projects/model-customization.html",
-    "projects/voice-receptionist.html"
+    "projects/voice-receptionist.html",
+    "projects/small-model-routing.html"
   ],
   "note_categories": [
     "Evals",

@@ -456,6 +456,31 @@
       ]
     },
     {
+      "stage": 19,
+      "name": "Small Model, Fine-Tuning, Smart Routing and Batch",
+      "status": "Live demo",
+      "summary": "A small fine-tuned model on a CPU against an API model for guest-email triage: it overfit, so the pre-registered rule says API-only.",
+      "delivers": "Four arms (Claude Haiku 5.5 prompted; Qwen3-0.6B prompted; the same model fine-tuned with LoRA; and that model quantized to 4-bit on a CPU), a confidence cascade, a personal-data lane that never sends text to the API, and batch against real time. Marks and a decision rule were written before training and a held-out set was sealed and scored once. The fine-tuned model got 100% on familiar phrasing, 80% on new phrasing and 46.6% on 58 hand-labelled, real-style emails, and missed a safety emergency at a confidence of 0.9997. The rule says API-only; the personal-data lane is not ready. Batch passed. Synthetic data; latency measured on a free laptop CPU. A read-only explorer shows every stored result with its source.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/small-model-routing.html"
+        },
+        {
+          "label": "Results Explorer (live)",
+          "url": "https://stage19-small-model-routing-explorer.streamlit.app/"
+        },
+        {
+          "label": "Watch the demo (1:41, AI-narrated)",
+          "url": "projects/small-model-routing.html#demo"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage19-small-model-routing-public"
+        }
+      ]
+    },
+    {
       "stage": 20,
       "name": "AI Voice Receptionist",
       "status": "Live demo",
