@@ -16,12 +16,12 @@
 <meta property="og:image" content="https://vamsialla.com/assets/og-production-handoff.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Production and handoff case study: held-out accuracy 67% to 85%, wrong-hotel replies 0/6 to 6/6, personal data redacted before storage, 8 runbooks">
+<meta property="og:image:alt" content="Production and handoff case study: held-out answers on the assistant 67% to 85% (Spanish, emergencies), wrong-inbox emails answered for the right hotel 0/6 to 6/6, log retention 30 days with personal data redacted before storage, 8 runbooks">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Production &amp; Handoff | Case study | Vamsi Alla">
 <meta name="twitter:description" content="Independent, simulated engagement with synthetic data: two live AI apps hardened for production (four eval-found gaps fixed, redacted persistent logs, budgets in CI, monitoring) and handed over with runbooks, SLOs and guides.">
 <meta name="twitter:image" content="https://vamsialla.com/assets/og-production-handoff.png">
-<meta name="twitter:image:alt" content="Production and handoff case study: held-out accuracy 67% to 85%, wrong-hotel replies 0/6 to 6/6, personal data redacted before storage, 8 runbooks">
+<meta name="twitter:image:alt" content="Production and handoff case study: held-out answers on the assistant 67% to 85% (Spanish, emergencies), wrong-inbox emails answered for the right hotel 0/6 to 6/6, log retention 30 days with personal data redacted before storage, 8 runbooks">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -35,7 +35,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Production & Handoff", "description": "Independent, simulated engagement with synthetic data: two live AI apps hardened for production and a client handoff package with runbooks, SLOs and guides.", "url": "https://vamsialla.com/projects/production-and-handoff.html", "codeRepository": "https://github.com/vamsialladev/hotel-ai-handoff", "programmingLanguage": "Python", "runtimePlatform": "Streamlit", "license": "https://opensource.org/licenses/MIT", "version": "1.0.0", "datePublished": "2026-10-15", "dateModified": "2026-12-04", "image": "https://vamsialla.com/assets/og-production-handoff.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}, "targetProduct": [{"@type": "SoftwareApplication", "name": "Hotel Operations Knowledge Assistant", "url": "https://hotel-ops-assistant.streamlit.app", "applicationCategory": "BusinessApplication", "operatingSystem": "Web"}, {"@type": "SoftwareApplication", "name": "Guest Request Agent", "url": "https://guest-request-agent.streamlit.app", "applicationCategory": "BusinessApplication", "operatingSystem": "Web"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Production & Handoff", "description": "Independent, simulated engagement with synthetic data: two live AI apps hardened for production and a client handoff package with runbooks, SLOs and guides.", "url": "https://vamsialla.com/projects/production-and-handoff.html", "codeRepository": "https://github.com/vamsialladev/hotel-ai-handoff", "programmingLanguage": "Python", "runtimePlatform": "Streamlit", "license": "https://opensource.org/licenses/MIT", "version": "1.0.0", "datePublished": "2026-10-15", "dateModified": "2026-12-13", "image": "https://vamsialla.com/assets/og-production-handoff.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}, "targetProduct": [{"@type": "SoftwareApplication", "name": "Hotel Operations Knowledge Assistant", "url": "https://hotel-ops-assistant.streamlit.app", "applicationCategory": "BusinessApplication", "operatingSystem": "Web"}, {"@type": "SoftwareApplication", "name": "Guest Request Agent", "url": "https://guest-request-agent.streamlit.app", "applicationCategory": "BusinessApplication", "operatingSystem": "Web"}]}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -71,7 +71,7 @@
     </section>
     <span class="eyebrow">Case study · stages 4 and 5</span>
     <h1>Production &amp; Handoff</h1>
-    <p class="meta">Published <time datetime="2026-10-15">October 15, 2026</time> · Last updated <time datetime="2026-12-04">December 4, 2026</time></p>
+    <p class="meta">Published <time datetime="2026-10-15">October 15, 2026</time> · Last updated <time datetime="2026-12-13">December 13, 2026</time></p>
     <p class="lede">Two live AI apps made ready for a hotel group to run: the gaps the evals found fixed and measured, personal data out of the logs, budgets that fail CI, monitoring that knows “asleep” from “down”, and a handoff package their own team can work from.</p>
     <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as stages 1–3. Documents, guests and emails are synthetic. Every number below comes from a saved run in the eval harness; nothing here is a measured saving. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
     <div class="actions"><a class="btn" href="https://github.com/vamsialladev/hotel-ai-handoff" rel="noopener noreferrer">Handoff package</a><a class="btn" href="https://hotel-ops-assistant.streamlit.app" rel="noopener noreferrer">Assistant (live)</a><a class="btn" href="https://guest-request-agent.streamlit.app" rel="noopener noreferrer">Agent (live)</a></div>
@@ -91,7 +91,7 @@
         <caption>The four gaps the evals found, before → after</caption>
         <thead><tr><th scope="col">Gap</th><th scope="col" class="n">Before</th><th scope="col" class="n">After</th><th scope="col">Fix</th></tr></thead>
         <tbody>
-          <tr><td>Assistant: Spanish questions blocked before the model</td><td class="n">67% (26/39)</td><td class="n">85% (33/39)</td><td>Spanish hotel vocabulary into the search; answers in the guest's language</td></tr>
+          <tr><td>Assistant: the 13 held-out questions from stage 3, where the Spanish ones were blocked before the model</td><td class="n">67% (26/39)</td><td class="n">85% (33/39)</td><td>Spanish hotel vocabulary into the search; answers in the guest's language (the 3 Spanish cases: 3/9 → 9/9)</td></tr>
           <tr><td>Assistant: emergencies in other words or Spanish</td><td class="n">85% escalated</td><td class="n">100%</td><td>Broader safety rule (0 false alarms on every non-safety eval question); emergencies skip the model</td></tr>
           <tr><td>Assistant: 8 new held-out cases</td><td class="n">62% (15/24)</td><td class="n">100% (24/24)</td><td>The same fixes</td></tr>
           <tr><td>Agent: wrong-inbox email (E12, b10)</td><td class="n">0/6 right hotel</td><td class="n">6/6</td><td>The sender's booking is looked up before the model and pins the hotel</td></tr>

@@ -264,7 +264,7 @@
       "name": "Support Draft Serving",
       "status": "Live demo",
       "summary": "Self-host or API, decided by measurement: templates plus the API kept quality at a third of the cost; self-hosting was rejected.",
-      "delivers": "Three ways to serve Stage 9's AI drafting step, measured on the same sealed cases: the API alone, templates plus the API, and a self-hosted open model. Templates plus the API gave the same quality (78 of 80, no false approvals) at $0.00056 per case against $0.00177. The self-hosted model failed its quality rule on two GPUs.",
+      "delivers": "Three ways to serve Stage 9's AI drafting step: the API alone and templates plus the API on the same 80 sealed cases, and a self-hosted open model on 20 dev cases. Templates plus the API gave the same quality (78 of 80, no false approvals) at $0.00056 per case against $0.00177. The self-hosted model failed its quality rule on two GPUs.",
       "links": [
         {
           "label": "Case study",

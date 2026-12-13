@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Resort Activities Concierge", "description": "Independent, simulated engagement with synthetic data: a resort concierge that answers from the real schedule and policies, cites them, and sends booking requests a person approves. 100% of 183 dev checks, $0.76 per 1,000 messages.", "url": "https://vamsialla.com/projects/resort-activities-concierge.html", "codeRepository": "https://github.com/vamsialladev/resort-activities-concierge", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "version": "1.0.0", "datePublished": "2026-10-24", "dateModified": "2026-12-04", "image": "https://vamsialla.com/assets/og-resort-activities-concierge.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Resort Activities Concierge", "description": "Independent, simulated engagement with synthetic data: a resort concierge that answers from the real schedule and policies, cites them, and sends booking requests a person approves. 100% of 183 dev checks, $0.76 per 1,000 messages.", "url": "https://vamsialla.com/projects/resort-activities-concierge.html", "codeRepository": "https://github.com/vamsialladev/resort-activities-concierge", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "version": "1.0.0", "datePublished": "2026-10-24", "dateModified": "2026-12-13", "image": "https://vamsialla.com/assets/og-resort-activities-concierge.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -70,7 +70,7 @@
     </section>
     <span class="eyebrow">Case study · stage 6</span>
     <h1>Resort Activities Concierge</h1>
-    <p class="meta">Published <time datetime="2026-10-24">October 24, 2026</time> · Last updated <time datetime="2026-12-04">December 4, 2026</time></p>
+    <p class="meta">Published <time datetime="2026-10-24">October 24, 2026</time> · Last updated <time datetime="2026-12-13">December 13, 2026</time></p>
     <p class="lede">A guest scans the QR code in their room, sees what's on today, and asks a concierge that knows the real schedule and the resort's rules. It can send a booking request, and a person on staff approves it.</p>
     <p class="note">Independent project: a simulated client engagement for the same fictional hotel group as the other stages, with synthetic activities, prices, policies and stays. Every number below comes from a saved report or test run in the repository. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
     <div class="actions"><a class="btn primary" href="https://github.com/vamsialladev/resort-activities-concierge" rel="noopener noreferrer">Code on GitHub</a></div>
@@ -174,7 +174,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">08 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
       <ul>
-        <li><strong>Tests:</strong> 56, 93% coverage, including every page through Streamlit's AppTest and the full guest → staff → guest round trip.</li>
+        <li><strong>Tests:</strong> 84 at 93% coverage on main (<a href="https://github.com/vamsialladev/resort-activities-concierge/actions/runs/47278056164" rel="noopener noreferrer">CI run, December 4, 2026</a>; 56 at release), including every page through Streamlit's AppTest and the full guest → staff → guest round trip.</li>
         <li><strong>CI:</strong> ruff, pytest with a coverage gate, the retrieval gate (BM25 and hybrid), re-scoring the saved eval runs, pip-audit, a link check and gitleaks.</li>
         <li><strong>Data:</strong> Postgres on Neon with a small pool and a cold-start retry; SQLite when no database URL is set. Daily question and cost caps live in the database, so they hold across restarts.</li>
       </ul>
@@ -202,7 +202,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">11 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
-        <li>Host it on Streamlit Community Cloud and put the room QR codes on a test floor</li>
+        <li>Put the room QR codes on a test floor (the app is already live on Streamlit Community Cloud)</li>
         <li>Fix h11 for real: activity ages in the FAQ, or a rule to check the schedule first</li>
         <li>A <code>hotel_group_id</code> on every table with row-level security, for more than one hotel group</li>
       </ul>
