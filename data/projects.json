@@ -275,6 +275,10 @@
           "url": "https://stage11-serving-explorer.streamlit.app"
         },
         {
+          "label": "Watch the demo (2:05, AI-narrated)",
+          "url": "projects/support-draft-serving.html#demo"
+        },
+        {
           "label": "GitHub",
           "url": "https://github.com/vamsialladev/stage11-draft-serving-public"
         }
