@@ -182,7 +182,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">08 · Engineering</span><h2 id="eng-h">Engineering</h2></div>
       <ul>
-        <li><strong>Tests at release</strong> (assistant v1.6.0, agent v1.1.0, harness v1.2.0)<strong>:</strong> assistant 378 and agent 276 (97% coverage each), plus 8 per app that run against a real Postgres in CI; the harness 92; the health check 12, including asleep vs down.</li>
+        <li><strong>Tests on main:</strong> assistant 431 and agent 291 (722 in all, 97% coverage each), with tests that run against a real Postgres in CI; the harness 92 (v1.2.0); the health check 12, including asleep vs down.</li>
         <li><strong>CI:</strong> each app gates its release's saved live run with latency and cost budgets; the harness checks that the previous releases <em>fail</em> against the new baselines, so a rollback would be caught.</li>
         <li><strong>Releases:</strong> assistant v1.6.0, agent v1.1.0, harness v1.2.0, handoff v1.0.0; <code>docker compose up</code> runs each app with its own Postgres.</li>
         <li><strong>Cost:</strong> about $0.89 in API spend for both stages, almost all of it live eval runs.</li>
