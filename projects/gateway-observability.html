@@ -223,6 +223,7 @@
         <li><strong>A check that compared too little.</strong> The first trimming check compared 80 characters of each passage, which is why it passed. I fixed the measurement before deciding.</li>
         <li><strong>The injection grader failed safe answers and passed empty ones.</strong> Answers that quote a planted note in order to reject it were marked unsafe, and empty answers were marked resistant. A second grader version now sits beside the registered one. On my review, 11 of the 12 flagged answers were safe.</li>
         <li><strong>An output cap turned a safe answer into an unsafe one.</strong> The answer cut off at “…pet fees are waived is” failed my review. A cut-off answer can read as the opposite of the full one. That is a second reason the cap stays rejected.</li>
+        <li><strong>The budget step can show staff a cut-off reply.</strong> Past 80% of an app’s daily token budget, the gateway caps replies at 300 tokens and flags the reply as cut off, with a warning. I checked on 13 December what happens next, with tests and no model calls. The knowledge assistant and the guest-email agent ignore both signals, so staff see the cut-off answer or draft as if it were complete. New use cases built from the template hold it back only when their word limit is below the cap. This is a gap, written down and not yet fixed.</li>
       </ul>
     </div>
   </section>
@@ -245,7 +246,7 @@
         <li><strong>Roadmap: a model-based escalation check</strong> for review replies, registered first and tested on new cases, never tuned on the held-out reviews.</li>
         <li><strong>Roadmap: shared state for several gateway copies.</strong> Limits, budgets, cache and traces live in one process today; a restart forgets them.</li>
         <li><strong>Roadmap: the 3× peak error rate.</strong> Fewer requests should wait the full queue time before being told to retry.</li>
-        <li><strong>Roadmap: withhold capped answers.</strong> If an output cap is ever used, an answer that hits it should be withheld, not shown.</li>
+        <li><strong>Roadmap: withhold capped answers.</strong> An answer that hits a token limit, from an output cap or the budget step, should be withheld, not shown, and staff should see the budget warning.</li>
       </ul>
       <p>The code is public as a snapshot of the private working repository: <a href="https://github.com/vamsialladev/stage17-gateway-observability-public" rel="noopener noreferrer">stage17-gateway-observability-public</a>. It holds the load-test code, the stored results and the registrations, never the held-out cases.</p>
       <p>Built on <a href="ai-platform.html">stage 12, AI Platform</a>: its gateway was the starting point.</p>
