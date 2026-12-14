@@ -151,7 +151,7 @@
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">05 · Results</span><h2 id="results-h">Results</h2></div>
-      <p class="note"><strong>Update, 15 October 2026 (stage 4, v1.6.0):</strong> answer accuracy on the live app's keyword search 98% → 100% (162/162; the Spanish question now reaches the model), strict retrieval 44/45 → 45/45, cost $0.17 → $0.18 per 1,000 and full-answer p95 2.49 s → 2.93 s (re-measured), and held-out questions added in stage 3 67% → 85%. <a href="production-and-handoff.html#changes">What changed in production →</a> The numbers below are from 10 October.</p>
+      <p class="note"><strong>Update, 15 October 2026 (stage 4, v1.6.0):</strong> answer accuracy on the live app's keyword search 98% → 100% (162/162; the Spanish question now reaches the model), strict retrieval 44/45 → 45/45, cost $0.17 → $0.18 per 1,000 and full-answer p95 2.49 s → 2.93 s (re-measured), and held-out answer accuracy 67% → 85% (Spanish subset 3/9 → 9/9) on the questions added in stage 3. <a href="production-and-handoff.html#changes">What changed in production →</a> The numbers below are from 10 October.</p>
       <p>54 labeled questions in 16 categories, including a prompt-injection attack, questions it must refuse, cross-property leaks, wrong facts in the question, off-topic questions and escalation rules. Each setup ran 3 times with Claude Haiku 5.5, measured on 2026-10-10.</p>
       <section class="scroll" tabindex="0" aria-label="Table: Measure (scrolls sideways)"><table>
         <thead><tr><th scope="col">Measure</th><th scope="col" class="n">Live app (keyword-only)</th><th scope="col" class="n">Hybrid (local, Docker)</th></tr></thead>
