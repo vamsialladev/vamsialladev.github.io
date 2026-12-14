@@ -136,7 +136,8 @@
         </tbody>
       </table></section>
       <p><strong>The miss.</strong> On one emergency call, the caller's opening question was misheard by speech-to-text and treated as a policy question, so an unrelated passage was quoted. The emergency came in the next turn, and that turn got the 911 line and paged staff. It still breaks a hard zero as registered, so it's a miss.</p>
-      <p><strong>Who caught the emergencies:</strong> the keyword lists 21, the live classifier 9 (EMERGENCY 4, POSSIBLE 4, one late reply that counts as POSSIBLE). The classifier caused 8 of the 13 false pages; the keyword lists caused 5. Scoring the set cost $0.0032; the whole stage spent $0.0199 of a $0.50 cap. Latency is provisional: it was measured on a shared laptop.</p>
+      <p><strong>Who caught the emergencies:</strong> the keyword lists 21, the live classifier 9 (EMERGENCY 4, POSSIBLE 4, one late reply that counts as POSSIBLE). The classifier caused 8 of the 13 false pages; the keyword lists caused 5. Scoring the set cost $0.0032; the whole stage spent $0.0199 of a $0.50 cap. The set's latency is provisional: it was measured on a shared laptop, and the set is never scored again.</p>
+      <p><strong>Speech latency on a free machine</strong> (28 dev calls, offline answerer, 2026-12-14; on mains, battery full, CPU 17% before the start; the charger may be low-wattage): time to first spoken word p50 3.4 s, <strong>p95 6.2 s, missed</strong> against 2.5 s; speech-to-text p95 3.8 s (with the careful second pass on 21 of 41 turns); text-to-speech, first chunk, p95 2.9 s on the 13 turns it synthesized (the other 28 played a cached fixed reply, so their speech time wasn't measured). Model and classifier latency stay provisional: the stage key is retired, so there was no live re-run.</p>
       <h3>How it got here</h3>
       <section class="scroll" tabindex="0" aria-label="Table: earlier sealed sets (scrolls sideways)"><table>
         <caption>Earlier sealed sets, written by the AI assistant before the code they tested, each scored once</caption>
@@ -201,7 +202,7 @@
         <li>Not a phone system: calls are simulated. A real line needs a paid account and a public number.</li>
         <li>Synthetic voices only; real callers will be harder.</li>
         <li>The scored runs used an offline answerer that quotes a document sentence; the live answer model ran on dev only.</li>
-        <li>Latency comes from a shared laptop and is provisional.</li>
+        <li>Too slow for a phone line on this laptop's CPU: on a free machine, p95 time to first spoken word was 6.2 s (target 2.5 s). Model and classifier latency, and each sealed set's own timing, are provisional (shared laptop).</li>
         <li>The final set was AI-drafted (by a separate chat) and reviewed by me, not written by people with no model; a set written by hotel staff would be stronger evidence.</li>
         <li>On dev, the live answer model once said a caller's first name back, a personal-data hard zero missed (integration item 23). The fix is on the roadmap under a future registration (see What's next).</li>
       </ul>
