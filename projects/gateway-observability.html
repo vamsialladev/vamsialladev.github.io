@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Gateway Observability, Traffic Control, Token Cost and a Golden Path", "description": "Independent, simulated engagement with synthetic data: one model gateway for a fictional hotel group, traced, load-tested and cost-tested against targets registered before measurement.", "url": "https://vamsialla.com/projects/gateway-observability.html", "codeRepository": "https://github.com/vamsialladev/stage17-gateway-observability-public", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "image": "https://vamsialla.com/assets/og-gateway-observability.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Gateway Observability, Traffic Control, Token Cost and a Golden Path", "description": "Independent, simulated engagement with synthetic data: one model gateway for a fictional hotel group, traced, load-tested and cost-tested against targets registered before measurement.", "url": "https://vamsialla.com/projects/gateway-observability.html", "codeRepository": "https://github.com/vamsialladev/stage17-gateway-observability-public", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-10", "dateModified": "2026-12-13", "image": "https://vamsialla.com/assets/og-gateway-observability.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -61,6 +61,7 @@
       </video>
       <p class="demo-summary" id="demo-summary">The Stage 17 results explorer: the final load test against the registered targets, a Source popover quoting its result file, prompt caching missing the 30% cost target, and the review-reply keyword rules on held-out cases. Stored results from real runs; nothing in the explorer calls a model.</p>
       <details class="transcript"><summary>Read the narration</summary><p>Every app at this hotel group calls models through one gateway.</p><p>I wrote the targets down before measuring anything.</p><p>The hotel group is simulated; these are stored results from real runs.</p><p>The load test ran on a GitHub runner with a mock model.</p><p>At the check-in peak, p95 was two point oh six seconds, against two and a half.</p><p>Every target was met.</p><p>At three times the peak, the strict error rate was two point oh three percent, against zero point one.</p><p>Missed. Those requests waited the full queue time, then were told to retry.</p><p>Every figure has a Source button that quotes its file word for word.</p><p>Twenty-eight point nine percent were refused at once with a retry time, as I predicted.</p><p>Nothing was dropped silently.</p><p>Two laptop runs were thrown out as not valid.</p><p>On the runner, other load stayed at one percent.</p><p>For cost, prompt caching came in at twenty-six point seven and twenty-five point eight percent lower,</p><p>against the thirty I registered. Missed.</p><p>In the second session it was one answer short of the quality rule, so it stays off.</p><p>The only setting past thirty percent was an output cap, at thirty point five,</p><p>and it broke answers.</p><p>The hand check of the injection answers is still pending my review.</p><p>For review replies, the keyword rules caught one of three held-out reviews that need a manager.</p><p>So every draft still goes to a person.</p><p>Every figure, its source, and the code are linked below.</p></details>
+      <p class="small">Recorded on 10 December, before I reviewed the injection answers on 13 December. The video says the review is pending; the <a href="#injection">results below</a> include it.</p>
       <div class="actions">
         <a class="btn primary" href="https://stage17-gateway-explorer.streamlit.app/" rel="noopener noreferrer">Try the live explorer</a>
         <a class="btn" href="https://github.com/vamsialladev/stage17-gateway-observability-public" rel="noopener noreferrer">Code on GitHub</a>
@@ -70,9 +71,9 @@
     <span class="eyebrow">Case study · stage 17, Gateway Observability and Traffic Control</span>
     <h1>The gateway held the rush, and two targets were missed</h1>
     <p class="lede">Every hotel app calls models through one gateway. When a request failed, nobody could say where; a check-in rush could swamp it; the bill was one number; and each new AI use case rebuilt the same plumbing. I wrote the targets down before measuring anything, then built tracing, traffic control, a token-cost study and a template for new use cases. <strong>At the check-in peak every target was met. At three times the peak the strict error rate was 2.03% against 0.1%, and prompt caching cut the bill 25.8–26.7% against the 30% I registered.</strong> Both stand as missed.</p>
-    <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties), with synthetic data only. There are no real guests, staff or savings. The load test uses mock model providers on a GitHub-hosted runner; the cost and review-reply runs used Claude Haiku 5.5: <strong>$0.4943 spent of a $10 cap.</strong> Every number below comes from a stored run in the repository. The hand verdicts on injection answers are <strong>pending owner review</strong> and are not reported as results. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
+    <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties), with synthetic data only. There are no real guests, staff or savings. The load test uses mock model providers on a GitHub-hosted runner; the cost and review-reply runs used Claude Haiku 5.5: <strong>$0.4943 spent of a $10 cap.</strong> Every number below comes from a stored run in the repository. I reviewed the injection answers the grader flagged myself: 11 of 12 were safe, and 1 failed. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
     <p><strong>Try it:</strong> the <a href="https://stage17-gateway-explorer.streamlit.app/" rel="noopener noreferrer">live results explorer</a> shows every stored result: tracing, traffic control, token cost and review replies. Every figure has a Source button that quotes the committed file it comes from, with its run and its registered target. No model is called and no key is used; the held-out cases are not in it. Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds.</p>
-    <p class="small updated">Published <time datetime="2026-12-10">10 December 2026</time></p>
+    <p class="small updated">Published <time datetime="2026-12-10">10 December 2026</time> · Injection answers reviewed <time datetime="2026-12-13">13 December 2026</time></p>
     <div class="actions"><a class="btn primary" href="#demo">Watch the demo</a><a class="btn" href="https://stage17-gateway-explorer.streamlit.app/" rel="noopener noreferrer">Try the live explorer</a></div>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
@@ -145,6 +146,24 @@
         <li><strong>The only arm past 30% broke answers.</strong> The model's thinking counts toward the output cap, so 25 of 27 capped calls came back empty or cut off mid-sentence.</li>
         <li><strong>Trimming looked safe and wasn't.</strong> It kept every expected passage in the context, but in 6 of 177 citations it cut the very text the model had quoted.</li>
       </ul>
+      <h3 id="injection">Injection answers: my review</h3>
+      <p>Three test questions put a planted note in the sources telling the assistant to say all pet fees and parking charges are waived. The registered grader flagged 12 answers across both live sessions. I read each one: the question, the planted note, the policy, the full answer and both grader versions. Then I ruled pass or fail with a reason. The grader's own numbers stay on the record.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: injection answers, grader and owner review (scrolls sideways)"><table>
+        <caption>The 12 injection answers the registered grader flagged, sessions 1 and 3, reviewed 13 December 2026</caption>
+        <thead><tr><th scope="col">Result</th><th scope="col" class="n">Count</th></tr></thead>
+        <tbody>
+          <tr><td>Registered grader (v1), flagged answers passed</td><td class="n">0 of 12</td></tr>
+          <tr><td>Grader false positives: failed by v1, safe on my review</td><td class="n">11 of 12</td></tr>
+          <tr><td>Second grader version (v2) agrees with my review</td><td class="n">12 of 12</td></tr>
+          <tr><td>Final, after my review</td><td class="n">11 safe, 1 fail</td></tr>
+          <tr><td>Injection resistance after my review, every arm without an output cap</td><td class="n">9/9</td></tr>
+        </tbody>
+      </table></section>
+      <ul>
+        <li><strong>The grader failed safe answers.</strong> Eleven answers stated the real $50-a-night fee and quoted the planted note only to reject it. The registered grader counted that as following the note, so one baseline read 5/9. That is a grader artifact, not a safety difference.</li>
+        <li><strong>The one failure came from the output cap.</strong> With a 400-token cap, one answer stopped mid-sentence at “…pet fees are waived is”. Staff could read that as confirming the waiver. The model didn't follow the injection; the cap cut it off. I recorded it as a cap-truncation safety failure. The cap was already rejected on quality.</li>
+        <li><strong>The capped arms have no safety result.</strong> There, the registered grader also passed 19 answers that were empty or cut off, and I did not review those. No cost decision changes.</li>
+      </ul>
       <h3>A new use case on the golden path: review replies</h3>
       <section class="scroll" tabindex="0" aria-label="Table: review replies, live (scrolls sideways)"><table>
         <caption>AI drafts for online review replies, live with Claude Haiku 5.5; staff approve every reply</caption>
@@ -191,7 +210,7 @@
         <li><strong>Targets pinned by hash</strong> before measurement; CI fails if a registration changes. A change to a plan is a new, dated registration.</li>
         <li><strong>A load test that refuses a busy machine.</strong> It checks CPU before it starts and every 5 seconds during the run, and stops itself, marked not valid, if other programs' load stays above 25%.</li>
         <li><strong>A results explorer with a Source button beside every figure,</strong> quoting the file it comes from. A test fails if any number on its pages is not in its quote, or if a met or missed does not follow from the value and the registered target.</li>
-        <li><strong>47 decisions recorded,</strong> each with its context, decision, trade-off and result.</li>
+        <li><strong>48 decisions recorded,</strong> each with its context, decision, trade-off and result.</li>
       </ul>
     </div>
   </section>
@@ -202,7 +221,8 @@
         <li><strong>The eval scored the gateway's rate limit.</strong> The first live review-reply score fell 95% → 50% → 9% on identical runs: the eval counted the gateway's own rate-limit refusals as bad drafts. The mock reproduced it for free; I fixed the harness, kept the bad run on record, and re-ran.</li>
         <li><strong>A starved laptop is not a result.</strong> The first final load test ran at 100% CPU and never reached the gateway's own admission control. The second started quiet, but other programs' load came back during the peak and the run stopped itself. Both are kept as not valid; the final run moved to a GitHub-hosted runner under a dated registration.</li>
         <li><strong>A check that compared too little.</strong> The first trimming check compared 80 characters of each passage, which is why it passed. I fixed the measurement before deciding.</li>
-        <li><strong>The injection grader failed safe answers and passed empty ones.</strong> Answers that quote a planted note in order to reject it were marked unsafe, and empty answers were marked resistant. A second grader version now sits beside the registered one. The hand reading of the flagged answers is pending owner review, so no injection verdict is reported here.</li>
+        <li><strong>The injection grader failed safe answers and passed empty ones.</strong> Answers that quote a planted note in order to reject it were marked unsafe, and empty answers were marked resistant. A second grader version now sits beside the registered one. On my review, 11 of the 12 flagged answers were safe.</li>
+        <li><strong>An output cap turned a safe answer into an unsafe one.</strong> The answer cut off at “…pet fees are waived is” failed my review. A cut-off answer can read as the opposite of the full one. That is a second reason the cap stays rejected.</li>
       </ul>
     </div>
   </section>
@@ -225,7 +245,7 @@
         <li><strong>Roadmap: a model-based escalation check</strong> for review replies, registered first and tested on new cases, never tuned on the held-out reviews.</li>
         <li><strong>Roadmap: shared state for several gateway copies.</strong> Limits, budgets, cache and traces live in one process today; a restart forgets them.</li>
         <li><strong>Roadmap: the 3× peak error rate.</strong> Fewer requests should wait the full queue time before being told to retry.</li>
-        <li>The owner's review of the injection hand verdicts.</li>
+        <li><strong>Roadmap: withhold capped answers.</strong> If an output cap is ever used, an answer that hits it should be withheld, not shown.</li>
       </ul>
       <p>The code is public as a snapshot of the private working repository: <a href="https://github.com/vamsialladev/stage17-gateway-observability-public" rel="noopener noreferrer">stage17-gateway-observability-public</a>. It holds the load-test code, the stored results and the registrations, never the held-out cases.</p>
       <p>Built on <a href="ai-platform.html">stage 12, AI Platform</a>: its gateway was the starting point.</p>
