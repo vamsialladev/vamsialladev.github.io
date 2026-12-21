@@ -12,7 +12,10 @@ the rest. A refused image can look like a horizontal scrollbar.
 For each page, width (375, 1280) and color scheme (light, dark) it fails on:
 - any axe-core violation (WCAG 2.0/2.1 A and AA rules),
 - a horizontal scrollbar (content wider than the viewport),
-- a console error or a Content-Security-Policy violation from this site (third-party network noise is ignored).
+- a console error or a Content-Security-Policy violation from this site,
+- one of this site's own files (image, CSS, JS, font, data) that does not load. Files on other sites are ignored.
+
+An image that loads only on scrolling is not requested unless it is near the first screen, so it is not covered.
 
 axe is run with page.evaluate, which the page's CSP does not block, so the CSP stays fully enforced.
 """
@@ -27,6 +30,7 @@ from concurrent.futures import ProcessPoolExecutor
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from playwright.sync_api import sync_playwright
 
@@ -52,6 +56,10 @@ def own_error(text: str, base: str) -> bool:
     return not any(t in text for t in third_party)
 
 
+def own_file(url: str, base: str) -> bool:
+    return urlsplit(url)[:2] == urlsplit(base)[:2]
+
+
 class Server(ThreadingHTTPServer):
     request_queue_size = 128
 
@@ -75,6 +83,11 @@ def check(base: str, axe: str, combo: tuple[str, int]) -> list[dict]:
             errors: list[str] = []
             page.on("console", lambda m, e=errors: e.append(m.text) if m.type == "error" else None)
             page.on("pageerror", lambda exc, e=errors: e.append(f"pageerror: {exc}"))
+            missing: list[str] = []
+            page.on("requestfailed", lambda q, m=missing: m.append(f"{q.url} ({q.failure})")
+                    if own_file(q.url, base) else None)
+            page.on("response", lambda a, m=missing: m.append(f"{a.url} (HTTP {a.status})")
+                    if a.status >= 400 and own_file(a.url, base) else None)
             page.goto(f"{base}/{rel}", wait_until="load")
             page.evaluate(axe_src + "\n;0")
             axe_found = page.evaluate(
@@ -83,11 +96,12 @@ def check(base: str, axe: str, combo: tuple[str, int]) -> list[dict]:
                 " target: v.nodes[0] && v.nodes[0].target.join(' ')})); }", TAGS)
             overflow = page.evaluate("document.documentElement.scrollWidth - window.innerWidth")
             own = [e for e in errors if own_error(e, base)]
-            ok = not axe_found and overflow <= 1 and not own
+            ok = not axe_found and overflow <= 1 and not own and not missing
             results.append({"page": rel, "width": width, "scheme": scheme, "axe": axe_found,
-                            "overflow_px": overflow, "console_errors": own, "ok": ok})
+                            "overflow_px": overflow, "console_errors": own, "missing_files": missing, "ok": ok})
             if not ok:
-                print(f"FAIL {rel} {width}px {scheme}: axe={axe_found} overflow={overflow}px errors={own}", flush=True)
+                print(f"FAIL {rel} {width}px {scheme}: axe={axe_found} overflow={overflow}px errors={own} "
+                      f"missing={missing}", flush=True)
             page.close()
         browser.close()
     return results
