@@ -3,6 +3,12 @@
 Usage (CI serves the checkout on port 8080 first):
     python scripts/browser_check.py --base http://localhost:8080 --axe node_modules/axe-core/axe.min.js
 
+On your own computer, let it serve the site itself and use two browsers:
+    python scripts/browser_check.py --serve --jobs 2 --axe path/to/axe.min.js
+
+--serve matters with more than one browser: `python -m http.server` keeps only 5 connections waiting and refuses
+the rest. A refused image can look like a horizontal scrollbar.
+
 For each page, width (375, 1280) and color scheme (light, dark) it fails on:
 - any axe-core violation (WCAG 2.0/2.1 A and AA rules),
 - a horizontal scrollbar (content wider than the viewport),
@@ -16,6 +22,10 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import threading
+from concurrent.futures import ProcessPoolExecutor
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
@@ -42,44 +52,75 @@ def own_error(text: str, base: str) -> bool:
     return not any(t in text for t in third_party)
 
 
-def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--base", default="http://localhost:8080")
-    ap.add_argument("--axe", required=True)
-    ap.add_argument("--json", help="write every result to this file")
-    args = ap.parse_args()
-    axe_src = Path(args.axe).read_text(encoding="utf-8")
-    results, failures = [], 0
+class Server(ThreadingHTTPServer):
+    request_queue_size = 128
+
+
+class Quiet(SimpleHTTPRequestHandler):
+    def log_message(self, *args: object) -> None:
+        pass
+
+
+def check(base: str, axe: str, combo: tuple[str, int]) -> list[dict]:
+    """Check every page in one browser, for one color scheme and width."""
+    scheme, width = combo
+    axe_src = Path(axe).read_text(encoding="utf-8")
+    results = []
     with sync_playwright() as p:
         browser = p.chromium.launch()
-        for scheme in SCHEMES:
-            for width in WIDTHS:
-                ctx = browser.new_context(viewport={"width": width, "height": 900}, color_scheme=scheme,
-                                          reduced_motion="reduce")
-                for rel in pages():
-                    page = ctx.new_page()
-                    errors: list[str] = []
-                    page.on("console", lambda m, e=errors: e.append(m.text) if m.type == "error" else None)
-                    page.on("pageerror", lambda exc, e=errors: e.append(f"pageerror: {exc}"))
-                    page.goto(f"{args.base}/{rel}", wait_until="load")
-                    page.evaluate(axe_src + "\n;0")
-                    axe = page.evaluate(
-                        "async (tags) => { const r = await axe.run(document, {runOnly: {type: 'tag', values: tags}});"
-                        " return r.violations.map(v => ({id: v.id, impact: v.impact, nodes: v.nodes.length,"
-                        " target: v.nodes[0] && v.nodes[0].target.join(' ')})); }", TAGS)
-                    overflow = page.evaluate("document.documentElement.scrollWidth - window.innerWidth")
-                    own = [e for e in errors if own_error(e, args.base)]
-                    ok = not axe and overflow <= 1 and not own
-                    failures += not ok
-                    results.append({"page": rel, "width": width, "scheme": scheme, "axe": axe,
-                                    "overflow_px": overflow, "console_errors": own, "ok": ok})
-                    if not ok:
-                        print(f"FAIL {rel} {width}px {scheme}: axe={axe} overflow={overflow}px errors={own}")
-                    page.close()
-                ctx.close()
+        ctx = browser.new_context(viewport={"width": width, "height": 900}, color_scheme=scheme,
+                                  reduced_motion="reduce")
+        for rel in pages():
+            page = ctx.new_page()
+            errors: list[str] = []
+            page.on("console", lambda m, e=errors: e.append(m.text) if m.type == "error" else None)
+            page.on("pageerror", lambda exc, e=errors: e.append(f"pageerror: {exc}"))
+            page.goto(f"{base}/{rel}", wait_until="load")
+            page.evaluate(axe_src + "\n;0")
+            axe_found = page.evaluate(
+                "async (tags) => { const r = await axe.run(document, {runOnly: {type: 'tag', values: tags}});"
+                " return r.violations.map(v => ({id: v.id, impact: v.impact, nodes: v.nodes.length,"
+                " target: v.nodes[0] && v.nodes[0].target.join(' ')})); }", TAGS)
+            overflow = page.evaluate("document.documentElement.scrollWidth - window.innerWidth")
+            own = [e for e in errors if own_error(e, base)]
+            ok = not axe_found and overflow <= 1 and not own
+            results.append({"page": rel, "width": width, "scheme": scheme, "axe": axe_found,
+                            "overflow_px": overflow, "console_errors": own, "ok": ok})
+            if not ok:
+                print(f"FAIL {rel} {width}px {scheme}: axe={axe_found} overflow={overflow}px errors={own}", flush=True)
+            page.close()
         browser.close()
+    return results
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    where = ap.add_mutually_exclusive_group()
+    where.add_argument("--base", default="http://localhost:8080")
+    where.add_argument("--serve", action="store_true", help="serve this checkout on a free port during the check")
+    ap.add_argument("--axe", required=True)
+    ap.add_argument("--jobs", type=int, default=1, help="browsers to run at the same time (default 1)")
+    ap.add_argument("--json", help="write every result to this file")
+    args = ap.parse_args()
+    server = None
+    if args.serve:
+        server = Server(("127.0.0.1", 0), partial(Quiet, directory=str(ROOT)))
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        args.base = f"http://127.0.0.1:{server.server_address[1]}"
+    run = partial(check, args.base, args.axe)
+    combos = [(scheme, width) for scheme in SCHEMES for width in WIDTHS]
+    if args.jobs > 1:
+        with ProcessPoolExecutor(args.jobs) as pool:
+            parts = list(pool.map(run, combos))
+    else:
+        parts = [run(c) for c in combos]
+    if server:
+        server.shutdown()
+    results = [row for part in parts for row in part]
+    failures = sum(not row["ok"] for row in results)
     n = len(results)
-    print(f"{n - failures}/{n} page checks passed ({len(pages())} pages x {len(WIDTHS)} widths x {len(SCHEMES)} schemes)")
+    print(f"{n - failures}/{n} page checks passed "
+          f"({len(pages())} pages x {len(WIDTHS)} widths x {len(SCHEMES)} schemes)")
     if args.json:
         Path(args.json).write_text(json.dumps(results, indent=1), encoding="utf-8")
     return 1 if failures else 0
