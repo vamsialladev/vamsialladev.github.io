@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Should a reconciliation product sell a more accurate model at a premium? | Case study | Vamsi Alla</title>
+<meta name="description" content="Independent, simulated decision with synthetic data: a better matching model earns the same $5,250 per 5,000 payments as the cheaper one, so the answer is to hold and test.">
+<link rel="canonical" href="https://vamsialla.com/projects/reconciliation-product.html">
+<meta property="og:title" content="Should a reconciliation product sell a more accurate model at a premium? | Case study | Vamsi Alla">
+<meta property="og:description" content="Independent, simulated decision with synthetic data: a better matching model earns the same $5,250 per 5,000 payments as the cheaper one, so the answer is to hold and test.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vamsialla.com/projects/reconciliation-product.html">
+<meta property="og:site_name" content="Vamsi Alla">
+<meta property="og:image" content="https://vamsialla.com/assets/og-reconciliation-product.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Reconciliation product case study: contribution of $5,250 with either model; 324 of 424 payments decided by rules alone; 34% of new accounts active in week four; $0 spent">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Should a reconciliation product sell a more accurate model at a premium? | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent, simulated decision with synthetic data: a better matching model earns the same $5,250 per 5,000 payments as the cheaper one, so the answer is to hold and test.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-reconciliation-product.png">
+<meta name="twitter:image:alt" content="Reconciliation product case study: contribution of $5,250 with either model; 324 of 424 payments decided by rules alone; 34% of new accounts active in week four; $0 spent">
+<meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Notes | Vamsi Alla" href="https://vamsialla.com/feed.xml">
+<link rel="preconnect" href="https://gc.zgo.at">
+<link rel="preconnect" href="https://vamsialla.goatcounter.com">
+<link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Should a reconciliation product sell a more accurate model at a premium?", "description": "Independent, simulated decision with synthetic data: a better matching model earns the same $5,250 per 5,000 payments as the cheaper one, so the answer is to hold and test.", "url": "https://vamsialla.com/projects/reconciliation-product.html", "programmingLanguage": "Python", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "image": "https://vamsialla.com/assets/og-reconciliation-product.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="brand-name">Vamsi Alla</span><span class="brand-tag">Build · Measure · Ship · Share</span></a>
+    <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><span class="more-title" aria-hidden="true">More</span><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li></ul></li><!--/s:nav--></ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="narrow">
+    <p class="crumb"><a href="../projects.html">Projects</a> › AI Product and Commercial Strategy</p>
+    <span class="eyebrow">Case study · stage 23</span>
+    <h1>Should a reconciliation product sell a more accurate model at a premium?</h1>
+    <p class="meta">Published <time datetime="2026-12-20">December 20, 2026</time> · Last updated <time datetime="2026-12-20">December 20, 2026</time></p>
+    <p class="lede"><strong>In 30 seconds:</strong> not yet. The new model settles 94% of payments instead of 85%, but it costs $0.65 a try instead of $0.20. For 5,000 payments both leave the same $5,250. So the decision is to hold the upgrade, test the model unseen on the payments that plain rules cannot decide, and spend the next product money on the first month, where most new customers are lost.</p>
+    <p class="note">Independent project: a simulated decision with synthetic data. Meridian Global Group, its product Ledgerline, and every customer, person and price here are fictional. The leadership roles are simulated, not titles I hold. No model provider was called and nothing was spent. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
+    <p class="small">The code and saved reports are not public yet. Each section names the report its numbers come from, and those names will become links when the repository is published. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
+    <section id="brief" aria-labelledby="brief-h">
+      <h2 id="brief-h">Two-minute executive brief</h2>
+      <p><strong>Decision asked for:</strong> approve $56,491 for two tests, and hold the premium launch. That is $20,491 for a four-week shadow test of the model and $36,000 for an onboarding experiment.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: the options and what each is worth (scrolls sideways)"><table>
+        <caption>The options, compared with today (synthetic · projected)</caption>
+        <thead><tr><th scope="col">Option</th><th scope="col">What it is worth</th><th scope="col">Decision</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Hold, and test the model on leftovers</th><td>$3,028 to $17,802 a month, depending on wrong matches. Only $1,602 is cash; the rest is analyst time</td><td>Chosen</td></tr>
+          <tr><th scope="row">Launch the model on every payment</th><td>$0 a month, and $16,200 a month less cash</td><td>Rejected</td></tr>
+          <tr><th scope="row">Pilot with customers now</th><td>Opens when the model costs $0.59 a try or less</td><td>Later, by rule</td></tr>
+          <tr><th scope="row">Drop the model</th><td>Saves nothing now and gives up the option</td><td>Rejected</td></tr>
+          <tr><th scope="row">Raise the price without the model</th><td>$5,712 a month, if customers accept it. None has been asked</td><td>Its own test</td></tr>
+        </tbody>
+      </table></section>
+      <ul>
+        <li><strong>Main risk:</strong> wrong matches. In a test built to provoke them, the new model made 6 and the current one made 2.</li>
+        <li><strong>Needed from finance:</strong> agreement that released analyst time is not counted as cash.</li>
+        <li><strong>Needed from operations:</strong> a time study, because nobody has timed how long a failed match takes to fix.</li>
+        <li><strong>Next review:</strong> February 15, 2027 on the project's simulated calendar.</li>
+      </ul>
+      <p class="small">Source: <code>reports/stage-23/business_case.json</code>, <code>premium.json</code>, <code>comparison.json</code>, <code>matching.json</code>; decision DEC-230001 in <code>exports/stage-23/decisions.json</code>.</p>
+    </section>
+    <section id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Demo</h2>
+      <!-- DEMO VIDEO: Stage 23, Ledgerline: hold verdict, edit the cost to $0.20, customer challenge in Spanish, correction by a second reviewer -->
+      <p>There is no recording and no hosted app yet. The working app runs on one computer. It shows the decision, lets you change the assumptions, and takes a customer's challenge through to a correction.</p>
+    </section>
+  </div>
+  <section class="section" id="problem" aria-labelledby="problem-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">01 · Problem</span><h2 id="problem-h">Problem</h2></div>
+      <p>Ledgerline matches the payments on a business's bank statement to the settlements from its payment processor. When the match fails, a person has to find the answer. Three groups feel it:</p>
+      <ul>
+        <li><strong>Analysts:</strong> 9,000 of 60,000 payments a month need a person. That is about 776 hours, or $324,000 a year. It is the full working time of the six analysts.</li>
+        <li><strong>Customers' finance teams:</strong> after the first working day on the test ledger, 53 of 424 payments were still open. They held $32,399 of $294,883.</li>
+        <li><strong>New customers:</strong> 400 of 607 new accounts were gone by week four.</li>
+      </ul>
+      <p>The growth team's answer was a better model, sold at a premium. That sounds right until someone works out what each extra match costs.</p>
+      <p class="small">The first point is synthetic · projected; the other two are synthetic · measured. Source: <code>reports/stage-23/business_case.json</code>, <code>outcome_counts.json</code>, <code>cohorts.json</code>.</p>
+    </div>
+  </section>
+  <section class="section" id="approach" aria-labelledby="approach-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">02 · Approach</span><h2 id="approach-h">Approach</h2></div>
+      <ul>
+        <li><strong>Rules before models.</strong> If the reference and the amount agree, the payment is settled with no model at all.</li>
+        <li><strong>One workload, two models.</strong> Both see the same payments. The right answers are kept in a separate file that neither can read.</li>
+        <li><strong>One money rule.</strong> Contribution is successful matches times price, less every try times its cost, less every failure times its rework cost. It leaves out overhead, so it is not profit.</li>
+        <li><strong>Uncertain means a person.</strong> A close call goes to an analyst. It is never matched automatically.</li>
+        <li><strong>The customer can disagree.</strong> A customer can challenge a match in English or Spanish, or ask for a person. A reviewer who did not make the match decides, and the first decision stays on record.</li>
+        <li><strong>Plans fixed before results.</strong> The experiment plan is locked before the run. If anyone changes it, the experiment refuses to start.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="architecture" aria-labelledby="arch-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">03 · Architecture</span><h2 id="arch-h">How a payment moves through it</h2></div>
+      <figure class="diagram">
+        <ol class="flow">
+          <li>Two payment files arrive: bank and processor<span class="why">A damaged row is set aside with a reason, and the rest carry on. If the processor file is missing, payments stay open with their value. They never count as zero.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Plain rules<span class="why">Same reference and amount, a processor fee, a payment in two parts, a reversal, or a duplicate line.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>A matching model scores what is left<span class="why">On amount, date and payee name.</span></li>
+          <li class="branch">Confident: matched automatically</li>
+          <li class="branch">Not sure: an analyst decides<span class="why">Payments with no believable match become exceptions.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>The customer sees the match and can challenge it<span class="why">Sending the same challenge twice has one effect.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>An independent reviewer keeps or corrects the match<span class="why">The server refuses anyone who took part in the first decision. A payment of $2,000 or more needs a second reviewer to apply the correction.</span></li>
+        </ol>
+        <figcaption class="small">Every step is added to a log that cannot be edited, so a restart picks up where it stopped.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="section" id="results" aria-labelledby="results-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Results</h2></div>
+      <h3>The better model earns nothing extra</h3>
+      <section class="scroll" tabindex="0" aria-label="Table: contribution for the current and new model (scrolls sideways)"><table>
+        <caption>5,000 payments through each model at the planning rates (synthetic · projected)</caption>
+        <thead><tr><th scope="col">Line</th><th scope="col" class="n">Current model</th><th scope="col" class="n">New model</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Settled correctly</th><td class="n">4,250 (85%)</td><td class="n">4,700 (94%)</td></tr>
+          <tr><th scope="row">Revenue at $2.00 each</th><td class="n">$8,500</td><td class="n">$9,400</td></tr>
+          <tr><th scope="row">Model cost</th><td class="n">$1,000</td><td class="n">$3,250</td></tr>
+          <tr><th scope="row">Rework at $3.00 each</th><td class="n">$2,250</td><td class="n">$900</td></tr>
+          <tr><th scope="row">Contribution</th><td class="n"><strong>$5,250</strong></td><td class="n"><strong>$5,250</strong></td></tr>
+        </tbody>
+      </table></section>
+      <p>If the new model cost $0.20 a try, it would contribute $7,500, and the answer would change to a limited pilot, subject to quality checks.</p>
+      <p class="small">Source: <code>reports/stage-23/comparison.json</code>, <code>comparison_cheaper.json</code>.</p>
+      <h3>More matches, and more wrong ones</h3>
+      <p>Both matchers also ran on 424 synthetic payments with known answers. Rules alone decided 324 of them: 320 settled, and 4 sent straight to a person.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: what each matcher did with 424 payments (scrolls sideways)"><table>
+        <caption>What happened to 424 payments (synthetic · measured)</caption>
+        <thead><tr><th scope="col">Result</th><th scope="col" class="n">Current</th><th scope="col" class="n">New</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Settled correctly with no person</th><td class="n">332</td><td class="n">368</td></tr>
+          <tr><th scope="row">Needed a person</th><td class="n">90</td><td class="n">50</td></tr>
+          <tr><th scope="row">Matched wrongly</th><td class="n">2</td><td class="n">6</td></tr>
+        </tbody>
+      </table></section>
+      <p>I planted six lookalike companies to see whether the controls would notice. The new matcher fell for all six, and one was a payment of $2,000 or more. Treat this as a warning, not a forecast. No matcher could settle more than 376 of the 424, because in the rest the settlement is missing or two are identical.</p>
+      <p>A simulated experiment at the planning rates reached the same answer. The new model's extra contribution was $115 per 5,000 payments, with a 95% range from −$182 to $412. It also failed two safety limits on wrong matches. The locked rule said: do not ship.</p>
+      <p class="small">Source: <code>reports/stage-23/matching.json</code>, <code>experiment.json</code>.</p>
+      <h3>The larger loss is in the first month</h3>
+      <p>Weekly sign-ups doubled in twelve weeks, from 33 to 68. By week four, 34% of new accounts were still active. Of the 400 lost, 380 were self-serve accounts with no bank feed, and 280 of those never got a first reconciled statement.</p>
+      <figure class="shot">
+        <svg viewBox="0 0 420 270" width="520" height="334" role="img" aria-label="Line chart of new accounts still active each week. In week four: enterprise 100%, mid-market 73%, self-serve 27%. The table below has every value." font-size="14"><line x1="46" x2="328" y1="226" y2="226" stroke="var(--line)"/><text x="40" y="230" text-anchor="end" fill="var(--muted)">0%</text><line x1="46" x2="328" y1="172.5" y2="172.5" stroke="var(--line)"/><text x="40" y="176.5" text-anchor="end" fill="var(--muted)">25%</text><line x1="46" x2="328" y1="119.0" y2="119.0" stroke="var(--line)"/><text x="40" y="123.0" text-anchor="end" fill="var(--muted)">50%</text><line x1="46" x2="328" y1="65.5" y2="65.5" stroke="var(--line)"/><text x="40" y="69.5" text-anchor="end" fill="var(--muted)">75%</text><line x1="46" x2="328" y1="12" y2="12" stroke="var(--line)"/><text x="40" y="16" text-anchor="end" fill="var(--muted)">100%</text><text x="46.0" y="244" text-anchor="middle" fill="var(--muted)">0</text><text x="81.2" y="244" text-anchor="middle" fill="var(--muted)">1</text><text x="116.5" y="244" text-anchor="middle" fill="var(--muted)">2</text><text x="151.8" y="244" text-anchor="middle" fill="var(--muted)">3</text><text x="187.0" y="244" text-anchor="middle" fill="var(--muted)">4</text><text x="222.2" y="244" text-anchor="middle" fill="var(--muted)">5</text><text x="257.5" y="244" text-anchor="middle" fill="var(--muted)">6</text><text x="292.8" y="244" text-anchor="middle" fill="var(--muted)">7</text><text x="328.0" y="244" text-anchor="middle" fill="var(--muted)">8</text><text x="187.0" y="264" text-anchor="middle" fill="var(--muted)">Weeks since sign-up</text><polyline fill="none" stroke="var(--muted)" stroke-width="2" stroke-dasharray="2 3" points="46.0,12.0 81.2,12.0 116.5,12.0 151.8,12.0 187.0,12.0 222.2,12.0 257.5,12.0 292.8,12.0 328.0,12.0"/><text x="336.0" y="17.0" fill="var(--ink)" font-weight="400">Enterprise</text><polyline fill="none" stroke="var(--muted)" stroke-width="2" stroke-dasharray="6 4" points="46.0,12.0 81.2,32.2 116.5,43.8 151.8,61.2 187.0,69.8 222.2,76.8 257.5,78.4 292.8,84.8 328.0,101.6"/><text x="336.0" y="106.6" fill="var(--ink)" font-weight="400">Mid-market</text><circle cx="187.0" cy="69.8" r="4.5" fill="var(--muted)"/><text x="195.0" y="61.8" fill="var(--ink)">73%</text><polyline fill="none" stroke="var(--primary)" stroke-width="3" points="46.0,12.0 81.2,84.3 116.5,121.3 151.8,145.9 187.0,168.1 222.2,176.9 257.5,190.2 292.8,196.9 328.0,204.1"/><text x="336.0" y="209.1" fill="var(--ink)" font-weight="700">Self-serve</text><circle cx="187.0" cy="168.1" r="4.5" fill="var(--primary)"/><text x="195.0" y="160.1" fill="var(--ink)">27%</text></svg>
+        <figcaption>Share of new accounts still active, by week since sign-up. Synthetic · measured. Weeks 5 to 8 use only the sign-up weeks followed that long.</figcaption>
+      </figure>
+      <section class="scroll" tabindex="0" aria-label="Table: accounts still active each week by customer group (scrolls sideways)"><table>
+        <caption>The same numbers: accounts still active out of accounts followed</caption>
+        <thead><tr><th scope="col">Week</th><th scope="col" class="n">Enterprise</th><th scope="col" class="n">Mid-market</th><th scope="col" class="n">Self-serve</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">0</th><td class="n">12 of 12 (100%)</td><td class="n">74 of 74 (100%)</td><td class="n">521 of 521 (100%)</td></tr>
+          <tr><th scope="row">1</th><td class="n">12 of 12 (100%)</td><td class="n">67 of 74 (91%)</td><td class="n">345 of 521 (66%)</td></tr>
+          <tr><th scope="row">2</th><td class="n">12 of 12 (100%)</td><td class="n">63 of 74 (85%)</td><td class="n">255 of 521 (49%)</td></tr>
+          <tr><th scope="row">3</th><td class="n">12 of 12 (100%)</td><td class="n">57 of 74 (77%)</td><td class="n">195 of 521 (37%)</td></tr>
+          <tr><th scope="row">4</th><td class="n">12 of 12 (100%)</td><td class="n">54 of 74 (73%)</td><td class="n">141 of 521 (27%)</td></tr>
+          <tr><th scope="row">5</th><td class="n">11 of 11 (100%)</td><td class="n">46 of 66 (70%)</td><td class="n">106 of 462 (23%)</td></tr>
+          <tr><th scope="row">6</th><td class="n">10 of 10 (100%)</td><td class="n">40 of 58 (69%)</td><td class="n">68 of 406 (17%)</td></tr>
+          <tr><th scope="row">7</th><td class="n">9 of 9 (100%)</td><td class="n">33 of 50 (66%)</td><td class="n">48 of 353 (14%)</td></tr>
+          <tr><th scope="row">8</th><td class="n">8 of 8 (100%)</td><td class="n">25 of 43 (58%)</td><td class="n">31 of 303 (10%)</td></tr>
+        </tbody>
+      </table></section>
+      <p>This shows where customers leave, not why. No customer was interviewed. So the proposal is an experiment: offer guided bank-feed setup in the first session, with 338 accounts in each group. It is planned and locked, and it has not been run.</p>
+      <p class="small">Source: <code>reports/stage-23/cohorts.json</code>, <code>onboarding_plan.json</code>.</p>
+    </div>
+  </section>
+  <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">05 · The decision and who disagreed</span><h2 id="tradeoffs-h">The decision and who disagreed</h2></div>
+      <p>Everyone in this story is simulated. The disagreements are the kind I would expect in the room.</p>
+      <ul>
+        <li><strong>The growth lead wanted the premium now.</strong> Charging the 14 enterprise customers 20% more would add $6,317 a month. But $5,712 of that comes from the price rise alone, and nothing comes from the model alone. If about 35% of those customers left, the gain would be gone. The growth lead accepted a separate price test with a date, and kept one objection on record: waiting costs a quarter.</li>
+        <li><strong>The finance partner questioned the onboarding test.</strong> The ten-point gain is the size the test can detect, not a forecast. At that size, first-year value is $36,694, which only just covers the $36,000 cost.</li>
+        <li><strong>Customer success expects harder renewals</strong> if prices rise. They asked for a script and a floor price before any test.</li>
+      </ul>
+      <h3>Who does what</h3>
+      <section class="scroll" tabindex="0" aria-label="Table: who recommends, approves, runs and handles appeals (scrolls sideways)"><table>
+        <caption>Decision rights (all roles simulated)</caption>
+        <thead><tr><th scope="col">Right</th><th scope="col">Role</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Recommends</th><td>Product analytics lead</td></tr>
+          <tr><th scope="row">Approves</th><td>Head of Product, Ledgerline</td></tr>
+          <tr><th scope="row">Runs it</th><td>Reconciliation operations manager</td></tr>
+          <tr><th scope="row">Handles appeals</th><td>Customer resolution lead</td></tr>
+        </tbody>
+      </table></section>
+      <h3>What changes for people</h3>
+      <ul>
+        <li><strong>Analysts:</strong> a pilot on leftovers would free about 466 hours a month, the work of 3.6 of the 6 analysts. The plan moves that time to missing settlements and disputes. It does not cut posts, so finance should not book it as savings.</li>
+        <li><strong>Reviewers:</strong> two people take on challenges and second approvals. Training is 48 hours across both teams.</li>
+        <li><strong>Customers:</strong> nothing changes during the shadow test. If a payment is matched wrongly, they can see it, challenge it and follow what happens.</li>
+      </ul>
+      <p class="small">Source: <code>reports/stage-23/premium.json</code>, <code>business_case.json</code>; <code>exports/stage-23/decisions.json</code>.</p>
+    </div>
+  </section>
+  <section class="section" id="engineering" aria-labelledby="engineering-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">06 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
+      <ul>
+        <li><strong>One local app, few parts.</strong> Python's standard library and one SQLite file. Money is stored in whole cents.</li>
+        <li><strong>Rules live in the server.</strong> An unknown user, the wrong division, another customer, or a reviewer checking their own work is refused there, not just hidden in the page.</li>
+        <li><strong>A repeat is safe.</strong> In a test, forty copies of the same challenge arrive at once and one is recorded.</li>
+        <li><strong>Same seed, same bytes.</strong> A reset and a rerun give identical files, and a test fails if a saved report no longer matches the code.</li>
+        <li><strong>Accessible correction path.</strong> A browser test sends a challenge in Spanish using only the keyboard.</li>
+        <li><strong>Hand-offs with contracts.</strong> The exported files are checked against published formats and read back by small stand-ins for the stages that will use them. Those stages are not built yet.</li>
+        <li><strong>What testing caught in my own work.</strong> Another division could read the pricing figures through the API, though the pages blocked it. And phone numbers written with brackets were not removed from customer notes. Both are fixed and now have tests.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="business-case" aria-labelledby="bc-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">07 · Business case (projection)</span><h2 id="bc-h">Business case (projection)</h2></div>
+      <p>Paying for the new model on every payment buys nothing on the 324 of 424 that rules already decide. Using it only on the rest is where it could pay.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: monthly value of each way to use the model (scrolls sideways)"><table>
+        <caption>Change against today, per month (synthetic · projected)</caption>
+        <thead><tr><th scope="col">Use of the new model</th><th scope="col" class="n">Cash</th><th scope="col" class="n">Analyst time</th><th scope="col" class="n">Total</th><th scope="col" class="n">After fixing wrong matches</th><th scope="col" class="n">Payback, total / cash</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Every payment at planning rates</th><td class="n">−$16,200</td><td class="n">$16,200</td><td class="n">$0</td><td class="n">−$14,774</td><td class="n">never / never</td></tr>
+          <tr><th scope="row">Leftovers at planning rates</th><td class="n">$1,602</td><td class="n">$16,200</td><td class="n">$17,802</td><td class="n">$3,028</td><td class="n">2.7 / 30.3 months</td></tr>
+          <tr><th scope="row">Leftovers at the ledger's rates</th><td class="n">$991</td><td class="n">$15,283</td><td class="n">$16,274</td><td class="n">$1,500</td><td class="n">3.0 / 49.0 months</td></tr>
+          <tr><th scope="row">Leftovers with a 5-point gain</th><td class="n">−$3,198</td><td class="n">$9,000</td><td class="n">$5,802</td><td class="n">−$8,972</td><td class="n">8.4 months / never</td></tr>
+        </tbody>
+      </table></section>
+      <ul>
+        <li><strong>What could sink it:</strong> fixing one wrong match takes about 45 minutes by a public expert estimate, or $26.10. At the rate in my test, that turns $17,802 a month into $3,028. The lookalikes were planted, so the true rate is not measured yet.</li>
+        <li><strong>What could change the answer:</strong> the plan assumes a failure takes about five minutes to fix. At ten minutes, launching on every payment would add $15,120 a month, before one-time costs and wrong matches. So the shadow test starts with a time study.</li>
+        <li><strong>The product does not make a profit yet:</strong> contribution is $62,890 a month. After $16,810 of support and $65,000 of overhead, it loses $18,920. It has 60,000 payments a month and needs 84,636 to break even.</li>
+      </ul>
+      <p class="small">Source: <code>reports/stage-23/business_case.json</code>, <code>book.json</code>. Prices, volumes and overhead are synthetic. The hourly cost starts from public US wage data.</p>
+    </div>
+  </section>
+  <section class="section" id="limitations" aria-labelledby="limits-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">08 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
+      <ul>
+        <li>All data is synthetic, and the same person wrote the data, the matchers and the tests.</li>
+        <li>The "new model" is plain code standing in for a costlier one. Its $0.65 price is an assumption, not a quote.</li>
+        <li>I found no credible public figure for how many payments fail to match, or how long one takes to fix. Those numbers are assumptions, tested across a range.</li>
+        <li>The lookalike companies were planted, so the wrong-match rate cannot be used as a forecast.</li>
+        <li>The challenge rate in a real pilot is not measured yet. It needs real customers.</li>
+        <li>The Spanish text was drafted by AI. No native-speaking editor has checked it, and no screen-reader user has tried the app.</li>
+        <li>Users in the demo are simulated personas. There is no real sign-in.</li>
+        <li>I played both the builder and the decision makers. That is not independent review, and a human review is still pending.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="roles" aria-labelledby="roles-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">09 · Roles</span><h2 id="roles-h">Roles this work relates to</h2></div>
+      <ul>
+        <li><strong>Product:</strong> start with the <a href="#results">results</a>, where a better model earns nothing extra and the larger loss turns out to be onboarding.</li>
+        <li><strong>Commercial leadership:</strong> start with <a href="#tradeoffs">the disagreement over the premium</a>, which separates the value of the price from the value of the model.</li>
+        <li><strong>Program and experience:</strong> start with <a href="#architecture">the correction path</a>, which a customer can use in English or Spanish with only a keyboard.</li>
+        <li><strong>Specialist functions:</strong> start with <a href="#engineering">the engineering section</a>, for the bilingual copy, the data contracts and the recovery behavior.</li>
+      </ul>
+      <p class="small">Search terms for finding relevant work, not claims of a job title or qualification.</p>
+    </div>
+  </section>
+  <section class="section" id="next" aria-labelledby="next-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <ul>
+        <li>An independent human review of the numbers and the correction path.</li>
+        <li>Publishing the code repository, then linking each report named on this page.</li>
+        <li>A recorded demo.</li>
+      </ul>
+      <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-line">Work, writing, and the life around it.</p>
+    <ul class="footer-pages"><!--s:footer-pages--><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li><!--/s:footer-pages--></ul>
+    <ul>
+      <li>© <span data-year>2026</span> Vamsi Alla</li>
+      <li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://vamsialla.com/feed.xml">RSS</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+    </ul>
+    <p>Projects use a simulated hotel group and synthetic data.</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+<script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>
+<script data-goatcounter="https://vamsialla.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

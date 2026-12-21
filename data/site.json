@@ -163,7 +163,8 @@
     "projects/gateway-observability.html",
     "projects/model-customization.html",
     "projects/voice-receptionist.html",
-    "projects/small-model-routing.html"
+    "projects/small-model-routing.html",
+    "projects/reconciliation-product.html"
   ],
   "note_categories": [
     "Evals",
