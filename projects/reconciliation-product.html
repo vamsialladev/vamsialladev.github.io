@@ -55,24 +55,25 @@
     <h1>Should a reconciliation product sell a more accurate model at a premium?</h1>
     <p class="meta">Published <time datetime="2026-12-20">December 20, 2026</time> · Last updated <time datetime="2026-12-20">December 20, 2026</time></p>
     <p class="lede"><strong>In 30 seconds:</strong> not yet. The new model settles 94% of payments instead of 85%, but it costs $0.65 a try instead of $0.20. For 5,000 payments both leave the same $5,250. So the decision is to hold the upgrade, test the model unseen on the payments that plain rules cannot decide, and spend the next product money on the first month, where most new customers are lost.</p>
-    <p class="note">Independent project: a simulated decision with synthetic data. Meridian Global Group, its product Ledgerline, and every customer, person and price here are fictional. The leadership roles are simulated, not titles I hold. No model provider was called and nothing was spent. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
+    <p class="note">Independent project: a simulated decision with synthetic data. Meridian Global Group, its product Ledgerline, and every customer, person and price here are fictional. The leadership roles are simulated, not titles I hold. No model provider was called and nothing was spent. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. My review of its decisions is still pending.</p>
     <p class="small">The code and saved reports are not public yet. Each section names the report its numbers come from, and those names will become links when the repository is published. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
     <section id="brief" aria-labelledby="brief-h">
       <h2 id="brief-h">Two-minute executive brief</h2>
-      <p><strong>Decision asked for:</strong> approve $56,491 for two tests, and hold the premium launch. That is $20,491 for a four-week shadow test of the model and $36,000 for an onboarding experiment.</p>
+      <p><strong>Decision asked for:</strong> approve $56,491 for two tests, hold the premium launch, and ask the vendor whether it bills per call. That is $20,491 for a four-week shadow test of the model and $36,000 for an onboarding experiment.</p>
       <section class="scroll" tabindex="0" aria-label="Table: the options and what each is worth (scrolls sideways)"><table>
         <caption>The options, compared with today (synthetic · projected)</caption>
         <thead><tr><th scope="col">Option</th><th scope="col">What it is worth</th><th scope="col">Decision</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Hold, and test the model on leftovers</th><td>$3,028 to $17,802 a month, depending on wrong matches. Only $1,602 is cash; the rest is analyst time</td><td>Chosen</td></tr>
-          <tr><th scope="row">Launch the model on every payment</th><td>$0 a month, and $16,200 a month less cash</td><td>Rejected</td></tr>
+          <tr><th scope="row">Hold, and test the new model on leftovers</th><td>$3,028 to $17,802 a month, depending on wrong matches. Only $1,602 is cash; the rest is analyst time</td><td>Chosen</td></tr>
+          <tr><th scope="row">Send the current model only the payments rules cannot decide</th><td>$9,170 a month in cash, if the vendor bills per call. No new model needed</td><td>First, once the vendor confirms</td></tr>
+          <tr><th scope="row">Launch the new model on every payment</th><td>$0 a month, and $16,200 a month less cash</td><td>Rejected</td></tr>
           <tr><th scope="row">Pilot with customers now</th><td>Opens when the model costs $0.59 a try or less</td><td>Later, by rule</td></tr>
-          <tr><th scope="row">Drop the model</th><td>Saves nothing now and gives up the option</td><td>Rejected</td></tr>
+          <tr><th scope="row">Drop the new model</th><td>Saves nothing now and gives up the option</td><td>Rejected</td></tr>
           <tr><th scope="row">Raise the price without the model</th><td>$5,712 a month, if customers accept it. None has been asked</td><td>Its own test</td></tr>
         </tbody>
       </table></section>
       <ul>
-        <li><strong>Main risk:</strong> wrong matches. In a test built to provoke them, the new model made 6 and the current one made 2.</li>
+        <li><strong>Main risk:</strong> wrong matches. In a test built to provoke them, the new model made 6 and the current one made 2. On that evidence it would fail the shadow test's own limit.</li>
         <li><strong>Needed from finance:</strong> agreement that released analyst time is not counted as cash.</li>
         <li><strong>Needed from operations:</strong> a time study, because nobody has timed how long a failed match takes to fix.</li>
         <li><strong>Next review:</strong> February 15, 2027 on the project's simulated calendar.</li>
@@ -91,7 +92,7 @@
       <p>Ledgerline matches the payments on a business's bank statement to the settlements from its payment processor. When the match fails, a person has to find the answer. Three groups feel it:</p>
       <ul>
         <li><strong>Analysts:</strong> 9,000 of 60,000 payments a month need a person. That is about 776 hours, or $324,000 a year. It is the full working time of the six analysts.</li>
-        <li><strong>Customers' finance teams:</strong> after the first working day on the test ledger, 53 of 424 payments were still open. They held $32,399 of $294,883.</li>
+        <li><strong>Customers' finance teams:</strong> after one scripted working day on the test ledger, 53 of 424 payments were still open. They held $32,399 of $294,883.</li>
         <li><strong>New customers:</strong> 400 of 607 new accounts were gone by week four.</li>
       </ul>
       <p>The growth team's answer was a better model, sold at a premium. That sounds right until someone works out what each extra match costs.</p>
@@ -128,7 +129,7 @@
           <li class="down" aria-hidden="true">↓</li>
           <li>An independent reviewer keeps or corrects the match<span class="why">The server refuses anyone who took part in the first decision. A payment of $2,000 or more needs a second reviewer to apply the correction.</span></li>
         </ol>
-        <figcaption class="small">Every step is added to a log that cannot be edited, so a restart picks up where it stopped.</figcaption>
+        <figcaption class="small">Every step is added to a log that the app never edits, so a restart picks up where it stopped.</figcaption>
       </figure>
     </div>
   </section>
@@ -150,7 +151,7 @@
       <p>If the new model cost $0.20 a try, it would contribute $7,500, and the answer would change to a limited pilot, subject to quality checks.</p>
       <p class="small">Source: <code>reports/stage-23/comparison.json</code>, <code>comparison_cheaper.json</code>.</p>
       <h3>More matches, and more wrong ones</h3>
-      <p>Both matchers also ran on 424 synthetic payments with known answers. Rules alone decided 324 of them: 320 settled, and 4 sent straight to a person.</p>
+      <p>Both matchers also ran on 424 synthetic payments with known answers. Both are ordinary code, and the new one stands in for the costlier model. Rules alone decided 324 of the payments: 320 settled, and 4 sent straight to a person.</p>
       <section class="scroll" tabindex="0" aria-label="Table: what each matcher did with 424 payments (scrolls sideways)"><table>
         <caption>What happened to 424 payments (synthetic · measured)</caption>
         <thead><tr><th scope="col">Result</th><th scope="col" class="n">Current</th><th scope="col" class="n">New</th></tr></thead>
@@ -161,8 +162,9 @@
         </tbody>
       </table></section>
       <p>I planted six lookalike companies to see whether the controls would notice. The new matcher fell for all six, and one was a payment of $2,000 or more. Treat this as a warning, not a forecast. No matcher could settle more than 376 of the 424, because in the rest the settlement is missing or two are identical.</p>
+      <p>One ledger is one result, so I ran 40 more with different mixes of easy and hard payments. The new matcher settled more every time, by 4.0 to 14.7 points. It also made more wrong matches on 30 of the 40.</p>
       <p>A simulated experiment at the planning rates reached the same answer. The new model's extra contribution was $115 per 5,000 payments, with a 95% range from −$182 to $412. It also failed two safety limits on wrong matches. The locked rule said: do not ship.</p>
-      <p class="small">Source: <code>reports/stage-23/matching.json</code>, <code>experiment.json</code>.</p>
+      <p class="small">Source: <code>reports/stage-23/matching.json</code>, <code>ledger_spread.json</code>, <code>experiment.json</code>.</p>
       <h3>The larger loss is in the first month</h3>
       <p>Weekly sign-ups doubled in twelve weeks, from 33 to 68. By week four, 34% of new accounts were still active. Of the 400 lost, 380 were self-serve accounts with no bank feed, and 280 of those never got a first reconciled statement.</p>
       <figure class="shot">
@@ -210,7 +212,7 @@
       </table></section>
       <h3>What changes for people</h3>
       <ul>
-        <li><strong>Analysts:</strong> a pilot on leftovers would free about 466 hours a month, the work of 3.6 of the 6 analysts. The plan moves that time to missing settlements and disputes. It does not cut posts, so finance should not book it as savings.</li>
+        <li><strong>Analysts:</strong> full use of the new model on leftovers would free about 466 hours a month, the work of 3.6 of the 6 analysts. The plan moves that time to missing settlements and disputes. It does not cut posts, so finance should not book it as savings.</li>
         <li><strong>Reviewers:</strong> two people take on challenges and second approvals. Training is 48 hours across both teams.</li>
         <li><strong>Customers:</strong> nothing changes during the shadow test. If a payment is matched wrongly, they can see it, challenge it and follow what happens.</li>
       </ul>
@@ -227,28 +229,29 @@
         <li><strong>Same seed, same bytes.</strong> A reset and a rerun give identical files, and a test fails if a saved report no longer matches the code.</li>
         <li><strong>Accessible correction path.</strong> A browser test sends a challenge in Spanish using only the keyboard.</li>
         <li><strong>Hand-offs with contracts.</strong> The exported files are checked against published formats and read back by small stand-ins for the stages that will use them. Those stages are not built yet.</li>
-        <li><strong>What testing caught in my own work.</strong> Another division could read the pricing figures through the API, though the pages blocked it. And phone numbers written with brackets were not removed from customer notes. Both are fixed and now have tests.</li>
+        <li><strong>What review caught in my own work.</strong> Another division could read the pricing figures through the API, though the pages blocked it. And phone numbers written with brackets were not removed from customer notes. A settlement that a person had already used could be matched to a later payment. All are fixed and now have tests.</li>
       </ul>
     </div>
   </section>
   <section class="section" id="business-case" aria-labelledby="bc-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">07 · Business case (projection)</span><h2 id="bc-h">Business case (projection)</h2></div>
-      <p>Paying for the new model on every payment buys nothing on the 324 of 424 that rules already decide. Using it only on the rest is where it could pay.</p>
+      <p>Paying for the new model on every payment buys nothing on the 324 of 424 that rules already decide. Using it only on the rest is where it could pay. The same is true of the current model: if the vendor bills per call, sending it only the rest saves $9,170 a month. That needs no new model and changes no match. An AI review of my first draft pointed out that I had missed it.</p>
       <section class="scroll" tabindex="0" aria-label="Table: monthly value of each way to use the model (scrolls sideways)"><table>
         <caption>Change against today, per month (synthetic · projected)</caption>
-        <thead><tr><th scope="col">Use of the new model</th><th scope="col" class="n">Cash</th><th scope="col" class="n">Analyst time</th><th scope="col" class="n">Total</th><th scope="col" class="n">After fixing wrong matches</th><th scope="col" class="n">Payback, total / cash</th></tr></thead>
+        <thead><tr><th scope="col">Use of the new model</th><th scope="col" class="n">Cash</th><th scope="col" class="n">Analyst time</th><th scope="col" class="n">Total</th><th scope="col" class="n">After fixing wrong matches</th><th scope="col" class="n">Payback after them</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Every payment at planning rates</th><td class="n">−$16,200</td><td class="n">$16,200</td><td class="n">$0</td><td class="n">−$14,774</td><td class="n">never / never</td></tr>
-          <tr><th scope="row">Leftovers at planning rates</th><td class="n">$1,602</td><td class="n">$16,200</td><td class="n">$17,802</td><td class="n">$3,028</td><td class="n">2.7 / 30.3 months</td></tr>
-          <tr><th scope="row">Leftovers at the ledger's rates</th><td class="n">$991</td><td class="n">$15,283</td><td class="n">$16,274</td><td class="n">$1,500</td><td class="n">3.0 / 49.0 months</td></tr>
-          <tr><th scope="row">Leftovers with a 5-point gain</th><td class="n">−$3,198</td><td class="n">$9,000</td><td class="n">$5,802</td><td class="n">−$8,972</td><td class="n">8.4 months / never</td></tr>
+          <tr><th scope="row">None: current model on leftovers only</th><td class="n">$9,170</td><td class="n">$0</td><td class="n">$9,170</td><td class="n">$9,170</td><td class="n">0.6 months</td></tr>
+          <tr><th scope="row">Every payment at planning rates</th><td class="n">−$16,200</td><td class="n">$16,200</td><td class="n">$0</td><td class="n">−$14,774</td><td class="n">never</td></tr>
+          <tr><th scope="row">Leftovers at planning rates</th><td class="n">$1,602</td><td class="n">$16,200</td><td class="n">$17,802</td><td class="n">$3,028</td><td class="n">16 months</td></tr>
+          <tr><th scope="row">Leftovers at the ledger's rates</th><td class="n">$991</td><td class="n">$15,283</td><td class="n">$16,274</td><td class="n">$1,500</td><td class="n">32.3 months</td></tr>
+          <tr><th scope="row">Leftovers with a 5-point gain overall</th><td class="n">−$3,198</td><td class="n">$9,000</td><td class="n">$5,802</td><td class="n">−$8,972</td><td class="n">never</td></tr>
         </tbody>
       </table></section>
       <ul>
         <li><strong>What could sink it:</strong> fixing one wrong match takes about 45 minutes by a public expert estimate, or $26.10. At the rate in my test, that turns $17,802 a month into $3,028. The lookalikes were planted, so the true rate is not measured yet.</li>
         <li><strong>What could change the answer:</strong> the plan assumes a failure takes about five minutes to fix. At ten minutes, launching on every payment would add $15,120 a month, before one-time costs and wrong matches. So the shadow test starts with a time study.</li>
-        <li><strong>The product does not make a profit yet:</strong> contribution is $62,890 a month. After $16,810 of support and $65,000 of overhead, it loses $18,920. It has 60,000 payments a month and needs 84,636 to break even.</li>
+        <li><strong>The product does not make a profit yet:</strong> contribution is $62,890 a month. After $16,810 of support and $65,000 of overhead, it loses $18,920. It has 60,000 payments a month and needs 84,636 to break even. The routing change, a price rise and the new model on leftovers would add $19,314 in cash. None of the three is proven.</li>
       </ul>
       <p class="small">Source: <code>reports/stage-23/business_case.json</code>, <code>book.json</code>. Prices, volumes and overhead are synthetic. The hourly cost starts from public US wage data.</p>
     </div>
@@ -260,6 +263,7 @@
         <li>All data is synthetic, and the same person wrote the data, the matchers and the tests.</li>
         <li>The "new model" is plain code standing in for a costlier one. Its $0.65 price is an assumption, not a quote.</li>
         <li>I found no credible public figure for how many payments fail to match, or how long one takes to fix. Those numbers are assumptions, tested across a range.</li>
+        <li>The plan assumes 85% and 94% success. My test ledger is harder: the two matchers reached 78% and 87%, and nobody could pass 89%. At that lower rate the product would lose $36,362 a month.</li>
         <li>The lookalike companies were planted, so the wrong-match rate cannot be used as a forecast.</li>
         <li>The challenge rate in a real pilot is not measured yet. It needs real customers.</li>
         <li>The Spanish text was drafted by AI. No native-speaking editor has checked it, and no screen-reader user has tried the app.</li>
