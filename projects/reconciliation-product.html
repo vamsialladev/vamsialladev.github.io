@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Should a reconciliation product sell a more accurate model at a premium?", "description": "Independent, simulated decision with synthetic data: a better matching model earns the same $5,250 per 5,000 payments as the cheaper one, so the answer is to hold and test.", "url": "https://vamsialla.com/projects/reconciliation-product.html", "programmingLanguage": "Python", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "image": "https://vamsialla.com/assets/og-reconciliation-product.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Should a reconciliation product sell a more accurate model at a premium?", "description": "Independent, simulated decision with synthetic data: a better matching model earns the same $5,250 per 5,000 payments as the cheaper one, so the answer is to hold and test.", "url": "https://vamsialla.com/projects/reconciliation-product.html", "programmingLanguage": "Python", "datePublished": "2026-12-20", "dateModified": "2026-12-22", "image": "https://vamsialla.com/assets/og-reconciliation-product.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -53,9 +53,9 @@
     <p class="crumb"><a href="../projects.html">Projects</a> › AI Product and Commercial Strategy</p>
     <span class="eyebrow">Case study · stage 23</span>
     <h1>Should a reconciliation product sell a more accurate model at a premium?</h1>
-    <p class="meta">Published <time datetime="2026-12-20">December 20, 2026</time> · Last updated <time datetime="2026-12-20">December 20, 2026</time></p>
+    <p class="meta">Published <time datetime="2026-12-20">December 20, 2026</time> · Last updated <time datetime="2026-12-22">December 22, 2026</time></p>
     <p class="lede"><strong>In 30 seconds:</strong> not yet. The new model settles 94% of payments instead of 85%, but it costs $0.65 a try instead of $0.20. For 5,000 payments both leave the same $5,250. So the decision is to hold the upgrade, test the model unseen on the payments that plain rules cannot decide, and spend the next product money on the first month, where most new customers are lost.</p>
-    <p class="note">Independent project: a simulated decision with synthetic data. Meridian Global Group, its product Ledgerline, and every customer, person and price here are fictional. The leadership roles are simulated, not titles I hold. No model provider was called and nothing was spent. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. My review of its decisions is still pending.</p>
+    <p class="note">Independent project: a simulated decision with synthetic data. Meridian Global Group, its product Ledgerline, and every customer, person and price here are fictional. The leadership roles are simulated, not titles I hold. <strong>No AI model is called anywhere in this project.</strong> The "new model" is simulated with ordinary code, and its $0.65 price is an assumption, not a quote. Nothing was spent. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. My review of its decisions is still pending.</p>
     <p class="small">The code and saved reports are not public yet. Each section names the report its numbers come from, and those names will become links when the repository is published. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
     <section id="brief" aria-labelledby="brief-h">
       <h2 id="brief-h">Two-minute executive brief</h2>
@@ -64,16 +64,16 @@
         <caption>The options, compared with today (synthetic · projected)</caption>
         <thead><tr><th scope="col">Option</th><th scope="col">What it is worth</th><th scope="col">Decision</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Hold, and test the new model on leftovers</th><td>$3,028 to $17,802 a month, depending on wrong matches. Only $1,602 is cash; the rest is analyst time</td><td>Chosen</td></tr>
+          <tr><th scope="row">Hold, and test the new model on leftovers</th><td>$2,612 to $17,802 a month, depending on wrong matches. Only $1,602 is cash; the rest is analyst time</td><td>Chosen</td></tr>
           <tr><th scope="row">Send the current model only the payments rules cannot decide</th><td>$9,170 a month in cash, if the vendor bills per call. No new model needed</td><td>First, once the vendor confirms</td></tr>
           <tr><th scope="row">Launch the new model on every payment</th><td>$0 a month, and $16,200 a month less cash</td><td>Rejected</td></tr>
-          <tr><th scope="row">Pilot with customers now</th><td>Opens when the model costs $0.59 a try or less</td><td>Later, by rule</td></tr>
+          <tr><th scope="row">Pilot with customers now</th><td>Opens when the model costs $0.59 a try or less and makes no more wrong matches than today's. It fails that test now</td><td>Later, by rule</td></tr>
           <tr><th scope="row">Drop the new model</th><td>Saves nothing now and gives up the option</td><td>Rejected</td></tr>
           <tr><th scope="row">Raise the price without the model</th><td>$5,712 a month, if customers accept it. None has been asked</td><td>Its own test</td></tr>
         </tbody>
       </table></section>
       <ul>
-        <li><strong>Main risk:</strong> wrong matches. In a test built to provoke them, the new model made 6 and the current one made 2. On that evidence it would fail the shadow test's own limit.</li>
+        <li><strong>Main risk:</strong> wrong matches. In a test built to provoke them, the first version of the new matcher made 6 and the current one made 2. Version 1.1 fixed those known cases, then fell for 84 of 180 lookalikes it had never seen, against none for the current matcher. On that evidence it would fail the shadow test's own limit, so the controls hold the launch.</li>
         <li><strong>Needed from finance:</strong> agreement that released analyst time is not counted as cash.</li>
         <li><strong>Needed from operations:</strong> a time study, because nobody has timed how long a failed match takes to fix.</li>
         <li><strong>Next review:</strong> February 15, 2027 on the project's simulated calendar.</li>
@@ -154,17 +154,23 @@
       <p>Both matchers also ran on 424 synthetic payments with known answers. Both are ordinary code, and the new one stands in for the costlier model. Rules alone decided 324 of the payments: 320 settled, and 4 sent straight to a person.</p>
       <section class="scroll" tabindex="0" aria-label="Table: what each matcher did with 424 payments (scrolls sideways)"><table>
         <caption>What happened to 424 payments (synthetic · measured)</caption>
-        <thead><tr><th scope="col">Result</th><th scope="col" class="n">Current</th><th scope="col" class="n">New</th></tr></thead>
+        <thead><tr><th scope="col">Result</th><th scope="col" class="n">Current</th><th scope="col" class="n">New v1.0</th><th scope="col" class="n">New v1.1</th><th scope="col" class="n">New v1.1 + twin control</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Settled correctly with no person</th><td class="n">332</td><td class="n">368</td></tr>
-          <tr><th scope="row">Needed a person</th><td class="n">90</td><td class="n">50</td></tr>
-          <tr><th scope="row">Matched wrongly</th><td class="n">2</td><td class="n">6</td></tr>
+          <tr><th scope="row">Settled correctly with no person</th><td class="n">332</td><td class="n">368</td><td class="n">368</td><td class="n">366</td></tr>
+          <tr><th scope="row">Needed a person</th><td class="n">90</td><td class="n">50</td><td class="n">54</td><td class="n">58</td></tr>
+          <tr><th scope="row">Matched wrongly</th><td class="n">2</td><td class="n">6</td><td class="n">2</td><td class="n">0</td></tr>
         </tbody>
       </table></section>
-      <p>I planted six lookalike companies to see whether the controls would notice. The new matcher fell for all six, and one was a payment of $2,000 or more. Treat this as a warning, not a forecast. No matcher could settle more than 376 of the 424, because in the rest the settlement is missing or two are identical.</p>
-      <p>One ledger is one result, so I ran 40 more with different mixes of easy and hard payments. The new matcher settled more every time, by 4.0 to 14.7 points. It also made more wrong matches on 30 of the 40.</p>
-      <p>A simulated experiment at the planning rates reached the same answer. The new model's extra contribution was $115 per 5,000 payments, with a 95% range from −$182 to $412. It also failed two safety limits on wrong matches. The locked rule said: do not ship.</p>
-      <p class="small">Source: <code>reports/stage-23/matching.json</code>, <code>ledger_spread.json</code>, <code>experiment.json</code>.</p>
+      <p>I planted six lookalike companies to see whether the controls would notice. What happened, in order:</p>
+      <ol>
+        <li><strong>Version 1.0 failed.</strong> It fell for all six, one of them a payment of $2,000 or more, so the controls held it back.</li>
+        <li><strong>Version 1.1 fixed the known shapes.</strong> A bank word that is itself a whole company-name word must now match exactly. It still falls for the two lookalikes that differ only by legal suffix, as the current matcher does. I designed it after seeing the failure, so this result is not independent.</li>
+        <li><strong>Version 1.1 failed the held-out test.</strong> I froze it, then wrote 180 lookalikes of three new shapes: swapped letters, an extra word, and another company with the same shortened name. It fell for 84. The current matcher fell for none. So the controls hold the launch, and the decision stays "hold".</li>
+      </ol>
+      <p>A twin-payee control now sends a match to a person when two payees in the file differ only by legal suffix. It runs on both matchers and stops the suffix twins: on 40 more ledgers, planted lookalikes that got through fell from 75 of 237 to none. It costs about 49 analyst hours a month with the new matcher (projected), and it catches only 8 of the 84 held-out mistakes. Treat all of this as a warning, not a forecast. No matcher could settle more than 376 of the 424, because in the rest the settlement is missing or two are identical.</p>
+      <p>One ledger is one result, so I ran 40 more with different mixes of easy and hard payments. With the twin control on both, the new matcher settled more every time, by 3.8 to 14.4 points. Version 1.0 had made more wrong matches than the current matcher on 30 of the 40.</p>
+      <p>A simulated experiment at the planning rates reached the same answer. The new model's extra contribution was $115 per 5,000 payments, with a 95% range from −$182 to $412. Version 1.0 also failed two safety limits on wrong matches. The locked rule said: do not ship.</p>
+      <p class="small">Source: <code>reports/stage-23/lookalikes.json</code>, <code>matching.json</code>, <code>ledger_spread.json</code>, <code>experiment.json</code>.</p>
       <h3>The larger loss is in the first month</h3>
       <p>Weekly sign-ups doubled in twelve weeks, from 33 to 68. By week four, 34% of new accounts were still active. Of the 400 lost, 380 were self-serve accounts with no bank feed, and 280 of those never got a first reconciled statement.</p>
       <figure class="shot">
@@ -242,14 +248,14 @@
         <thead><tr><th scope="col">Use of the new model</th><th scope="col" class="n">Cash</th><th scope="col" class="n">Analyst time</th><th scope="col" class="n">Total</th><th scope="col" class="n">After fixing wrong matches</th><th scope="col" class="n">Payback after them</th></tr></thead>
         <tbody>
           <tr><th scope="row">None: current model on leftovers only</th><td class="n">$9,170</td><td class="n">$0</td><td class="n">$9,170</td><td class="n">$9,170</td><td class="n">0.6 months</td></tr>
-          <tr><th scope="row">Every payment at planning rates</th><td class="n">−$16,200</td><td class="n">$16,200</td><td class="n">$0</td><td class="n">−$14,774</td><td class="n">never</td></tr>
-          <tr><th scope="row">Leftovers at planning rates</th><td class="n">$1,602</td><td class="n">$16,200</td><td class="n">$17,802</td><td class="n">$3,028</td><td class="n">16 months</td></tr>
-          <tr><th scope="row">Leftovers at the ledger's rates</th><td class="n">$991</td><td class="n">$15,283</td><td class="n">$16,274</td><td class="n">$1,500</td><td class="n">32.3 months</td></tr>
-          <tr><th scope="row">Leftovers with a 5-point gain overall</th><td class="n">−$3,198</td><td class="n">$9,000</td><td class="n">$5,802</td><td class="n">−$8,972</td><td class="n">never</td></tr>
+          <tr><th scope="row">Every payment at planning rates</th><td class="n">−$16,200</td><td class="n">$16,200</td><td class="n">$0</td><td class="n">−$15,190</td><td class="n">never</td></tr>
+          <tr><th scope="row">Leftovers at planning rates</th><td class="n">$1,602</td><td class="n">$16,200</td><td class="n">$17,802</td><td class="n">$2,612</td><td class="n">18.6 months</td></tr>
+          <tr><th scope="row">Leftovers at the ledger's rates</th><td class="n">$425</td><td class="n">$14,434</td><td class="n">$14,858</td><td class="n">−$331</td><td class="n">never</td></tr>
+          <tr><th scope="row">Leftovers with a 5-point gain overall</th><td class="n">−$3,198</td><td class="n">$9,000</td><td class="n">$5,802</td><td class="n">−$9,388</td><td class="n">never</td></tr>
         </tbody>
       </table></section>
       <ul>
-        <li><strong>What could sink it:</strong> fixing one wrong match takes about 45 minutes by a public expert estimate, or $26.10. At the rate in my test, that turns $17,802 a month into $3,028. The lookalikes were planted, so the true rate is not measured yet.</li>
+        <li><strong>What could sink it:</strong> fixing one wrong match takes about 45 minutes by a public expert estimate, or $26.10. At the new matcher's rate on held-out lookalikes, 9.7 more wrong matches per 1,000 payments than today, that turns $17,802 a month into $2,612. The lookalikes were planted, so the true rate is not measured yet. The twin-payee control would lower the rate to 8.8; I did not count that.</li>
         <li><strong>What could change the answer:</strong> the plan assumes a failure takes about five minutes to fix. At ten minutes, launching on every payment would add $15,120 a month, before one-time costs and wrong matches. So the shadow test starts with a time study.</li>
         <li><strong>The product does not make a profit yet:</strong> contribution is $62,890 a month. After $16,810 of support and $65,000 of overhead, it loses $18,920. It has 60,000 payments a month and needs 84,636 to break even. The routing change, a price rise and the new model on leftovers would add $19,314 in cash. None of the three is proven.</li>
       </ul>
@@ -264,7 +270,7 @@
         <li>The "new model" is plain code standing in for a costlier one. Its $0.65 price is an assumption, not a quote.</li>
         <li>I found no credible public figure for how many payments fail to match, or how long one takes to fix. Those numbers are assumptions, tested across a range.</li>
         <li>The plan assumes 85% and 94% success. My test ledger is harder: the two matchers reached 78% and 87%, and nobody could pass 89%. At that lower rate the product would lose $36,362 a month.</li>
-        <li>The lookalike companies were planted, so the wrong-match rate cannot be used as a forecast.</li>
+        <li>The lookalike companies were planted, so the wrong-match rate cannot be used as a forecast. I wrote the lookalikes, version 1.1 and the held-out shapes myself. Held-out means written after version 1.1 was frozen, not written by someone else.</li>
         <li>The challenge rate in a real pilot is not measured yet. It needs real customers.</li>
         <li>The Spanish text was drafted by AI. No native-speaking editor has checked it, and no screen-reader user has tried the app.</li>
         <li>Users in the demo are simulated personas. There is no real sign-in.</li>
@@ -288,6 +294,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
+        <li>Two people for high-value first matches. Today a correction of $2,000 or more needs two reviewers, but a first match needs only one person at any value.</li>
         <li>An independent human review of the numbers and the correction path.</li>
         <li>Publishing the code repository, then linking each report named on this page.</li>
         <li>A recorded demo.</li>
