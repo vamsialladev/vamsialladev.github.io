@@ -15,7 +15,8 @@ For each page, width (375, 1280) and color scheme (light, dark) it fails on:
 - a console error or a Content-Security-Policy violation from this site,
 - one of this site's own files (image, CSS, JS, font, data) that does not load. Files on other sites are ignored.
 
-An image that loads only on scrolling is not requested unless it is near the first screen, so it is not covered.
+Before judging, each page is scrolled to the bottom one screen at a time, so images with loading="lazy" are requested
+too. It then waits for every image to finish, and an image of this site's own that ends up broken also fails.
 
 axe is run with page.evaluate, which the page's CSP does not block, so the CSP stays fully enforced.
 """
@@ -40,6 +41,24 @@ SKIP = {"loyalty-demo.html"}
 WIDTHS = (375, 1280)
 SCHEMES = ("light", "dark")
 TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]
+# Scroll down a screen at a time so lazy images are requested, wait for every image (5 s each at most), go back to
+# the top, and return the address of each image that finished without loading.
+SCROLL_ALL = """async () => {
+  const pause = () => new Promise(r => requestAnimationFrame(() => setTimeout(r, 50)));
+  for (let y = 0; y < document.documentElement.scrollHeight; y += window.innerHeight) {
+    window.scrollTo({top: y, behavior: "instant"});
+    await pause();
+  }
+  window.scrollTo({top: document.documentElement.scrollHeight, behavior: "instant"});
+  await pause();
+  await Promise.all([...document.images].filter(i => !i.complete).map(i => new Promise(r => {
+    i.addEventListener("load", r, {once: true});
+    i.addEventListener("error", r, {once: true});
+    setTimeout(r, 5000);
+  })));
+  window.scrollTo({top: 0, behavior: "instant"});
+  return [...document.images].filter(i => !i.complete || i.naturalWidth === 0).map(i => i.currentSrc || i.src);
+}"""
 
 
 def pages() -> list[str]:
@@ -89,6 +108,8 @@ def check(base: str, axe: str, combo: tuple[str, int]) -> list[dict]:
             page.on("response", lambda a, m=missing: m.append(f"{a.url} (HTTP {a.status})")
                     if a.status >= 400 and own_file(a.url, base) else None)
             page.goto(f"{base}/{rel}", wait_until="load")
+            broken = [u for u in page.evaluate(SCROLL_ALL) if own_file(u, base)]
+            missing += [f"{u} (image did not load)" for u in broken if not any(m.startswith(u) for m in missing)]
             page.evaluate(axe_src + "\n;0")
             axe_found = page.evaluate(
                 "async (tags) => { const r = await axe.run(document, {runOnly: {type: 'tag', values: tags}});"
