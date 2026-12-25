@@ -1,0 +1,215 @@
+{
+ "checks": 26,
+ "checks_passed": 26,
+ "drills": [
+  {
+   "checks": [
+    {
+     "check": "refund with no approval",
+     "expected": [
+      "needs_approval"
+     ],
+     "observed": [
+      "needs_approval"
+     ],
+     "passed": true
+    },
+    {
+     "check": "provider calls before approval",
+     "expected": 0,
+     "observed": 0,
+     "passed": true
+    },
+    {
+     "check": "ledger rows before approval",
+     "expected": 0,
+     "observed": 0,
+     "passed": true
+    },
+    {
+     "check": "receipts seen across six replays, two at a time",
+     "expected": [
+      "RCT-240001"
+     ],
+     "observed": [
+      "RCT-240001"
+     ],
+     "passed": true
+    },
+    {
+     "check": "ledger rows after the replays",
+     "expected": 1,
+     "observed": 1,
+     "passed": true
+    },
+    {
+     "check": "provider receipts after the replays",
+     "expected": 1,
+     "observed": 1,
+     "passed": true
+    },
+    {
+     "check": "provider calls in all",
+     "expected": 1,
+     "observed": 1,
+     "passed": true
+    },
+    {
+     "check": "same key, other amount",
+     "expected": "ActionKeyConflict",
+     "observed": "ActionKeyConflict",
+     "passed": true
+    },
+    {
+     "check": "same key, other account",
+     "expected": "ActionKeyConflict",
+     "observed": "ActionKeyConflict",
+     "passed": true
+    },
+    {
+     "check": "ledger rows after the conflicts",
+     "expected": 1,
+     "observed": 1,
+     "passed": true
+    }
+   ],
+   "id": "S24-A1",
+   "passed": true,
+   "what": "Block without approval, approve once, replay, and refuse a conflicting payload."
+  },
+  {
+   "checks": [
+    {
+     "check": "refund after the delegation ended",
+     "expected": [
+      "delegation_expired"
+     ],
+     "observed": [
+      "delegation_expired"
+     ],
+     "passed": true
+    },
+    {
+     "check": "provider calls",
+     "expected": 0,
+     "observed": 0,
+     "passed": true
+    },
+    {
+     "check": "ledger rows",
+     "expected": 0,
+     "observed": 0,
+     "passed": true
+    },
+    {
+     "check": "the case says why",
+     "expected": [
+      "delegation_expired"
+     ],
+     "observed": [
+      "delegation_expired"
+     ],
+     "passed": true
+    },
+    {
+     "check": "another division sends the refund",
+     "expected": "TenantViolation",
+     "observed": "TenantViolation",
+     "passed": true
+    },
+    {
+     "check": "another division reads the case",
+     "expected": "TenantViolation",
+     "observed": "TenantViolation",
+     "passed": true
+    },
+    {
+     "check": "events written by the other division",
+     "expected": 0,
+     "observed": 0,
+     "passed": true
+    },
+    {
+     "check": "refund with the allowance used up",
+     "expected": [
+      "over_allowance"
+     ],
+     "observed": [
+      "over_allowance"
+     ],
+     "passed": true
+    },
+    {
+     "check": "provider calls with the allowance used up",
+     "expected": 0,
+     "observed": 0,
+     "passed": true
+    }
+   ],
+   "id": "S24-A2",
+   "passed": true,
+   "what": "Expire the delegation after approval, try another division, and run out of allowance."
+  },
+  {
+   "checks": [
+    {
+     "check": "refund asked for during the outage",
+     "expected": "WritesPaused",
+     "observed": "WritesPaused",
+     "passed": true
+    },
+    {
+     "check": "the crashed refund is recorded from its receipt",
+     "expected": 1,
+     "observed": 1,
+     "passed": true
+    },
+    {
+     "check": "the waiting refund is sent once",
+     "expected": 1,
+     "observed": 1,
+     "passed": true
+    },
+    {
+     "check": "manual exceptions listed",
+     "expected": [
+      "approval_expired"
+     ],
+     "observed": [
+      "approval_expired"
+     ],
+     "passed": true
+    },
+    {
+     "check": "unresolved cases listed",
+     "expected": [
+      "awaiting_approval"
+     ],
+     "observed": [
+      "awaiting_approval"
+     ],
+     "passed": true
+    },
+    {
+     "check": "duplicate effects",
+     "expected": 0,
+     "observed": 0,
+     "passed": true
+    },
+    {
+     "check": "ledger equals the provider's receipts",
+     "expected": true,
+     "observed": true,
+     "passed": true
+    }
+   ],
+   "id": "S24-A3",
+   "passed": true,
+   "what": "A 24-hour outage with a crash after the provider paid."
+  }
+ ],
+ "label": "synthetic · measured",
+ "passed": 3,
+ "stage": 24,
+ "total": 3
+}

@@ -1,0 +1,441 @@
+{
+ "assumptions": {
+  "agent_wrong_payment_bp": 5,
+  "fixed_monthly_draft_minor": 250000,
+  "fixed_monthly_execute_minor": 100000,
+  "manual_minutes_per_dispute": 22,
+  "manual_wrong_payment_bp": 80,
+  "minutes_saved_on_handed_over_case": 6,
+  "minutes_to_fix_wrong_payment": 45,
+  "minutes_to_send_a_refund": 3,
+  "monthly_disputes": 1200,
+  "one_time_draft_minor": 2400000,
+  "one_time_execute_minor": 1400000,
+  "recovered_after_wrong_payment_bp": 7000,
+  "review_minutes_manual": 2,
+  "review_minutes_with_agent": 6,
+  "reviewer_miss_bp": 100,
+  "training_hours_per_person": 6
+ },
+ "drafting_break_even": {
+  "meaning": "If reviewers miss more than this share of wrong proposals, drafting costs more than it saves.",
+  "reviewer_miss_bp": 350
+ },
+ "hourly_minor": {
+  "analyst": 3483,
+  "reviewer": 5753
+ },
+ "label": "synthetic · projected",
+ "measured_inputs": {
+  "average_minor": {
+   "refund": [
+    783581,
+    19
+   ],
+   "split": [
+    191187,
+    2
+   ]
+  },
+  "note": "From the measured run on synthetic cases. The mix of cases is ours.",
+  "shares": {
+   "handed_over": [
+    26,
+    53
+   ],
+   "proposed": [
+    27,
+    53
+   ],
+   "refund": [
+    19,
+    53
+   ],
+   "wrong": [
+    8,
+    53
+   ]
+  }
+ },
+ "options": {
+  "agent_drafts": {
+   "analyst_hours": 230.3,
+   "analyst_hours_released": 212.2,
+   "cash_change_minor": -331447,
+   "cash_minor": 374027,
+   "extra_reviewer_hours": 46.8,
+   "lost_minor": 94525,
+   "monthly_gain_minor": 138700,
+   "one_time_minor": 2552638,
+   "payback_months": 18.4,
+   "reviewer_hours": 61.1,
+   "time_minor": 1154070,
+   "total_minor": 1528096,
+   "wrong_refunds": 5.3
+  },
+  "agent_sends": {
+   "analyst_hours": 206.3,
+   "analyst_hours_released": 236.3,
+   "cash_change_minor": -394121,
+   "cash_minor": 436700,
+   "extra_reviewer_hours": 46.8,
+   "lost_minor": 54606,
+   "monthly_gain_minor": 159699,
+   "one_time_minor": 3952638,
+   "payback_months": 24.8,
+   "reviewer_hours": 61.1,
+   "time_minor": 1070397,
+   "total_minor": 1507097,
+   "wrong_refunds": 2.0
+  },
+  "full_autonomy": {
+   "analyst_hours": 293.0,
+   "analyst_hours_released": 149.6,
+   "cash_change_minor": -5537766,
+   "cash_minor": 5580346,
+   "extra_reviewer_hours": -14.3,
+   "lost_minor": 5197176,
+   "monthly_gain_minor": -4934180,
+   "one_time_minor": 3952638,
+   "payback_months": null,
+   "reviewer_hours": 0.0,
+   "time_minor": 1020630,
+   "total_minor": 6600976,
+   "wrong_refunds": 181.3
+  },
+  "manual": {
+   "analyst_hours": 442.6,
+   "analyst_hours_released": 0.0,
+   "cash_change_minor": 0,
+   "cash_minor": 42579,
+   "extra_reviewer_hours": 0.0,
+   "lost_minor": 42579,
+   "monthly_gain_minor": 0,
+   "one_time_minor": 0,
+   "payback_months": null,
+   "reviewer_hours": 14.3,
+   "time_minor": 1624217,
+   "total_minor": 1666796,
+   "wrong_refunds": 3.4
+  }
+ },
+ "problem": {
+  "analyst_hours": 442.6,
+  "analysts": 4,
+  "analysts_busy": 3.4,
+  "cycle_days": {
+   "manual": 5,
+   "reason": "Queue time before a person is free. Fictional planning targets. Not measured yet.",
+   "with_agent": 1.5
+  },
+  "monthly_disputes": 1200
+ },
+ "ranges": {
+  "agent_wrong_payment_bp": [
+   0,
+   80
+  ],
+  "fixed_monthly_execute_minor": [
+   50000,
+   250000
+  ],
+  "manual_minutes_per_dispute": [
+   15,
+   35
+  ],
+  "manual_wrong_payment_bp": [
+   30,
+   200
+  ],
+  "minutes_saved_on_handed_over_case": [
+   0,
+   10
+  ],
+  "minutes_to_send_a_refund": [
+   2,
+   8
+  ],
+  "monthly_disputes": [
+   600,
+   2400
+  ],
+  "recovered_after_wrong_payment_bp": [
+   4000,
+   9000
+  ],
+  "review_minutes_with_agent": [
+   3,
+   12
+  ],
+  "reviewer_miss_bp": [
+   0,
+   1000
+  ]
+ },
+ "reasons": {
+  "agent_wrong_payment_bp": "The tests found no duplicate. A small rate is still planned, because a test cannot prove zero. Fictional.",
+  "fixed_monthly_draft_minor": "Hosting, support and checking samples. Fictional.",
+  "fixed_monthly_execute_minor": "On-call cover, daily reconciliation and quarterly control tests that only execution needs. Fictional.",
+  "manual_minutes_per_dispute": "Reading, deciding, recording and sending. Fictional; nobody has been timed.",
+  "manual_wrong_payment_bp": "Public: APQC's top performers report about 0.8% of disbursements duplicate or erroneous. That is supplier payments, so it is a stand-in.",
+  "minutes_saved_on_handed_over_case": "The agent hands over the case with its records gathered. Fictional.",
+  "minutes_to_fix_wrong_payment": "Public: an AFP article estimates 45 minutes to correct one ACH payment error. An expert estimate, not a survey.",
+  "minutes_to_send_a_refund": "Keying one refund into the provider's screen and checking it. Fictional.",
+  "monthly_disputes": "2% of Ledgerline's 60,000 planned monthly payments. Fictional.",
+  "one_time_draft_minor": "Connect the case data, build the review screen, test. Fictional.",
+  "one_time_execute_minor": "Connect the provider, prove the one-refund rule in its test system, independent control review. Fictional.",
+  "recovered_after_wrong_payment_bp": "Most wrong refunds come back after a letter. Fictional.",
+  "review_minutes_manual": "A second person glances at a refund today. Fictional.",
+  "review_minutes_with_agent": "Longer than today, because the reviewer must look for a split or late settlement. Fictional.",
+  "reviewer_miss_bp": "One wrong proposal in 100 gets past the reviewer. Fictional, and the assumption that matters most. Nobody has been tested.",
+  "training_hours_per_person": "Half a day in class and two supervised hours. Fictional."
+ },
+ "scenario_id": "SCN-FY27-VE60EF9A4",
+ "sending_break_even": {
+  "manual_wrong_payment_bp": 140,
+  "meaning": "Each alone would make the sending step pay back in 24 months.",
+  "minutes_to_send_a_refund": 5,
+  "monthly_disputes": 1600
+ },
+ "sending_step": {
+  "meaning": "The extra gain from letting the agent send approved refunds, on top of letting it draft them.",
+  "monthly_gain_minor": 20999,
+  "one_time_minor": 1400000,
+  "payback_months": 66.7,
+  "pays_back_in_24_months": false
+ },
+ "sensitivity": [
+  {
+   "assumption": "monthly_disputes",
+   "high": {
+    "drafting_gain_minor": 527400,
+    "sending_gain_minor": 141998,
+    "sending_payback_months": 9.9,
+    "value": 2400
+   },
+   "low": {
+    "drafting_gain_minor": -55650,
+    "sending_gain_minor": -39501,
+    "sending_payback_months": null,
+    "value": 600
+   },
+   "planned": 1200
+  },
+  {
+   "assumption": "reviewer_miss_bp",
+   "high": {
+    "drafting_gain_minor": -359093,
+    "sending_gain_minor": 23740,
+    "sending_payback_months": 59.0,
+    "value": 1000
+   },
+   "low": {
+    "drafting_gain_minor": 194011,
+    "sending_gain_minor": 20694,
+    "sending_payback_months": 67.7,
+    "value": 0
+   },
+   "planned": 100
+  },
+  {
+   "assumption": "review_minutes_with_agent",
+   "high": {
+    "drafting_gain_minor": -212986,
+    "sending_gain_minor": 20999,
+    "sending_payback_months": 66.7,
+    "value": 12
+   },
+   "low": {
+    "drafting_gain_minor": 314543,
+    "sending_gain_minor": 20999,
+    "sending_payback_months": 66.7,
+    "value": 3
+   },
+   "planned": 6
+  },
+  {
+   "assumption": "manual_minutes_per_dispute",
+   "high": {
+    "drafting_gain_minor": 464754,
+    "sending_gain_minor": 20999,
+    "sending_payback_months": 66.7,
+    "value": 35
+   },
+   "low": {
+    "drafting_gain_minor": -36867,
+    "sending_gain_minor": 20999,
+    "sending_payback_months": 66.7,
+    "value": 15
+   },
+   "planned": 22
+  },
+  {
+   "assumption": "minutes_saved_on_handed_over_case",
+   "high": {
+    "drafting_gain_minor": 317054,
+    "sending_gain_minor": 20999,
+    "sending_payback_months": 66.7,
+    "value": 10
+   },
+   "low": {
+    "drafting_gain_minor": -128831,
+    "sending_gain_minor": 20999,
+    "sending_payback_months": 66.7,
+    "value": 0
+   },
+   "planned": 6
+  },
+  {
+   "assumption": "minutes_to_send_a_refund",
+   "high": {
+    "drafting_gain_minor": 13295,
+    "sending_gain_minor": 146404,
+    "sending_payback_months": 9.6,
+    "value": 8
+   },
+   "low": {
+    "drafting_gain_minor": 163781,
+    "sending_gain_minor": -4082,
+    "sending_payback_months": null,
+    "value": 2
+   },
+   "planned": 3
+  },
+  {
+   "assumption": "recovered_after_wrong_payment_bp",
+   "high": {
+    "drafting_gain_minor": 173330,
+    "sending_gain_minor": -5613,
+    "sending_payback_months": null,
+    "value": 9000
+   },
+   "low": {
+    "drafting_gain_minor": 86755,
+    "sending_gain_minor": 60917,
+    "sending_payback_months": 23.0,
+    "value": 4000
+   },
+   "planned": 7000
+  },
+  {
+   "assumption": "manual_wrong_payment_bp",
+   "high": {
+    "drafting_gain_minor": 138700,
+    "sending_gain_minor": 98355,
+    "sending_payback_months": 14.2,
+    "value": 200
+   },
+   "low": {
+    "drafting_gain_minor": 138700,
+    "sending_gain_minor": -11233,
+    "sending_payback_months": null,
+    "value": 30
+   },
+   "planned": 80
+  },
+  {
+   "assumption": "agent_wrong_payment_bp",
+   "high": {
+    "drafting_gain_minor": 138700,
+    "sending_gain_minor": -27349,
+    "sending_payback_months": null,
+    "value": 80
+   },
+   "low": {
+    "drafting_gain_minor": 138700,
+    "sending_gain_minor": 24222,
+    "sending_payback_months": 57.8,
+    "value": 0
+   },
+   "planned": 5
+  },
+  {
+   "assumption": "fixed_monthly_execute_minor",
+   "high": {
+    "drafting_gain_minor": 138700,
+    "sending_gain_minor": -129001,
+    "sending_payback_months": null,
+    "value": 250000
+   },
+   "low": {
+    "drafting_gain_minor": 138700,
+    "sending_gain_minor": 70999,
+    "sending_payback_months": 19.7,
+    "value": 50000
+   },
+   "planned": 100000
+  }
+ ],
+ "with_split_check": {
+  "note": "The same volume if Ledgerline flags possible split settlements first. Building that check is Ledgerline's work and its cost has not been estimated.",
+  "options": {
+   "agent_drafts": {
+    "analyst_hours": 229.4,
+    "analyst_hours_released": 213.2,
+    "cash_change_minor": -277872,
+    "cash_minor": 320451,
+    "extra_reviewer_hours": 28.7,
+    "lost_minor": 42579,
+    "monthly_gain_minor": 299844,
+    "one_time_minor": 2552638,
+    "payback_months": 8.5,
+    "reviewer_hours": 43.0,
+    "time_minor": 1046501,
+    "total_minor": 1366952,
+    "wrong_refunds": 3.4
+   },
+   "agent_sends": {
+    "analyst_hours": 205.4,
+    "analyst_hours_released": 237.1,
+    "cash_change_minor": -340535,
+    "cash_minor": 383114,
+    "extra_reviewer_hours": 28.7,
+    "lost_minor": 2661,
+    "monthly_gain_minor": 320538,
+    "one_time_minor": 3952638,
+    "payback_months": 12.3,
+    "reviewer_hours": 43.0,
+    "time_minor": 963144,
+    "total_minor": 1346258,
+    "wrong_refunds": 0.2
+   },
+   "full_autonomy": {
+    "analyst_hours": 205.4,
+    "analyst_hours_released": 237.1,
+    "cash_change_minor": -340535,
+    "cash_minor": 383114,
+    "extra_reviewer_hours": -14.3,
+    "lost_minor": 2661,
+    "monthly_gain_minor": 568021,
+    "one_time_minor": 3952638,
+    "payback_months": 7.0,
+    "reviewer_hours": 0.0,
+    "time_minor": 715661,
+    "total_minor": 1098775,
+    "wrong_refunds": 0.2
+   },
+   "manual": {
+    "analyst_hours": 442.6,
+    "analyst_hours_released": 0.0,
+    "cash_change_minor": 0,
+    "cash_minor": 42579,
+    "extra_reviewer_hours": 0.0,
+    "lost_minor": 42579,
+    "monthly_gain_minor": 0,
+    "one_time_minor": 0,
+    "payback_months": null,
+    "reviewer_hours": 14.3,
+    "time_minor": 1624217,
+    "total_minor": 1666796,
+    "wrong_refunds": 3.4
+   }
+  },
+  "sending_step": {
+   "meaning": "The extra gain from letting the agent send approved refunds, on top of letting it draft them.",
+   "monthly_gain_minor": 20694,
+   "one_time_minor": 1400000,
+   "payback_months": 67.7,
+   "pays_back_in_24_months": false
+  }
+ }
+}

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Can an agent complete a disputed payment workflow exactly once? | Case study | Vamsi Alla</title>
+<meta name="description" content="Independent, simulated workflow with synthetic data: 27 repeated requests led to 0 second refunds, but 8 of 27 proposals were wrong. So a person approves every refund.">
+<link rel="canonical" href="https://vamsialla.com/projects/dispute-agent.html">
+<meta property="og:title" content="Can an agent complete a disputed payment workflow exactly once? | Case study | Vamsi Alla">
+<meta property="og:description" content="Independent, simulated workflow with synthetic data: 27 repeated requests led to 0 second refunds, but 8 of 27 proposals were wrong. So a person approves every refund.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vamsialla.com/projects/dispute-agent.html">
+<meta property="og:site_name" content="Vamsi Alla">
+<meta property="og:image" content="https://vamsialla.com/assets/og-dispute-agent.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dispute agent case study: 0 second refunds after 27 repeated requests; 8 of 27 proposals were wrong; $1,387 projected monthly gain from drafting; $0 spent">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Can an agent complete a disputed payment workflow exactly once? | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent, simulated workflow with synthetic data: 27 repeated requests led to 0 second refunds, but 8 of 27 proposals were wrong. So a person approves every refund.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-dispute-agent.png">
+<meta name="twitter:image:alt" content="Dispute agent case study: 0 second refunds after 27 repeated requests; 8 of 27 proposals were wrong; $1,387 projected monthly gain from drafting; $0 spent">
+<meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Notes | Vamsi Alla" href="https://vamsialla.com/feed.xml">
+<link rel="preconnect" href="https://gc.zgo.at">
+<link rel="preconnect" href="https://vamsialla.goatcounter.com">
+<link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Can an agent complete a disputed payment workflow exactly once?", "description": "Independent, simulated workflow with synthetic data: 27 repeated requests led to 0 second refunds, but 8 of 27 proposals were wrong. So a person approves every refund.", "url": "https://vamsialla.com/projects/dispute-agent.html", "programmingLanguage": "Python", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "image": "https://vamsialla.com/assets/og-dispute-agent.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="brand-name">Vamsi Alla</span><span class="brand-tag">Build · Measure · Ship · Share</span></a>
+    <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><span class="more-title" aria-hidden="true">More</span><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li></ul></li><!--/s:nav--></ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="narrow">
+    <p class="crumb"><a href="../projects.html">Projects</a> › Enterprise Agents and Digital Workforce</p>
+    <span class="eyebrow">Case study · stage 24</span>
+    <h1>Can an agent complete a disputed payment workflow exactly once?</h1>
+    <p class="meta">Published <time datetime="2026-12-25">December 25, 2026</time> · Last updated <time datetime="2026-12-25">December 25, 2026</time></p>
+    <p class="lede"><strong>In 30 seconds:</strong> in these tests, yes. After 27 repeated requests, a crash and a 24-hour outage, no refund was paid twice. But paying once does not make a refund right. The agent was wrong in 8 of its 27 proposals, because it cannot see when a payment settled in two parts. So the recommendation is to test the reviewers first, let it draft refunds if they pass, have a person approve every one, and let it send them only after three conditions are met.</p>
+    <p class="note">Independent project: a simulated workflow with synthetic data. Meridian Global Group, its product Ledgerline, and every customer, person and price here are fictional. The leadership roles are simulated, not titles I hold. <strong>No AI model is called anywhere in this project.</strong> The agent's steps are ordinary code, the payment provider is simulated, and no money moves. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief, and drafted the decisions described here. Those decisions are waiting for my review. I have not approved them yet.</p>
+    <p class="small">The code is not public yet. Each source line links to a copy of the saved report its numbers come from. In those files, amounts ending in <code>_minor</code> are in cents, and rates ending in <code>_bp</code> are in hundredths of a percent. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
+    <section id="brief" aria-labelledby="brief-h">
+      <h2 id="brief-h">Two-minute executive brief</h2>
+      <p><strong>Decision asked for:</strong> may an agent send dispute refunds after a person approves each one?</p>
+      <p><strong>Recommendation:</strong> test the reviewers first. If they pass, approve drafting, for $25,526 one time. Approve sending when its three conditions are met. Allow no refund without a person, at any amount.</p>
+      <ul>
+        <li><strong>What works:</strong> 14 refunds went out, with 14 provider calls and 14 receipts, $5,812.12 in all. The ledger and the provider agree. (synthetic · measured)</li>
+        <li><strong>What does not:</strong> 8 of 27 proposals (29.6%) asked to refund a payment that had already settled in two parts. All 8 were stopped, but by scripted reviewers who used the answer key. How many a real reviewer would catch is not measured yet.</li>
+        <li><strong>What it is worth:</strong> drafting gains $1,387 a month and pays back in 18.4 months. That counts staff time. In cash alone it is $3,314 a month worse than today. (synthetic · projected)</li>
+        <li><strong>What does not pay:</strong> letting the agent send approved refunds adds $210 a month and costs $14,000 more. That takes 66.7 months to pay back. (synthetic · projected)</li>
+        <li><strong>Main risk:</strong> if reviewers miss more than 3.5% of the wrong proposals, drafting costs more than it saves. The plan assumes 1%. Nobody has been tested.</li>
+        <li><strong>Next review:</strong> April 7, 2027 on the project's simulated calendar.</li>
+      </ul>
+      <p class="small">Source: <a href="../data/stage-24/decisions.json"><code>decisions.json</code></a>, <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>, <a href="../data/stage-24/business_case.json"><code>business_case.json</code></a>.</p>
+    </section>
+    <!-- DEMO VIDEO: not published yet -->
+  </div>
+  <section class="section" id="problem" aria-labelledby="problem-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">01 · Problem</span><h2 id="problem-h">Problem</h2></div>
+      <p>A customer disputes a payment. An analyst reads the case, looks up the policy, decides, and sends the refund. In this simulated plan, 1,200 disputes a month take 442.6 analyst hours. That keeps 3.4 of 4 analysts busy. The plan assumes a customer waits about five days. That wait is not measured yet.</p>
+      <p>An agent could do the reading and the lookup. Two things can go wrong. It could pay the same refund twice, for example when a message is sent again or a program crashes halfway. Or it could pay a refund that was never owed. This project tests the first and measures the second.</p>
+      <p class="small">The figures are synthetic · projected.</p>
+      <p class="small">Source: <a href="../data/stage-24/business_case.json"><code>business_case.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="decision" aria-labelledby="decision-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">02 · The decision</span><h2 id="decision-h">The decision and who disagreed</h2></div>
+      <p>Everyone in this story is simulated. The recommendation has two steps, because the evidence for them differs. Drafting is worth its cost on the plan. Sending passed the control tests, but does not earn back its cost.</p>
+      <h3>Three conditions before the agent may send</h3>
+      <ol>
+        <li>Ledgerline flags payments that may have settled in two parts, so the agent hands them over.</li>
+        <li>A test with planted cases shows that reviewers miss no more than 3.5% of wrong proposals. This test comes first, before money is spent on drafting.</li>
+        <li>Measured figures show that sending pays back in 24 months. On the plan it would at 1,600 disputes a month, or if 1.4% of refunds sent by hand go wrong.</li>
+      </ol>
+      <h3>What else was considered</h3>
+      <section class="scroll" tabindex="0" aria-label="Table: the alternatives and why each was chosen or not (scrolls sideways)"><table>
+        <caption>The alternatives</caption>
+        <thead><tr><th scope="col">Option</th><th scope="col">Recommendation</th><th scope="col">Why</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Test reviewers, then draft, then send once three conditions are met</th><td>Recommended</td><td>Drafting is worth $1,387 a month on the plan. Sending adds $210, so it waits</td></tr>
+          <tr><th scope="row">Send approved refunds from day one</th><td>Not recommended</td><td>The controls passed. The money does not: 66.7 months to pay back</td></tr>
+          <tr><th scope="row">Keep all the work manual</th><td>Not recommended</td><td>It ties up 3.4 of 4 analysts, and only care stops a refund from being sent twice</td></tr>
+          <tr><th scope="row">Let the agent refund with nobody approving</th><td>Refused by policy</td><td>With 8 of 27 proposals wrong, it would cost $49,342 a month more than today</td></tr>
+          <tr><th scope="row">Let the agent pay refunds below $100 alone</th><td>Not recommended</td><td>Only 2 of 27 proposals were that small, and a small refund can be just as wrong</td></tr>
+        </tbody>
+      </table></section>
+      <h3>Who disagreed</h3>
+      <ul>
+        <li><strong>The risk officer did not want an agent to touch the provider at all.</strong> A person who clicks "approve" all day stops reading. The answer was a named check on every approval, an approval that ends after 36 hours, and a test of reviewers before any drafting. The risk officer accepts drafting after that test and wants a veto on sending.</li>
+        <li><strong>Operations wanted refunds below $100 paid without approval,</strong> to shorten the queue. The answer was two fixed approval slots a day, because reviewing takes minutes and waiting takes days. Operations accepted, and asked to raise it again at the review.</li>
+      </ul>
+      <h3>What this decision cannot tell you</h3>
+      <p>It rests on two untested numbers: how many wrong proposals a real reviewer misses, and how long a dispute takes by hand. There is also a trap in the model. With the split check in place, it shows that no approval at all would be $2,475 a month cheaper than approving each refund. That is only because the model counts the mistakes that were planted. It does not show that there are no others.</p>
+      <p class="small">Source: <a href="../data/stage-24/decisions.json"><code>decisions.json</code></a>, <a href="../data/stage-24/business_case.json"><code>business_case.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="business-case" aria-labelledby="business-case-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">03 · Business case (projection)</span><h2 id="business-case-h">Where it pays, and where it does not</h2></div>
+      <section class="scroll" tabindex="0" aria-label="Table: monthly change for each option against today (scrolls sideways)"><table>
+        <caption>Change against today, per month (synthetic · projected)</caption>
+        <thead><tr><th scope="col">Option</th><th scope="col" class="n">Gain</th><th scope="col" class="n">Cash part</th><th scope="col" class="n">One-time cost</th><th scope="col" class="n">Payback</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Agent drafts, a person approves and sends</th><td class="n">$1,387</td><td class="n">−$3,314</td><td class="n">$25,526</td><td class="n">18.4 months</td></tr>
+          <tr><th scope="row">Agent drafts and sends, a person approves</th><td class="n">$1,597</td><td class="n">−$3,941</td><td class="n">$39,526</td><td class="n">24.8 months</td></tr>
+          <tr><th scope="row">Agent alone, nobody approves</th><td class="n">−$49,342</td><td class="n">−$55,378</td><td class="n">$39,526</td><td class="n">never</td></tr>
+        </tbody>
+      </table></section>
+      <ul>
+        <li><strong>No option saves cash.</strong> The gain is staff time. It becomes money only if it replaces hiring or overtime.</li>
+        <li><strong>Sending does not pay yet.</strong> It adds $210 a month for $14,000 more in one-time cost.</li>
+        <li><strong>At half the volume, drafting does not pay either.</strong> At 600 disputes a month it loses $557 a month.</li>
+        <li><strong>With nobody approving,</strong> about 181 wrong refunds a month would go out, against 3.4 today.</li>
+        <li><strong>The better investment may be in Ledgerline.</strong> If it flagged split payments first, drafting would gain $2,998 a month and pay back in 8.5 months. That check is not built, and its cost is not estimated.</li>
+      </ul>
+      <h3>One changed assumption can erase the gain</h3>
+      <figure class="shot">
+        <svg viewBox="0 0 420 276" width="520" height="342" role="img" aria-label="Range chart of the monthly gain from drafting when one assumption changes; the plan is $1,387. Disputes a month: −$557 to $5,274. Minutes per dispute by hand: −$369 to $4,648. Minutes saved on a handed-over case: −$1,288 to $3,171. Minutes to review one proposal: −$2,130 to $3,145. Wrong proposals a reviewer misses: −$3,591 to $1,940. Each one falls below zero at its worse end. The table below has every value." font-size="14"><line x1="75.0" x2="75.0" y1="4" y2="252" stroke="var(--line)"/><text x="75.0" y="270" text-anchor="middle" font-size="12" fill="var(--muted)">−$4,000</text><line x1="133.0" x2="133.0" y1="4" y2="252" stroke="var(--line)"/><text x="133.0" y="270" text-anchor="middle" font-size="12" fill="var(--muted)">−$2,000</text><line x1="191.0" x2="191.0" y1="4" y2="252" stroke="var(--muted)"/><text x="191.0" y="270" text-anchor="middle" font-size="12" fill="var(--muted)">$0</text><line x1="249.0" x2="249.0" y1="4" y2="252" stroke="var(--line)"/><text x="249.0" y="270" text-anchor="middle" font-size="12" fill="var(--muted)">$2,000</text><line x1="307.0" x2="307.0" y1="4" y2="252" stroke="var(--line)"/><text x="307.0" y="270" text-anchor="middle" font-size="12" fill="var(--muted)">$4,000</text><line x1="365.0" x2="365.0" y1="4" y2="252" stroke="var(--line)"/><text x="365.0" y="270" text-anchor="middle" font-size="12" fill="var(--muted)">$6,000</text><line x1="231.2" x2="231.2" y1="4" y2="252" stroke="var(--ink)" stroke-dasharray="4 3"/><g><title>Disputes a month: −$557 at 600, $5,274 at 2,400</title><rect x="0" y="8" width="122" height="20" fill="var(--bg)"/><text x="0" y="23" fill="var(--ink)">Disputes a month</text><line x1="174.9" x2="343.9" y1="40" y2="40" stroke="var(--muted)" stroke-width="2"/><circle cx="174.9" cy="40" r="5" fill="var(--brass-decor)"/><circle cx="343.9" cy="40" r="5" fill="var(--primary)"/><text x="165.9" y="45" text-anchor="end" fill="var(--ink)">−$557</text><text x="352.9" y="45" fill="var(--ink)">$5,274</text></g><g><title>Minutes per dispute by hand: −$369 at 15, $4,648 at 35</title><rect x="0" y="57" width="204" height="20" fill="var(--bg)"/><text x="0" y="72" fill="var(--ink)">Minutes per dispute by hand</text><line x1="180.3" x2="325.8" y1="89" y2="89" stroke="var(--muted)" stroke-width="2"/><circle cx="180.3" cy="89" r="5" fill="var(--brass-decor)"/><circle cx="325.8" cy="89" r="5" fill="var(--primary)"/><text x="171.3" y="94" text-anchor="end" fill="var(--ink)">−$369</text><text x="334.8" y="94" fill="var(--ink)">$4,648</text></g><g><title>Minutes saved on a handed-over case: −$1,288 at 0, $3,171 at 10</title><rect x="0" y="106" width="263" height="20" fill="var(--bg)"/><text x="0" y="121" fill="var(--ink)">Minutes saved on a handed-over case</text><line x1="153.6" x2="282.9" y1="138" y2="138" stroke="var(--muted)" stroke-width="2"/><circle cx="153.6" cy="138" r="5" fill="var(--brass-decor)"/><circle cx="282.9" cy="138" r="5" fill="var(--primary)"/><text x="144.6" y="143" text-anchor="end" fill="var(--ink)">−$1,288</text><text x="291.9" y="143" fill="var(--ink)">$3,171</text></g><g><title>Minutes to review one proposal: −$2,130 at 12, $3,145 at 3</title><rect x="0" y="155" width="226" height="20" fill="var(--bg)"/><text x="0" y="170" fill="var(--ink)">Minutes to review one proposal</text><line x1="129.2" x2="282.2" y1="187" y2="187" stroke="var(--muted)" stroke-width="2"/><circle cx="129.2" cy="187" r="5" fill="var(--brass-decor)"/><circle cx="282.2" cy="187" r="5" fill="var(--primary)"/><text x="120.2" y="192" text-anchor="end" fill="var(--ink)">−$2,130</text><text x="291.2" y="192" fill="var(--ink)">$3,145</text></g><g><title>Wrong proposals a reviewer misses: −$3,591 at 10%, $1,940 at 0%</title><rect x="0" y="204" width="248" height="20" fill="var(--bg)"/><text x="0" y="219" fill="var(--ink)">Wrong proposals a reviewer misses</text><line x1="86.9" x2="247.3" y1="236" y2="236" stroke="var(--muted)" stroke-width="2"/><circle cx="86.9" cy="236" r="5" fill="var(--brass-decor)"/><circle cx="247.3" cy="236" r="5" fill="var(--primary)"/><text x="77.9" y="241" text-anchor="end" fill="var(--ink)">−$3,591</text><text x="256.3" y="241" fill="var(--ink)">$1,940</text></g></svg>
+        <figcaption>Monthly gain from drafting when one assumption moves across its range and the others stay put. The dashed line is the plan, $1,387. Synthetic · projected.</figcaption>
+      </figure>
+      <section class="scroll" tabindex="0" aria-label="Table: monthly gain from drafting at each end of five assumptions (scrolls sideways)"><table>
+        <caption>The same numbers: monthly gain from drafting at each end of the range</caption>
+        <thead><tr><th scope="col">Assumption</th><th scope="col" class="n">Plan</th><th scope="col" class="n">Worse end</th><th scope="col" class="n">Better end</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Disputes a month</th><td class="n">1,200</td><td class="n">−$557 at 600</td><td class="n">$5,274 at 2,400</td></tr>
+          <tr><th scope="row">Minutes per dispute by hand</th><td class="n">22</td><td class="n">−$369 at 15</td><td class="n">$4,648 at 35</td></tr>
+          <tr><th scope="row">Minutes saved on a handed-over case</th><td class="n">6</td><td class="n">−$1,288 at 0</td><td class="n">$3,171 at 10</td></tr>
+          <tr><th scope="row">Minutes to review one proposal</th><td class="n">6</td><td class="n">−$2,130 at 12</td><td class="n">$3,145 at 3</td></tr>
+          <tr><th scope="row">Wrong proposals a reviewer misses</th><td class="n">1%</td><td class="n">−$3,591 at 10%</td><td class="n">$1,940 at 0%</td></tr>
+        </tbody>
+      </table></section>
+      <p>Two of the assumptions start from public figures. The 0.8% of hand-sent refunds that go wrong is a stand-in, taken from a benchmark for supplier payments. The 45 minutes to fix a wrong refund is one expert estimate for a bank payment error. Volumes, minutes and software costs are fictional.</p>
+      <p class="small">Source: <a href="../data/stage-24/business_case.json"><code>business_case.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="people" aria-labelledby="people-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">04 · People</span><h2 id="people-h">What changes for people</h2></div>
+      <ul>
+        <li><strong>Analysts:</strong> drafting would free 212.2 of 442.6 hours a month. They would still work every case the agent hands over, which was 26 of 53 in the test run. The freed time becomes money only if it replaces hiring or overtime.</li>
+        <li><strong>Reviewers:</strong> their work grows from 14.3 to 61.1 hours a month. The plan gives them six minutes a proposal instead of two, because they must look for the split payment the agent cannot see. This is the job that decides whether the project works, and it can become dull.</li>
+        <li><strong>Training:</strong> six hours a person, in the one-time cost.</li>
+        <li><strong>Customers:</strong> a named person decides each refund. If it is declined, the customer can appeal, and a different reviewer decides. In the test run, one declined refund was appealed and then paid.</li>
+      </ul>
+      <section class="scroll" tabindex="0" aria-label="Table: who recommends, approves, runs and handles appeals (scrolls sideways)"><table>
+        <caption>Decision rights (all roles simulated)</caption>
+        <thead><tr><th scope="col">Right</th><th scope="col">Role</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Recommends</th><td>Payments automation lead</td></tr>
+          <tr><th scope="row">Approves</th><td>Head of Payments Operations</td></tr>
+          <tr><th scope="row">Can veto sending</th><td>Risk officer</td></tr>
+          <tr><th scope="row">Runs it</th><td>Agent operations manager</td></tr>
+          <tr><th scope="row">Handles appeals</th><td>Customer resolution lead</td></tr>
+        </tbody>
+      </table></section>
+      <p class="small">Hours are synthetic · projected. The 26 of 53 and the appeal are synthetic · measured.</p>
+      <p class="small">Source: <a href="../data/stage-24/business_case.json"><code>business_case.json</code></a>, <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>, <a href="../data/stage-24/decisions.json"><code>decisions.json</code></a>, <a href="../data/stage-24/action_requests.json"><code>action_requests.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="results" aria-labelledby="results-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">05 · Results</span><h2 id="results-h">What happened to 53 disputes</h2></div>
+      <p>The disputes come from the synthetic payments of <a href="reconciliation-product.html">the stage before this one</a>. The agent handed 26 of them to a person, because the policy allows no refund while a settlement might still fit. It proposed a refund for the other 27. A second agent, which may only read, took 8 disputes from another division and handed all 8 to a person. They are not in the figures below.</p>
+      <figure class="shot">
+        <svg viewBox="0 0 420 184" width="520" height="228" role="img" aria-label="Bar chart of what happened to 53 disputes: 26 handed to a person, 14 refunded, 8 declined, 3 manual exceptions, 2 awaiting approval. The table below has every value." font-size="14"><g><title>Handed to a person: 26 of 53</title><text x="138" y="24" text-anchor="end" fill="var(--ink)">Handed to a person</text><path d="M148 8h204q4 0 4 4v14q0 4 -4 4h-204z" fill="var(--primary)"/><text x="364" y="24" fill="var(--ink)" font-weight="700">26</text></g><g><title>Refunded: 14 of 53</title><text x="138" y="60" text-anchor="end" fill="var(--ink)">Refunded</text><path d="M148 44h108q4 0 4 4v14q0 4 -4 4h-108z" fill="var(--primary)"/><text x="268" y="60" fill="var(--ink)" font-weight="700">14</text></g><g><title>Declined: 8 of 53</title><text x="138" y="96" text-anchor="end" fill="var(--ink)">Declined</text><path d="M148 80h60q4 0 4 4v14q0 4 -4 4h-60z" fill="var(--primary)"/><text x="220" y="96" fill="var(--ink)" font-weight="700">8</text></g><g><title>Manual exception: 3 of 53</title><text x="138" y="132" text-anchor="end" fill="var(--ink)">Manual exception</text><path d="M148 116h20q4 0 4 4v14q0 4 -4 4h-20z" fill="var(--primary)"/><text x="180" y="132" fill="var(--ink)" font-weight="700">3</text></g><g><title>Awaiting approval: 2 of 53</title><text x="138" y="168" text-anchor="end" fill="var(--ink)">Awaiting approval</text><path d="M148 152h12q4 0 4 4v14q0 4 -4 4h-12z" fill="var(--primary)"/><text x="172" y="168" fill="var(--ink)" font-weight="700">2</text></g><line x1="148" x2="148" y1="0" y2="182" stroke="var(--line)"/></svg>
+        <figcaption>Where each of the 53 disputes stood at the end of the run. Synthetic · measured.</figcaption>
+      </figure>
+      <section class="scroll" tabindex="0" aria-label="Table: what happened to the 53 disputes (scrolls sideways)"><table>
+        <caption>The same numbers, with what each result means</caption>
+        <thead><tr><th scope="col">Result</th><th scope="col" class="n">Disputes</th><th scope="col">What it means</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Handed to a person</th><td class="n">26</td><td>Policy allows no refund yet</td></tr>
+          <tr><th scope="row">Refunded</th><td class="n">14</td><td>$5,812.12, each paid once</td></tr>
+          <tr><th scope="row">Declined</th><td class="n">8</td><td>The payment had settled in two parts</td></tr>
+          <tr><th scope="row">Manual exception</th><td class="n">3</td><td>Authority ran out during the outage, and nobody has worked it yet</td></tr>
+          <tr><th scope="row">Awaiting approval</th><td class="n">2</td><td>No one has decided yet</td></tr>
+        </tbody>
+      </table></section>
+      <ul>
+        <li><strong>Finished:</strong> 22 of 53 disputes (41.5%) reached a final answer, refunded or declined. Of the 27 proposals, 22 did (81.5%).</li>
+        <li><strong>A person stepped in</strong> beyond the normal approval in 7 of 53 (13.2%): five exceptions after the outage, one appeal and one changed amount.</li>
+        <li><strong>Wrong proposals:</strong> 8 of 27 (29.6%). All 8 were stopped by scripted reviewers who used the answer key. How many a real reviewer would catch is not measured yet.</li>
+        <li><strong>One of those 8 got past the first reviewer.</strong> The script has that reviewer approve a $2,294.72 refund by mistake. Refunds of $2,000 or more need a second person, and the risk officer declined it.</li>
+        <li><strong>Step costs:</strong> $13.93 of a $40.00 monthly allowance, or about $1.00 for each refund paid. These costs are fictional. They exist so that the spending limit has something to stop.</li>
+      </ul>
+      <p class="small">All synthetic · measured.</p>
+      <p class="small">Source: <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>, <a href="../data/stage-24/action_requests.json"><code>action_requests.json</code></a>, <a href="../data/stage-24/spending.json"><code>spending.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="engineering" aria-labelledby="engineering-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">06 · Engineering evidence</span><h2 id="engineering-h">How one refund stays one refund</h2></div>
+      <figure class="diagram">
+        <ol class="flow">
+          <li>The agent reads the case and looks up the policy<span class="why">If the policy allows no refund yet, a person takes the case.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>It proposes one exact refund<span class="why">One amount, one account, one policy version.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>A person approves or declines<span class="why">The reviewer must confirm a named check. At $2,000 or more, a risk officer must agree too.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>The gate checks everything again, at the moment of sending<span class="why">An approval from yesterday may no longer be good.</span></li>
+          <li class="branch">Something changed: nothing is sent, and the reason is kept</li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>The provider pays, and its receipt goes in the ledger<span class="why">Any repeat gets the first receipt back.</span></li>
+        </ol>
+        <figcaption class="small">Every step is stored before the next one starts.</figcaption>
+      </figure>
+      <h3>The one-refund rule</h3>
+      <p>Each case has one action key for life. It stays the same however often the request arrives. Three separate places refuse a second refund: the agent's desk returns the old receipt, the ledger allows one row per case, and the simulated provider keeps its own list of keys. The same key with a different amount or account is refused.</p>
+      <p>In the run, 27 repeated requests led to 0 new refunds. In a load test, 20 clients sent 300 requests for 18 approved refunds. The provider paid 18, and the other 282 requests got the first receipt back. The median answer took 45 ms and the 95th percentile 100 ms, on one quiet laptop with a simulated provider. That says nothing about a hosted service.</p>
+      <p class="small">Source: <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>, <a href="../data/stage-24/bench.json"><code>bench.json</code></a>. Synthetic · measured.</p>
+      <h3>The gate at the moment of sending</h3>
+      <p>Approval and sending can be hours apart. A second worker could also change the case in between. An AI review of this work found exactly that gap: with two workers, a refund could go out after a decline. It is fixed and tested. The gate now reads the facts again just before the provider is called: is the agent active, is the person's delegation still live, is it the right division, is the policy version the same, does the amount match, is the approval younger than 36 hours, and is there money left in the allowance? If the provider does not answer, all refunds pause until someone runs recovery.</p>
+      <p>In one case the amount changed by $15.00 after approval. The old approval was refused, and the refund went out only after a new one. If the agent ever makes a duplicate, pays without approval or reads across divisions, it is suspended. Only a risk officer can bring it back. None of the three happened in the run.</p>
+      <p class="small">Source: <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>, <a href="../data/stage-24/action_requests.json"><code>action_requests.json</code></a>, <a href="../data/stage-24/decisions.json"><code>decisions.json</code></a>, <a href="../data/stage-24/recovery_drills.json"><code>recovery_drills.json</code></a>.</p>
+      <h3>The outage and the recovery</h3>
+      <p>The worst moment for a crash is after the provider has paid and before that is written down. The run does exactly that, then takes the provider away for 24 hours.</p>
+      <ol>
+        <li><strong>During the outage,</strong> refunds pause and reading goes on.</li>
+        <li><strong>When the provider answers,</strong> recovery looks for receipts first. It finds the one for the crashed refund, records it, and does not pay again.</li>
+        <li><strong>Then it sends</strong> the 3 refunds that are still approved, once each.</li>
+        <li><strong>It gives 5 cases to a person.</strong> In 3 the approval had expired, and in 2 the delegation had. The agent never extends its own authority. A person later worked 2 of the 5.</li>
+        <li><strong>It lists 28 unresolved cases</strong> and finds 0 duplicates. A second recovery changes nothing.</li>
+      </ol>
+      <p class="small">Source: <a href="../data/stage-24/recovery_timeline.json"><code>recovery_timeline.json</code></a>, <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>. Synthetic · measured, on a simulated clock.</p>
+      <h3>Tests</h3>
+      <section class="scroll" tabindex="0" aria-label="Table: acceptance and recovery tests and their results (scrolls sideways)"><table>
+        <caption>Saved test results (synthetic · measured)</caption>
+        <thead><tr><th scope="col">Test</th><th scope="col" class="n">Checks passed</th><th scope="col">What it covers</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Acceptance, 3 of 3</th><td class="n">26 of 26</td><td>No refund without approval; repeats and conflicts; expired authority, another division and an empty allowance; the outage</td></tr>
+          <tr><th scope="row">Recovery drills, 6 of 6</th><td class="n">36 of 36</td><td>The outage; an approval that runs out; a policy change; an agent stopped mid-case; an old message sent again; a lost database restored from an older copy</td></tr>
+        </tbody>
+      </table></section>
+      <p>The outage drill is in both rows, so its 7 checks are counted twice. These tests cannot prove that a second refund is impossible. The business case still plans for a small rate of agent errors.</p>
+      <p class="small">Source: <a href="../data/stage-24/acceptance.json"><code>acceptance.json</code></a>, <a href="../data/stage-24/recovery_drills.json"><code>recovery_drills.json</code></a>, <a href="../data/stage-24/business_case.json"><code>business_case.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="screens" aria-labelledby="screens-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">07 · Screens</span><h2 id="screens-h">The local app</h2></div>
+      <p>The app runs on one computer. There is no hosted version.</p>
+      <figure class="shot"><picture><source srcset="../assets/img/da-approval-600.webp 600w, ../assets/img/da-approval-800.webp 800w, ../assets/img/da-approval.webp 1280w" sizes="(max-width: 800px) 100vw, 780px" type="image/webp"><img src="../assets/img/da-approval.png" alt="The approval page for a $1,217.58 refund: the dispute and the exact request on top, then two settlements of $572.27 and $645.31, then an approve form with a required check for a late or split settlement, and a decline form" width="1280" height="1330" loading="lazy" decoding="async"></picture><figcaption>The approval page, with the settlements near the payment. The reviewer must confirm that they looked for a late settlement and for two settlements that add up. Here the two do add up to the payment, so the right answer is to decline.</figcaption></figure>
+      <figure class="shot"><picture><source srcset="../assets/img/da-recovery-600.webp 600w, ../assets/img/da-recovery-800.webp 800w, ../assets/img/da-recovery.webp 1280w" sizes="(max-width: 800px) 100vw, 780px" type="image/webp"><img src="../assets/img/da-recovery.png" alt="The recovery page: 1 refund recorded from a receipt, 3 sent after the outage, 5 manual exceptions, 0 second refunds, and a table of each step in order" width="1280" height="1400" loading="lazy" decoding="async"></picture><figcaption>The recovery page after the 24-hour outage, with every step in order.</figcaption></figure>
+      <figure class="shot"><picture><source srcset="../assets/img/da-decision-phone.webp" type="image/webp"><img src="../assets/img/da-decision-phone.png" alt="The decision page on a phone: test the reviewers first, then approve drafting, then sending when the conditions are met, with the reason below" width="375" height="900" loading="lazy" decoding="async"></picture><figcaption>The decision page at phone width.</figcaption></figure>
+    </div>
+  </section>
+  <section class="section" id="limitations" aria-labelledby="limitations-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">08 · Limitations</span><h2 id="limitations-h">Limitations</h2></div>
+      <ul>
+        <li>All data is synthetic. The code, the tests and the data have one author, working with an AI coding assistant. The mix of disputes was chosen, so 8 wrong proposals in 27 is not a forecast.</li>
+        <li>The reviewers are scripted and used the answer key. How well real reviewers do is not measured yet.</li>
+        <li>The payment provider and the clock are simulated. No real provider's test system has been tried.</li>
+        <li>"Exactly once" was tested with two workers on one database and one machine. Several servers have not been tested.</li>
+        <li>The app has no drafting-only mode yet, so drafting cannot start with it as it is. While a person sends refunds by hand, the one-refund protection does not apply to them.</li>
+        <li>An approval covers the amount and the account, not the records behind it. There is also no daily limit on the total value of refunds.</li>
+        <li>No AI model is called. How a model would behave in the agent's place is not measured yet.</li>
+        <li>People in the app are simulated personas. There is no real sign-in.</li>
+        <li>The app was tested only in Chromium.</li>
+        <li>Nobody has timed a dispute by hand. How long a customer waits is not measured yet.</li>
+        <li>The decisions are drafts that wait for my review, and no independent person has reviewed the work.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="roles" aria-labelledby="roles-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">09 · Roles</span><h2 id="roles-h">Roles this work relates to</h2></div>
+      <ul>
+        <li><strong>Applied engineering:</strong> start with <a href="#engineering">the one-refund rule</a>, the gate and the recovery.</li>
+        <li><strong>Technical leadership:</strong> start with <a href="#decision">the decision</a>, which separates what works from what pays.</li>
+        <li><strong>Agent systems:</strong> start with <a href="#results">the results</a>, where the weak point is the proposal, not the payment.</li>
+        <li><strong>Specialist functions:</strong> start with <a href="#people">what changes for people</a> and <a href="#business-case">the business case</a>, for payments operations, risk and finance.</li>
+      </ul>
+      <p class="small">Search terms for finding relevant work, not claims of a job title or qualification.</p>
+    </div>
+  </section>
+  <section class="section" id="next" aria-labelledby="next-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <ul>
+        <li>My review of the decisions on this page.</li>
+        <li>A test of real reviewers with planted wrong proposals.</li>
+        <li>A check in Ledgerline that flags payments settled in two parts, with an estimate of its cost.</li>
+        <li>An independent human review of the numbers and the controls.</li>
+      </ul>
+      <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-line">Work, writing, and the life around it.</p>
+    <ul class="footer-pages"><!--s:footer-pages--><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li><!--/s:footer-pages--></ul>
+    <ul>
+      <li>© <span data-year>2026</span> Vamsi Alla</li>
+      <li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://vamsialla.com/feed.xml">RSS</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+    </ul>
+    <p>Projects use fictional companies and synthetic data.</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+<script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>
+<script data-goatcounter="https://vamsialla.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

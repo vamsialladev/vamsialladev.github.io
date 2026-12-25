@@ -1,0 +1,120 @@
+{
+ "record_type": "decisions",
+ "records": [
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Yes, in two steps: the agent drafts once reviewers pass a test, and sends when all conditions are met",
+     "reason": "Drafting is worth $1,387 a month. Sending adds $210, so it waits until it is shown to be worth its cost."
+    },
+    {
+     "chosen": false,
+     "name": "Let the agent send approved refunds from day one",
+     "reason": "The controls passed every test. The money does not: $14,000 more to build for $210 a month pays back in 66.7 months."
+    },
+    {
+     "chosen": false,
+     "name": "Keep all the work manual",
+     "reason": "It ties up 3.4 of 4 analysts, and nothing but care stops a refund from being sent twice."
+    },
+    {
+     "chosen": false,
+     "name": "Let the agent refund with nobody approving",
+     "reason": "Refused by policy. 8 of its 27 proposals were wrong, which would cost $49,342 a month more than today."
+    }
+   ],
+   "appeal_owner": "Customer resolution lead (simulated)",
+   "approval_status": "Proposed. Waiting for the Head of Payments Operations (simulated).",
+   "approver": "Head of Payments Operations (simulated)",
+   "conditions_for_sending": [
+    "Ledgerline flags payments that may have settled in two parts, so the agent hands them over",
+    "A test with planted cases shows that reviewers miss no more than 3.5% of wrong proposals. This test comes first, before money is spent on drafting",
+    "Measured figures show that sending pays back in 24 months. It does at 1,600 disputes a month, or if 1.4% of refunds sent by hand go wrong"
+   ],
+   "customer_impact": "Every refund is decided by a named person, and one the agent sends is paid once. If it is declined, the customer can appeal and a different reviewer decides.",
+   "decision_id": "DEC-240001",
+   "dissent": "The risk officer did not want an agent to touch the provider at all: a person who clicks 'approve' all day stops reading. The answer: the reviewer must confirm a named check, the approval ends after 36 hours, and sending waits for a test of reviewers. The risk officer accepts drafting after that test and wants a veto on sending.",
+   "evidence_ids": [
+    "EV-240001",
+    "EV-240002",
+    "EV-240003",
+    "EV-240004",
+    "EV-240005",
+    "EV-240006",
+    "EV-240007",
+    "EV-240008",
+    "EV-240009",
+    "EV-240010",
+    "EV-240011",
+    "EV-240012",
+    "EV-240013",
+    "EV-240014",
+    "EV-240015",
+    "EV-240016"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "guardrails": [
+    "No refund without a current approval of the exact amount and account",
+    "Two people at $2,000 or more",
+    "One refund per case, checked after every refund against the provider's receipts",
+    "Any duplicate, unapproved refund or cross-division read suspends the agent"
+   ],
+   "operator": "Agent operations manager (simulated)",
+   "question": "May an agent send dispute refunds after a person approves each one?",
+   "rationale": "The one-refund rule held in every replay, crash and outage we ran: 27 repeats, 0 second refunds. The weak point is the proposal, not the payment. 8 of 27 proposals were for payments that had already settled in two parts, and the agent cannot see that.",
+   "recommendation": "Test the reviewers first. If they pass, approve drafting. Approve sending when the conditions are met.",
+   "recommender": "Payments automation lead (simulated)",
+   "reopen_trigger": "Any of the three conditions is measured, or disputes pass 1,600 a month.",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "Suspend the agent on any stop condition, or if reviewers miss more than 3.5% of wrong proposals. Analysts go on by hand from the same case list.",
+   "scenario_id": "SCN-FY27-VE60EF9A4",
+   "stage": 24,
+   "supersedes": null,
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "No. Every refund needs a person, whatever the amount",
+     "reason": "A small refund can be just as wrong as a large one, and nobody would see a pattern of them."
+    },
+    {
+     "chosen": false,
+     "name": "Let the agent send refunds below $100 alone",
+     "reason": "Few disputes are that small: 2 of 27 proposals in the test run, so it saves little review time."
+    },
+    {
+     "chosen": false,
+     "name": "Approve small refunds in batches",
+     "reason": "One click for many refunds is approval in name only. An approval covers one exact payload."
+    }
+   ],
+   "appeal_owner": "Customer resolution lead (simulated)",
+   "approver": "Head of Payments Operations (simulated)",
+   "customer_impact": "Small refunds wait for a person like all others.",
+   "decision_id": "DEC-240002",
+   "dissent": "Operations wanted the agent to pay refunds below $100 alone, to shorten the queue. The answer: reviewing takes minutes, waiting takes days, so approvals get a fixed slot twice a day instead. Operations accepted that and asked to raise it again at the review.",
+   "evidence_ids": [
+    "EV-240006",
+    "EV-240010"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Agent operations manager (simulated)",
+   "question": "Should small refunds skip the approval?",
+   "rationale": "The agent's mistakes do not depend on the amount: it cannot see a split settlement at any size.",
+   "recommendation": "Keep the approval on every refund.",
+   "recommender": "Payments automation lead (simulated)",
+   "reopen_trigger": "Reviewers have been tested, and the split check has run for a quarter.",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "None needed: this keeps today's rule. With the split check, the same model shows autonomy $2,475 a month cheaper, because it counts only the mistakes we planted. That is not proof that there are no others.",
+   "scenario_id": "SCN-FY27-VE60EF9A4",
+   "stage": 24,
+   "supersedes": null,
+   "version": 1
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 24
+}

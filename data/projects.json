@@ -521,6 +521,19 @@
           "url": "projects/reconciliation-product.html"
         }
       ]
+    },
+    {
+      "stage": 24,
+      "name": "Enterprise Agents and Digital Workforce",
+      "status": "Next",
+      "summary": "Can an agent work a payment dispute and pay the refund exactly once? In tests, yes. But 8 of its 27 proposals were wrong, so a person approves each one.",
+      "delivers": "An agent that works disputed payments for a fictional company, with a person approving every refund. After 27 repeated requests, a crash and a 24-hour outage, no refund was paid twice. But 8 of 27 proposals were wrong, and how many a real reviewer would catch is not measured yet. So the recommendation is to test the reviewers, let it draft if they pass, and send later, if three conditions are met. No AI model is called: the agent's steps are ordinary code and the payment provider is simulated. Synthetic data and simulated roles. The app runs locally; the code is not published yet.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/dispute-agent.html"
+        }
+      ]
     }
   ]
 }

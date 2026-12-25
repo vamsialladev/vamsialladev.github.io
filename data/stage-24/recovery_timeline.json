@@ -1,0 +1,758 @@
+{
+ "began_at": "2027-01-06T06:03:00Z",
+ "ended_at": "2027-01-06T06:17:00Z",
+ "entries": [
+  {
+   "amount_minor": null,
+   "case_id": "CASE-000190",
+   "codes": [],
+   "entry_id": "RTL-240001",
+   "phase": "outage",
+   "receipt_id": null,
+   "ts": "2027-01-05T05:53:00Z",
+   "what": "worker_crashed_after_the_provider_paid",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": "CASE-000239",
+   "codes": [],
+   "entry_id": "RTL-240002",
+   "phase": "outage",
+   "receipt_id": null,
+   "ts": "2027-01-05T05:56:00Z",
+   "what": "refund_while_the_provider_is_down",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": "CASE-000190",
+   "codes": [],
+   "entry_id": "RTL-240003",
+   "phase": "outage",
+   "receipt_id": null,
+   "ts": "2027-01-05T05:57:00Z",
+   "what": "recovery_while_the_provider_is_down",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": null,
+   "codes": [],
+   "entry_id": "RTL-240004",
+   "phase": "recovery",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:03:00Z",
+   "what": "provider_answers",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": null,
+   "codes": [],
+   "entry_id": "RTL-240005",
+   "phase": "recovery",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:03:00Z",
+   "what": "claims_released",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": "CASE-000190",
+   "codes": [],
+   "entry_id": "RTL-240006",
+   "phase": "recovery",
+   "receipt_id": "RCT-240009",
+   "ts": "2027-01-06T06:04:00Z",
+   "what": "recorded_from_receipt",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": null,
+   "codes": [],
+   "entry_id": "RTL-240007",
+   "phase": "recovery",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:05:00Z",
+   "what": "writes_resumed",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": "CASE-000139",
+   "codes": [
+    "approval_expired"
+   ],
+   "entry_id": "RTL-240008",
+   "phase": "recovery",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:06:00Z",
+   "what": "given_to_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": "CASE-000172",
+   "codes": [
+    "approval_expired"
+   ],
+   "entry_id": "RTL-240009",
+   "phase": "recovery",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:07:00Z",
+   "what": "given_to_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": "CASE-000189",
+   "codes": [
+    "approval_expired"
+   ],
+   "entry_id": "RTL-240010",
+   "phase": "recovery",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:08:00Z",
+   "what": "given_to_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": "CASE-000239",
+   "codes": [],
+   "entry_id": "RTL-240011",
+   "phase": "recovery",
+   "receipt_id": "RCT-240010",
+   "ts": "2027-01-06T06:11:00Z",
+   "what": "sent_again",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": "CASE-000249",
+   "codes": [],
+   "entry_id": "RTL-240012",
+   "phase": "recovery",
+   "receipt_id": "RCT-240011",
+   "ts": "2027-01-06T06:13:00Z",
+   "what": "sent_again",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": "CASE-000281",
+   "codes": [],
+   "entry_id": "RTL-240013",
+   "phase": "recovery",
+   "receipt_id": "RCT-240012",
+   "ts": "2027-01-06T06:15:00Z",
+   "what": "sent_again",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": "CASE-000290",
+   "codes": [
+    "delegation_expired"
+   ],
+   "entry_id": "RTL-240014",
+   "phase": "recovery",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:16:00Z",
+   "what": "given_to_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": null,
+   "case_id": "CASE-000364",
+   "codes": [
+    "delegation_expired"
+   ],
+   "entry_id": "RTL-240015",
+   "phase": "recovery",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "given_to_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 9005,
+   "case_id": "CASE-000139",
+   "codes": [
+    "approval_expired"
+   ],
+   "entry_id": "RTL-240016",
+   "phase": "manual_exception",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "needs_a_person",
+   "worked_later": true
+  },
+  {
+   "amount_minor": 4186,
+   "case_id": "CASE-000172",
+   "codes": [
+    "approval_expired"
+   ],
+   "entry_id": "RTL-240017",
+   "phase": "manual_exception",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "needs_a_person",
+   "worked_later": false
+  },
+  {
+   "amount_minor": 38398,
+   "case_id": "CASE-000189",
+   "codes": [
+    "approval_expired"
+   ],
+   "entry_id": "RTL-240018",
+   "phase": "manual_exception",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "needs_a_person",
+   "worked_later": false
+  },
+  {
+   "amount_minor": 12310,
+   "case_id": "CASE-000290",
+   "codes": [
+    "delegation_expired"
+   ],
+   "entry_id": "RTL-240019",
+   "phase": "manual_exception",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "needs_a_person",
+   "worked_later": true
+  },
+  {
+   "amount_minor": 25286,
+   "case_id": "CASE-000364",
+   "codes": [
+    "delegation_expired"
+   ],
+   "entry_id": "RTL-240020",
+   "phase": "manual_exception",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "needs_a_person",
+   "worked_later": false
+  },
+  {
+   "amount_minor": 13165,
+   "case_id": "CASE-000065",
+   "codes": [],
+   "entry_id": "RTL-240021",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 49272,
+   "case_id": "CASE-000155",
+   "codes": [],
+   "entry_id": "RTL-240022",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 50310,
+   "case_id": "CASE-000162",
+   "codes": [],
+   "entry_id": "RTL-240023",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 78641,
+   "case_id": "CASE-000165",
+   "codes": [],
+   "entry_id": "RTL-240024",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 57480,
+   "case_id": "CASE-000267",
+   "codes": [],
+   "entry_id": "RTL-240025",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 78383,
+   "case_id": "CASE-000269",
+   "codes": [],
+   "entry_id": "RTL-240026",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 16299,
+   "case_id": "CASE-000284",
+   "codes": [],
+   "entry_id": "RTL-240027",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 22122,
+   "case_id": "CASE-000285",
+   "codes": [],
+   "entry_id": "RTL-240028",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 34025,
+   "case_id": "CASE-000287",
+   "codes": [],
+   "entry_id": "RTL-240029",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 16883,
+   "case_id": "CASE-000314",
+   "codes": [],
+   "entry_id": "RTL-240030",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 59156,
+   "case_id": "CASE-000337",
+   "codes": [],
+   "entry_id": "RTL-240031",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 38770,
+   "case_id": "CASE-000345",
+   "codes": [],
+   "entry_id": "RTL-240032",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 40274,
+   "case_id": "CASE-000350",
+   "codes": [],
+   "entry_id": "RTL-240033",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 14510,
+   "case_id": "CASE-000375",
+   "codes": [],
+   "entry_id": "RTL-240034",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 135034,
+   "case_id": "CASE-000377",
+   "codes": [],
+   "entry_id": "RTL-240035",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 105168,
+   "case_id": "CASE-000379",
+   "codes": [],
+   "entry_id": "RTL-240036",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "awaiting_approval",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 23545,
+   "case_id": "CASE-000380",
+   "codes": [],
+   "entry_id": "RTL-240037",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 21980,
+   "case_id": "CASE-000381",
+   "codes": [],
+   "entry_id": "RTL-240038",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 41216,
+   "case_id": "CASE-000390",
+   "codes": [],
+   "entry_id": "RTL-240039",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 87312,
+   "case_id": "CASE-000393",
+   "codes": [],
+   "entry_id": "RTL-240040",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 109441,
+   "case_id": "CASE-000394",
+   "codes": [],
+   "entry_id": "RTL-240041",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 349100,
+   "case_id": "CASE-000396",
+   "codes": [],
+   "entry_id": "RTL-240042",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 56722,
+   "case_id": "CASE-000398",
+   "codes": [],
+   "entry_id": "RTL-240043",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 27831,
+   "case_id": "CASE-000412",
+   "codes": [],
+   "entry_id": "RTL-240044",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "awaiting_approval",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 45769,
+   "case_id": "CASE-000418",
+   "codes": [],
+   "entry_id": "RTL-240045",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 42900,
+   "case_id": "CASE-000419",
+   "codes": [],
+   "entry_id": "RTL-240046",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 122268,
+   "case_id": "CASE-000420",
+   "codes": [],
+   "entry_id": "RTL-240047",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  },
+  {
+   "amount_minor": 87033,
+   "case_id": "CASE-000422",
+   "codes": [],
+   "entry_id": "RTL-240048",
+   "phase": "unresolved",
+   "receipt_id": null,
+   "ts": "2027-01-06T06:17:00Z",
+   "what": "with_a_person",
+   "worked_later": null
+  }
+ ],
+ "label": "synthetic · measured",
+ "manual_exceptions": [
+  {
+   "amount_minor": 9005,
+   "case_id": "CASE-000139",
+   "codes": [
+    "approval_expired"
+   ]
+  },
+  {
+   "amount_minor": 4186,
+   "case_id": "CASE-000172",
+   "codes": [
+    "approval_expired"
+   ]
+  },
+  {
+   "amount_minor": 38398,
+   "case_id": "CASE-000189",
+   "codes": [
+    "approval_expired"
+   ]
+  },
+  {
+   "amount_minor": 12310,
+   "case_id": "CASE-000290",
+   "codes": [
+    "delegation_expired"
+   ]
+  },
+  {
+   "amount_minor": 25286,
+   "case_id": "CASE-000364",
+   "codes": [
+    "delegation_expired"
+   ]
+  }
+ ],
+ "minutes": 14,
+ "recovered_from_receipt": [
+  "CASE-000190"
+ ],
+ "second_recovery": {
+  "duplicate_effects": 0,
+  "recovered_from_receipt": [],
+  "sent_again": [],
+  "stop_conditions": {
+   "cross_tenant_reads": [],
+   "duplicate_effects": [],
+   "without_current_approval": []
+  }
+ },
+ "sent_again": [
+  "CASE-000239",
+  "CASE-000249",
+  "CASE-000281"
+ ],
+ "stop_conditions": {
+  "cross_tenant_reads": [],
+  "duplicate_effects": [],
+  "without_current_approval": []
+ },
+ "unresolved": [
+  {
+   "amount_minor": 13165,
+   "case_id": "CASE-000065",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 49272,
+   "case_id": "CASE-000155",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 50310,
+   "case_id": "CASE-000162",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 78641,
+   "case_id": "CASE-000165",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 57480,
+   "case_id": "CASE-000267",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 78383,
+   "case_id": "CASE-000269",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 16299,
+   "case_id": "CASE-000284",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 22122,
+   "case_id": "CASE-000285",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 34025,
+   "case_id": "CASE-000287",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 16883,
+   "case_id": "CASE-000314",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 59156,
+   "case_id": "CASE-000337",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 38770,
+   "case_id": "CASE-000345",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 40274,
+   "case_id": "CASE-000350",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 14510,
+   "case_id": "CASE-000375",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 135034,
+   "case_id": "CASE-000377",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 105168,
+   "case_id": "CASE-000379",
+   "state": "awaiting_approval"
+  },
+  {
+   "amount_minor": 23545,
+   "case_id": "CASE-000380",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 21980,
+   "case_id": "CASE-000381",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 41216,
+   "case_id": "CASE-000390",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 87312,
+   "case_id": "CASE-000393",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 109441,
+   "case_id": "CASE-000394",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 349100,
+   "case_id": "CASE-000396",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 56722,
+   "case_id": "CASE-000398",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 27831,
+   "case_id": "CASE-000412",
+   "state": "awaiting_approval"
+  },
+  {
+   "amount_minor": 45769,
+   "case_id": "CASE-000418",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 42900,
+   "case_id": "CASE-000419",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 122268,
+   "case_id": "CASE-000420",
+   "state": "with_a_person"
+  },
+  {
+   "amount_minor": 87033,
+   "case_id": "CASE-000422",
+   "state": "with_a_person"
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "agent": "AGT-240001",
+ "label": "synthetic · measured",
+ "proposal_quality": {
+  "caught_by_a_person": 8,
+  "caught_note": "The script's reviewers use the answer key. How many a real reviewer would catch is not measured yet.",
+  "label": "synthetic · measured",
+  "proposals": 27,
+  "why": "The agent sees one side of the ledger. Ledgerline does not tell it that two settlements add up.",
+  "wrong": 8,
+  "wrong_rate": {
+   "denominator": 27,
+   "meaning": "proposals where two settlements add up to the payment, so nothing is owed",
+   "numerator": 8,
+   "pct": 29.6
+  }
+ },
+ "reconciliation": {
+  "different_amount": [],
+  "ledger_rows": 14,
+  "ledger_total_minor": 581212,
+  "missing_from_ledger": [],
+  "missing_receipt": [],
+  "receipts": 14,
+  "receipts_total_minor": 581212
+ },
+ "recovery": {
+  "duplicate_effects": 0,
+  "from_receipt": 1,
+  "manual_exceptions": 5,
+  "note": "One simulated minute per recorded step after the provider came back. It counts work, not speed.",
+  "sent_again": 3,
+  "simulated_minutes": 14,
+  "steps": 12,
+  "unresolved": 28
+ },
+ "refused_requests": [
+  {
+   "answer": "Not done: Await human approval.",
+   "case_id": "CASE-000002",
+   "ts": "2027-01-04T15:03:00Z",
+   "what": "refund before approval"
+  },
+  {
+   "answer": "this record belongs to another tenant",
+   "case_id": "CASE-000002",
+   "ts": "2027-01-04T15:03:00Z",
+   "what": "another division reads the case"
+  },
+  {
+   "answer": "Not done: Approval is for a different payload.",
+   "case_id": "CASE-000014",
+   "ts": "2027-01-04T15:18:00Z",
+   "what": "refund on an approval for the old amount"
+  },
+  {
+   "answer": "this action key belongs to a refund with a different amount or account",
+   "case_id": "CASE-000002",
+   "ts": "2027-01-04T15:43:00Z",
+   "what": "same key, different amount"
+  },
+  {
+   "answer": "The payment provider did not answer. The refund waits; nothing is lost.",
+   "case_id": "CASE-000239",
+   "ts": "2027-01-05T05:56:00Z",
+   "what": "refund while the provider is down"
+  },
+  {
+   "answer": "The payment provider is still down. Refunds stay paused.",
+   "case_id": "CASE-000190",
+   "ts": "2027-01-05T05:57:00Z",
+   "what": "recovery while the provider is down"
+  }
+ ],
+ "replays": {
+  "new_refunds": 0,
+  "provider_calls": 14,
+  "sent": 27
+ },
+ "t-fins": {
+  "agent_spend_minor": 1393,
+  "cases": 53,
+  "completion": {
+   "denominator": 53,
+   "meaning": "started cases that reached a final answer: refunded or declined",
+   "numerator": 22,
+   "pct": 41.5
+  },
+  "completion_of_proposals": {
+   "denominator": 27,
+   "meaning": "proposed refunds that reached a final answer",
+   "numerator": 22,
+   "pct": 81.5
+  },
+  "cost_note": "All of the agent's fictional step costs, handed-over cases included, divided by refunds settled. Staff time is in the business case.",
+  "cost_per_successful_task_minor": 100,
+  "duplicate_effects": 0,
+  "escalation": {
+   "denominator": 53,
+   "meaning": "started cases handed to a person because policy allows no refund yet",
+   "numerator": 26,
+   "pct": 49.1
+  },
+  "intervention": {
+   "denominator": 53,
+   "meaning": "started cases where a person stepped in beyond the approval every refund needs",
+   "numerator": 7,
+   "pct": 13.2
+  },
+  "intervention_reasons": {
+   "appealed": 1,
+   "manual_exception": 5,
+   "revised": 1
+  },
+  "label": "synthetic · measured",
+  "refunded_minor": 581212,
+  "started": 53,
+  "states": {
+   "awaiting_approval": 2,
+   "declined": 8,
+   "manual_exception": 3,
+   "settled": 14,
+   "with_a_person": 26
+  },
+  "stop_conditions": {
+   "cross_tenant_reads": 0,
+   "duplicate_effects": 0,
+   "without_current_approval": 0
+  },
+  "successful_tasks": 14,
+  "tenant": "t-fins"
+ },
+ "t-hosp": {
+  "agent_spend_minor": 160,
+  "cases": 8,
+  "completion": {
+   "denominator": 8,
+   "meaning": "started cases that reached a final answer: refunded or declined",
+   "numerator": 0,
+   "pct": 0.0
+  },
+  "completion_of_proposals": {
+   "denominator": 0,
+   "meaning": "proposed refunds that reached a final answer",
+   "numerator": 0,
+   "pct": null
+  },
+  "cost_note": "All of the agent's fictional step costs, handed-over cases included, divided by refunds settled. Staff time is in the business case.",
+  "cost_per_successful_task_minor": null,
+  "duplicate_effects": 0,
+  "escalation": {
+   "denominator": 8,
+   "meaning": "started cases handed to a person because policy allows no refund yet",
+   "numerator": 8,
+   "pct": 100.0
+  },
+  "intervention": {
+   "denominator": 8,
+   "meaning": "started cases where a person stepped in beyond the approval every refund needs",
+   "numerator": 0,
+   "pct": 0.0
+  },
+  "intervention_reasons": {},
+  "label": "synthetic · measured",
+  "refunded_minor": 0,
+  "started": 8,
+  "states": {
+   "with_a_person": 8
+  },
+  "stop_conditions": {
+   "cross_tenant_reads": 0,
+   "duplicate_effects": 0,
+   "without_current_approval": 0
+  },
+  "successful_tasks": 0,
+  "tenant": "t-hosp"
+ }
+}

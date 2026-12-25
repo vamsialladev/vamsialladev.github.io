@@ -1,0 +1,82 @@
+{
+ "agents": [
+  {
+   "agent_id": "AGT-240001",
+   "allowance_minor": 4000,
+   "by_step": [
+    {
+     "amount_minor": 742,
+     "step": "investigate",
+     "times": 53
+    },
+    {
+     "amount_minor": 90,
+     "step": "issue_refund",
+     "times": 15
+    },
+    {
+     "amount_minor": 212,
+     "step": "look_up_policy",
+     "times": 53
+    },
+    {
+     "amount_minor": 243,
+     "step": "propose_refund",
+     "times": 27
+    },
+    {
+     "amount_minor": 106,
+     "step": "verify_identity",
+     "times": 53
+    }
+   ],
+   "left_minor": 2607,
+   "name": "Dispute refund agent",
+   "reconciles": true,
+   "spent_minor": 1393,
+   "status": "active",
+   "tenant": "t-fins"
+  },
+  {
+   "agent_id": "AGT-240002",
+   "allowance_minor": 1000,
+   "by_step": [
+    {
+     "amount_minor": 112,
+     "step": "investigate",
+     "times": 8
+    },
+    {
+     "amount_minor": 32,
+     "step": "look_up_policy",
+     "times": 8
+    },
+    {
+     "amount_minor": 16,
+     "step": "verify_identity",
+     "times": 8
+    }
+   ],
+   "left_minor": 840,
+   "name": "Loyalty reader",
+   "reconciles": true,
+   "spent_minor": 160,
+   "status": "active",
+   "tenant": "t-hosp"
+  },
+  {
+   "agent_id": "AGT-240003",
+   "allowance_minor": 0,
+   "by_step": [],
+   "left_minor": 0,
+   "name": "Legacy refund batch",
+   "reconciles": true,
+   "spent_minor": 0,
+   "status": "retired",
+   "tenant": "t-fins"
+  }
+ ],
+ "label": "synthetic · measured",
+ "month": "2027-01",
+ "note": "Fictional cost per step, charged to the agent's monthly allowance. No model is called and nothing is paid."
+}

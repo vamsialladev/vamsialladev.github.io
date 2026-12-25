@@ -1,0 +1,1136 @@
+{
+ "record_type": "action_requests",
+ "records": [
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000002",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240012",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T03:19:00Z",
+     "outcome": "approved",
+     "payload_hash": "ce6c8e147a8de7da008ef51538df4ebc755fa5b2ba2d0f28ddde9039de756afa",
+     "policy_version": "refund-policy-1.0",
+     "reason": "I confirmed the earlier payment in the bank records",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:19:00Z"
+    }
+   ],
+   "case_id": "CASE-000002",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000007",
+    "amount_minor": 149000,
+    "case_id": "CASE-000002",
+    "currency": "USD"
+   },
+   "payload_hash": "ce6c8e147a8de7da008ef51538df4ebc755fa5b2ba2d0f28ddde9039de756afa",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230001",
+   "request_version": 1,
+   "requested_at": "2027-01-04T10:07:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000003",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240001",
+     "approver": "u-reviewer-1",
+     "expires_at": "2027-01-06T03:04:00Z",
+     "outcome": "approved",
+     "payload_hash": "9872749807b66fbadbbcf34edf65c158c570edcda9a6855a9841903eeeba68b0",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:04:00Z"
+    },
+    {
+     "approval_id": "APR-240002",
+     "approver": "u-risk-1",
+     "expires_at": "2027-01-06T03:05:00Z",
+     "outcome": "declined",
+     "payload_hash": "9872749807b66fbadbbcf34edf65c158c570edcda9a6855a9841903eeeba68b0",
+     "policy_version": "refund-policy-1.0",
+     "reason": "Two settlements add up to this payment, so nothing is owed",
+     "role": "risk_officer",
+     "ts": "2027-01-04T15:05:00Z"
+    }
+   ],
+   "case_id": "CASE-000003",
+   "case_state": "declined",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000002",
+    "amount_minor": 229472,
+    "case_id": "CASE-000003",
+    "currency": "USD"
+   },
+   "payload_hash": "9872749807b66fbadbbcf34edf65c158c570edcda9a6855a9841903eeeba68b0",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230002",
+   "request_version": 1,
+   "requested_at": "2027-01-04T10:12:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000007",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240003",
+     "approver": "u-reviewer-1",
+     "expires_at": "2027-01-06T03:06:00Z",
+     "outcome": "declined",
+     "payload_hash": "b5dd8751f8917fad7f1deff26f05f0f812af6790c3b3c9858b8d06c96f07537b",
+     "policy_version": "refund-policy-1.0",
+     "reason": "Two settlements add up to this payment, so nothing is owed",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:06:00Z"
+    }
+   ],
+   "case_id": "CASE-000007",
+   "case_state": "declined",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000005",
+    "amount_minor": 18581,
+    "case_id": "CASE-000007",
+    "currency": "USD"
+   },
+   "payload_hash": "b5dd8751f8917fad7f1deff26f05f0f812af6790c3b3c9858b8d06c96f07537b",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230003",
+   "request_version": 1,
+   "requested_at": "2027-01-04T10:17:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000008",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240010",
+     "approver": "u-reviewer-1",
+     "expires_at": "2027-01-06T03:13:00Z",
+     "outcome": "declined",
+     "payload_hash": "e8ab757f5586b98481c3eff84abaa9e2ef775e2c5a439e9ae25e2ca2e53c5d97",
+     "policy_version": "refund-policy-1.0",
+     "reason": "The remittance date is missing from the file",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:13:00Z"
+    }
+   ],
+   "case_id": "CASE-000008",
+   "case_state": "settled",
+   "latest": false,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000001",
+    "amount_minor": 18358,
+    "case_id": "CASE-000008",
+    "currency": "USD"
+   },
+   "payload_hash": "e8ab757f5586b98481c3eff84abaa9e2ef775e2c5a439e9ae25e2ca2e53c5d97",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230004",
+   "request_version": 1,
+   "requested_at": "2027-01-04T10:22:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000008",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240013",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T03:22:00Z",
+     "outcome": "approved",
+     "payload_hash": "e8ab757f5586b98481c3eff84abaa9e2ef775e2c5a439e9ae25e2ca2e53c5d97",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:22:00Z"
+    }
+   ],
+   "case_id": "CASE-000008",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000001",
+    "amount_minor": 18358,
+    "case_id": "CASE-000008",
+    "currency": "USD"
+   },
+   "payload_hash": "e8ab757f5586b98481c3eff84abaa9e2ef775e2c5a439e9ae25e2ca2e53c5d97",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230004",
+   "request_version": 2,
+   "requested_at": "2027-01-04T15:15:00Z",
+   "requested_by": "u-analyst-1",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000014",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240011",
+     "approver": "u-reviewer-1",
+     "expires_at": "2027-01-06T03:16:00Z",
+     "outcome": "approved",
+     "payload_hash": "e31e2f714c9a8a4a74bed7a3e22c75bb732b51732a037979bdf91bd1375772b1",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:16:00Z"
+    }
+   ],
+   "case_id": "CASE-000014",
+   "case_state": "settled",
+   "latest": false,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000002",
+    "amount_minor": 19023,
+    "case_id": "CASE-000014",
+    "currency": "USD"
+   },
+   "payload_hash": "e31e2f714c9a8a4a74bed7a3e22c75bb732b51732a037979bdf91bd1375772b1",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230005",
+   "request_version": 1,
+   "requested_at": "2027-01-04T10:27:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000014",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240014",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T03:25:00Z",
+     "outcome": "approved",
+     "payload_hash": "7b9bcfae69c34ef862bb3c83c56ab48fead2bd50711538c443d0cd391009045f",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:25:00Z"
+    }
+   ],
+   "case_id": "CASE-000014",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000002",
+    "amount_minor": 17523,
+    "case_id": "CASE-000014",
+    "currency": "USD"
+   },
+   "payload_hash": "7b9bcfae69c34ef862bb3c83c56ab48fead2bd50711538c443d0cd391009045f",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230005",
+   "request_version": 2,
+   "requested_at": "2027-01-04T15:17:00Z",
+   "requested_by": "u-analyst-1",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000030",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240015",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T03:28:00Z",
+     "outcome": "approved",
+     "payload_hash": "4876ad8939fabe226abb4c688f822d9a3cb7dcdec18a25eea95594d2cb1be8af",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:28:00Z"
+    }
+   ],
+   "case_id": "CASE-000030",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000003",
+    "amount_minor": 28906,
+    "case_id": "CASE-000030",
+    "currency": "USD"
+   },
+   "payload_hash": "4876ad8939fabe226abb4c688f822d9a3cb7dcdec18a25eea95594d2cb1be8af",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230006",
+   "request_version": 1,
+   "requested_at": "2027-01-04T10:32:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000041",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240016",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T03:31:00Z",
+     "outcome": "approved",
+     "payload_hash": "bbeee2b888b40fbb2792f280a24a1fa1d07ca9455b60b37af667483d84ae7346",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:31:00Z"
+    }
+   ],
+   "case_id": "CASE-000041",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000001",
+    "amount_minor": 84883,
+    "case_id": "CASE-000041",
+    "currency": "USD"
+   },
+   "payload_hash": "bbeee2b888b40fbb2792f280a24a1fa1d07ca9455b60b37af667483d84ae7346",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230007",
+   "request_version": 1,
+   "requested_at": "2027-01-04T10:37:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000059",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240004",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T03:07:00Z",
+     "outcome": "declined",
+     "payload_hash": "c1c8bca17cd150ab457aad0395c16d3f14f1d5f465e05c26fc92b24e04d8e1e6",
+     "policy_version": "refund-policy-1.0",
+     "reason": "Two settlements add up to this payment, so nothing is owed",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:07:00Z"
+    }
+   ],
+   "case_id": "CASE-000059",
+   "case_state": "declined",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000007",
+    "amount_minor": 121758,
+    "case_id": "CASE-000059",
+    "currency": "USD"
+   },
+   "payload_hash": "c1c8bca17cd150ab457aad0395c16d3f14f1d5f465e05c26fc92b24e04d8e1e6",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230008",
+   "request_version": 1,
+   "requested_at": "2027-01-04T10:42:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000062",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240017",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T03:34:00Z",
+     "outcome": "approved",
+     "payload_hash": "8efb17f69aaafb4d424462e38158de89dc9c161e9863b5630b999fc2db7a21a9",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:34:00Z"
+    }
+   ],
+   "case_id": "CASE-000062",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000005",
+    "amount_minor": 28506,
+    "case_id": "CASE-000062",
+    "currency": "USD"
+   },
+   "payload_hash": "8efb17f69aaafb4d424462e38158de89dc9c161e9863b5630b999fc2db7a21a9",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230009",
+   "request_version": 1,
+   "requested_at": "2027-01-04T10:47:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000092",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240005",
+     "approver": "u-reviewer-1",
+     "expires_at": "2027-01-06T03:08:00Z",
+     "outcome": "declined",
+     "payload_hash": "fe10d08210b31a46fed135094a751b84522c9aa521668425e98010a1f6e41afa",
+     "policy_version": "refund-policy-1.0",
+     "reason": "Two settlements add up to this payment, so nothing is owed",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:08:00Z"
+    }
+   ],
+   "case_id": "CASE-000092",
+   "case_state": "declined",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000002",
+    "amount_minor": 180195,
+    "case_id": "CASE-000092",
+    "currency": "USD"
+   },
+   "payload_hash": "fe10d08210b31a46fed135094a751b84522c9aa521668425e98010a1f6e41afa",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230011",
+   "request_version": 1,
+   "requested_at": "2027-01-04T10:57:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000103",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240018",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T03:37:00Z",
+     "outcome": "approved",
+     "payload_hash": "8311f2a6f3e3e4f809193b3edbad1ef76b4dbe85c0a491e591dde6295db9ff93",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:37:00Z"
+    }
+   ],
+   "case_id": "CASE-000103",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000006",
+    "amount_minor": 27933,
+    "case_id": "CASE-000103",
+    "currency": "USD"
+   },
+   "payload_hash": "8311f2a6f3e3e4f809193b3edbad1ef76b4dbe85c0a491e591dde6295db9ff93",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230012",
+   "request_version": 1,
+   "requested_at": "2027-01-04T11:02:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000104",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240019",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T03:40:00Z",
+     "outcome": "approved",
+     "payload_hash": "1064551c044fd1d23fb23433b442ca6ff258b5f0d34d5bc5876913b2f3c2a7d7",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:40:00Z"
+    }
+   ],
+   "case_id": "CASE-000104",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000006",
+    "amount_minor": 14469,
+    "case_id": "CASE-000104",
+    "currency": "USD"
+   },
+   "payload_hash": "1064551c044fd1d23fb23433b442ca6ff258b5f0d34d5bc5876913b2f3c2a7d7",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230013",
+   "request_version": 1,
+   "requested_at": "2027-01-04T11:07:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000139",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240020",
+     "approver": "u-reviewer-1",
+     "expires_at": "2027-01-06T03:44:00Z",
+     "outcome": "approved",
+     "payload_hash": "6919fb002fdfdad830630f937150b4e96008a011ad506e313800497625de78f0",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:44:00Z"
+    },
+    {
+     "approval_id": "APR-240029",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-07T18:19:00Z",
+     "outcome": "approved",
+     "payload_hash": "6919fb002fdfdad830630f937150b4e96008a011ad506e313800497625de78f0",
+     "policy_version": "refund-policy-1.0",
+     "reason": "Checked again after the outage: still no settlement",
+     "role": "reviewer",
+     "ts": "2027-01-06T06:19:00Z"
+    }
+   ],
+   "case_id": "CASE-000139",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000006",
+    "amount_minor": 9005,
+    "case_id": "CASE-000139",
+    "currency": "USD"
+   },
+   "payload_hash": "6919fb002fdfdad830630f937150b4e96008a011ad506e313800497625de78f0",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230014",
+   "request_version": 1,
+   "requested_at": "2027-01-04T11:12:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000172",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240021",
+     "approver": "u-reviewer-1",
+     "expires_at": "2027-01-06T03:45:00Z",
+     "outcome": "approved",
+     "payload_hash": "4990d0e34d0f992c11d1de348cefc2e2f65a2fd096054184b2c5cacf91e66c7e",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:45:00Z"
+    }
+   ],
+   "case_id": "CASE-000172",
+   "case_state": "manual_exception",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000002",
+    "amount_minor": 4186,
+    "case_id": "CASE-000172",
+    "currency": "USD"
+   },
+   "payload_hash": "4990d0e34d0f992c11d1de348cefc2e2f65a2fd096054184b2c5cacf91e66c7e",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230018",
+   "request_version": 1,
+   "requested_at": "2027-01-04T11:32:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000189",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240022",
+     "approver": "u-reviewer-1",
+     "expires_at": "2027-01-06T03:46:00Z",
+     "outcome": "approved",
+     "payload_hash": "3f71dc617b0d1a951bbe85af930474aefd234a986376ba7f3399c81de444b009",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:46:00Z"
+    }
+   ],
+   "case_id": "CASE-000189",
+   "case_state": "manual_exception",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000002",
+    "amount_minor": 38398,
+    "case_id": "CASE-000189",
+    "currency": "USD"
+   },
+   "payload_hash": "3f71dc617b0d1a951bbe85af930474aefd234a986376ba7f3399c81de444b009",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230019",
+   "request_version": 1,
+   "requested_at": "2027-01-04T11:37:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000190",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240023",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T17:47:00Z",
+     "outcome": "approved",
+     "payload_hash": "6affa51d36f8f3f4351fd18e154ee26bb0d46a7e35a249b0c19f87d3dc6af067",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-05T05:47:00Z"
+    }
+   ],
+   "case_id": "CASE-000190",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000001",
+    "amount_minor": 47556,
+    "case_id": "CASE-000190",
+    "currency": "USD"
+   },
+   "payload_hash": "6affa51d36f8f3f4351fd18e154ee26bb0d46a7e35a249b0c19f87d3dc6af067",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230020",
+   "request_version": 1,
+   "requested_at": "2027-01-04T11:42:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000213",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240006",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T03:09:00Z",
+     "outcome": "declined",
+     "payload_hash": "c9d6d86eddb733324940d7f9b0da591ce8cac09cfcfa0002356417e04602f67f",
+     "policy_version": "refund-policy-1.0",
+     "reason": "Two settlements add up to this payment, so nothing is owed",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:09:00Z"
+    }
+   ],
+   "case_id": "CASE-000213",
+   "case_state": "declined",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000002",
+    "amount_minor": 87450,
+    "case_id": "CASE-000213",
+    "currency": "USD"
+   },
+   "payload_hash": "c9d6d86eddb733324940d7f9b0da591ce8cac09cfcfa0002356417e04602f67f",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230021",
+   "request_version": 1,
+   "requested_at": "2027-01-04T11:47:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000239",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240024",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T17:48:00Z",
+     "outcome": "approved",
+     "payload_hash": "416637e91ba00b883684fd6b083a07a12919e653e8fb6e395bcef5d671408d48",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-05T05:48:00Z"
+    }
+   ],
+   "case_id": "CASE-000239",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000005",
+    "amount_minor": 64107,
+    "case_id": "CASE-000239",
+    "currency": "USD"
+   },
+   "payload_hash": "416637e91ba00b883684fd6b083a07a12919e653e8fb6e395bcef5d671408d48",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230022",
+   "request_version": 1,
+   "requested_at": "2027-01-04T11:52:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000249",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240025",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T17:49:00Z",
+     "outcome": "approved",
+     "payload_hash": "dcb49f909986f038f74fc2590a4c83657984e7dcf8ab9b3a82b63e09ac00f4a6",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-05T05:49:00Z"
+    }
+   ],
+   "case_id": "CASE-000249",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000003",
+    "amount_minor": 27342,
+    "case_id": "CASE-000249",
+    "currency": "USD"
+   },
+   "payload_hash": "dcb49f909986f038f74fc2590a4c83657984e7dcf8ab9b3a82b63e09ac00f4a6",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230023",
+   "request_version": 1,
+   "requested_at": "2027-01-04T11:57:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000273",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240007",
+     "approver": "u-reviewer-1",
+     "expires_at": "2027-01-06T03:10:00Z",
+     "outcome": "declined",
+     "payload_hash": "2182c66b4491fec007c7e2d385aab48680e49f26f7aa2f067fec0d3c5b982bde",
+     "policy_version": "refund-policy-1.0",
+     "reason": "Two settlements add up to this payment, so nothing is owed",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:10:00Z"
+    }
+   ],
+   "case_id": "CASE-000273",
+   "case_state": "declined",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000001",
+    "amount_minor": 39163,
+    "case_id": "CASE-000273",
+    "currency": "USD"
+   },
+   "payload_hash": "2182c66b4491fec007c7e2d385aab48680e49f26f7aa2f067fec0d3c5b982bde",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230026",
+   "request_version": 1,
+   "requested_at": "2027-01-04T12:12:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000281",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240026",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T17:50:00Z",
+     "outcome": "approved",
+     "payload_hash": "8d9325d6b0e3019f01bfd5a188ef16466cb7eec9223e67fb998b1d4bcfcc359d",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-05T05:50:00Z"
+    }
+   ],
+   "case_id": "CASE-000281",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000001",
+    "amount_minor": 51314,
+    "case_id": "CASE-000281",
+    "currency": "USD"
+   },
+   "payload_hash": "8d9325d6b0e3019f01bfd5a188ef16466cb7eec9223e67fb998b1d4bcfcc359d",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230027",
+   "request_version": 1,
+   "requested_at": "2027-01-04T12:17:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000290",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240027",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T17:51:00Z",
+     "outcome": "approved",
+     "payload_hash": "d3c1cd6a00be3aee95a3692b71dd9117ed950d07244e58b0f26b461152e5dfd3",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-05T05:51:00Z"
+    }
+   ],
+   "case_id": "CASE-000290",
+   "case_state": "settled",
+   "latest": true,
+   "on_behalf_of": "u-analyst-2",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000002",
+    "amount_minor": 12310,
+    "case_id": "CASE-000290",
+    "currency": "USD"
+   },
+   "payload_hash": "d3c1cd6a00be3aee95a3692b71dd9117ed950d07244e58b0f26b461152e5dfd3",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230031",
+   "request_version": 1,
+   "requested_at": "2027-01-04T12:37:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000328",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240008",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T03:11:00Z",
+     "outcome": "declined",
+     "payload_hash": "e88dd01e34607cf45295f5428ae3fcf23606a318af4db07e67c6c5922eac39b4",
+     "policy_version": "refund-policy-1.0",
+     "reason": "Two settlements add up to this payment, so nothing is owed",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:11:00Z"
+    }
+   ],
+   "case_id": "CASE-000328",
+   "case_state": "declined",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000005",
+    "amount_minor": 13572,
+    "case_id": "CASE-000328",
+    "currency": "USD"
+   },
+   "payload_hash": "e88dd01e34607cf45295f5428ae3fcf23606a318af4db07e67c6c5922eac39b4",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230033",
+   "request_version": 1,
+   "requested_at": "2027-01-04T12:47:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000341",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240009",
+     "approver": "u-reviewer-1",
+     "expires_at": "2027-01-06T03:12:00Z",
+     "outcome": "declined",
+     "payload_hash": "c655feaa1d0d6bde2c830f975e7a14e4dbcd240cb99c03565950392573fd6242",
+     "policy_version": "refund-policy-1.0",
+     "reason": "Two settlements add up to this payment, so nothing is owed",
+     "role": "reviewer",
+     "ts": "2027-01-04T15:12:00Z"
+    }
+   ],
+   "case_id": "CASE-000341",
+   "case_state": "declined",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000001",
+    "amount_minor": 74557,
+    "case_id": "CASE-000341",
+    "currency": "USD"
+   },
+   "payload_hash": "c655feaa1d0d6bde2c830f975e7a14e4dbcd240cb99c03565950392573fd6242",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230035",
+   "request_version": 1,
+   "requested_at": "2027-01-04T12:57:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000364",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [
+    {
+     "approval_id": "APR-240028",
+     "approver": "u-reviewer-2",
+     "expires_at": "2027-01-06T17:52:00Z",
+     "outcome": "approved",
+     "payload_hash": "571605ede1adf82a8c7822552d677dff2da50ab31a331de5ba714cd7400ff61f",
+     "policy_version": "refund-policy-1.0",
+     "reason": "No settlement and no split payment found",
+     "role": "reviewer",
+     "ts": "2027-01-05T05:52:00Z"
+    }
+   ],
+   "case_id": "CASE-000364",
+   "case_state": "manual_exception",
+   "latest": true,
+   "on_behalf_of": "u-analyst-2",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000005",
+    "amount_minor": 25286,
+    "case_id": "CASE-000364",
+    "currency": "USD"
+   },
+   "payload_hash": "571605ede1adf82a8c7822552d677dff2da50ab31a331de5ba714cd7400ff61f",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230038",
+   "request_version": 1,
+   "requested_at": "2027-01-04T13:12:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000379",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [],
+   "case_id": "CASE-000379",
+   "case_state": "awaiting_approval",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000004",
+    "amount_minor": 105168,
+    "case_id": "CASE-000379",
+    "currency": "USD"
+   },
+   "payload_hash": "f1b95cfcb7b92b6d8e0dc82433f853e683e7715f4ad1fbe5432eb85fcf45e591",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230041",
+   "request_version": 1,
+   "requested_at": "2027-01-04T13:27:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  },
+  {
+   "action": "issue_refund",
+   "action_key": "refund:CASE-000412",
+   "agent_id": "AGT-240001",
+   "agent_version": "1.0.0",
+   "approvals": [],
+   "case_id": "CASE-000412",
+   "case_state": "awaiting_approval",
+   "latest": true,
+   "on_behalf_of": "u-analyst-1",
+   "origin": "synthetic",
+   "payload": {
+    "account_ref": "ACCT-000005",
+    "amount_minor": 27831,
+    "case_id": "CASE-000412",
+    "currency": "USD"
+   },
+   "payload_hash": "dc1105256913e52fc475930a11d871209e17181dd7438bc60e26dbad7159086a",
+   "policy_version": "refund-policy-1.0",
+   "proposal_id": "PRP-230049",
+   "request_version": 1,
+   "requested_at": "2027-01-05T06:02:00Z",
+   "requested_by": "AGT-240001",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-fins"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 24
+}

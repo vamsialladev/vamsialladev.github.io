@@ -1,0 +1,41 @@
+{
+ "api": {
+  "after": {
+   "duplicate_effects": 0,
+   "ledger_equals_receipts": true,
+   "provider_calls": 4,
+   "provider_receipts": 4
+  },
+  "approved_refunds": 4,
+  "concurrent_clients": 20,
+  "read_case": {
+   "answers": {
+    "200": 300
+   },
+   "errors": 0,
+   "n": 300,
+   "p50_ms": 54.34,
+   "p95_ms": 77.46,
+   "requests_per_second": 352
+  },
+  "refund_or_replay": {
+   "answers": {
+    "200": 296,
+    "201": 4
+   },
+   "errors": 0,
+   "n": 300,
+   "p50_ms": 44.88,
+   "p95_ms": 100.47,
+   "requests_per_second": 394
+  }
+ },
+ "command": "python -m meridian bench --stage 24",
+ "label": "synthetic · measured",
+ "limits": "One laptop, one process, SQLite, a simulated provider on the same disk. It says nothing about a hosted service or a real provider.",
+ "machine": {
+  "cpus": 8,
+  "python": "3.12.10",
+  "system": "Windows"
+ }
+}
