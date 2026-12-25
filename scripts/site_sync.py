@@ -13,8 +13,9 @@ a live" or "... have a live demo" is the number of stages tagged "Live demo". Th
 thing: a stage is tagged "Live demo" exactly when it has a live demo of its own, a live link to an app no earlier
 stage links (a GitHub page, such as a scheduled health check, is monitoring, not a demo; a stage that links only an
 earlier stage's app is "Published"). --validate fails if a tag disagrees with the stage's links or a page's stated
-count disagrees with the tags. Add a stage to data/projects.json, run this script, and the counts follow; CI's
---check fails if a page is behind.
+count disagrees with the tags. A stage tagged "Next" gets a card but is not published: it is not counted, need not be
+on Start here, and may link only to pages of this site. Add a stage to data/projects.json, run this script, and
+the counts follow; CI's --check fails if a page is behind.
 """
 
 import html
@@ -166,6 +167,7 @@ def feed() -> str:
 PROJECTS = json.loads((ROOT / "data/projects.json").read_text(encoding="utf-8"))
 LIVE = "Live demo"  # the tag for a stage with a live demo of its own; assets/site.js and style.css use the same text
 STATUSES = (LIVE, "Published")
+PENDING = ("Next",)  # shown as a card with its own tag, but not published: never counted, never in the stage range
 WAKE = "Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds."
 
 
@@ -227,9 +229,12 @@ def tag_problems() -> list[str]:
     problems = []
     demos = own_demos()
     for s in PROJECTS["stages"]:
-        if s["status"] not in STATUSES:
+        if s["status"] in PENDING:  # nothing to publish yet, so it may link only to pages of this site
+            problems += [f"data/projects.json: stage {s['stage']} is {s['status']!r} but links to {l['url']}"
+                         for l in s.get("links", []) if l["url"].startswith("http")]
+        elif s["status"] not in STATUSES:
             problems.append(f"data/projects.json: stage {s['stage']} has status {s['status']!r}, "
-                            f"not one of {list(STATUSES)}")
+                            f"not one of {list(STATUSES + PENDING)}")
         elif (s["status"] == LIVE) != (str(s["stage"]) in demos):
             want = LIVE if str(s["stage"]) in demos else "Published"
             problems.append(f"data/projects.json: stage {s['stage']} is tagged {s['status']!r} but its links say "
@@ -324,6 +329,8 @@ def validate() -> list[str]:
     if start.exists():
         rows = dict(re.findall(r'data-stage="([^"]+)" data-status="([^"]+)"', start.read_text(encoding="utf-8")))
         for s in PROJECTS["stages"]:
+            if s["status"] in PENDING and str(s["stage"]) not in rows:
+                continue  # Start here lists published stages only
             if rows.get(str(s["stage"])) != s["status"]:
                 problems.append(f"start-here.html: stage {s['stage']} shows {rows.get(str(s['stage']))!r}, "
                                 f"data/projects.json says {s['status']!r}")
