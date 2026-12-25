@@ -1,0 +1,136 @@
+WEBVTT
+
+00:00:00.420 --> 00:00:02.410
+AI-narrated demo.
+
+00:00:02.350 --> 00:00:05.640
+Fictional company, synthetic data.
+
+00:00:05.580 --> 00:00:08.245
+No AI model is called.
+
+00:00:09.166 --> 00:00:13.676
+This is Ledgerline, a fictional product on synthetic data.
+
+00:00:13.616 --> 00:00:17.286
+It matches bank payments to processor settlements.
+
+00:00:17.226 --> 00:00:19.451
+A new matcher settles more of them,
+
+00:00:19.391 --> 00:00:22.731
+but costs over three times as much to run.
+
+00:00:22.671 --> 00:00:25.126
+Should we sell it at a premium?
+
+00:00:25.066 --> 00:00:27.816
+No AI model is called here.
+
+00:00:27.756 --> 00:00:32.281
+Both matchers are plain code, and the price is an assumption.
+
+00:00:32.606 --> 00:00:35.506
+Clear matches settle by themselves.
+
+00:00:35.446 --> 00:00:40.311
+When the matcher isn't sure, the payment comes to this queue, with a reason:
+
+00:00:40.251 --> 00:00:42.461
+two settlements fit equally well,
+
+00:00:42.401 --> 00:00:45.766
+or the amount agrees but the payee is unclear.
+
+00:00:45.706 --> 00:00:48.196
+A person decides those.
+
+00:00:48.136 --> 00:00:50.411
+Here's one near the end.
+
+00:00:53.330 --> 00:00:56.305
+Same amount, one day apart.
+
+00:00:56.245 --> 00:00:58.455
+But the bank says Meadow Electric,
+
+00:00:58.395 --> 00:01:01.350
+and the settlement says Meadow Electrics.
+
+00:01:01.290 --> 00:01:04.080
+I planted this as a different company.
+
+00:01:04.020 --> 00:01:08.095
+Version 1 of the new matcher scored it 95 and would have settled it:
+
+00:01:08.035 --> 00:01:13.340
+$3,491, matched to the wrong company.
+
+00:01:13.280 --> 00:01:17.220
+Today's matcher wasn't sure, so it asked.
+
+00:01:18.270 --> 00:01:22.110
+I say no settlement fits, and give a reason.
+
+00:01:25.467 --> 00:01:27.842
+The first decision stays on record,
+
+00:01:27.782 --> 00:01:30.152
+and mine is added below it.
+
+00:01:34.896 --> 00:01:36.811
+This one is harder.
+
+00:01:36.751 --> 00:01:41.866
+The score is 97, so every matcher I tested would have settled it.
+
+00:01:41.806 --> 00:01:44.806
+But the file also holds Harvest Hardware Inc,
+
+00:01:44.746 --> 00:01:48.356
+and this settlement is for Harvest Hardware LLC.
+
+00:01:48.296 --> 00:01:52.821
+Banks drop that ending, so no score can tell them apart.
+
+00:01:52.761 --> 00:01:54.541
+So I added a control:
+
+00:01:54.481 --> 00:01:57.526
+when two payees differ only by their legal ending,
+
+00:01:57.466 --> 00:02:01.251
+a person decides, however high the score.
+
+00:02:03.039 --> 00:02:08.049
+So, do we launch? No. We hold.
+
+00:02:07.989 --> 00:02:11.744
+Version 1 fell for all six planted lookalikes.
+
+00:02:11.684 --> 00:02:14.824
+Version 1.1 still fell for two.
+
+00:02:14.764 --> 00:02:19.364
+Then I froze it and tested it on 180 it had never seen.
+
+00:02:19.304 --> 00:02:23.839
+It fell for 84. Today's matcher fell for none.
+
+00:02:23.779 --> 00:02:26.019
+The money doesn't argue for it either:
+
+00:02:25.959 --> 00:02:31.784
+at my planning rates, both earn the same $5,250.
+
+00:02:31.724 --> 00:02:33.929
+So the controls hold the launch,
+
+00:02:33.869 --> 00:02:36.064
+and the page says what would reopen it:
+
+00:02:36.004 --> 00:02:40.044
+a lower price, and no more wrong matches than today.
+
+00:02:39.984 --> 00:02:42.939
+Knowing when not to ship is the result.

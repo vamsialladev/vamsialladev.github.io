@@ -30,9 +30,12 @@
      "times": 53
     }
    ],
+   "daily_refund_limit_minor": 500000,
    "left_minor": 2607,
+   "mode": "drafts_only",
    "name": "Dispute refund agent",
    "reconciles": true,
+   "refunded_today_minor": 164078,
    "spent_minor": 1393,
    "status": "active",
    "tenant": "t-fins"
@@ -57,9 +60,12 @@
      "times": 8
     }
    ],
+   "daily_refund_limit_minor": 0,
    "left_minor": 840,
+   "mode": "drafts_only",
    "name": "Loyalty reader",
    "reconciles": true,
+   "refunded_today_minor": 0,
    "spent_minor": 160,
    "status": "active",
    "tenant": "t-hosp"
@@ -68,15 +74,39 @@
    "agent_id": "AGT-240003",
    "allowance_minor": 0,
    "by_step": [],
+   "daily_refund_limit_minor": 0,
    "left_minor": 0,
+   "mode": "drafts_only",
    "name": "Legacy refund batch",
    "reconciles": true,
+   "refunded_today_minor": 164078,
    "spent_minor": 0,
    "status": "retired",
    "tenant": "t-fins"
   }
  ],
+ "daily_limit_note": "Fictional. $5,000 is room for two of the largest refund this agent proposes. It counts every refund in the division that day, sent by the agent or by hand.",
  "label": "synthetic · measured",
  "month": "2027-01",
- "note": "Fictional cost per step, charged to the agent's monthly allowance. No model is called and nothing is paid."
+ "note": "Fictional cost per step, charged to the agent's monthly allowance. No model is called and nothing is paid.",
+ "refunded_by_day": [
+  {
+   "amount_minor": 369578,
+   "day": "2027-01-04",
+   "refunds": 8,
+   "tenant": "t-fins"
+  },
+  {
+   "amount_minor": 47556,
+   "day": "2027-01-05",
+   "refunds": 1,
+   "tenant": "t-fins"
+  },
+  {
+   "amount_minor": 164078,
+   "day": "2027-01-06",
+   "refunds": 5,
+   "tenant": "t-fins"
+  }
+ ]
 }

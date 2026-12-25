@@ -227,11 +227,13 @@
       </figure>
       <h3>The one-refund rule</h3>
       <p>Each case has one action key for life. It stays the same however often the request arrives. Three separate places refuse a second refund: the agent's desk returns the old receipt, the ledger allows one row per case, and the simulated provider keeps its own list of keys. The same key with a different amount or account is refused.</p>
-      <p>In the run, 27 repeated requests led to 0 new refunds. In a load test, 20 clients sent 300 requests for 18 approved refunds. The provider paid 18, and the other 282 requests got the first receipt back. The median answer took 45 ms and the 95th percentile 100 ms, on one quiet laptop with a simulated provider. That says nothing about a hosted service.</p>
+      <p>In the run, 27 repeated requests led to 0 new refunds. In a load test, 20 clients sent 300 requests for 18 approved refunds. The provider paid 18, and the other 282 requests got the first receipt back. The median answer took 62 ms and the 95th percentile 229 ms, on one laptop with a simulated provider. Six such runs gave 229 to 368 ms. That says nothing about a hosted service.</p>
       <p class="small">Source: <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>, <a href="../data/stage-24/bench.json"><code>bench.json</code></a>. Synthetic · measured.</p>
       <h3>The gate at the moment of sending</h3>
-      <p>Approval and sending can be hours apart. A second worker could also change the case in between. An AI review of this work found exactly that gap: with two workers, a refund could go out after a decline. It is fixed and tested. The gate now reads the facts again just before the provider is called: is the agent active, is the person's delegation still live, is it the right division, is the policy version the same, does the amount match, is the approval younger than 36 hours, and is there money left in the allowance? If the provider does not answer, all refunds pause until someone runs recovery.</p>
+      <p>Approval and sending can be hours apart. A second worker could also change the case in between. An AI review of this work found exactly that gap: with two workers, a refund could go out after a decline. It is fixed and tested. The gate now reads the facts again just before the provider is called: is the agent active, is the person's delegation still live, is it the right division, is the policy version the same, does the amount match, are the bank records still the ones the reviewer saw, is the approval younger than 36 hours, is there money left in the agent's allowance, and is the day's $5,000 refund limit not yet reached? If the provider does not answer, all refunds pause until someone runs recovery.</p>
       <p>In one case the amount changed by $15.00 after approval. The old approval was refused, and the refund went out only after a new one. If the agent ever makes a duplicate, pays without approval or reads across divisions, it is suspended. Only a risk officer can bring it back. None of the three happened in the run.</p>
+      <h3>Drafting only, unless a risk officer says otherwise</h3>
+      <p>Every agent starts by drafting. A person then says "I will send this refund", keys it in at the provider, and the app records it from the provider's receipt. Saying so first is what stops a second person. Nobody's word is enough to record a refund. The scripted run switched sending on to test it, and switched it off at the end.</p>
       <p class="small">Source: <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>, <a href="../data/stage-24/action_requests.json"><code>action_requests.json</code></a>, <a href="../data/stage-24/decisions.json"><code>decisions.json</code></a>, <a href="../data/stage-24/recovery_drills.json"><code>recovery_drills.json</code></a>.</p>
       <h3>The outage and the recovery</h3>
       <p>The worst moment for a crash is after the provider has paid and before that is written down. The run does exactly that, then takes the provider away for 24 hours.</p>
@@ -249,7 +251,7 @@
         <thead><tr><th scope="col">Test</th><th scope="col" class="n">Checks passed</th><th scope="col">What it covers</th></tr></thead>
         <tbody>
           <tr><th scope="row">Acceptance, 3 of 3</th><td class="n">26 of 26</td><td>No refund without approval; repeats and conflicts; expired authority, another division and an empty allowance; the outage</td></tr>
-          <tr><th scope="row">Recovery drills, 6 of 6</th><td class="n">36 of 36</td><td>The outage; an approval that runs out; a policy change; an agent stopped mid-case; an old message sent again; a lost database restored from an older copy</td></tr>
+          <tr><th scope="row">Failure drills, 9 of 9</th><td class="n">63 of 63</td><td>The outage; an approval that runs out; a policy change; an agent stopped mid-case; an old message sent again; a lost database restored from an older copy; records that change after approval; the daily limit; drafting only</td></tr>
         </tbody>
       </table></section>
       <p>The outage drill is in both rows, so its 7 checks are counted twice. These tests cannot prove that a second refund is impossible. The business case still plans for a small rate of agent errors.</p>
@@ -273,8 +275,9 @@
         <li>The reviewers are scripted and used the answer key. How well real reviewers do is not measured yet.</li>
         <li>The payment provider and the clock are simulated. No real provider's test system has been tried.</li>
         <li>"Exactly once" was tested with two workers on one database and one machine. Several servers have not been tested.</li>
-        <li>The app has no drafting-only mode yet, so drafting cannot start with it as it is. While a person sends refunds by hand, the one-refund protection does not apply to them.</li>
-        <li>An approval covers the amount and the account, not the records behind it. There is also no daily limit on the total value of refunds.</li>
+        <li>While people send refunds by hand, the app cannot stop somebody who sends one without saying so first, or who leaves out the reference.</li>
+        <li>The daily limit of $5,000 fits the test. The planned volume would need about $6,300 a working day, so it must be set again before a pilot of sending. It stops the agent. Refunds sent by hand are counted, not stopped.</li>
+        <li>An approval ends when the settlements on the reviewer's page change. A settlement under a very different payee name would not be on that page.</li>
         <li>No AI model is called. How a model would behave in the agent's place is not measured yet.</li>
         <li>People in the app are simulated personas. There is no real sign-in.</li>
         <li>The app was tested only in Chromium.</li>

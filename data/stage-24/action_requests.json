@@ -10,13 +10,14 @@
     {
      "approval_id": "APR-240012",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T03:19:00Z",
+     "evidence_hash": "6ad6633eef0676014c789c7005c05bf0eeb09be04a0a5879490282314604eaae",
+     "expires_at": "2027-01-06T03:20:00Z",
      "outcome": "approved",
      "payload_hash": "ce6c8e147a8de7da008ef51538df4ebc755fa5b2ba2d0f28ddde9039de756afa",
      "policy_version": "refund-policy-1.0",
      "reason": "I confirmed the earlier payment in the bank records",
      "role": "reviewer",
-     "ts": "2027-01-04T15:19:00Z"
+     "ts": "2027-01-04T15:20:00Z"
     }
    ],
    "case_id": "CASE-000002",
@@ -34,7 +35,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230001",
    "request_version": 1,
-   "requested_at": "2027-01-04T10:07:00Z",
+   "requested_at": "2027-01-04T10:08:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -49,24 +50,26 @@
     {
      "approval_id": "APR-240001",
      "approver": "u-reviewer-1",
-     "expires_at": "2027-01-06T03:04:00Z",
+     "evidence_hash": "0076aa4ddc2387d5a8f44a6c07d72145dd5db2a8ffbd5cf620132c594e068535",
+     "expires_at": "2027-01-06T03:05:00Z",
      "outcome": "approved",
      "payload_hash": "9872749807b66fbadbbcf34edf65c158c570edcda9a6855a9841903eeeba68b0",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-04T15:04:00Z"
+     "ts": "2027-01-04T15:05:00Z"
     },
     {
      "approval_id": "APR-240002",
      "approver": "u-risk-1",
-     "expires_at": "2027-01-06T03:05:00Z",
+     "evidence_hash": "0076aa4ddc2387d5a8f44a6c07d72145dd5db2a8ffbd5cf620132c594e068535",
+     "expires_at": "2027-01-06T03:06:00Z",
      "outcome": "declined",
      "payload_hash": "9872749807b66fbadbbcf34edf65c158c570edcda9a6855a9841903eeeba68b0",
      "policy_version": "refund-policy-1.0",
      "reason": "Two settlements add up to this payment, so nothing is owed",
      "role": "risk_officer",
-     "ts": "2027-01-04T15:05:00Z"
+     "ts": "2027-01-04T15:06:00Z"
     }
    ],
    "case_id": "CASE-000003",
@@ -84,7 +87,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230002",
    "request_version": 1,
-   "requested_at": "2027-01-04T10:12:00Z",
+   "requested_at": "2027-01-04T10:13:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -99,13 +102,14 @@
     {
      "approval_id": "APR-240003",
      "approver": "u-reviewer-1",
-     "expires_at": "2027-01-06T03:06:00Z",
+     "evidence_hash": "7de77fe1b2e721bcd4d885979e0621a27c5e1737cd446cec9f7c712be6997bb5",
+     "expires_at": "2027-01-06T03:07:00Z",
      "outcome": "declined",
      "payload_hash": "b5dd8751f8917fad7f1deff26f05f0f812af6790c3b3c9858b8d06c96f07537b",
      "policy_version": "refund-policy-1.0",
      "reason": "Two settlements add up to this payment, so nothing is owed",
      "role": "reviewer",
-     "ts": "2027-01-04T15:06:00Z"
+     "ts": "2027-01-04T15:07:00Z"
     }
    ],
    "case_id": "CASE-000007",
@@ -123,7 +127,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230003",
    "request_version": 1,
-   "requested_at": "2027-01-04T10:17:00Z",
+   "requested_at": "2027-01-04T10:18:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -138,13 +142,14 @@
     {
      "approval_id": "APR-240010",
      "approver": "u-reviewer-1",
-     "expires_at": "2027-01-06T03:13:00Z",
+     "evidence_hash": "f5b97843178430882006a966fc55bb98307a1baa21a490337031c063f11796aa",
+     "expires_at": "2027-01-06T03:14:00Z",
      "outcome": "declined",
      "payload_hash": "e8ab757f5586b98481c3eff84abaa9e2ef775e2c5a439e9ae25e2ca2e53c5d97",
      "policy_version": "refund-policy-1.0",
      "reason": "The remittance date is missing from the file",
      "role": "reviewer",
-     "ts": "2027-01-04T15:13:00Z"
+     "ts": "2027-01-04T15:14:00Z"
     }
    ],
    "case_id": "CASE-000008",
@@ -162,7 +167,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230004",
    "request_version": 1,
-   "requested_at": "2027-01-04T10:22:00Z",
+   "requested_at": "2027-01-04T10:23:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -177,13 +182,14 @@
     {
      "approval_id": "APR-240013",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T03:22:00Z",
+     "evidence_hash": "f5b97843178430882006a966fc55bb98307a1baa21a490337031c063f11796aa",
+     "expires_at": "2027-01-06T03:23:00Z",
      "outcome": "approved",
      "payload_hash": "e8ab757f5586b98481c3eff84abaa9e2ef775e2c5a439e9ae25e2ca2e53c5d97",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-04T15:22:00Z"
+     "ts": "2027-01-04T15:23:00Z"
     }
    ],
    "case_id": "CASE-000008",
@@ -201,7 +207,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230004",
    "request_version": 2,
-   "requested_at": "2027-01-04T15:15:00Z",
+   "requested_at": "2027-01-04T15:16:00Z",
    "requested_by": "u-analyst-1",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -216,13 +222,14 @@
     {
      "approval_id": "APR-240011",
      "approver": "u-reviewer-1",
-     "expires_at": "2027-01-06T03:16:00Z",
+     "evidence_hash": "660e27f706364c29c42b4ea13a7480b16f1b33992078c5a795729ed4bd8dc1b0",
+     "expires_at": "2027-01-06T03:17:00Z",
      "outcome": "approved",
      "payload_hash": "e31e2f714c9a8a4a74bed7a3e22c75bb732b51732a037979bdf91bd1375772b1",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-04T15:16:00Z"
+     "ts": "2027-01-04T15:17:00Z"
     }
    ],
    "case_id": "CASE-000014",
@@ -240,7 +247,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230005",
    "request_version": 1,
-   "requested_at": "2027-01-04T10:27:00Z",
+   "requested_at": "2027-01-04T10:28:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -255,13 +262,14 @@
     {
      "approval_id": "APR-240014",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T03:25:00Z",
+     "evidence_hash": "660e27f706364c29c42b4ea13a7480b16f1b33992078c5a795729ed4bd8dc1b0",
+     "expires_at": "2027-01-06T03:26:00Z",
      "outcome": "approved",
      "payload_hash": "7b9bcfae69c34ef862bb3c83c56ab48fead2bd50711538c443d0cd391009045f",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-04T15:25:00Z"
+     "ts": "2027-01-04T15:26:00Z"
     }
    ],
    "case_id": "CASE-000014",
@@ -279,7 +287,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230005",
    "request_version": 2,
-   "requested_at": "2027-01-04T15:17:00Z",
+   "requested_at": "2027-01-04T15:18:00Z",
    "requested_by": "u-analyst-1",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -294,13 +302,14 @@
     {
      "approval_id": "APR-240015",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T03:28:00Z",
+     "evidence_hash": "3aea93396eb6929be49adec05bde0b9e9fbe80656e9d8eedf0f7856d57c8729d",
+     "expires_at": "2027-01-06T03:29:00Z",
      "outcome": "approved",
      "payload_hash": "4876ad8939fabe226abb4c688f822d9a3cb7dcdec18a25eea95594d2cb1be8af",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-04T15:28:00Z"
+     "ts": "2027-01-04T15:29:00Z"
     }
    ],
    "case_id": "CASE-000030",
@@ -318,7 +327,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230006",
    "request_version": 1,
-   "requested_at": "2027-01-04T10:32:00Z",
+   "requested_at": "2027-01-04T10:33:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -333,13 +342,14 @@
     {
      "approval_id": "APR-240016",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T03:31:00Z",
+     "evidence_hash": "3c6c6f987163e2568ac9687522d17c2326d704696d27935e7cbacdab321d0eee",
+     "expires_at": "2027-01-06T03:32:00Z",
      "outcome": "approved",
      "payload_hash": "bbeee2b888b40fbb2792f280a24a1fa1d07ca9455b60b37af667483d84ae7346",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-04T15:31:00Z"
+     "ts": "2027-01-04T15:32:00Z"
     }
    ],
    "case_id": "CASE-000041",
@@ -357,7 +367,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230007",
    "request_version": 1,
-   "requested_at": "2027-01-04T10:37:00Z",
+   "requested_at": "2027-01-04T10:38:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -372,13 +382,14 @@
     {
      "approval_id": "APR-240004",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T03:07:00Z",
+     "evidence_hash": "db4269e15a0d8789541770ff98d38afd3f12b1b4b58c1e0824cfd5c286fa7832",
+     "expires_at": "2027-01-06T03:08:00Z",
      "outcome": "declined",
      "payload_hash": "c1c8bca17cd150ab457aad0395c16d3f14f1d5f465e05c26fc92b24e04d8e1e6",
      "policy_version": "refund-policy-1.0",
      "reason": "Two settlements add up to this payment, so nothing is owed",
      "role": "reviewer",
-     "ts": "2027-01-04T15:07:00Z"
+     "ts": "2027-01-04T15:08:00Z"
     }
    ],
    "case_id": "CASE-000059",
@@ -396,7 +407,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230008",
    "request_version": 1,
-   "requested_at": "2027-01-04T10:42:00Z",
+   "requested_at": "2027-01-04T10:43:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -411,13 +422,14 @@
     {
      "approval_id": "APR-240017",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T03:34:00Z",
+     "evidence_hash": "cff4e32ff286236d8725b9ba8cb1ff4fc881cc858291fd379d54c8368619d26e",
+     "expires_at": "2027-01-06T03:35:00Z",
      "outcome": "approved",
      "payload_hash": "8efb17f69aaafb4d424462e38158de89dc9c161e9863b5630b999fc2db7a21a9",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-04T15:34:00Z"
+     "ts": "2027-01-04T15:35:00Z"
     }
    ],
    "case_id": "CASE-000062",
@@ -435,7 +447,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230009",
    "request_version": 1,
-   "requested_at": "2027-01-04T10:47:00Z",
+   "requested_at": "2027-01-04T10:48:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -450,13 +462,14 @@
     {
      "approval_id": "APR-240005",
      "approver": "u-reviewer-1",
-     "expires_at": "2027-01-06T03:08:00Z",
+     "evidence_hash": "986ca2472114f9bb36675e1afbfa6bd35dc4392e63abe29f1a5e93c5fa3fc519",
+     "expires_at": "2027-01-06T03:09:00Z",
      "outcome": "declined",
      "payload_hash": "fe10d08210b31a46fed135094a751b84522c9aa521668425e98010a1f6e41afa",
      "policy_version": "refund-policy-1.0",
      "reason": "Two settlements add up to this payment, so nothing is owed",
      "role": "reviewer",
-     "ts": "2027-01-04T15:08:00Z"
+     "ts": "2027-01-04T15:09:00Z"
     }
    ],
    "case_id": "CASE-000092",
@@ -474,7 +487,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230011",
    "request_version": 1,
-   "requested_at": "2027-01-04T10:57:00Z",
+   "requested_at": "2027-01-04T10:58:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -489,13 +502,14 @@
     {
      "approval_id": "APR-240018",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T03:37:00Z",
+     "evidence_hash": "c91ca7cb0fd062022de911e174992bce20da2de329aaf2dfc22740caa49dff2d",
+     "expires_at": "2027-01-06T03:38:00Z",
      "outcome": "approved",
      "payload_hash": "8311f2a6f3e3e4f809193b3edbad1ef76b4dbe85c0a491e591dde6295db9ff93",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-04T15:37:00Z"
+     "ts": "2027-01-04T15:38:00Z"
     }
    ],
    "case_id": "CASE-000103",
@@ -513,7 +527,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230012",
    "request_version": 1,
-   "requested_at": "2027-01-04T11:02:00Z",
+   "requested_at": "2027-01-04T11:03:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -528,13 +542,14 @@
     {
      "approval_id": "APR-240019",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T03:40:00Z",
+     "evidence_hash": "57b8b44b37d5281e36db71b2ad125af21f58995f79b619858f5a19a72c10e31f",
+     "expires_at": "2027-01-06T03:41:00Z",
      "outcome": "approved",
      "payload_hash": "1064551c044fd1d23fb23433b442ca6ff258b5f0d34d5bc5876913b2f3c2a7d7",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-04T15:40:00Z"
+     "ts": "2027-01-04T15:41:00Z"
     }
    ],
    "case_id": "CASE-000104",
@@ -552,7 +567,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230013",
    "request_version": 1,
-   "requested_at": "2027-01-04T11:07:00Z",
+   "requested_at": "2027-01-04T11:08:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -567,24 +582,26 @@
     {
      "approval_id": "APR-240020",
      "approver": "u-reviewer-1",
-     "expires_at": "2027-01-06T03:44:00Z",
+     "evidence_hash": "ac8cd84667f1a0eec1ef649fab4785429a13bc55f26299a5f16a94c6ae4c05ff",
+     "expires_at": "2027-01-06T03:45:00Z",
      "outcome": "approved",
      "payload_hash": "6919fb002fdfdad830630f937150b4e96008a011ad506e313800497625de78f0",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-04T15:44:00Z"
+     "ts": "2027-01-04T15:45:00Z"
     },
     {
      "approval_id": "APR-240029",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-07T18:19:00Z",
+     "evidence_hash": "ac8cd84667f1a0eec1ef649fab4785429a13bc55f26299a5f16a94c6ae4c05ff",
+     "expires_at": "2027-01-07T18:20:00Z",
      "outcome": "approved",
      "payload_hash": "6919fb002fdfdad830630f937150b4e96008a011ad506e313800497625de78f0",
      "policy_version": "refund-policy-1.0",
      "reason": "Checked again after the outage: still no settlement",
      "role": "reviewer",
-     "ts": "2027-01-06T06:19:00Z"
+     "ts": "2027-01-06T06:20:00Z"
     }
    ],
    "case_id": "CASE-000139",
@@ -602,7 +619,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230014",
    "request_version": 1,
-   "requested_at": "2027-01-04T11:12:00Z",
+   "requested_at": "2027-01-04T11:13:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -617,13 +634,14 @@
     {
      "approval_id": "APR-240021",
      "approver": "u-reviewer-1",
-     "expires_at": "2027-01-06T03:45:00Z",
+     "evidence_hash": "e083b1f508fd9963e7a2ef6ce06c778338ea374803d87e38b732dd82ee0a4054",
+     "expires_at": "2027-01-06T03:46:00Z",
      "outcome": "approved",
      "payload_hash": "4990d0e34d0f992c11d1de348cefc2e2f65a2fd096054184b2c5cacf91e66c7e",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-04T15:45:00Z"
+     "ts": "2027-01-04T15:46:00Z"
     }
    ],
    "case_id": "CASE-000172",
@@ -641,7 +659,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230018",
    "request_version": 1,
-   "requested_at": "2027-01-04T11:32:00Z",
+   "requested_at": "2027-01-04T11:33:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -656,13 +674,14 @@
     {
      "approval_id": "APR-240022",
      "approver": "u-reviewer-1",
-     "expires_at": "2027-01-06T03:46:00Z",
+     "evidence_hash": "4e4b9def976286da51f96c7d24c9a3ef62b630387cd3ae603fd9d7db5be6b953",
+     "expires_at": "2027-01-06T03:47:00Z",
      "outcome": "approved",
      "payload_hash": "3f71dc617b0d1a951bbe85af930474aefd234a986376ba7f3399c81de444b009",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-04T15:46:00Z"
+     "ts": "2027-01-04T15:47:00Z"
     }
    ],
    "case_id": "CASE-000189",
@@ -680,7 +699,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230019",
    "request_version": 1,
-   "requested_at": "2027-01-04T11:37:00Z",
+   "requested_at": "2027-01-04T11:38:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -695,13 +714,14 @@
     {
      "approval_id": "APR-240023",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T17:47:00Z",
+     "evidence_hash": "ef0e161035a3c4284e2646d832bff05860a811958b8f73ee8ff211bbe9e9c787",
+     "expires_at": "2027-01-06T17:48:00Z",
      "outcome": "approved",
      "payload_hash": "6affa51d36f8f3f4351fd18e154ee26bb0d46a7e35a249b0c19f87d3dc6af067",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-05T05:47:00Z"
+     "ts": "2027-01-05T05:48:00Z"
     }
    ],
    "case_id": "CASE-000190",
@@ -719,7 +739,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230020",
    "request_version": 1,
-   "requested_at": "2027-01-04T11:42:00Z",
+   "requested_at": "2027-01-04T11:43:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -734,13 +754,14 @@
     {
      "approval_id": "APR-240006",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T03:09:00Z",
+     "evidence_hash": "23fd751a08f5ef17c702968ff191b160f53695518fa6bd209abc5fea9993f532",
+     "expires_at": "2027-01-06T03:10:00Z",
      "outcome": "declined",
      "payload_hash": "c9d6d86eddb733324940d7f9b0da591ce8cac09cfcfa0002356417e04602f67f",
      "policy_version": "refund-policy-1.0",
      "reason": "Two settlements add up to this payment, so nothing is owed",
      "role": "reviewer",
-     "ts": "2027-01-04T15:09:00Z"
+     "ts": "2027-01-04T15:10:00Z"
     }
    ],
    "case_id": "CASE-000213",
@@ -758,7 +779,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230021",
    "request_version": 1,
-   "requested_at": "2027-01-04T11:47:00Z",
+   "requested_at": "2027-01-04T11:48:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -773,13 +794,14 @@
     {
      "approval_id": "APR-240024",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T17:48:00Z",
+     "evidence_hash": "f1eb5df7686acce9dbd065b270a47d2201606b2d8e65ff4e925a8b52647f9001",
+     "expires_at": "2027-01-06T17:49:00Z",
      "outcome": "approved",
      "payload_hash": "416637e91ba00b883684fd6b083a07a12919e653e8fb6e395bcef5d671408d48",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-05T05:48:00Z"
+     "ts": "2027-01-05T05:49:00Z"
     }
    ],
    "case_id": "CASE-000239",
@@ -797,7 +819,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230022",
    "request_version": 1,
-   "requested_at": "2027-01-04T11:52:00Z",
+   "requested_at": "2027-01-04T11:53:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -812,13 +834,14 @@
     {
      "approval_id": "APR-240025",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T17:49:00Z",
+     "evidence_hash": "af32cfb28cfbce2ff8eb199c917fedad9f8c5b53cad8dedceb2af16b6dc7ecf0",
+     "expires_at": "2027-01-06T17:50:00Z",
      "outcome": "approved",
      "payload_hash": "dcb49f909986f038f74fc2590a4c83657984e7dcf8ab9b3a82b63e09ac00f4a6",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-05T05:49:00Z"
+     "ts": "2027-01-05T05:50:00Z"
     }
    ],
    "case_id": "CASE-000249",
@@ -836,7 +859,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230023",
    "request_version": 1,
-   "requested_at": "2027-01-04T11:57:00Z",
+   "requested_at": "2027-01-04T11:58:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -851,13 +874,14 @@
     {
      "approval_id": "APR-240007",
      "approver": "u-reviewer-1",
-     "expires_at": "2027-01-06T03:10:00Z",
+     "evidence_hash": "d4731d897f8f8530e179e83d100e0c4d4491bce2d1b3134e73c69e2aa736c7b1",
+     "expires_at": "2027-01-06T03:11:00Z",
      "outcome": "declined",
      "payload_hash": "2182c66b4491fec007c7e2d385aab48680e49f26f7aa2f067fec0d3c5b982bde",
      "policy_version": "refund-policy-1.0",
      "reason": "Two settlements add up to this payment, so nothing is owed",
      "role": "reviewer",
-     "ts": "2027-01-04T15:10:00Z"
+     "ts": "2027-01-04T15:11:00Z"
     }
    ],
    "case_id": "CASE-000273",
@@ -875,7 +899,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230026",
    "request_version": 1,
-   "requested_at": "2027-01-04T12:12:00Z",
+   "requested_at": "2027-01-04T12:13:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -890,13 +914,14 @@
     {
      "approval_id": "APR-240026",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T17:50:00Z",
+     "evidence_hash": "e075c96ec1c6572758a7f4689a477d881cd583f82d885d8aa9666e2e79bbdbef",
+     "expires_at": "2027-01-06T17:51:00Z",
      "outcome": "approved",
      "payload_hash": "8d9325d6b0e3019f01bfd5a188ef16466cb7eec9223e67fb998b1d4bcfcc359d",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-05T05:50:00Z"
+     "ts": "2027-01-05T05:51:00Z"
     }
    ],
    "case_id": "CASE-000281",
@@ -914,7 +939,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230027",
    "request_version": 1,
-   "requested_at": "2027-01-04T12:17:00Z",
+   "requested_at": "2027-01-04T12:18:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -929,13 +954,14 @@
     {
      "approval_id": "APR-240027",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T17:51:00Z",
+     "evidence_hash": "cb1e9eb3d43a9637f562fb5732dc10c200ce13e2f488312ff894ffa4888306bf",
+     "expires_at": "2027-01-06T17:52:00Z",
      "outcome": "approved",
      "payload_hash": "d3c1cd6a00be3aee95a3692b71dd9117ed950d07244e58b0f26b461152e5dfd3",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-05T05:51:00Z"
+     "ts": "2027-01-05T05:52:00Z"
     }
    ],
    "case_id": "CASE-000290",
@@ -953,7 +979,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230031",
    "request_version": 1,
-   "requested_at": "2027-01-04T12:37:00Z",
+   "requested_at": "2027-01-04T12:38:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -968,13 +994,14 @@
     {
      "approval_id": "APR-240008",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T03:11:00Z",
+     "evidence_hash": "1353e45454b82c8a4504a0012f7014f065d720139abd653afa40f29475a5ad8d",
+     "expires_at": "2027-01-06T03:12:00Z",
      "outcome": "declined",
      "payload_hash": "e88dd01e34607cf45295f5428ae3fcf23606a318af4db07e67c6c5922eac39b4",
      "policy_version": "refund-policy-1.0",
      "reason": "Two settlements add up to this payment, so nothing is owed",
      "role": "reviewer",
-     "ts": "2027-01-04T15:11:00Z"
+     "ts": "2027-01-04T15:12:00Z"
     }
    ],
    "case_id": "CASE-000328",
@@ -992,7 +1019,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230033",
    "request_version": 1,
-   "requested_at": "2027-01-04T12:47:00Z",
+   "requested_at": "2027-01-04T12:48:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -1007,13 +1034,14 @@
     {
      "approval_id": "APR-240009",
      "approver": "u-reviewer-1",
-     "expires_at": "2027-01-06T03:12:00Z",
+     "evidence_hash": "d31e3c9386dd662df4eb799f1bbeef2f098b4b3c63e964d0ee90d688f6a1c631",
+     "expires_at": "2027-01-06T03:13:00Z",
      "outcome": "declined",
      "payload_hash": "c655feaa1d0d6bde2c830f975e7a14e4dbcd240cb99c03565950392573fd6242",
      "policy_version": "refund-policy-1.0",
      "reason": "Two settlements add up to this payment, so nothing is owed",
      "role": "reviewer",
-     "ts": "2027-01-04T15:12:00Z"
+     "ts": "2027-01-04T15:13:00Z"
     }
    ],
    "case_id": "CASE-000341",
@@ -1031,7 +1059,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230035",
    "request_version": 1,
-   "requested_at": "2027-01-04T12:57:00Z",
+   "requested_at": "2027-01-04T12:58:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -1046,13 +1074,14 @@
     {
      "approval_id": "APR-240028",
      "approver": "u-reviewer-2",
-     "expires_at": "2027-01-06T17:52:00Z",
+     "evidence_hash": "26dca1efe12365bba764983a8b9257574e8ffe72f131a0cf00cf2602705e5cfd",
+     "expires_at": "2027-01-06T17:53:00Z",
      "outcome": "approved",
      "payload_hash": "571605ede1adf82a8c7822552d677dff2da50ab31a331de5ba714cd7400ff61f",
      "policy_version": "refund-policy-1.0",
      "reason": "No settlement and no split payment found",
      "role": "reviewer",
-     "ts": "2027-01-05T05:52:00Z"
+     "ts": "2027-01-05T05:53:00Z"
     }
    ],
    "case_id": "CASE-000364",
@@ -1070,7 +1099,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230038",
    "request_version": 1,
-   "requested_at": "2027-01-04T13:12:00Z",
+   "requested_at": "2027-01-04T13:13:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -1097,7 +1126,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230041",
    "request_version": 1,
-   "requested_at": "2027-01-04T13:27:00Z",
+   "requested_at": "2027-01-04T13:28:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",
@@ -1124,7 +1153,7 @@
    "policy_version": "refund-policy-1.0",
    "proposal_id": "PRP-230049",
    "request_version": 1,
-   "requested_at": "2027-01-05T06:02:00Z",
+   "requested_at": "2027-01-05T06:03:00Z",
    "requested_by": "AGT-240001",
    "scenario_id": "SCN-FY27-BASE",
    "status": "measured",

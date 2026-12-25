@@ -1,6 +1,6 @@
 {
- "checks": 36,
- "checks_passed": 36,
+ "checks": 63,
+ "checks_passed": 63,
  "drills": [
   {
    "checks": [
@@ -311,10 +311,219 @@
    "id": "R6",
    "passed": true,
    "what": "The database is lost. The last good copy is older than two refunds."
+  },
+  {
+   "checks": [
+    {
+     "check": "refund on the old approval",
+     "expected": [
+      "stale_evidence"
+     ],
+     "observed": [
+      "stale_evidence"
+     ],
+     "passed": true
+    },
+    {
+     "check": "provider calls",
+     "expected": 0,
+     "observed": 0,
+     "passed": true
+    },
+    {
+     "check": "the case goes back",
+     "expected": "awaiting_approval",
+     "observed": "awaiting_approval",
+     "passed": true
+    },
+    {
+     "check": "approval from a page opened before the change",
+     "expected": [
+      "stale_evidence"
+     ],
+     "observed": [
+      "stale_evidence"
+     ],
+     "passed": true
+    },
+    {
+     "check": "settlements the next reviewer sees",
+     "expected": 1,
+     "observed": 1,
+     "passed": true
+    },
+    {
+     "check": "refund on the new approval",
+     "expected": "done",
+     "observed": "done",
+     "passed": true
+    },
+    {
+     "check": "ledger rows",
+     "expected": 1,
+     "observed": 1,
+     "passed": true
+    }
+   ],
+   "id": "R7",
+   "passed": true,
+   "what": "A late settlement arrives after the approval and before the refund."
+  },
+  {
+   "checks": [
+    {
+     "check": "two refunds that add up to exactly the limit",
+     "expected": [
+      "done",
+      "done"
+     ],
+     "observed": [
+      "done",
+      "done"
+     ],
+     "passed": true
+    },
+    {
+     "check": "a third refund the same day",
+     "expected": [
+      "over_daily_limit"
+     ],
+     "observed": [
+      "over_daily_limit"
+     ],
+     "passed": true
+    },
+    {
+     "check": "provider calls that day",
+     "expected": 2,
+     "observed": 2,
+     "passed": true
+    },
+    {
+     "check": "the third case stays",
+     "expected": "approved",
+     "observed": "approved",
+     "passed": true
+    },
+    {
+     "check": "repeating a finished refund",
+     "expected": true,
+     "observed": true,
+     "passed": true
+    },
+    {
+     "check": "the third refund a day later",
+     "expected": "done",
+     "observed": "done",
+     "passed": true
+    },
+    {
+     "check": "ledger equals the provider's receipts",
+     "expected": true,
+     "observed": true,
+     "passed": true
+    }
+   ],
+   "id": "R8",
+   "passed": true,
+   "what": "The division reaches its daily limit on refunds."
+  },
+  {
+   "checks": [
+    {
+     "check": "the agent proposes",
+     "expected": "awaiting_approval",
+     "observed": "awaiting_approval",
+     "passed": true
+    },
+    {
+     "check": "a person sends without an approval",
+     "expected": [
+      "needs_approval"
+     ],
+     "observed": [
+      "needs_approval"
+     ],
+     "passed": true
+    },
+    {
+     "check": "the agent sends",
+     "expected": [
+      "drafts_only"
+     ],
+     "observed": [
+      "drafts_only"
+     ],
+     "passed": true
+    },
+    {
+     "check": "provider calls by the agent",
+     "expected": 0,
+     "observed": 0,
+     "passed": true
+    },
+    {
+     "check": "one person says they will send it",
+     "expected": "sending_by_hand",
+     "observed": "sending_by_hand",
+     "passed": true
+    },
+    {
+     "check": "a second person says so too",
+     "expected": "InvalidState",
+     "observed": "InvalidState",
+     "passed": true
+    },
+    {
+     "check": "recorded before it was sent",
+     "expected": "InvalidState",
+     "observed": "InvalidState",
+     "passed": true
+    },
+    {
+     "check": "recorded from the provider's receipt",
+     "expected": "sent_by_hand",
+     "observed": "sent_by_hand",
+     "passed": true
+    },
+    {
+     "check": "recorded a second time",
+     "expected": true,
+     "observed": true,
+     "passed": true
+    },
+    {
+     "check": "ledger rows",
+     "expected": 1,
+     "observed": 1,
+     "passed": true
+    },
+    {
+     "check": "provider receipts",
+     "expected": 1,
+     "observed": 1,
+     "passed": true
+    },
+    {
+     "check": "money the agent spent on sending",
+     "expected": 0,
+     "observed": 0,
+     "passed": true
+    },
+    {
+     "check": "stop conditions",
+     "expected": [],
+     "observed": [],
+     "passed": true
+    }
+   ],
+   "id": "R9",
+   "passed": true,
+   "what": "The agent only drafts, and people send the refunds by hand."
   }
  ],
  "label": "synthetic · measured",
- "passed": 6,
+ "passed": 9,
  "stage": 24,
- "total": 6
+ "total": 9
 }
