@@ -53,7 +53,7 @@
     <p class="crumb"><a href="../projects.html">Projects</a> › AI Product and Commercial Strategy</p>
     <span class="eyebrow">Case study · stage 23</span>
     <h1>Should a reconciliation product sell a more accurate model at a premium?</h1>
-    <p class="meta">Published <time datetime="2026-12-20">December 20, 2026</time> · Last updated <time datetime="2026-12-24">December 24, 2026</time></p>
+    <p class="meta">Published <time datetime="2026-12-20">December 20, 2026</time> · Last updated <time datetime="2026-12-25">December 25, 2026</time></p>
     <p class="lede"><strong>In 30 seconds:</strong> not yet. The new model settles 94% of payments instead of 85%, but it costs $0.65 a try instead of $0.20. For 5,000 payments both leave the same $5,250. So the decision is to hold the upgrade, test the model unseen on the payments that plain rules cannot decide, and spend the next product money on the first month, where most new customers are lost.</p>
     <p class="note">Independent project: a simulated decision with synthetic data. Meridian Global Group, its product Ledgerline, and every customer, person and price here are fictional. The leadership roles are simulated, not titles I hold. <strong>No AI model is called anywhere in this project.</strong> The "new model" is simulated with ordinary code, and its $0.65 price is an assumption, not a quote. Nothing was spent. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. I reviewed and approved all 31 decisions on December 21–22, 2026.</p>
     <p class="small">The code and saved reports are not public yet. Each section names the report its numbers come from, and those names will become links when the repository is published. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
@@ -73,17 +73,24 @@
         </tbody>
       </table></section>
       <ul>
-        <li><strong>Main risk:</strong> wrong matches. In a test built to provoke them, the first version of the new matcher made 6 and the current one made 2. Version 1.1 fixed those known cases, then fell for 84 of 180 lookalikes it had never seen, against none for the current matcher. On that evidence it would fail the shadow test's own limit, so the controls hold the launch.</li>
+        <li><strong>Main risk:</strong> wrong matches. In a test built to provoke them, the first version of the new matcher made 6 and the current one made 2. Version 1.1 stopped 4 of the 6 planted lookalikes; the 2 that differ only by legal ending still fooled it, as they fool today's matcher; the twin-payee control stops those 2. Then version 1.1 fell for 84 of 180 it had never seen, against none for today's matcher. On that evidence it would fail the shadow test's own limit, so the controls hold the launch.</li>
         <li><strong>Needed from finance:</strong> agreement that released analyst time is not counted as cash.</li>
         <li><strong>Needed from operations:</strong> a time study, because nobody has timed how long a failed match takes to fix.</li>
         <li><strong>Next review:</strong> February 15, 2027 on the project's simulated calendar.</li>
       </ul>
       <p class="small">Source: <code>reports/stage-23/business_case.json</code>, <code>premium.json</code>, <code>comparison.json</code>, <code>matching.json</code>; decision DEC-230001 in <code>exports/stage-23/decisions.json</code>.</p>
     </section>
-    <section id="demo" aria-labelledby="demo-heading">
-      <h2 id="demo-heading">Demo</h2>
-      <!-- DEMO VIDEO: Stage 23, Ledgerline: hold verdict, edit the cost to $0.20, customer challenge in Spanish, correction by a second reviewer -->
-      <p>There is no recording and no hosted app yet. The working app runs on one computer. It shows the decision, lets you change the assumptions, and takes a customer's challenge through to a correction.</p>
+    <!-- DEMO-VIDEO -->
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Watch the demo (AI-narrated, 2:44)</h2>
+      <video controls playsinline preload="none" poster="../videos/ledgerline-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
+        <source src="../videos/ledgerline-demo.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/ledgerline-demo.vtt" srclang="en" label="English">
+        <a href="../videos/ledgerline-demo.mp4">Download the demo video (MP4)</a>
+      </video>
+      <p class="demo-summary" id="demo-summary">The working app on one computer: the question, the review queue, a planted lookalike that version 1.0 would have matched wrongly, the twin-payee control, and the decision to hold. The company is fictional, the data is synthetic, and no AI model is called.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>AI-narrated demo. Fictional company, synthetic data. No AI model is called.</p><p>This is Ledgerline, a fictional product on synthetic data. It matches bank payments to processor settlements. A new matcher settles more of them, but costs over three times as much to run. Should we sell it at a premium? No AI model is called here. Both matchers are plain code, and the price is an assumption.</p><p>Clear matches settle by themselves. When the matcher isn't sure, the payment comes to this queue, with a reason: two settlements fit equally well, or the amount agrees but the payee is unclear. A person decides those. Here's one near the end.</p><p>Same amount, one day apart. But the bank says Meadow Electric, and the settlement says Meadow Electrics. I planted this as a different company. Version 1 of the new matcher scored it 95 and would have settled it: $3,491, matched to the wrong company. Today's matcher wasn't sure, so it asked.</p><p>I say no settlement fits, and give a reason.</p><p>The first decision stays on record, and mine is added below it.</p><p>This one is harder. The score is 97, so every matcher I tested would have settled it. But the file also holds Harvest Hardware Inc, and this settlement is for Harvest Hardware LLC. Banks drop that ending, so no score can tell them apart. So I added a control: when two payees differ only by their legal ending, a person decides, however high the score.</p><p>So, do we launch? No. We hold. Version 1 fell for all six planted lookalikes. Version 1.1 still fell for two. Then I froze it and tested it on 180 it had never seen. It fell for 84. Today's matcher fell for none. The money doesn't argue for it either: at my planning rates, both earn the same $5,250. So the controls hold the launch, and the page says what would reopen it: a lower price, and no more wrong matches than today. Knowing when not to ship is the result.</p></details>
+      <p class="small">AI-narrated screen recording (a built-in Windows voice) with captions. There is no hosted app: it runs on one computer. The app also lets you change the assumptions, and takes a customer's challenge through to a correction. The video does not show those two parts.</p>
     </section>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
@@ -164,7 +171,7 @@
       <p>I planted six lookalike companies to see whether the controls would notice. What happened, in order:</p>
       <ol>
         <li><strong>Version 1.0 failed.</strong> It fell for all six, one of them a payment of $2,000 or more, so the controls held it back.</li>
-        <li><strong>Version 1.1 fixed the known shapes.</strong> A bank word that is itself a whole company-name word must now match exactly. It still falls for the two lookalikes that differ only by legal suffix, as the current matcher does. I designed it after seeing the failure, so this result is not independent.</li>
+        <li><strong>Version 1.1 stopped 4 of the 6 planted lookalikes.</strong> A bank word that is itself a whole company-name word must now match exactly. The 2 that differ only by legal ending still fooled it, as they fool today's matcher; the twin-payee control stops those 2. I designed it after seeing the failure, so this result is not independent.</li>
         <li><strong>Version 1.1 failed the held-out test.</strong> I froze it, then wrote 180 lookalikes of three new shapes: swapped letters, an extra word, and another company with the same shortened name. It fell for 84. The current matcher fell for none. So the controls hold the launch, and the decision stays "hold".</li>
       </ol>
       <p>A twin-payee control now sends a match to a person when two payees in the file differ only by legal suffix. It runs on both matchers and stops the suffix twins: on 40 more ledgers, planted lookalikes that got through fell from 75 of 237 to none. It costs about 49 analyst hours a month with the new matcher (projected), and it catches only 8 of the 84 held-out mistakes. Treat all of this as a warning, not a forecast. No matcher could settle more than 376 of the 424, because in the rest the settlement is missing or two are identical.</p>
@@ -297,7 +304,6 @@
         <li>Two people for high-value first matches. Today a correction of $2,000 or more needs two reviewers, but a first match needs only one person at any value.</li>
         <li>An independent human review of the numbers and the correction path.</li>
         <li>Publishing the code repository, then linking each report named on this page.</li>
-        <li>A recorded demo.</li>
       </ul>
       <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
     </div>
