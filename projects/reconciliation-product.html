@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Should a reconciliation product sell a more accurate model at a premium?", "description": "Independent, simulated decision with synthetic data: a better matching model earns the same $5,250 per 5,000 payments as the cheaper one, so the answer is to hold and test.", "url": "https://vamsialla.com/projects/reconciliation-product.html", "programmingLanguage": "Python", "datePublished": "2026-12-20", "dateModified": "2026-12-24", "image": "https://vamsialla.com/assets/og-reconciliation-product.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Should a reconciliation product sell a more accurate model at a premium?", "description": "Independent, simulated decision with synthetic data: a better matching model earns the same $5,250 per 5,000 payments as the cheaper one, so the answer is to hold and test.", "url": "https://vamsialla.com/projects/reconciliation-product.html", "codeRepository": "https://github.com/vamsialladev/meridian-ai-office", "programmingLanguage": "Python", "datePublished": "2026-12-20", "dateModified": "2026-12-24", "image": "https://vamsialla.com/assets/og-reconciliation-product.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -56,7 +56,9 @@
     <p class="meta">Published <time datetime="2026-12-20">December 20, 2026</time> · Last updated <time datetime="2026-12-25">December 25, 2026</time></p>
     <p class="lede"><strong>In 30 seconds:</strong> not yet. The new model settles 94% of payments instead of 85%, but it costs $0.65 a try instead of $0.20. For 5,000 payments both leave the same $5,250. So the decision is to hold the upgrade, test the model unseen on the payments that plain rules cannot decide, and spend the next product money on the first month, where most new customers are lost.</p>
     <p class="note">Independent project: a simulated decision with synthetic data. Meridian Global Group, its product Ledgerline, and every customer, person and price here are fictional. The leadership roles are simulated, not titles I hold. <strong>No AI model is called anywhere in this project.</strong> The "new model" is simulated with ordinary code, and its $0.65 price is an assumption, not a quote. Nothing was spent. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. I reviewed and approved all 31 decisions on December 21–22, 2026.</p>
-    <p class="small">The code and saved reports are not public yet. Each section names the report its numbers come from, and those names will become links when the repository is published. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
+    <p><strong>Try it live:</strong> the <a href="https://stage23-ledgerline-explorer.streamlit.app/" rel="noopener noreferrer">Results Explorer</a> (free hosting: may take about 30 seconds to wake) shows the saved results, with a Source button on every headline figure. It is read-only and calls no model. The matching app itself is not hosted, because it has no real sign-in.</p>
+    <div class="actions"><a class="btn primary" href="https://stage23-ledgerline-explorer.streamlit.app/" rel="noopener noreferrer">Try the Results Explorer</a><a class="btn" href="https://github.com/vamsialladev/meridian-ai-office" rel="noopener noreferrer">Code on GitHub</a></div>
+    <p class="small">Each section links to the saved report its numbers come from. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
     <section id="brief" aria-labelledby="brief-h">
       <h2 id="brief-h">Two-minute executive brief</h2>
       <p><strong>Decision asked for:</strong> approve $56,491 for two tests, hold the premium launch, and ask the vendor whether it bills per call. That is $20,491 for a four-week shadow test of the model and $36,000 for an onboarding experiment.</p>
@@ -78,7 +80,7 @@
         <li><strong>Needed from operations:</strong> a time study, because nobody has timed how long a failed match takes to fix.</li>
         <li><strong>Next review:</strong> February 15, 2027 on the project's simulated calendar.</li>
       </ul>
-      <p class="small">Source: <code>reports/stage-23/business_case.json</code>, <code>premium.json</code>, <code>comparison.json</code>, <code>matching.json</code>; decision DEC-230001 in <code>exports/stage-23/decisions.json</code>.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/business_case.json" rel="noopener noreferrer"><code>reports/stage-23/business_case.json</code></a>, <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/premium.json" rel="noopener noreferrer"><code>premium.json</code></a>, <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/comparison.json" rel="noopener noreferrer"><code>comparison.json</code></a>, <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/matching.json" rel="noopener noreferrer"><code>matching.json</code></a>; decision DEC-230001 in <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/exports/stage-23/decisions.json" rel="noopener noreferrer"><code>exports/stage-23/decisions.json</code></a>.</p>
     </section>
     <!-- DEMO-VIDEO -->
     <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
@@ -90,7 +92,8 @@
       </video>
       <p class="demo-summary" id="demo-summary">The working app on one computer: the question, the review queue, a planted lookalike that version 1.0 would have matched wrongly, the twin-payee control, and the decision to hold. The company is fictional, the data is synthetic, and no AI model is called.</p>
       <details class="transcript"><summary>Read the narration</summary><p>AI-narrated demo. Fictional company, synthetic data. No AI model is called.</p><p>This is Ledgerline, a fictional product on synthetic data. It matches bank payments to processor settlements. A new matcher settles more of them, but costs over three times as much to run. Should we sell it at a premium? No AI model is called here. Both matchers are plain code, and the price is an assumption.</p><p>Clear matches settle by themselves. When the matcher isn't sure, the payment comes to this queue, with a reason: two settlements fit equally well, or the amount agrees but the payee is unclear. A person decides those. Here's one near the end.</p><p>Same amount, one day apart. But the bank says Meadow Electric, and the settlement says Meadow Electrics. I planted this as a different company. Version 1 of the new matcher scored it 95 and would have settled it: $3,491, matched to the wrong company. Today's matcher wasn't sure, so it asked.</p><p>I say no settlement fits, and give a reason.</p><p>The first decision stays on record, and mine is added below it.</p><p>This one is harder. The score is 97, so every matcher I tested would have settled it. But the file also holds Harvest Hardware Inc, and this settlement is for Harvest Hardware LLC. Banks drop that ending, so no score can tell them apart. So I added a control: when two payees differ only by their legal ending, a person decides, however high the score.</p><p>So, do we launch? No. We hold. Version 1 fell for all six planted lookalikes. Version 1.1 still fell for two. Then I froze it and tested it on 180 it had never seen. It fell for 84. Today's matcher fell for none. The money doesn't argue for it either: at my planning rates, both earn the same $5,250. So the controls hold the launch, and the page says what would reopen it: a lower price, and no more wrong matches than today. Knowing when not to ship is the result.</p></details>
-      <p class="small">AI-narrated screen recording (a built-in Windows voice) with captions. There is no hosted app: it runs on one computer. The app also lets you change the assumptions, and takes a customer's challenge through to a correction. The video does not show those two parts.</p>
+      <div class="actions"><a class="btn primary" href="https://stage23-ledgerline-explorer.streamlit.app/" rel="noopener noreferrer">Try the live Explorer</a></div>
+      <p class="small">AI-narrated screen recording (a built-in Windows voice) with captions. It shows the matching app, which runs on one computer and is not hosted. The app also lets you change the assumptions, and takes a customer's challenge through to a correction. The video does not show those two parts.</p>
     </section>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
@@ -103,7 +106,7 @@
         <li><strong>New customers:</strong> 400 of 607 new accounts were gone by week four.</li>
       </ul>
       <p>The growth team's answer was a better model, sold at a premium. That sounds right until someone works out what each extra match costs.</p>
-      <p class="small">The first point is synthetic · projected; the other two are synthetic · measured. Source: <code>reports/stage-23/business_case.json</code>, <code>outcome_counts.json</code>, <code>cohorts.json</code>.</p>
+      <p class="small">The first point is synthetic · projected; the other two are synthetic · measured. Source: <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/business_case.json" rel="noopener noreferrer"><code>reports/stage-23/business_case.json</code></a>, <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/outcome_counts.json" rel="noopener noreferrer"><code>outcome_counts.json</code></a>, <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/cohorts.json" rel="noopener noreferrer"><code>cohorts.json</code></a>.</p>
     </div>
   </section>
   <section class="section" id="approach" aria-labelledby="approach-h">
@@ -156,7 +159,7 @@
         </tbody>
       </table></section>
       <p>If the new model cost $0.20 a try, it would contribute $7,500, and the answer would change to a limited pilot, subject to quality checks.</p>
-      <p class="small">Source: <code>reports/stage-23/comparison.json</code>, <code>comparison_cheaper.json</code>.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/comparison.json" rel="noopener noreferrer"><code>reports/stage-23/comparison.json</code></a>, <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/comparison_cheaper.json" rel="noopener noreferrer"><code>comparison_cheaper.json</code></a>.</p>
       <h3>More matches, and more wrong ones</h3>
       <p>Both matchers also ran on 424 synthetic payments with known answers. Both are ordinary code, and the new one stands in for the costlier model. Rules alone decided 324 of the payments: 320 settled, and 4 sent straight to a person.</p>
       <section class="scroll" tabindex="0" aria-label="Table: what each matcher did with 424 payments (scrolls sideways)"><table>
@@ -177,7 +180,7 @@
       <p>A twin-payee control now sends a match to a person when two payees in the file differ only by legal suffix. It runs on both matchers and stops the suffix twins: on 40 more ledgers, planted lookalikes that got through fell from 75 of 237 to none. It costs about 49 analyst hours a month with the new matcher (projected), and it catches only 8 of the 84 held-out mistakes. Treat all of this as a warning, not a forecast. No matcher could settle more than 376 of the 424, because in the rest the settlement is missing or two are identical.</p>
       <p>One ledger is one result, so I ran 40 more with different mixes of easy and hard payments. With the twin control on both, the new matcher settled more every time, by 3.8 to 14.4 points. Version 1.0 had made more wrong matches than the current matcher on 30 of the 40.</p>
       <p>A simulated experiment at the planning rates reached the same answer. The new model's extra contribution was $115 per 5,000 payments, with a 95% range from −$182 to $412. Version 1.0 also failed two safety limits on wrong matches. The locked rule said: do not ship.</p>
-      <p class="small">Source: <code>reports/stage-23/lookalikes.json</code>, <code>matching.json</code>, <code>ledger_spread.json</code>, <code>experiment.json</code>.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/lookalikes.json" rel="noopener noreferrer"><code>reports/stage-23/lookalikes.json</code></a>, <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/matching.json" rel="noopener noreferrer"><code>matching.json</code></a>, <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/ledger_spread.json" rel="noopener noreferrer"><code>ledger_spread.json</code></a>, <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/experiment.json" rel="noopener noreferrer"><code>experiment.json</code></a>.</p>
       <h3>The larger loss is in the first month</h3>
       <p>Weekly sign-ups doubled in twelve weeks, from 33 to 68. By week four, 34% of new accounts were still active. Of the 400 lost, 380 were self-serve accounts with no bank feed, and 280 of those never got a first reconciled statement.</p>
       <figure class="shot">
@@ -200,7 +203,7 @@
         </tbody>
       </table></section>
       <p>This shows where customers leave, not why. No customer was interviewed. So the proposal is an experiment: offer guided bank-feed setup in the first session, with 338 accounts in each group. It is planned and locked, and it has not been run.</p>
-      <p class="small">Source: <code>reports/stage-23/cohorts.json</code>, <code>onboarding_plan.json</code>.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/cohorts.json" rel="noopener noreferrer"><code>reports/stage-23/cohorts.json</code></a>, <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/onboarding_plan.json" rel="noopener noreferrer"><code>onboarding_plan.json</code></a>.</p>
     </div>
   </section>
   <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
@@ -229,7 +232,7 @@
         <li><strong>Reviewers:</strong> two people take on challenges and second approvals. Training is 48 hours across both teams.</li>
         <li><strong>Customers:</strong> nothing changes during the shadow test. If a payment is matched wrongly, they can see it, challenge it and follow what happens.</li>
       </ul>
-      <p class="small">Source: <code>reports/stage-23/premium.json</code>, <code>business_case.json</code>; <code>exports/stage-23/decisions.json</code>.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/premium.json" rel="noopener noreferrer"><code>reports/stage-23/premium.json</code></a>, <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/business_case.json" rel="noopener noreferrer"><code>business_case.json</code></a>; <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/exports/stage-23/decisions.json" rel="noopener noreferrer"><code>exports/stage-23/decisions.json</code></a>.</p>
     </div>
   </section>
   <section class="section" id="engineering" aria-labelledby="engineering-h">
@@ -266,7 +269,7 @@
         <li><strong>What could change the answer:</strong> the plan assumes a failure takes about five minutes to fix. At ten minutes, launching on every payment would add $15,120 a month, before one-time costs and wrong matches. So the shadow test starts with a time study.</li>
         <li><strong>The product does not make a profit yet:</strong> contribution is $62,890 a month. After $16,810 of support and $65,000 of overhead, it loses $18,920. It has 60,000 payments a month and needs 84,636 to break even. The routing change, a price rise and the new model on leftovers would add $19,314 in cash. None of the three is proven.</li>
       </ul>
-      <p class="small">Source: <code>reports/stage-23/business_case.json</code>, <code>book.json</code>. Prices, volumes and overhead are synthetic. The hourly cost starts from public US wage data.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/business_case.json" rel="noopener noreferrer"><code>reports/stage-23/business_case.json</code></a>, <a href="https://github.com/vamsialladev/meridian-ai-office/blob/main/reports/stage-23/book.json" rel="noopener noreferrer"><code>book.json</code></a>. Prices, volumes and overhead are synthetic. The hourly cost starts from public US wage data.</p>
     </div>
   </section>
   <section class="section" id="limitations" aria-labelledby="limits-h">
@@ -303,7 +306,6 @@
       <ul>
         <li>Two people for high-value first matches. Today a correction of $2,000 or more needs two reviewers, but a first match needs only one person at any value.</li>
         <li>An independent human review of the numbers and the correction path.</li>
-        <li>Publishing the code repository, then linking each report named on this page.</li>
       </ul>
       <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
     </div>
