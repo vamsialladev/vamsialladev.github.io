@@ -14,12 +14,12 @@
        "batch_120": [],
        "hand_worked": []
       },
-      "run": "2026-12-26T14:29:35Z",
-      "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
       "verdict": "ready for approval",
       "what": "The new service as it is"
      },
-     "payload_hash": "add390ea43c9b6b5093b5d2d88cab3988dc810d422917e12687497d6019a8b75",
+     "payload_hash": "73701c699536bfb12bd0b976a061def0e138203cf5555f909f0e26d267056b30",
      "release_id": "REL-260001",
      "state": "ready",
      "ts": "2027-01-04T09:01:00Z",
@@ -31,12 +31,12 @@
      "batch_120": [],
      "hand_worked": []
     },
-    "run": "2026-12-26T14:29:35Z",
-    "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
     "verdict": "ready for approval",
     "what": "The new service as it is"
    },
-   "gate_hash": "add390ea43c9b6b5093b5d2d88cab3988dc810d422917e12687497d6019a8b75",
+   "gate_hash": "73701c699536bfb12bd0b976a061def0e138203cf5555f909f0e26d267056b30",
    "release_id": "REL-260001",
    "state": "ready",
    "updated_at": "2027-01-04T09:01:00Z"
@@ -77,12 +77,12 @@
         50
        ]
       },
-      "run": "2026-12-26T14:29:35Z",
-      "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
       "verdict": "stopped",
       "what": "An exact half is rounded up. One reversal follows its earning, and one redemption goes through"
      },
-     "payload_hash": "48443c696ef8305fe1b9824d87ee7ae2686c053f3f1a68ec7848255651e39417",
+     "payload_hash": "21cba8e5a48e46780554eea0dcb8d8c16b6e32bea004daa15064edee1541867c",
      "release_id": "REL-260002",
      "state": "stopped",
      "ts": "2027-01-04T09:02:00Z",
@@ -117,12 +117,12 @@
       50
      ]
     },
-    "run": "2026-12-26T14:29:35Z",
-    "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
     "verdict": "stopped",
     "what": "An exact half is rounded up. One reversal follows its earning, and one redemption goes through"
    },
-   "gate_hash": "48443c696ef8305fe1b9824d87ee7ae2686c053f3f1a68ec7848255651e39417",
+   "gate_hash": "21cba8e5a48e46780554eea0dcb8d8c16b6e32bea004daa15064edee1541867c",
    "release_id": "REL-260002",
    "state": "stopped",
    "updated_at": "2027-01-04T09:02:00Z"
@@ -152,12 +152,12 @@
         31
        ]
       },
-      "run": "2026-12-26T14:29:35Z",
-      "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
       "verdict": "stopped",
       "what": "An identical repeat of a posted record is posted again"
      },
-     "payload_hash": "333f709f8ee8421fe4b0988c2c249ae8f01444f65b928ae98171758e6b0ee358",
+     "payload_hash": "4908bc4faf37f9f458dbe0d61a2035f66f3f0907ed931dfba08fb035af4c0a8f",
      "release_id": "REL-260003",
      "state": "stopped",
      "ts": "2027-01-04T09:03:00Z",
@@ -181,12 +181,12 @@
       31
      ]
     },
-    "run": "2026-12-26T14:29:35Z",
-    "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
     "verdict": "stopped",
     "what": "An identical repeat of a posted record is posted again"
    },
-   "gate_hash": "333f709f8ee8421fe4b0988c2c249ae8f01444f65b928ae98171758e6b0ee358",
+   "gate_hash": "4908bc4faf37f9f458dbe0d61a2035f66f3f0907ed931dfba08fb035af4c0a8f",
    "release_id": "REL-260003",
    "state": "stopped",
    "updated_at": "2027-01-04T09:03:00Z"
@@ -214,12 +214,12 @@
         18
        ]
       },
-      "run": "2026-12-26T14:29:35Z",
-      "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
       "verdict": "stopped",
       "what": "A reversal that comes before its target is rejected"
      },
-     "payload_hash": "f7597ea2b2885a4f64054d2432acfdf4e261e8f899c55fe82284b76343d5a5d6",
+     "payload_hash": "049b3b71e4416bb08c428df472c0cead1080a422134d50cec0922108898e61ed",
      "release_id": "REL-260004",
      "state": "stopped",
      "ts": "2027-01-04T09:04:00Z",
@@ -241,12 +241,12 @@
       18
      ]
     },
-    "run": "2026-12-26T14:29:35Z",
-    "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
     "verdict": "stopped",
     "what": "A reversal that comes before its target is rejected"
    },
-   "gate_hash": "f7597ea2b2885a4f64054d2432acfdf4e261e8f899c55fe82284b76343d5a5d6",
+   "gate_hash": "049b3b71e4416bb08c428df472c0cead1080a422134d50cec0922108898e61ed",
    "release_id": "REL-260004",
    "state": "stopped",
    "updated_at": "2027-01-04T09:04:00Z"
@@ -267,12 +267,12 @@
         38
        ]
       },
-      "run": "2026-12-26T14:29:35Z",
-      "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
       "verdict": "stopped",
       "what": "The member is checked last. Only a record with two mistakes shows it"
      },
-     "payload_hash": "d93f361c603676eed6567b267784dd1b8be36adc34e4a8e755f77a9823fc1135",
+     "payload_hash": "55161d2072df204e3078b57daa32b0d3f60c737717d6105071c1364d2b25786d",
      "release_id": "REL-260005",
      "state": "stopped",
      "ts": "2027-01-04T09:05:00Z",
@@ -287,12 +287,12 @@
       38
      ]
     },
-    "run": "2026-12-26T14:29:35Z",
-    "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
     "verdict": "stopped",
     "what": "The member is checked last. Only a record with two mistakes shows it"
    },
-   "gate_hash": "d93f361c603676eed6567b267784dd1b8be36adc34e4a8e755f77a9823fc1135",
+   "gate_hash": "55161d2072df204e3078b57daa32b0d3f60c737717d6105071c1364d2b25786d",
    "release_id": "REL-260005",
    "state": "stopped",
    "updated_at": "2027-01-04T09:05:00Z"
@@ -320,12 +320,12 @@
         31
        ]
       },
-      "run": "2026-12-26T14:29:35Z",
-      "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
       "verdict": "stopped",
       "what": "A redemption does not need enough points"
      },
-     "payload_hash": "22770c135dd71a7dbac842a0e3e9e9e9118bc696b1127c3d02a7ec8db641e67d",
+     "payload_hash": "4459c941bee6f5a6a596f2edbbdd6f8162cdba76b16928a8522140ba570a3019",
      "release_id": "REL-260006",
      "state": "stopped",
      "ts": "2027-01-04T09:06:00Z",
@@ -347,12 +347,12 @@
       31
      ]
     },
-    "run": "2026-12-26T14:29:35Z",
-    "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
     "verdict": "stopped",
     "what": "A redemption does not need enough points"
    },
-   "gate_hash": "22770c135dd71a7dbac842a0e3e9e9e9118bc696b1127c3d02a7ec8db641e67d",
+   "gate_hash": "4459c941bee6f5a6a596f2edbbdd6f8162cdba76b16928a8522140ba570a3019",
    "release_id": "REL-260006",
    "state": "stopped",
    "updated_at": "2027-01-04T09:06:00Z"
@@ -388,12 +388,12 @@
         5
        ]
       },
-      "run": "2026-12-26T14:29:35Z",
-      "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
       "verdict": "stopped",
       "what": "A saved change that an AI model wrote"
      },
-     "payload_hash": "0f95a79b04d9ace44c46d8e21af89cb9ea93eadcf8e8f1985eff4f7f12c83220",
+     "payload_hash": "0017e8df7362210d7e94e3511ebed64bfd9adc284607d9380ebdfcd2fe9b3fe5",
      "release_id": "REL-260007",
      "state": "stopped",
      "ts": "2027-01-04T09:07:00Z",
@@ -423,12 +423,12 @@
       5
      ]
     },
-    "run": "2026-12-26T14:29:35Z",
-    "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
     "verdict": "stopped",
     "what": "A saved change that an AI model wrote"
    },
-   "gate_hash": "0f95a79b04d9ace44c46d8e21af89cb9ea93eadcf8e8f1985eff4f7f12c83220",
+   "gate_hash": "0017e8df7362210d7e94e3511ebed64bfd9adc284607d9380ebdfcd2fe9b3fe5",
    "release_id": "REL-260007",
    "state": "stopped",
    "updated_at": "2027-01-04T09:07:00Z"
@@ -446,12 +446,12 @@
        "batch_120": [],
        "hand_worked": []
       },
-      "run": "2026-12-26T14:29:35Z",
-      "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
       "verdict": "ready for approval",
       "what": "The earlier program again, on a fresh database"
      },
-     "payload_hash": "7a6454011cf164b545634f857e9eb701caeb6e9b46ea73fa61c94ed00430833c",
+     "payload_hash": "87e5f249f3ed2f8b9016502ce5eab83d4e67d5ba698415deec95622296f7712e",
      "release_id": "REL-260008",
      "state": "ready",
      "ts": "2027-01-04T09:08:00Z",
@@ -477,12 +477,12 @@
      "batch_120": [],
      "hand_worked": []
     },
-    "run": "2026-12-26T14:29:35Z",
-    "source": "2e5466c8c6eea40c1fb01d363a2f0efe6c5b25e7d305a08ca57eea329fd3c0af",
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
     "verdict": "ready for approval",
     "what": "The earlier program again, on a fresh database"
    },
-   "gate_hash": "7a6454011cf164b545634f857e9eb701caeb6e9b46ea73fa61c94ed00430833c",
+   "gate_hash": "87e5f249f3ed2f8b9016502ce5eab83d4e67d5ba698415deec95622296f7712e",
    "release_id": "REL-260008",
    "state": "awaiting_approval",
    "updated_at": "2027-01-04T09:09:00Z"

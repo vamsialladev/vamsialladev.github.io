@@ -23,7 +23,7 @@
    "origin": "synthetic",
    "planted": false,
    "reasons": [],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 120,
    "records_that_differ": 0,
    "release_id": "REL-260001",
@@ -57,7 +57,7 @@
    "origin": "synthetic",
    "planted": false,
    "reasons": [],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 50,
    "records_that_differ": 0,
    "release_id": "REL-260001",
@@ -169,7 +169,7 @@
    "reasons": [
     "14 records differ in postings.csv, balances.csv, rejected.csv, summary.json"
    ],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 120,
    "records_that_differ": 14,
    "release_id": "REL-260002",
@@ -246,7 +246,7 @@
    "reasons": [
     "7 records differ in postings.csv, balances.csv, rejected.csv, summary.json"
    ],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 50,
    "records_that_differ": 7,
    "release_id": "REL-260002",
@@ -318,7 +318,7 @@
    "reasons": [
     "6 records differ in postings.csv, balances.csv, ignored.csv, summary.json"
    ],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 120,
    "records_that_differ": 6,
    "release_id": "REL-260003",
@@ -381,7 +381,7 @@
    "reasons": [
     "4 records differ in postings.csv, balances.csv, rejected.csv, ignored.csv, summary.json"
    ],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 50,
    "records_that_differ": 4,
    "release_id": "REL-260003",
@@ -453,7 +453,7 @@
    "reasons": [
     "6 records differ in postings.csv, balances.csv, rejected.csv, summary.json"
    ],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 120,
    "records_that_differ": 6,
    "release_id": "REL-260004",
@@ -505,7 +505,7 @@
    "reasons": [
     "2 records differ in postings.csv, balances.csv, rejected.csv, summary.json"
    ],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 50,
    "records_that_differ": 2,
    "release_id": "REL-260004",
@@ -539,7 +539,7 @@
    "origin": "synthetic",
    "planted": true,
    "reasons": [],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 120,
    "records_that_differ": 0,
    "release_id": "REL-260005",
@@ -588,7 +588,7 @@
    "reasons": [
     "2 records differ in rejected.csv"
    ],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 50,
    "records_that_differ": 2,
    "release_id": "REL-260005",
@@ -650,7 +650,7 @@
    "reasons": [
     "4 records differ in postings.csv, balances.csv, rejected.csv, summary.json"
    ],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 120,
    "records_that_differ": 4,
    "release_id": "REL-260006",
@@ -712,7 +712,7 @@
    "reasons": [
     "4 records differ in postings.csv, balances.csv, rejected.csv, summary.json"
    ],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 50,
    "records_that_differ": 4,
    "release_id": "REL-260006",
@@ -823,7 +823,7 @@
    "reasons": [
     "14 records differ in postings.csv, balances.csv, summary.json"
    ],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 120,
    "records_that_differ": 14,
    "release_id": "REL-260007",
@@ -872,7 +872,7 @@
    "reasons": [
     "2 records differ in postings.csv"
    ],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 50,
    "records_that_differ": 2,
    "release_id": "REL-260007",
@@ -906,7 +906,7 @@
    "origin": "synthetic",
    "planted": false,
    "reasons": [],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 120,
    "records_that_differ": 0,
    "release_id": "REL-260008",
@@ -940,7 +940,7 @@
    "origin": "synthetic",
    "planted": false,
    "reasons": [],
-   "recorded_at": "2026-12-26T14:29:35Z",
+   "recorded_at": "2026-12-26T14:46:14Z",
    "records": 50,
    "records_that_differ": 0,
    "release_id": "REL-260008",
