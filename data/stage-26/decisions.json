@@ -25,7 +25,7 @@
    "capacity": {
     "active_plan": "The adopted plan",
     "if_worst": "Only the parity tests are done. The old service stays the writer for everybody.",
-    "input": "SIMULATED ONLY",
+    "input": "real local export",
     "scope": "all_members"
    },
    "customer_impact": "Members see the same points on the day of the move. If a wave goes back, their points go back with them.",

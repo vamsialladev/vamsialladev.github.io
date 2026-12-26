@@ -41,7 +41,7 @@
     "platform": 13,
     "qa": 9
    },
-   "input_status": "SIMULATED ONLY",
+   "input_status": "real local export",
    "origin": "synthetic",
    "plan_id": "PLN-250001",
    "plan_name": "The adopted plan",
@@ -140,7 +140,7 @@
     "platform": 16,
     "qa": 0
    },
-   "input_status": "SIMULATED ONLY",
+   "input_status": "real local export",
    "origin": "synthetic",
    "plan_id": "WIF-250001",
    "plan_name": "Hiring freeze at 12",
@@ -243,7 +243,7 @@
     "platform": 16,
     "qa": 0
    },
-   "input_status": "SIMULATED ONLY",
+   "input_status": "real local export",
    "origin": "synthetic",
    "plan_id": "WIF-250002",
    "plan_name": "Hiring freeze, one data seat proficient in backend work",
@@ -346,7 +346,7 @@
     "platform": 21,
     "qa": 15
    },
-   "input_status": "SIMULATED ONLY",
+   "input_status": "real local export",
    "origin": "synthetic",
    "plan_id": "WIF-250003",
    "plan_name": "Two senior seats leave and are replaced",
@@ -445,7 +445,7 @@
     "platform": 6,
     "qa": 0
    },
-   "input_status": "SIMULATED ONLY",
+   "input_status": "real local export",
    "origin": "synthetic",
    "plan_id": "WIF-250004",
    "plan_name": "Two senior seats leave in a freeze",
