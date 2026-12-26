@@ -106,7 +106,7 @@
     "u-etec-director"
    ],
    "question": "What do we do if hiring freezes at 12, or two senior engineers leave?",
-   "rationale": "In a freeze, the critical tests need 12 QA weeks in the second quarter, and 12 are free. If work takes 20% longer, the outside help they need is: OBJ-03: 2.4 QA weeks. The price of help is not known.",
+   "rationale": "In a freeze, the critical tests need 12 QA weeks in the second quarter, and 12 are free. If work takes 20% longer, the outside help they need is: OBJ-03: 2.4 QA weeks. That 20% margin is unverified (assumption). The price of help is not known.",
    "recommendation": "Keep the critical tests. Move the rest in order. Offer one data seat backend training, by choice. If it works, wave 2 of the migration finishes in Q4 instead of after FY2027.",
    "recommender": "Director of AI Engineering (simulated)",
    "review_date": "2027-04-01",
