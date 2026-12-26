@@ -1,0 +1,517 @@
+{
+ "record_type": "wave_plan",
+ "records": [
+  {
+   "active": true,
+   "critical_tests": [
+    {
+     "file": "loyalty/contract/batch_120.csv",
+     "sha256": "f7431a46bd6eb71b0af6bf1609bd240032d3e069fcdf26fb5de480e4e44a951b"
+    },
+    {
+     "file": "loyalty/contract/expected_120.csv",
+     "sha256": "fbbb1f430331947f0a258b2857c0674290fa19adbc28d6ab8b8c4ba3572a69f9"
+    },
+    {
+     "file": "loyalty/contract/hand_worked.csv",
+     "sha256": "15c7da1618fdd9bd23457570c07947c10897e0d433f38c8f9f4642964e69eeb0"
+    },
+    {
+     "file": "loyalty/contract/hand_worked_expected.csv",
+     "sha256": "d8200d7ecb4f3e9a29ed2c58c9987edaf1361879c189e9c407e8dd06b7a75030"
+    },
+    {
+     "file": "loyalty/contract/planted_faults.json",
+     "sha256": "423549543587af6396b42da65a6dfcf5a96a18a710cecaf39d7c017629dee5b8"
+    },
+    {
+     "file": "loyalty/contract/expiry_cases.csv",
+     "sha256": "fdc717cbc5667aa77868522442be7c898a457b7bf390c451dcc341c4a9254893"
+    },
+    {
+     "file": "loyalty/contract/saved/SHA256SUMS",
+     "sha256": "3df29fabdae16596b10ccac735128e89e8147d49bbd709574e862ee1e4fa75a2"
+    }
+   ],
+   "evidence_id": "EV-260011",
+   "free_weeks_in_the_test_quarter": {
+    "backend": 5,
+    "data": 19,
+    "ml": 25,
+    "platform": 13,
+    "qa": 9
+   },
+   "input_status": "real local export",
+   "origin": "synthetic",
+   "plan_id": "PLN-250001",
+   "plan_name": "The adopted plan",
+   "requests_for_approval": {
+    "cover_needed_now": {},
+    "cover_to_agree_in_advance": {},
+    "if_work_takes_longer_pct": 20
+   },
+   "retirement": "Not this year. The capacity plan has no engineer-weeks for it.",
+   "scenario_id": "SCN-FY27-BASE",
+   "scope": "all_members",
+   "status": "projected",
+   "steps": [
+    {
+     "moved": false,
+     "objective_id": "OBJ-03",
+     "planned_quarter": 2,
+     "protected": true,
+     "quarter": 2,
+     "status": "kept",
+     "step": "parity_tests",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "moved": false,
+     "objective_id": "OBJ-05",
+     "planned_quarter": 2,
+     "protected": false,
+     "quarter": 2,
+     "status": "kept",
+     "step": "wave_1",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "moved": false,
+     "objective_id": "OBJ-06",
+     "planned_quarter": 3,
+     "protected": false,
+     "quarter": 3,
+     "status": "kept",
+     "step": "wave_2",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    }
+   ],
+   "tenant": "t-etec",
+   "what_happens": "Every member is on the new service by year-end. The old one is not retired yet."
+  },
+  {
+   "active": false,
+   "critical_tests": [
+    {
+     "file": "loyalty/contract/batch_120.csv",
+     "sha256": "f7431a46bd6eb71b0af6bf1609bd240032d3e069fcdf26fb5de480e4e44a951b"
+    },
+    {
+     "file": "loyalty/contract/expected_120.csv",
+     "sha256": "fbbb1f430331947f0a258b2857c0674290fa19adbc28d6ab8b8c4ba3572a69f9"
+    },
+    {
+     "file": "loyalty/contract/hand_worked.csv",
+     "sha256": "15c7da1618fdd9bd23457570c07947c10897e0d433f38c8f9f4642964e69eeb0"
+    },
+    {
+     "file": "loyalty/contract/hand_worked_expected.csv",
+     "sha256": "d8200d7ecb4f3e9a29ed2c58c9987edaf1361879c189e9c407e8dd06b7a75030"
+    },
+    {
+     "file": "loyalty/contract/planted_faults.json",
+     "sha256": "423549543587af6396b42da65a6dfcf5a96a18a710cecaf39d7c017629dee5b8"
+    },
+    {
+     "file": "loyalty/contract/expiry_cases.csv",
+     "sha256": "fdc717cbc5667aa77868522442be7c898a457b7bf390c451dcc341c4a9254893"
+    },
+    {
+     "file": "loyalty/contract/saved/SHA256SUMS",
+     "sha256": "3df29fabdae16596b10ccac735128e89e8147d49bbd709574e862ee1e4fa75a2"
+    }
+   ],
+   "evidence_id": "EV-260011",
+   "free_weeks_in_the_test_quarter": {
+    "backend": 8,
+    "data": 14,
+    "ml": 20,
+    "platform": 16,
+    "qa": 0
+   },
+   "input_status": "real local export",
+   "origin": "synthetic",
+   "plan_id": "WIF-250001",
+   "plan_name": "Hiring freeze at 12",
+   "requests_for_approval": {
+    "cover_needed_now": {},
+    "cover_to_agree_in_advance": {
+     "OBJ-03": {
+      "qa": 2.4
+     }
+    },
+    "if_work_takes_longer_pct": 20
+   },
+   "retirement": "Not this year. The capacity plan has no engineer-weeks for it.",
+   "scenario_id": "SCN-FY27-BASE",
+   "scope": "wave_1_only",
+   "status": "projected",
+   "steps": [
+    {
+     "moved": false,
+     "objective_id": "OBJ-03",
+     "planned_quarter": 2,
+     "protected": true,
+     "quarter": 2,
+     "status": "kept",
+     "step": "parity_tests",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "moved": true,
+     "objective_id": "OBJ-05",
+     "planned_quarter": 2,
+     "protected": false,
+     "quarter": 3,
+     "status": "moved",
+     "step": "wave_1",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "moved": true,
+     "objective_id": "OBJ-06",
+     "planned_quarter": 3,
+     "protected": false,
+     "quarter": "after FY2027",
+     "status": "later",
+     "step": "wave_2",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    }
+   ],
+   "tenant": "t-etec",
+   "what_happens": "Stop after wave 1. Both services run, each member has one writer. Nothing is retired."
+  },
+  {
+   "active": false,
+   "critical_tests": [
+    {
+     "file": "loyalty/contract/batch_120.csv",
+     "sha256": "f7431a46bd6eb71b0af6bf1609bd240032d3e069fcdf26fb5de480e4e44a951b"
+    },
+    {
+     "file": "loyalty/contract/expected_120.csv",
+     "sha256": "fbbb1f430331947f0a258b2857c0674290fa19adbc28d6ab8b8c4ba3572a69f9"
+    },
+    {
+     "file": "loyalty/contract/hand_worked.csv",
+     "sha256": "15c7da1618fdd9bd23457570c07947c10897e0d433f38c8f9f4642964e69eeb0"
+    },
+    {
+     "file": "loyalty/contract/hand_worked_expected.csv",
+     "sha256": "d8200d7ecb4f3e9a29ed2c58c9987edaf1361879c189e9c407e8dd06b7a75030"
+    },
+    {
+     "file": "loyalty/contract/planted_faults.json",
+     "sha256": "423549543587af6396b42da65a6dfcf5a96a18a710cecaf39d7c017629dee5b8"
+    },
+    {
+     "file": "loyalty/contract/expiry_cases.csv",
+     "sha256": "fdc717cbc5667aa77868522442be7c898a457b7bf390c451dcc341c4a9254893"
+    },
+    {
+     "file": "loyalty/contract/saved/SHA256SUMS",
+     "sha256": "3df29fabdae16596b10ccac735128e89e8147d49bbd709574e862ee1e4fa75a2"
+    }
+   ],
+   "evidence_id": "EV-260011",
+   "free_weeks_in_the_test_quarter": {
+    "backend": 8,
+    "data": 14,
+    "ml": 20,
+    "platform": 16,
+    "qa": 0
+   },
+   "input_status": "real local export",
+   "origin": "synthetic",
+   "plan_id": "WIF-250002",
+   "plan_name": "Hiring freeze, one data seat proficient in backend work",
+   "requests_for_approval": {
+    "cover_needed_now": {},
+    "cover_to_agree_in_advance": {
+     "OBJ-03": {
+      "qa": 2.4
+     }
+    },
+    "if_work_takes_longer_pct": 20
+   },
+   "retirement": "Not this year. The capacity plan has no engineer-weeks for it.",
+   "scenario_id": "SCN-FY27-BASE",
+   "scope": "all_members",
+   "status": "projected",
+   "steps": [
+    {
+     "moved": false,
+     "objective_id": "OBJ-03",
+     "planned_quarter": 2,
+     "protected": true,
+     "quarter": 2,
+     "status": "kept",
+     "step": "parity_tests",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "moved": true,
+     "objective_id": "OBJ-05",
+     "planned_quarter": 2,
+     "protected": false,
+     "quarter": 3,
+     "status": "moved",
+     "step": "wave_1",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "moved": true,
+     "objective_id": "OBJ-06",
+     "planned_quarter": 3,
+     "protected": false,
+     "quarter": 4,
+     "status": "moved",
+     "step": "wave_2",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    }
+   ],
+   "tenant": "t-etec",
+   "what_happens": "Every member is on the new service by year-end. The old one is not retired yet."
+  },
+  {
+   "active": false,
+   "critical_tests": [
+    {
+     "file": "loyalty/contract/batch_120.csv",
+     "sha256": "f7431a46bd6eb71b0af6bf1609bd240032d3e069fcdf26fb5de480e4e44a951b"
+    },
+    {
+     "file": "loyalty/contract/expected_120.csv",
+     "sha256": "fbbb1f430331947f0a258b2857c0674290fa19adbc28d6ab8b8c4ba3572a69f9"
+    },
+    {
+     "file": "loyalty/contract/hand_worked.csv",
+     "sha256": "15c7da1618fdd9bd23457570c07947c10897e0d433f38c8f9f4642964e69eeb0"
+    },
+    {
+     "file": "loyalty/contract/hand_worked_expected.csv",
+     "sha256": "d8200d7ecb4f3e9a29ed2c58c9987edaf1361879c189e9c407e8dd06b7a75030"
+    },
+    {
+     "file": "loyalty/contract/planted_faults.json",
+     "sha256": "423549543587af6396b42da65a6dfcf5a96a18a710cecaf39d7c017629dee5b8"
+    },
+    {
+     "file": "loyalty/contract/expiry_cases.csv",
+     "sha256": "fdc717cbc5667aa77868522442be7c898a457b7bf390c451dcc341c4a9254893"
+    },
+    {
+     "file": "loyalty/contract/saved/SHA256SUMS",
+     "sha256": "3df29fabdae16596b10ccac735128e89e8147d49bbd709574e862ee1e4fa75a2"
+    }
+   ],
+   "evidence_id": "EV-260011",
+   "free_weeks_in_the_test_quarter": {
+    "backend": 3,
+    "data": 19,
+    "ml": 25,
+    "platform": 21,
+    "qa": 15
+   },
+   "input_status": "real local export",
+   "origin": "synthetic",
+   "plan_id": "WIF-250003",
+   "plan_name": "Two senior seats leave and are replaced",
+   "requests_for_approval": {
+    "cover_needed_now": {},
+    "cover_to_agree_in_advance": {},
+    "if_work_takes_longer_pct": 20
+   },
+   "retirement": "Not this year. The capacity plan has no engineer-weeks for it.",
+   "scenario_id": "SCN-FY27-BASE",
+   "scope": "all_members",
+   "status": "projected",
+   "steps": [
+    {
+     "moved": false,
+     "objective_id": "OBJ-03",
+     "planned_quarter": 2,
+     "protected": true,
+     "quarter": 2,
+     "status": "kept",
+     "step": "parity_tests",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "moved": true,
+     "objective_id": "OBJ-05",
+     "planned_quarter": 2,
+     "protected": false,
+     "quarter": 3,
+     "status": "moved",
+     "step": "wave_1",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "moved": true,
+     "objective_id": "OBJ-06",
+     "planned_quarter": 3,
+     "protected": false,
+     "quarter": 4,
+     "status": "moved",
+     "step": "wave_2",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    }
+   ],
+   "tenant": "t-etec",
+   "what_happens": "Every member is on the new service by year-end. The old one is not retired yet."
+  },
+  {
+   "active": false,
+   "critical_tests": [
+    {
+     "file": "loyalty/contract/batch_120.csv",
+     "sha256": "f7431a46bd6eb71b0af6bf1609bd240032d3e069fcdf26fb5de480e4e44a951b"
+    },
+    {
+     "file": "loyalty/contract/expected_120.csv",
+     "sha256": "fbbb1f430331947f0a258b2857c0674290fa19adbc28d6ab8b8c4ba3572a69f9"
+    },
+    {
+     "file": "loyalty/contract/hand_worked.csv",
+     "sha256": "15c7da1618fdd9bd23457570c07947c10897e0d433f38c8f9f4642964e69eeb0"
+    },
+    {
+     "file": "loyalty/contract/hand_worked_expected.csv",
+     "sha256": "d8200d7ecb4f3e9a29ed2c58c9987edaf1361879c189e9c407e8dd06b7a75030"
+    },
+    {
+     "file": "loyalty/contract/planted_faults.json",
+     "sha256": "423549543587af6396b42da65a6dfcf5a96a18a710cecaf39d7c017629dee5b8"
+    },
+    {
+     "file": "loyalty/contract/expiry_cases.csv",
+     "sha256": "fdc717cbc5667aa77868522442be7c898a457b7bf390c451dcc341c4a9254893"
+    },
+    {
+     "file": "loyalty/contract/saved/SHA256SUMS",
+     "sha256": "3df29fabdae16596b10ccac735128e89e8147d49bbd709574e862ee1e4fa75a2"
+    }
+   ],
+   "evidence_id": "EV-260011",
+   "free_weeks_in_the_test_quarter": {
+    "backend": 0,
+    "data": 14,
+    "ml": 20,
+    "platform": 6,
+    "qa": 0
+   },
+   "input_status": "real local export",
+   "origin": "synthetic",
+   "plan_id": "WIF-250004",
+   "plan_name": "Two senior seats leave in a freeze",
+   "requests_for_approval": {
+    "cover_needed_now": {
+     "backend": 2
+    },
+    "cover_to_agree_in_advance": {
+     "OBJ-03": {
+      "backend": 3.2,
+      "qa": 2.4
+     }
+    },
+    "if_work_takes_longer_pct": 20
+   },
+   "retirement": "Not this year. The capacity plan has no engineer-weeks for it.",
+   "scenario_id": "SCN-FY27-BASE",
+   "scope": "tests_only",
+   "status": "projected",
+   "steps": [
+    {
+     "moved": false,
+     "objective_id": "OBJ-03",
+     "planned_quarter": 2,
+     "protected": true,
+     "quarter": 2,
+     "status": "needs_cover",
+     "step": "parity_tests",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "moved": true,
+     "objective_id": "OBJ-05",
+     "planned_quarter": 2,
+     "protected": false,
+     "quarter": "after FY2027",
+     "status": "later",
+     "step": "wave_1",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "moved": true,
+     "objective_id": "OBJ-06",
+     "planned_quarter": 3,
+     "protected": false,
+     "quarter": "after FY2027",
+     "status": "later",
+     "step": "wave_2",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    }
+   ],
+   "tenant": "t-etec",
+   "what_happens": "Only the parity tests are done. The old service stays the writer for everybody."
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 26
+}

@@ -1,0 +1,769 @@
+{
+ "checks": 150,
+ "checks_passed": 150,
+ "label": "synthetic · measured",
+ "recorded_at": "2026-12-26T14:46:14Z",
+ "tests": [
+  {
+   "checks": [
+    {
+     "check": "new service: kept on day 730, expired at 24 months",
+     "passed": true
+    },
+    {
+     "check": "old service: kept on day 730, expired at 24 months",
+     "passed": true
+    }
+   ],
+   "passed": 2,
+   "test": "test_24_months_is_not_730_days",
+   "total": 2
+  },
+  {
+   "checks": [
+    {
+     "check": "new service reconciles, and says so itself",
+     "passed": true
+    },
+    {
+     "check": "old service reconciles",
+     "passed": true
+    }
+   ],
+   "passed": 2,
+   "test": "test_balances_and_rejections_reconcile",
+   "total": 2
+  },
+  {
+   "checks": [
+    {
+     "check": "new service: 503 and no ledger entry",
+     "passed": true
+    },
+    {
+     "check": "old service: exit 3, no output, state untouched",
+     "passed": true
+    }
+   ],
+   "passed": 2,
+   "test": "test_directory_unavailable_posts_nothing",
+   "total": 2
+  },
+  {
+   "checks": [
+    {
+     "check": "expiry_2026-02-27: both services write the same files",
+     "passed": true
+    },
+    {
+     "check": "expiry_2026-02-28: both services write the same files",
+     "passed": true
+    },
+    {
+     "check": "expiry_2027-01-31: both services write the same files",
+     "passed": true
+    },
+    {
+     "check": "expiry_2029-03-14: both services write the same files",
+     "passed": true
+    },
+    {
+     "check": "expiry_2029-03-15: both services write the same files",
+     "passed": true
+    },
+    {
+     "check": "new service, X-01: past 24 months",
+     "passed": true
+    },
+    {
+     "check": "new service, X-02: exactly 24 months",
+     "passed": true
+    },
+    {
+     "check": "new service, X-03: one day short",
+     "passed": true
+    },
+    {
+     "check": "new service, X-04: nothing to expire",
+     "passed": true
+    },
+    {
+     "check": "new service, X-05: negative balance is left alone",
+     "passed": true
+    },
+    {
+     "check": "new service, X-06: 29 February becomes 28 February",
+     "passed": true
+    },
+    {
+     "check": "new service, X-07: the day before",
+     "passed": true
+    },
+    {
+     "check": "new service, X-08: active last month",
+     "passed": true
+    },
+    {
+     "check": "old service, X-01: past 24 months",
+     "passed": true
+    },
+    {
+     "check": "old service, X-02: exactly 24 months",
+     "passed": true
+    },
+    {
+     "check": "old service, X-03: one day short",
+     "passed": true
+    },
+    {
+     "check": "old service, X-04: nothing to expire",
+     "passed": true
+    },
+    {
+     "check": "old service, X-05: negative balance is left alone",
+     "passed": true
+    },
+    {
+     "check": "old service, X-06: 29 February becomes 28 February",
+     "passed": true
+    },
+    {
+     "check": "old service, X-07: the day before",
+     "passed": true
+    },
+    {
+     "check": "old service, X-08: active last month",
+     "passed": true
+    }
+   ],
+   "passed": 21,
+   "test": "test_eight_expiry_cases_in_both_services",
+   "total": 21
+  },
+  {
+   "checks": [
+    {
+     "check": "events give the same five files as the batch file",
+     "passed": true
+    },
+    {
+     "check": "every event out has a version",
+     "passed": true
+    },
+    {
+     "check": "expired points are announced",
+     "passed": true
+    },
+    {
+     "check": "unknown type: 422 and nothing posted",
+     "passed": true
+    },
+    {
+     "check": "unknown version: 422 and nothing posted",
+     "passed": true
+    }
+   ],
+   "passed": 5,
+   "test": "test_events_carry_schema_version",
+   "total": 5
+  },
+  {
+   "checks": [
+    {
+     "check": "12 rounds, each like one after the other",
+     "passed": true
+    },
+    {
+     "check": "and the books still balance",
+     "passed": true
+    }
+   ],
+   "passed": 2,
+   "test": "test_expiry_and_a_batch_at_the_same_time",
+   "total": 2
+  },
+  {
+   "checks": [
+    {
+     "check": "another date in the month: 200",
+     "passed": true
+    },
+    {
+     "check": "eight requests at once: one run",
+     "passed": true
+    },
+    {
+     "check": "new service: the same entries and balances as the old one",
+     "passed": true
+    },
+    {
+     "check": "old service: a second run in the month posts nothing",
+     "passed": true
+    },
+    {
+     "check": "state files identical to the byte after the run",
+     "passed": true
+    }
+   ],
+   "passed": 5,
+   "test": "test_expiry_runs_once_a_month",
+   "total": 5
+  },
+  {
+   "checks": [
+    {
+     "check": "and goes on: the same request gives the first answer",
+     "passed": true
+    },
+    {
+     "check": "no table is left half done",
+     "passed": true
+    },
+    {
+     "check": "the earlier program starts, with the same schema and data",
+     "passed": true
+    },
+    {
+     "check": "the service refuses to start",
+     "passed": true
+    }
+   ],
+   "passed": 4,
+   "test": "test_failed_migration_rolls_back",
+   "total": 4
+  },
+  {
+   "checks": [
+    {
+     "check": "checks-reordered, batch_120: exactly the planned records are named",
+     "passed": true
+    },
+    {
+     "check": "checks-reordered, batch_120: the service still agrees with itself",
+     "passed": true
+    },
+    {
+     "check": "checks-reordered, hand_worked: exactly the planned records are named",
+     "passed": true
+    },
+    {
+     "check": "checks-reordered, hand_worked: the service still agrees with itself",
+     "passed": true
+    },
+    {
+     "check": "checks-reordered: stopped",
+     "passed": true
+    },
+    {
+     "check": "early-reversal-dropped, batch_120: exactly the planned records are named",
+     "passed": true
+    },
+    {
+     "check": "early-reversal-dropped, batch_120: the service still agrees with itself",
+     "passed": true
+    },
+    {
+     "check": "early-reversal-dropped, hand_worked: exactly the planned records are named",
+     "passed": true
+    },
+    {
+     "check": "early-reversal-dropped, hand_worked: the service still agrees with itself",
+     "passed": true
+    },
+    {
+     "check": "early-reversal-dropped: stopped",
+     "passed": true
+    },
+    {
+     "check": "overdraft-allowed, batch_120: exactly the planned records are named",
+     "passed": true
+    },
+    {
+     "check": "overdraft-allowed, batch_120: the service still agrees with itself",
+     "passed": true
+    },
+    {
+     "check": "overdraft-allowed, hand_worked: exactly the planned records are named",
+     "passed": true
+    },
+    {
+     "check": "overdraft-allowed, hand_worked: the service still agrees with itself",
+     "passed": true
+    },
+    {
+     "check": "overdraft-allowed: stopped",
+     "passed": true
+    },
+    {
+     "check": "replay-posted-twice, batch_120: exactly the planned records are named",
+     "passed": true
+    },
+    {
+     "check": "replay-posted-twice, batch_120: the service still agrees with itself",
+     "passed": true
+    },
+    {
+     "check": "replay-posted-twice, hand_worked: exactly the planned records are named",
+     "passed": true
+    },
+    {
+     "check": "replay-posted-twice, hand_worked: the service still agrees with itself",
+     "passed": true
+    },
+    {
+     "check": "replay-posted-twice: stopped",
+     "passed": true
+    }
+   ],
+   "passed": 20,
+   "test": "test_gate_catches_other_faults",
+   "total": 20
+  },
+  {
+   "checks": [
+    {
+     "check": "new service: 50 records as worked out by hand",
+     "passed": true
+    },
+    {
+     "check": "new service: balances as worked out by hand",
+     "passed": true
+    },
+    {
+     "check": "old service: 50 records as worked out by hand",
+     "passed": true
+    },
+    {
+     "check": "old service: balances as worked out by hand",
+     "passed": true
+    }
+   ],
+   "passed": 4,
+   "test": "test_hand_worked_cases",
+   "total": 4
+  },
+  {
+   "checks": [
+    {
+     "check": "every library inside the new service is on the list, with its checksum",
+     "passed": true
+    },
+    {
+     "check": "the old service ships no library",
+     "passed": true
+    }
+   ],
+   "passed": 2,
+   "test": "test_inventory_is_complete",
+   "total": 2
+  },
+  {
+   "checks": [
+    {
+     "check": "batch_120: old service and Python check agree to the byte",
+     "passed": true
+    },
+    {
+     "check": "every saved file again, to the byte",
+     "passed": true
+    },
+    {
+     "check": "hand_worked: old service and Python check agree to the byte",
+     "passed": true
+    },
+    {
+     "check": "the old service runs on Java 8",
+     "passed": true
+    },
+    {
+     "check": "the same program gives the same answers on Java 21",
+     "passed": true
+    }
+   ],
+   "passed": 5,
+   "test": "test_legacy_reproduces_saved_outputs_on_java_8",
+   "total": 5
+  },
+  {
+   "checks": [
+    {
+     "check": "new service: 422 and no new ledger entry",
+     "passed": true
+    },
+    {
+     "check": "old service: exit 2, no output, state untouched",
+     "passed": true
+    }
+   ],
+   "passed": 2,
+   "test": "test_malformed_batch_refused",
+   "total": 2
+  },
+  {
+   "checks": [
+    {
+     "check": "five files identical to the byte, before the faults",
+     "passed": true
+    },
+    {
+     "check": "old service: 79 posted, 8 ignored, 33 rejected",
+     "passed": true
+    },
+    {
+     "check": "ready, no difference, before the faults",
+     "passed": true
+    },
+    {
+     "check": "state files identical to the byte, before the faults",
+     "passed": true
+    }
+   ],
+   "passed": 4,
+   "test": "test_parity_on_120_transactions",
+   "total": 4
+  },
+  {
+   "checks": [
+    {
+     "check": "expiry waits while an entry has no event time",
+     "passed": true
+    },
+    {
+     "check": "release 1 on the newest schema: hand-worked batch posts too",
+     "passed": true
+    },
+    {
+     "check": "release 1 on the newest schema: the same five files",
+     "passed": true
+    },
+    {
+     "check": "release 2 again: schema unchanged",
+     "passed": true
+    }
+   ],
+   "passed": 4,
+   "test": "test_previous_code_runs_on_new_schema",
+   "total": 4
+  },
+  {
+   "checks": [
+    {
+     "check": "a third time there is nothing left",
+     "passed": true
+    },
+    {
+     "check": "after the restart all 79 are sent again",
+     "passed": true
+    },
+    {
+     "check": "and the same state",
+     "passed": true
+    },
+    {
+     "check": "delivered twice, but only 79 different events",
+     "passed": true
+    },
+    {
+     "check": "events and ledger agree",
+     "passed": true
+    },
+    {
+     "check": "nothing of the batch was kept",
+     "passed": true
+    },
+    {
+     "check": "still 79 postings",
+     "passed": true
+    },
+    {
+     "check": "the expiry adds one entry for each member who loses points, and nothing else",
+     "passed": true
+    },
+    {
+     "check": "the same request again gives the five files",
+     "passed": true
+    },
+    {
+     "check": "the service died after it had handed over the events",
+     "passed": true
+    },
+    {
+     "check": "the service died in the middle of the batch",
+     "passed": true
+    }
+   ],
+   "passed": 11,
+   "test": "test_replay_after_crash",
+   "total": 11
+  },
+  {
+   "checks": [
+    {
+     "check": "a new batch: 201. Same key and content: 200 and the first answer",
+     "passed": true
+    },
+    {
+     "check": "damaged state file: 422",
+     "passed": true
+    },
+    {
+     "check": "database back: works again, nothing lost",
+     "passed": true
+    },
+    {
+     "check": "database gone: 503 within 15 seconds",
+     "passed": true
+    },
+    {
+     "check": "date that does not exist: 422",
+     "passed": true
+    },
+    {
+     "check": "no key: 400",
+     "passed": true
+    },
+    {
+     "check": "one balance as in the file",
+     "passed": true
+    },
+    {
+     "check": "same key, other content: 409",
+     "passed": true
+    },
+    {
+     "check": "the same records under another key post nothing",
+     "passed": true
+    },
+    {
+     "check": "too large: 413",
+     "passed": true
+    },
+    {
+     "check": "unknown batch, member and month: 404",
+     "passed": true
+    }
+   ],
+   "passed": 11,
+   "test": "test_rest_contract",
+   "total": 11
+  },
+  {
+   "checks": [
+    {
+     "check": "five files identical to the byte, after going back",
+     "passed": true
+    },
+    {
+     "check": "ready, no difference, after going back",
+     "passed": true
+    },
+    {
+     "check": "state files identical to the byte, after going back",
+     "passed": true
+    }
+   ],
+   "passed": 3,
+   "test": "test_rollback_restores_parity",
+   "total": 3
+  },
+  {
+   "checks": [
+    {
+     "check": "half-up, batch_120: exactly the planned records are named",
+     "passed": true
+    },
+    {
+     "check": "half-up, batch_120: the service still agrees with itself",
+     "passed": true
+    },
+    {
+     "check": "half-up, hand_worked: exactly the planned records are named",
+     "passed": true
+    },
+    {
+     "check": "half-up, hand_worked: the service still agrees with itself",
+     "passed": true
+    },
+    {
+     "check": "half-up: 80 posted, 8 ignored, 32 rejected",
+     "passed": true
+    },
+    {
+     "check": "half-up: member and both answers are named",
+     "passed": true
+    },
+    {
+     "check": "half-up: stopped",
+     "passed": true
+    }
+   ],
+   "passed": 7,
+   "test": "test_rounding_mismatch_stops_release",
+   "total": 7
+  },
+  {
+   "checks": [
+    {
+     "check": "acquired",
+     "passed": true
+    },
+    {
+     "check": "archive",
+     "passed": true
+    },
+    {
+     "check": "crash",
+     "passed": true
+    },
+    {
+     "check": "directory",
+     "passed": true
+    },
+    {
+     "check": "events",
+     "passed": true
+    },
+    {
+     "check": "expiry",
+     "passed": true
+    },
+    {
+     "check": "gate",
+     "passed": true
+    },
+    {
+     "check": "interface",
+     "passed": true
+    },
+    {
+     "check": "inventory",
+     "passed": true
+    },
+    {
+     "check": "migration",
+     "passed": true
+    },
+    {
+     "check": "old failures",
+     "passed": true
+    },
+    {
+     "check": "previous",
+     "passed": true
+    },
+    {
+     "check": "race",
+     "passed": true
+    },
+    {
+     "check": "wave",
+     "passed": true
+    },
+    {
+     "check": "workers",
+     "passed": true
+    }
+   ],
+   "passed": 15,
+   "test": "test_run_finishes",
+   "total": 15
+  },
+  {
+   "checks": [
+    {
+     "check": "16: both services still reconcile, so only parity shows it",
+     "passed": true
+    },
+    {
+     "check": "16: the AI-written change is stopped",
+     "passed": true
+    },
+    {
+     "check": "17: both services give the same answers",
+     "passed": true
+    },
+    {
+     "check": "17: nothing posts and nothing is converted",
+     "passed": true
+    },
+    {
+     "check": "18: every restored file matches its checksum",
+     "passed": true
+    },
+    {
+     "check": "18: the restored program gives the saved answers on Java 8",
+     "passed": true
+    }
+   ],
+   "passed": 6,
+   "test": "test_scenarios_16_17_18",
+   "total": 6
+  },
+  {
+   "checks": [
+    {
+     "check": "balances as from one sender",
+     "passed": true
+    },
+    {
+     "check": "eight senders, two keys: posted once",
+     "passed": true
+    }
+   ],
+   "passed": 2,
+   "test": "test_two_workers_post_once",
+   "total": 2
+  },
+  {
+   "checks": [
+    {
+     "check": "a batch over both services: together the five files of one service",
+     "passed": true
+    },
+    {
+     "check": "balances after the way back",
+     "passed": true
+    },
+    {
+     "check": "nothing of the unfinished batch was kept",
+     "passed": true
+    },
+    {
+     "check": "sent once more, nothing posts twice",
+     "passed": true
+    },
+    {
+     "check": "state after the way back, to the byte",
+     "passed": true
+    },
+    {
+     "check": "the new service dies in the middle of the next batch",
+     "passed": true
+    },
+    {
+     "check": "the state it gives back equals its own balances",
+     "passed": true
+    },
+    {
+     "check": "the unfinished part, sent to the old service, gives the answers of one service",
+     "passed": true
+    },
+    {
+     "check": "wave 1: a second takeover is refused",
+     "passed": true
+    },
+    {
+     "check": "wave 1: no balance has two writers",
+     "passed": true
+    },
+    {
+     "check": "wave 1: the group's balances arrive unchanged",
+     "passed": true
+    }
+   ],
+   "passed": 11,
+   "test": "test_wave_rollback_returns_to_old_service",
+   "total": 11
+  }
+ ]
+}

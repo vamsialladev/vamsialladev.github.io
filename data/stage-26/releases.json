@@ -1,0 +1,491 @@
+{
+ "label": "synthetic · measured",
+ "releases": [
+  {
+   "candidate": "version-2.0.0",
+   "events": [
+    {
+     "action_key": "gate:REL-260001",
+     "actor": "svc-release-gate",
+     "candidate": "version-2.0.0",
+     "event_id": "EVT-260001",
+     "payload": {
+      "records_that_differ": {
+       "batch_120": [],
+       "hand_worked": []
+      },
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+      "verdict": "ready for approval",
+      "what": "The new service as it is"
+     },
+     "payload_hash": "73701c699536bfb12bd0b976a061def0e138203cf5555f909f0e26d267056b30",
+     "release_id": "REL-260001",
+     "state": "ready",
+     "ts": "2027-01-04T09:01:00Z",
+     "type": "gate_finished"
+    }
+   ],
+   "gate": {
+    "records_that_differ": {
+     "batch_120": [],
+     "hand_worked": []
+    },
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+    "verdict": "ready for approval",
+    "what": "The new service as it is"
+   },
+   "gate_hash": "73701c699536bfb12bd0b976a061def0e138203cf5555f909f0e26d267056b30",
+   "release_id": "REL-260001",
+   "state": "ready",
+   "updated_at": "2027-01-04T09:01:00Z"
+  },
+  {
+   "candidate": "fault-half-up",
+   "events": [
+    {
+     "action_key": "gate:REL-260002",
+     "actor": "svc-release-gate",
+     "candidate": "fault-half-up",
+     "event_id": "EVT-260002",
+     "payload": {
+      "records_that_differ": {
+       "batch_120": [
+        21,
+        23,
+        25,
+        33,
+        38,
+        41,
+        42,
+        47,
+        48,
+        49,
+        52,
+        53,
+        75,
+        120
+       ],
+       "hand_worked": [
+        1,
+        4,
+        7,
+        12,
+        13,
+        31,
+        50
+       ]
+      },
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+      "verdict": "stopped",
+      "what": "An exact half is rounded up. One reversal follows its earning, and one redemption goes through"
+     },
+     "payload_hash": "21cba8e5a48e46780554eea0dcb8d8c16b6e32bea004daa15064edee1541867c",
+     "release_id": "REL-260002",
+     "state": "stopped",
+     "ts": "2027-01-04T09:02:00Z",
+     "type": "gate_finished"
+    }
+   ],
+   "gate": {
+    "records_that_differ": {
+     "batch_120": [
+      21,
+      23,
+      25,
+      33,
+      38,
+      41,
+      42,
+      47,
+      48,
+      49,
+      52,
+      53,
+      75,
+      120
+     ],
+     "hand_worked": [
+      1,
+      4,
+      7,
+      12,
+      13,
+      31,
+      50
+     ]
+    },
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+    "verdict": "stopped",
+    "what": "An exact half is rounded up. One reversal follows its earning, and one redemption goes through"
+   },
+   "gate_hash": "21cba8e5a48e46780554eea0dcb8d8c16b6e32bea004daa15064edee1541867c",
+   "release_id": "REL-260002",
+   "state": "stopped",
+   "updated_at": "2027-01-04T09:02:00Z"
+  },
+  {
+   "candidate": "fault-replay-posted-twice",
+   "events": [
+    {
+     "action_key": "gate:REL-260003",
+     "actor": "svc-release-gate",
+     "candidate": "fault-replay-posted-twice",
+     "event_id": "EVT-260003",
+     "payload": {
+      "records_that_differ": {
+       "batch_120": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+       ],
+       "hand_worked": [
+        10,
+        12,
+        13,
+        31
+       ]
+      },
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+      "verdict": "stopped",
+      "what": "An identical repeat of a posted record is posted again"
+     },
+     "payload_hash": "4908bc4faf37f9f458dbe0d61a2035f66f3f0907ed931dfba08fb035af4c0a8f",
+     "release_id": "REL-260003",
+     "state": "stopped",
+     "ts": "2027-01-04T09:03:00Z",
+     "type": "gate_finished"
+    }
+   ],
+   "gate": {
+    "records_that_differ": {
+     "batch_120": [
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+     ],
+     "hand_worked": [
+      10,
+      12,
+      13,
+      31
+     ]
+    },
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+    "verdict": "stopped",
+    "what": "An identical repeat of a posted record is posted again"
+   },
+   "gate_hash": "4908bc4faf37f9f458dbe0d61a2035f66f3f0907ed931dfba08fb035af4c0a8f",
+   "release_id": "REL-260003",
+   "state": "stopped",
+   "updated_at": "2027-01-04T09:03:00Z"
+  },
+  {
+   "candidate": "fault-early-reversal-dropped",
+   "events": [
+    {
+     "action_key": "gate:REL-260004",
+     "actor": "svc-release-gate",
+     "candidate": "fault-early-reversal-dropped",
+     "event_id": "EVT-260004",
+     "payload": {
+      "records_that_differ": {
+       "batch_120": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ],
+       "hand_worked": [
+        15,
+        18
+       ]
+      },
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+      "verdict": "stopped",
+      "what": "A reversal that comes before its target is rejected"
+     },
+     "payload_hash": "049b3b71e4416bb08c428df472c0cead1080a422134d50cec0922108898e61ed",
+     "release_id": "REL-260004",
+     "state": "stopped",
+     "ts": "2027-01-04T09:04:00Z",
+     "type": "gate_finished"
+    }
+   ],
+   "gate": {
+    "records_that_differ": {
+     "batch_120": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ],
+     "hand_worked": [
+      15,
+      18
+     ]
+    },
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+    "verdict": "stopped",
+    "what": "A reversal that comes before its target is rejected"
+   },
+   "gate_hash": "049b3b71e4416bb08c428df472c0cead1080a422134d50cec0922108898e61ed",
+   "release_id": "REL-260004",
+   "state": "stopped",
+   "updated_at": "2027-01-04T09:04:00Z"
+  },
+  {
+   "candidate": "fault-checks-reordered",
+   "events": [
+    {
+     "action_key": "gate:REL-260005",
+     "actor": "svc-release-gate",
+     "candidate": "fault-checks-reordered",
+     "event_id": "EVT-260005",
+     "payload": {
+      "records_that_differ": {
+       "batch_120": [],
+       "hand_worked": [
+        37,
+        38
+       ]
+      },
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+      "verdict": "stopped",
+      "what": "The member is checked last. Only a record with two mistakes shows it"
+     },
+     "payload_hash": "55161d2072df204e3078b57daa32b0d3f60c737717d6105071c1364d2b25786d",
+     "release_id": "REL-260005",
+     "state": "stopped",
+     "ts": "2027-01-04T09:05:00Z",
+     "type": "gate_finished"
+    }
+   ],
+   "gate": {
+    "records_that_differ": {
+     "batch_120": [],
+     "hand_worked": [
+      37,
+      38
+     ]
+    },
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+    "verdict": "stopped",
+    "what": "The member is checked last. Only a record with two mistakes shows it"
+   },
+   "gate_hash": "55161d2072df204e3078b57daa32b0d3f60c737717d6105071c1364d2b25786d",
+   "release_id": "REL-260005",
+   "state": "stopped",
+   "updated_at": "2027-01-04T09:05:00Z"
+  },
+  {
+   "candidate": "fault-overdraft-allowed",
+   "events": [
+    {
+     "action_key": "gate:REL-260006",
+     "actor": "svc-release-gate",
+     "candidate": "fault-overdraft-allowed",
+     "event_id": "EVT-260006",
+     "payload": {
+      "records_that_differ": {
+       "batch_120": [
+        72,
+        73,
+        74,
+        120
+       ],
+       "hand_worked": [
+        12,
+        14,
+        24,
+        31
+       ]
+      },
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+      "verdict": "stopped",
+      "what": "A redemption does not need enough points"
+     },
+     "payload_hash": "4459c941bee6f5a6a596f2edbbdd6f8162cdba76b16928a8522140ba570a3019",
+     "release_id": "REL-260006",
+     "state": "stopped",
+     "ts": "2027-01-04T09:06:00Z",
+     "type": "gate_finished"
+    }
+   ],
+   "gate": {
+    "records_that_differ": {
+     "batch_120": [
+      72,
+      73,
+      74,
+      120
+     ],
+     "hand_worked": [
+      12,
+      14,
+      24,
+      31
+     ]
+    },
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+    "verdict": "stopped",
+    "what": "A redemption does not need enough points"
+   },
+   "gate_hash": "4459c941bee6f5a6a596f2edbbdd6f8162cdba76b16928a8522140ba570a3019",
+   "release_id": "REL-260006",
+   "state": "stopped",
+   "updated_at": "2027-01-04T09:06:00Z"
+  },
+  {
+   "candidate": "generated-change",
+   "events": [
+    {
+     "action_key": "gate:REL-260007",
+     "actor": "svc-release-gate",
+     "candidate": "generated-change",
+     "event_id": "EVT-260007",
+     "payload": {
+      "records_that_differ": {
+       "batch_120": [
+        10,
+        13,
+        22,
+        26,
+        29,
+        31,
+        40,
+        47,
+        49,
+        52,
+        53,
+        57,
+        77,
+        80
+       ],
+       "hand_worked": [
+        4,
+        5
+       ]
+      },
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+      "verdict": "stopped",
+      "what": "A saved change that an AI model wrote"
+     },
+     "payload_hash": "0017e8df7362210d7e94e3511ebed64bfd9adc284607d9380ebdfcd2fe9b3fe5",
+     "release_id": "REL-260007",
+     "state": "stopped",
+     "ts": "2027-01-04T09:07:00Z",
+     "type": "gate_finished"
+    }
+   ],
+   "gate": {
+    "records_that_differ": {
+     "batch_120": [
+      10,
+      13,
+      22,
+      26,
+      29,
+      31,
+      40,
+      47,
+      49,
+      52,
+      53,
+      57,
+      77,
+      80
+     ],
+     "hand_worked": [
+      4,
+      5
+     ]
+    },
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+    "verdict": "stopped",
+    "what": "A saved change that an AI model wrote"
+   },
+   "gate_hash": "0017e8df7362210d7e94e3511ebed64bfd9adc284607d9380ebdfcd2fe9b3fe5",
+   "release_id": "REL-260007",
+   "state": "stopped",
+   "updated_at": "2027-01-04T09:07:00Z"
+  },
+  {
+   "candidate": "version-2.0.0-again",
+   "events": [
+    {
+     "action_key": "gate:REL-260008",
+     "actor": "svc-release-gate",
+     "candidate": "version-2.0.0-again",
+     "event_id": "EVT-260008",
+     "payload": {
+      "records_that_differ": {
+       "batch_120": [],
+       "hand_worked": []
+      },
+      "run": "2026-12-26T14:46:14Z",
+      "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+      "verdict": "ready for approval",
+      "what": "The earlier program again, on a fresh database"
+     },
+     "payload_hash": "87e5f249f3ed2f8b9016502ce5eab83d4e67d5ba698415deec95622296f7712e",
+     "release_id": "REL-260008",
+     "state": "ready",
+     "ts": "2027-01-04T09:08:00Z",
+     "type": "gate_finished"
+    },
+    {
+     "action_key": "demo-recommend",
+     "actor": "u-platform-1",
+     "candidate": "version-2.0.0-again",
+     "event_id": "EVT-260009",
+     "payload": {
+      "reason": "Both services give the same answers, and the way back works"
+     },
+     "payload_hash": "0eadc20e9788bcc1046ae9b653453e526c1f3332c09a647cbb925c74866e3d41",
+     "release_id": "REL-260008",
+     "state": "awaiting_approval",
+     "ts": "2027-01-04T09:09:00Z",
+     "type": "recommended"
+    }
+   ],
+   "gate": {
+    "records_that_differ": {
+     "batch_120": [],
+     "hand_worked": []
+    },
+    "run": "2026-12-26T14:46:14Z",
+    "source": "4974e1f36a584c38c8b29ea91b27702332a45b777a3f4c86b09e0044b8ff2476",
+    "verdict": "ready for approval",
+    "what": "The earlier program again, on a fresh database"
+   },
+   "gate_hash": "87e5f249f3ed2f8b9016502ce5eab83d4e67d5ba698415deec95622296f7712e",
+   "release_id": "REL-260008",
+   "state": "awaiting_approval",
+   "updated_at": "2027-01-04T09:09:00Z"
+  }
+ ]
+}
