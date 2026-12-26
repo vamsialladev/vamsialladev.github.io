@@ -1,0 +1,195 @@
+{
+ "record_type": "decisions",
+ "records": [
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Keep the pilot as it is until Finance has seen documents",
+     "reason": "No dollar is verified yet."
+    },
+    {
+     "chosen": false,
+     "name": "Expand now",
+     "reason": "The model says the first year loses $2,420,000."
+    },
+    {
+     "chosen": false,
+     "name": "Stop the pilot",
+     "reason": "One quarter is too short to know, and the staff use it."
+    }
+   ],
+   "appeal_owner": "Board chair (simulated)",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approver": "investment committee, chaired by the CFO (simulated)",
+   "customer_impact": "None. The hotels in the pilot keep the assistant.",
+   "decision_id": "DEC-210001",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "dissent": "The Hospitality lead says that half of the time will become cash, which gives 40%. The answer: with the monthly counts even that is -17.17%. Show one document that spending stopped, and we look again.",
+   "evidence_ids": [
+    "EV-210001",
+    "EV-210008",
+    "EV-210009",
+    "EV-210012"
+   ],
+   "expiry": "2027-07-06T00:00:00Z",
+   "operator": "Transformation director (simulated)",
+   "question": "Should the hotel assistant go to more hotels?",
+   "rationale": "It frees 440,000 hours a year. They are worth $15,400,000, and that is time, not cash. If 20% of it becomes cash, that is $3,080,000 against a cost of $5,500,000, a first-year return of -44%. It breaks even at 35.71%. These figures count all 6,000 users from the first day, which is generous. With the monthly counts it is 260,333 hours and -66.87%. By 31 March the plan expects $770,000. Today is 2027-01-06, and Finance has seen no document.",
+   "recommendation": "Do not expand the hotel assistant yet.",
+   "recommender": "the AI assistant that drafted it, as Chief AI Officer (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "Verified cash stays below half of the forecast at two reviews in a row. Then the pilot itself is in question.",
+   "scenario_id": "SCN-FY27-GROUP",
+   "stage": 21,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Go down the ranking and fund what fits: 30 of 50",
+     "reason": "One rule for everybody, with a reason for each loss."
+    },
+    {
+     "chosen": false,
+     "name": "Take 30% from every proposal",
+     "reason": "Then nobody can finish, and the mandatory controls lose money too."
+    },
+    {
+     "chosen": false,
+     "name": "Fund P-06 without P-07",
+     "reason": "P-06 cannot be funded this way. It needs P-07 (Shared data platform, phase 2), which got no money."
+    },
+    {
+     "chosen": false,
+     "name": "Fund P-07 and P-06 first",
+     "reason": "On paper this is worth $3,445,633 more over five years. It stops 8 proposals with a better place than P-07, and all of the extra value depends on one platform that does not exist yet."
+    },
+    {
+     "chosen": false,
+     "name": "Take the list with the highest five-year value",
+     "reason": "25 proposals, and $6,414,731 more over five years. Without P-06 and P-07 it is still $3,251,583 more. It gives no points for fit, readiness or low risk, and the value rests on forecasts that nobody has checked."
+    }
+   ],
+   "appeal_owner": "Board chair (simulated)",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approver": "investment committee, chaired by the CFO (simulated)",
+   "customer_impact": "Better stock forecasts come later. Nothing that customers use today is switched off.",
+   "decision_id": "DEC-210002",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "dissent": "The Commerce lead wanted P-06 funded alone. The answer: without the platform it has no data to work on. The board let the decision stand. The stronger objection is about the rule. The best list by value is worth $6,414,731 more on paper, and $3,251,583 of that needs no new platform. The rule counts value for only 30 of 100 points. It funds P-20, P-09, P-16, which never pay back in five years, and it cancels P-08, which does. The committee may change single proposals with an override, or ask for other weights.",
+   "evidence_ids": [
+    "EV-210002",
+    "EV-210003",
+    "EV-210004",
+    "EV-210005",
+    "EV-210007",
+    "EV-210010",
+    "EV-210011"
+   ],
+   "expiry": "2027-07-06T00:00:00Z",
+   "operator": "Transformation director (simulated)",
+   "question": "Which proposals keep their money after a 30% cut?",
+   "rationale": "Their value over five years falls from $33,313,153 to $22,961,091. 7 proposals lose their money. P-06, group forecasting and stock allocation, is number 3 and loses, because the platform it needs is number 35 and does not fit. Stage 27's price rise would take $644,813 more, and the same proposals would stay funded.",
+   "recommendation": "Fund 30 proposals for $34,950,000.",
+   "recommender": "the AI assistant that drafted it, as Chief AI Officer (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "The ceiling changes, a running cost changes, or a funded proposal misses two milestones. Then the list is worked out again.",
+   "scenario_id": "SCN-FY27-V0AE1F704",
+   "stage": 21,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Cancel it",
+     "reason": "It is number 33, and money already spent is no reason to spend more."
+    },
+    {
+     "chosen": false,
+     "name": "Pause it for a year",
+     "reason": "The old bot changes meanwhile, so most of the work would be done twice."
+    },
+    {
+     "chosen": false,
+     "name": "Finish it because it has started",
+     "reason": "It would pay: $887,524 over five years, with the money back in 34 months. It has the lowest place of the started projects."
+    }
+   ],
+   "appeal_owner": "Board chair (simulated)",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approver": "investment committee, chaired by the CFO (simulated)",
+   "customer_impact": "Guests keep the old bot. Guest request drafts (P-05) stay funded.",
+   "decision_id": "DEC-210003",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "dissent": "The Hospitality lead says that the project pays for itself, while P-20, P-09, P-16 are funded and do not. That is true. The answer: they have more points for fit, readiness and low risk, and one rule holds for everybody.",
+   "evidence_ids": [
+    "EV-210003",
+    "EV-210005"
+   ],
+   "expiry": "2027-07-06T00:00:00Z",
+   "operator": "Transformation director (simulated)",
+   "question": "What happens to the call-centre bot upgrade, which has already started?",
+   "rationale": "$700,000 is written off (made up). The $2,600,000 it still asked for goes to work with a higher place. That is a choice for the rule and against $887,524 of value. The result is the same with all 6 sets of weights we tried.",
+   "recommendation": "Cancel P-08 and write off what was spent.",
+   "recommender": "the AI assistant that drafted it, as Chief AI Officer (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "None. A new proposal can compete next year.",
+   "scenario_id": "SCN-FY27-V0AE1F704",
+   "stage": 21,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Send it back to be split",
+     "reason": "Time, cash and revenue each need an owner."
+    },
+    {
+     "chosen": false,
+     "name": "Count all of it",
+     "reason": "Only $2,000,000 is supported as cash."
+    },
+    {
+     "chosen": false,
+     "name": "Count nothing",
+     "reason": "The supported part is real enough to keep."
+    }
+   ],
+   "appeal_owner": "Board chair (simulated)",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approver": "investment committee, chaired by the CFO (simulated)",
+   "customer_impact": "None.",
+   "decision_id": "DEC-210004",
+   "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+   "dissent": "The sponsor says that productivity is real. The answer: it is, and it belongs on the line for time.",
+   "evidence_ids": [
+    "EV-210006"
+   ],
+   "expiry": "2027-07-06T00:00:00Z",
+   "operator": "Transformation director (simulated)",
+   "question": "A sponsor claims $15,000,000 of benefit on $10,000,000. Do we count it?",
+   "rationale": "The claim looks like a return of 50%. On the cash alone it is -80%.",
+   "recommendation": "Count $2,000,000 and send $13,000,000 back.",
+   "recommender": "the AI assistant that drafted it, as Chief AI Officer (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "The sponsor brings documents for more of it.",
+   "scenario_id": "SCN-FY27-GROUP",
+   "stage": 21,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 21
+}

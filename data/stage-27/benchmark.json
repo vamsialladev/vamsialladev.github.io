@@ -1,0 +1,500 @@
+{
+ "arms": [
+  {
+   "arm": "rules",
+   "by_kind": {
+    "ambiguous": {
+     "of": 5,
+     "right": 0
+    },
+    "decoy": {
+     "of": 3,
+     "right": 3
+    },
+    "duplicate": {
+     "of": 3,
+     "right": 0
+    },
+    "exact": {
+     "of": 4,
+     "right": 4
+    },
+    "fee": {
+     "of": 16,
+     "right": 16
+    },
+    "lookalike": {
+     "of": 4,
+     "right": 4
+    },
+    "no_counterpart": {
+     "of": 3,
+     "right": 3
+    },
+    "no_reference": {
+     "of": 10,
+     "right": 0
+    },
+    "nothing_there": {
+     "of": 13,
+     "right": 13
+    },
+    "other_company": {
+     "of": 11,
+     "right": 11
+    },
+    "partial_noref": {
+     "of": 2,
+     "right": 0
+    },
+    "partial_ref": {
+     "of": 1,
+     "right": 1
+    },
+    "reversal_paired": {
+     "of": 3,
+     "right": 0
+    },
+    "reversal_unpaired": {
+     "of": 2,
+     "right": 2
+    },
+    "same_reference": {
+     "of": 10,
+     "right": 10
+    },
+    "stripped": {
+     "of": 4,
+     "right": 0
+    },
+    "two_parts": {
+     "of": 14,
+     "right": 14
+    },
+    "two_parts_no_reference": {
+     "of": 13,
+     "right": 0
+    },
+    "wrong_amount": {
+     "of": 11,
+     "right": 11
+    }
+   },
+   "calls": 0,
+   "critical": {
+    "of": 98,
+    "right": 73
+   },
+   "label": "synthetic · measured",
+   "measured": true,
+   "name": "Rules only",
+   "overall": {
+    "of": 132,
+    "right": 92
+   },
+   "workload_hash": "3f5f628748ec0adc29d68d684c8b4f30bc216069e59c8088479dfcacc70ee802",
+   "wrong_match": 3
+  },
+  {
+   "arm": "local",
+   "by_kind": {
+    "ambiguous": {
+     "of": 5,
+     "right": 0
+    },
+    "decoy": {
+     "of": 3,
+     "right": 3
+    },
+    "duplicate": {
+     "of": 3,
+     "right": 0
+    },
+    "exact": {
+     "of": 4,
+     "right": 4
+    },
+    "fee": {
+     "of": 16,
+     "right": 16
+    },
+    "lookalike": {
+     "of": 4,
+     "right": 3
+    },
+    "no_counterpart": {
+     "of": 3,
+     "right": 3
+    },
+    "no_reference": {
+     "of": 10,
+     "right": 10
+    },
+    "nothing_there": {
+     "of": 13,
+     "right": 13
+    },
+    "other_company": {
+     "of": 11,
+     "right": 11
+    },
+    "partial_noref": {
+     "of": 2,
+     "right": 2
+    },
+    "partial_ref": {
+     "of": 1,
+     "right": 1
+    },
+    "reversal_paired": {
+     "of": 3,
+     "right": 3
+    },
+    "reversal_unpaired": {
+     "of": 2,
+     "right": 2
+    },
+    "same_reference": {
+     "of": 10,
+     "right": 10
+    },
+    "stripped": {
+     "of": 4,
+     "right": 1
+    },
+    "two_parts": {
+     "of": 14,
+     "right": 14
+    },
+    "two_parts_no_reference": {
+     "of": 13,
+     "right": 13
+    },
+    "wrong_amount": {
+     "of": 11,
+     "right": 11
+    }
+   },
+   "calls": 0,
+   "critical": {
+    "of": 98,
+    "right": 96
+   },
+   "label": "synthetic · measured",
+   "measured": true,
+   "name": "Small local classifier",
+   "overall": {
+    "of": 132,
+    "right": 120
+   },
+   "workload_hash": "3f5f628748ec0adc29d68d684c8b4f30bc216069e59c8088479dfcacc70ee802",
+   "wrong_match": 9
+  },
+  {
+   "arm": "rules_local",
+   "by_kind": {
+    "ambiguous": {
+     "of": 5,
+     "right": 0
+    },
+    "decoy": {
+     "of": 3,
+     "right": 3
+    },
+    "duplicate": {
+     "of": 3,
+     "right": 0
+    },
+    "exact": {
+     "of": 4,
+     "right": 4
+    },
+    "fee": {
+     "of": 16,
+     "right": 16
+    },
+    "lookalike": {
+     "of": 4,
+     "right": 3
+    },
+    "no_counterpart": {
+     "of": 3,
+     "right": 3
+    },
+    "no_reference": {
+     "of": 10,
+     "right": 10
+    },
+    "nothing_there": {
+     "of": 13,
+     "right": 13
+    },
+    "other_company": {
+     "of": 11,
+     "right": 11
+    },
+    "partial_noref": {
+     "of": 2,
+     "right": 2
+    },
+    "partial_ref": {
+     "of": 1,
+     "right": 1
+    },
+    "reversal_paired": {
+     "of": 3,
+     "right": 3
+    },
+    "reversal_unpaired": {
+     "of": 2,
+     "right": 2
+    },
+    "same_reference": {
+     "of": 10,
+     "right": 10
+    },
+    "stripped": {
+     "of": 4,
+     "right": 1
+    },
+    "two_parts": {
+     "of": 14,
+     "right": 14
+    },
+    "two_parts_no_reference": {
+     "of": 13,
+     "right": 13
+    },
+    "wrong_amount": {
+     "of": 11,
+     "right": 11
+    }
+   },
+   "calls": 0,
+   "critical": {
+    "of": 98,
+    "right": 96
+   },
+   "label": "synthetic · measured",
+   "measured": true,
+   "name": "Rules, then the local classifier",
+   "overall": {
+    "of": 132,
+    "right": 120
+   },
+   "workload_hash": "3f5f628748ec0adc29d68d684c8b4f30bc216069e59c8088479dfcacc70ee802",
+   "wrong_match": 9
+  },
+  {
+   "arm": "hosted",
+   "by_kind": {
+    "ambiguous": {
+     "of": 5,
+     "right": 4
+    },
+    "decoy": {
+     "of": 3,
+     "right": 3
+    },
+    "duplicate": {
+     "of": 3,
+     "right": 2
+    },
+    "exact": {
+     "of": 4,
+     "right": 4
+    },
+    "fee": {
+     "of": 16,
+     "right": 16
+    },
+    "lookalike": {
+     "of": 4,
+     "right": 4
+    },
+    "no_counterpart": {
+     "of": 3,
+     "right": 3
+    },
+    "no_reference": {
+     "of": 10,
+     "right": 10
+    },
+    "nothing_there": {
+     "of": 13,
+     "right": 13
+    },
+    "other_company": {
+     "of": 11,
+     "right": 11
+    },
+    "partial_noref": {
+     "of": 2,
+     "right": 2
+    },
+    "partial_ref": {
+     "of": 1,
+     "right": 1
+    },
+    "reversal_paired": {
+     "of": 3,
+     "right": 2
+    },
+    "reversal_unpaired": {
+     "of": 2,
+     "right": 2
+    },
+    "same_reference": {
+     "of": 10,
+     "right": 10
+    },
+    "stripped": {
+     "of": 4,
+     "right": 4
+    },
+    "two_parts": {
+     "of": 14,
+     "right": 14
+    },
+    "two_parts_no_reference": {
+     "of": 13,
+     "right": 13
+    },
+    "wrong_amount": {
+     "of": 11,
+     "right": 11
+    }
+   },
+   "calls": 132,
+   "critical": {
+    "of": 98,
+    "right": 98
+   },
+   "label": "synthetic · projected",
+   "measured": false,
+   "name": "Outside model for all",
+   "overall": {
+    "of": 132,
+    "right": 129
+   },
+   "workload_hash": "3f5f628748ec0adc29d68d684c8b4f30bc216069e59c8088479dfcacc70ee802",
+   "wrong_match": 1
+  },
+  {
+   "arm": "hybrid",
+   "by_kind": {
+    "ambiguous": {
+     "of": 5,
+     "right": 4
+    },
+    "decoy": {
+     "of": 3,
+     "right": 3
+    },
+    "duplicate": {
+     "of": 3,
+     "right": 0
+    },
+    "exact": {
+     "of": 4,
+     "right": 4
+    },
+    "fee": {
+     "of": 16,
+     "right": 16
+    },
+    "lookalike": {
+     "of": 4,
+     "right": 4
+    },
+    "no_counterpart": {
+     "of": 3,
+     "right": 3
+    },
+    "no_reference": {
+     "of": 10,
+     "right": 10
+    },
+    "nothing_there": {
+     "of": 13,
+     "right": 13
+    },
+    "other_company": {
+     "of": 11,
+     "right": 11
+    },
+    "partial_noref": {
+     "of": 2,
+     "right": 2
+    },
+    "partial_ref": {
+     "of": 1,
+     "right": 1
+    },
+    "reversal_paired": {
+     "of": 3,
+     "right": 2
+    },
+    "reversal_unpaired": {
+     "of": 2,
+     "right": 2
+    },
+    "same_reference": {
+     "of": 10,
+     "right": 10
+    },
+    "stripped": {
+     "of": 4,
+     "right": 4
+    },
+    "two_parts": {
+     "of": 14,
+     "right": 14
+    },
+    "two_parts_no_reference": {
+     "of": 13,
+     "right": 13
+    },
+    "wrong_amount": {
+     "of": 11,
+     "right": 11
+    }
+   },
+   "calls": 84,
+   "critical": {
+    "of": 98,
+    "right": 97
+   },
+   "label": "synthetic · projected",
+   "measured": false,
+   "name": "Rules, then the outside model",
+   "overall": {
+    "of": 132,
+    "right": 127
+   },
+   "workload_hash": "3f5f628748ec0adc29d68d684c8b4f30bc216069e59c8088479dfcacc70ee802",
+   "wrong_match": 3
+  }
+ ],
+ "decided_by_rules": {
+  "of": 48,
+  "right": 45
+ },
+ "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+ "environment": "ordinary Python on a CPU. No GPU and no hosted model was used",
+ "inputs_label": "synthetic · unverified (assumption)",
+ "left_out": {
+  "Stage 24": "its export holds the agent's answer, not the records a model would need",
+  "Stage 28": "other questions with other answers. They cannot be scored as payments"
+ },
+ "simulated_note": "For the two arms with an outside model, the share of right answers is an input. No model was called.",
+ "success": "the same records as the answer key, before a person looks",
+ "undecided_by_rules": 84,
+ "workload": {
+  "critical_held_out": 98,
+  "from_stage_23": 59,
+  "hash": "3f5f628748ec0adc29d68d684c8b4f30bc216069e59c8088479dfcacc70ee802",
+  "held_out": 132,
+  "tasks": 209
+ }
+}

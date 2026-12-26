@@ -510,6 +510,47 @@
       ]
     },
     {
+      "stage": 21,
+      "name": "Transformation and Investment",
+      "status": "Next",
+      "summary": "Time saved is not cash. A pilot that frees 440,000 hours returns -44% in the plan and -66.87% with the monthly counts, and a project ranked third loses its money. All 50 proposals are made up.",
+      "delivers": "An investment office for a fictional company. The money for change falls from $50,000,000 to $35,000,000, and 30 of 50 made-up proposals keep theirs. Number 3 loses, because the platform it needs is number 35. The rule has a price: the best list by value would be worth $6,414,731 more over five years. A hotel pilot frees 440,000 hours a year, and hours are not cash: the first-year return is -44% in the plan and -66.87% with the monthly counts. No saving is verified. No AI model is called. The recommendations are drafted by AI and pending my review. Synthetic data and simulated roles.",
+      "targets": {
+        "page": "projects/transformation-investment.html",
+        "live_demo": "",
+        "explorer": "",
+        "video": {
+          "name": "stage21-investment-office-demo",
+          "length": "",
+          "still": "transformation-investment-still",
+          "alt": "The app's page on the cut from $50,000,000 to $35,000,000: seven proposals lose their money. Group forecasting is number 3 on the list and still loses, because it needs a platform that got no money. A table shows 37 funded proposals before and 30 after"
+        },
+        "github": ""
+      },
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/transformation-investment.html"
+        },
+        {
+          "label": "Live demo (link after go-live)",
+          "url": "projects/transformation-investment.html#go-live"
+        },
+        {
+          "label": "Results Explorer (link after go-live)",
+          "url": "projects/transformation-investment.html#go-live"
+        },
+        {
+          "label": "Watch the demo (link after go-live)",
+          "url": "projects/transformation-investment.html#go-live"
+        },
+        {
+          "label": "GitHub (link after go-live)",
+          "url": "projects/transformation-investment.html#go-live"
+        }
+      ]
+    },
+    {
       "stage": 22,
       "name": "AI and Data Governance",
       "status": "Next",
@@ -614,6 +655,47 @@
         {
           "label": "Watch the demo (2:56, AI-narrated)",
           "url": "projects/organization-workforce.html#demo"
+        }
+      ]
+    },
+    {
+      "stage": 27,
+      "name": "Infrastructure and AI Economics",
+      "status": "Next",
+      "summary": "Six ways to run the same AI work. After a price rise and a budget cut, none is both good enough and affordable. Prices and quality are inputs.",
+      "delivers": "A cost office for a fictional company. It compares six ways to do the same 1,200,000 AI tasks a year, and checks quality before cost. Today, rules first and an outside model for the rest costs $454,200 of a $600,000 budget. If prices rise 75% and the budget falls 20%, nothing fits: the closest way is $6,000 a year over, and needs $90,000 once. The cheaper model fits and is refused, because it misses the floor for critical cases. The outside and local language models are simulated, prices and quality are inputs, and nothing was spent. The recommendations are drafted by AI and pending my review. Synthetic data and simulated roles.",
+      "targets": {
+        "page": "projects/ai-serving-economics.html",
+        "live_demo": "",
+        "explorer": "",
+        "video": {
+          "name": "stage27-serving-economics-demo",
+          "length": "",
+          "still": "ai-serving-economics-still",
+          "alt": "The app's answer after both changes: not possible with $480,000. A table of six ways shows that the two that fit the budget and the four others each miss the quality floor or the budget"
+        },
+        "github": ""
+      },
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/ai-serving-economics.html"
+        },
+        {
+          "label": "Live demo (link after go-live)",
+          "url": "projects/ai-serving-economics.html#go-live"
+        },
+        {
+          "label": "Results Explorer (link after go-live)",
+          "url": "projects/ai-serving-economics.html#go-live"
+        },
+        {
+          "label": "Watch the demo (link after go-live)",
+          "url": "projects/ai-serving-economics.html#go-live"
+        },
+        {
+          "label": "GitHub (link after go-live)",
+          "url": "projects/ai-serving-economics.html#go-live"
         }
       ]
     },
