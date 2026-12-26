@@ -1,0 +1,158 @@
+{
+ "cases": [
+  {
+   "five_year_minor": 3331315348,
+   "key": "before",
+   "lines": [
+    [
+     "Result of the divisions",
+     11400000000
+    ],
+    [
+     "Money for change",
+     -5000000000
+    ],
+    [
+     "Yearly benefit of what is funded",
+     2197780000
+    ],
+    [
+     "Hotel pilot, cost",
+     -550000000
+    ],
+    [
+     "Hotel pilot, cash in a model",
+     308000000
+    ],
+    [
+     "Price rise of the outside AI model",
+     0
+    ]
+   ],
+   "name": "Fund everything that fits $50,000,000",
+   "note": "37 proposals. Without the price rise, because Stage 21 did not work out the two together",
+   "outlook_minor": 8355780000,
+   "scenario_id": "SCN-FY27-GROUP"
+  },
+  {
+   "five_year_minor": 2296109133,
+   "key": "cut",
+   "lines": [
+    [
+     "Result of the divisions",
+     11400000000
+    ],
+    [
+     "Money for change",
+     -3495000000
+    ],
+    [
+     "Yearly benefit of what is funded",
+     1527680000
+    ],
+    [
+     "Hotel pilot, cost",
+     -550000000
+    ],
+    [
+     "Hotel pilot, cash in a model",
+     308000000
+    ],
+    [
+     "Price rise of the outside AI model",
+     0
+    ]
+   ],
+   "name": "The cut alone",
+   "note": "30 proposals, at today's prices",
+   "outlook_minor": 9190680000,
+   "scenario_id": "SCN-FY27-V0AE1F704"
+  },
+  {
+   "five_year_minor": 2231627850,
+   "key": "both",
+   "lines": [
+    [
+     "Result of the divisions",
+     11400000000
+    ],
+    [
+     "Money for change",
+     -3495000000
+    ],
+    [
+     "Yearly benefit of what is funded",
+     1527680000
+    ],
+    [
+     "Hotel pilot, cost",
+     -550000000
+    ],
+    [
+     "Hotel pilot, cash in a model",
+     308000000
+    ],
+    [
+     "Price rise of the outside AI model",
+     -17010000
+    ]
+   ],
+   "name": "The recommended set, after both shocks",
+   "note": "The same 30 proposals, with the price rise",
+   "outlook_minor": 9173670000,
+   "scenario_id": "SCN-FY27-V6878FBED"
+  },
+  {
+   "five_year_minor": 0,
+   "key": "stop",
+   "lines": [
+    [
+     "Result of the divisions",
+     11400000000
+    ],
+    [
+     "Money for change",
+     0
+    ],
+    [
+     "Yearly benefit of what is funded",
+     0
+    ],
+    [
+     "Hotel pilot, cost",
+     0
+    ],
+    [
+     "Hotel pilot, cash in a model",
+     0
+    ],
+    [
+     "Price rise of the outside AI model",
+     0
+    ]
+   ],
+   "name": "Stop all spending on AI",
+   "note": "No proposal, no pilot, and 2 mandatory controls without money (P-01, P-02). What it costs to stop is not known",
+   "outlook_minor": 11400000000,
+   "scenario_id": null
+  }
+ ],
+ "change_minor": 817890000,
+ "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company.",
+ "five_year_change_minor": -1099687498,
+ "five_year_from_the_cut_minor": -1035206215,
+ "five_year_from_the_rise_minor": -64481283,
+ "if_counted_twice_minor": 9156660000,
+ "label": "synthetic · unverified (assumption)",
+ "mandatory_without_money": [
+  "P-01",
+  "P-02"
+ ],
+ "price_rise_entries": [
+  "FIN-270006"
+ ],
+ "roles": "None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+ "scenario_id": "SCN-FY27-V6878FBED",
+ "year_from_the_cut_minor": 834900000,
+ "year_from_the_rise_minor": -17010000
+}

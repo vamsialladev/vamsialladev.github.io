@@ -1,0 +1,82 @@
+{
+ "checks": [
+  {
+   "check": "manifests",
+   "details": [
+    "Stage 26 has published nothing yet"
+   ],
+   "label": "synthetic · measured",
+   "result": "gap",
+   "what": "Every file matches its checksum, with the same period and currency. Stage 25 plans under its own variant of the scenario"
+  },
+  {
+   "check": "lineage",
+   "details": [],
+   "label": "synthetic · measured",
+   "result": "ok",
+   "what": "Every stage used the files that its neighbours publish today"
+  },
+  {
+   "check": "decisions",
+   "details": [],
+   "label": "synthetic · measured",
+   "result": "ok",
+   "what": "Every decision has two roles, evidence that counts, a dissent and a way back"
+  },
+  {
+   "check": "price rise",
+   "details": [],
+   "label": "synthetic · measured",
+   "result": "ok",
+   "what": "The price rise is in the ledger once"
+  },
+  {
+   "check": "scenarios",
+   "details": [
+    "Scenario 16 of Stage 26 is not here yet",
+    "Scenario 17 of Stage 26 is not here yet",
+    "Scenario 18 of Stage 26 is not here yet"
+   ],
+   "label": "synthetic · measured",
+   "of": 30,
+   "result": "gap",
+   "seen": 27,
+   "what": "30 scenarios, three for each stage, each with an expected and an observed result"
+  },
+  {
+   "check": "private data",
+   "details": [],
+   "files": 162,
+   "label": "synthetic · measured",
+   "result": "ok",
+   "what": "No private file name, credential, personal address or invented experience in any export or report"
+  },
+  {
+   "check": "headlines",
+   "details": [
+    "H-13 Loyalty records where old and new service differ: Stage 26 is not merged yet, so this is a stand-in (SIMULATED ONLY)"
+   ],
+   "label": "synthetic · measured",
+   "result": "gap",
+   "what": "Every headline is the sum of its records"
+  }
+ ],
+ "command": "python -m meridian audit",
+ "complete": false,
+ "count": {
+  "failed": 0,
+  "gap": 3,
+  "ok": 4
+ },
+ "note": "A self-review by the author's own code. Nobody from outside has checked it.",
+ "stages_with_real_exports": [
+  21,
+  22,
+  23,
+  24,
+  25,
+  27,
+  28,
+  29
+ ]
+}
