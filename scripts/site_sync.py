@@ -16,6 +16,9 @@ earlier stage's app is "Published"). --validate fails if a tag disagrees with th
 count disagrees with the tags. A stage tagged "Next" gets a card but is not published: it is not counted, need not be
 on Start here, and may link only to pages of this site. Add a stage to data/projects.json, run this script, and
 the counts follow; CI's --check fails if a page is behind.
+
+A stage with "targets" (live demo, Results Explorer, video, GitHub) gets its card links and page buttons from there.
+See "the four targets of a stage" below.
 """
 
 import html
@@ -172,7 +175,139 @@ WAKE = "Free hosting: if the app is asleep, click ‘wake up’ and give it abou
 
 
 def is_live_link(label: str) -> bool:
-    return label.endswith("(live)") or label in ("Live app", "Dashboard")
+    return label.endswith("(live)") or label in ("Live app", "Live demo", "Dashboard")
+
+
+# ---------- the four targets of a stage ----------
+# A stage with "targets" in data/projects.json gets its card links and the buttons on its page from there:
+#   page: its case study;  live_demo, explorer, github: a full address, or "" while there is none yet;
+#   video: {"name": files videos/<name>.mp4, .vtt and -poster.webp, "length": "2:31", or "" to keep it switched off,
+#           "still": the picture assets/img/<still>-800.webp (and -600) shown until then, "alt": its text}.
+# An empty target is a link to the #go-live note on the stage's own page, marked "link after go-live". Fill it in,
+# run this script, and the card, the page and "links" in data/projects.json change together.
+SOON = "link after go-live"
+
+
+def with_note(label: str, target: str) -> str:
+    return label if target else f"{label} ({SOON})"
+
+
+def target_links(t: dict, page: str) -> dict[str, dict]:
+    """The four links, in the order of the cards. `page` is the case study, or "" on that page itself."""
+    explorer, length = t["explorer"], t["video"]["length"]
+    return {
+        "live_demo": {"label": with_note("Live demo", t["live_demo"]), "url": t["live_demo"] or f"{page}#go-live"},
+        "explorer": {"label": "Results Explorer (live)" if explorer else with_note("Results Explorer", ""),
+                     "url": explorer or f"{page}#go-live"},
+        "video": {"label": f"Watch the demo ({length}, AI-narrated)" if length else with_note("Watch the demo", ""),
+                  "url": f"{page}#demo" if length else f"{page}#go-live"},
+        "github": {"label": with_note("GitHub", t["github"]), "url": t["github"] or f"{page}#go-live"},
+    }
+
+
+for _s in PROJECTS["stages"]:
+    if "targets" in _s:
+        _s["links"] = [{"label": "Case study", "url": _s["targets"]["page"]},
+                       *target_links(_s["targets"], _s["targets"]["page"]).values()]
+
+
+def anchor(root: str, link_: dict, text: str = "", cls: str = "") -> str:
+    url = link_["url"]
+    outside = url.startswith("http")
+    href = url if outside or url.startswith("#") else root + url
+    css = f'class="{cls}" ' if cls else ""
+    rel = ' rel="noopener noreferrer"' if outside else ""
+    return f'<a {css}href="{esc(href)}"{rel}>{esc(text or link_["label"])}</a>'
+
+
+def transcript(name: str) -> str:
+    """The narration, one paragraph for each caption, from the .vtt file."""
+    cues = re.split(r"\n\s*\n", (ROOT / f"videos/{name}.vtt").read_text(encoding="utf-8-sig").replace("\r\n", "\n"))
+    said = [" ".join(c.split("\n")[i + 1:]).strip() for c in cues for i, x in enumerate(c.split("\n")) if "-->" in x]
+    return "".join(f"<p>{esc(html.unescape(re.sub(r'<[^>]+>', '', p)))}</p>" for p in said if p)
+
+
+def stage_block(kind: str, s: dict, root: str) -> str:
+    """One generated part of a stage's page or of its large card on projects.html."""
+    t, v = s["targets"], s["targets"]["video"]
+    here = target_links(t, "")
+    if kind == "card":  # the same order as the Stage 20 card
+        far = target_links(t, t["page"])
+        row = [far["live_demo"], far["explorer"], {"label": "Case study", "url": t["page"]}, far["video"], far["github"]]
+        return "".join(anchor(root, l, l["label"] + " →") for l in row)
+    if kind == "demo":
+        if not v["length"]:
+            pic = f'{root}assets/img/{v["still"]}'
+            return (f'<h2 id="demo-heading">Watch the demo ({SOON})</h2>'
+                    f'<picture><source srcset="{pic}-600.webp 600w, {pic}-800.webp 800w, {pic}.webp 1000w" '
+                    f'sizes="(max-width: 800px) 100vw, 720px" type="image/webp">'
+                    f'<img src="{pic}.png" alt="{esc(v["alt"])}" width="1000" height="563"></picture>'
+                    f'<p class="small">A screenshot of the app, not the video. The video is not published yet.</p>')
+        src = f'{root}videos/{v["name"]}'
+        return (f'<h2 id="demo-heading">Watch the demo (AI-narrated, {esc(v["length"])})</h2>'
+                f'<video controls playsinline preload="none" poster="{src}-poster.webp" width="1280" height="720" '
+                f'aria-describedby="demo-summary"><source src="{src}.mp4" type="video/mp4">'
+                f'<track kind="captions" src="{src}.vtt" srclang="en" label="English">'
+                f'<a href="{src}.mp4">Download the demo video (MP4)</a></video>')
+    if kind == "narration":
+        if not v["length"]:
+            return ""
+        return (f'<details class="transcript"><summary>Read the narration</summary>{transcript(v["name"])}</details>'
+                '<p class="small">AI-narrated screen recording (an AI voice) with captions.</p>')
+    if kind == "note":
+        names = {"live_demo": "the live demo", "explorer": "the Results Explorer", "video": "the video",
+                 "github": "the code on GitHub"}
+        ready = {k: bool(v["length"] if k == "video" else t[k]) for k in names}
+        soon = [names[k] for k in names if not ready[k]]
+        text = ""
+        if t["explorer"]:
+            text = (f'<p><strong>Try it live:</strong> the {anchor(root, here["explorer"], "Results Explorer")} (free '
+                    'hosting: may take about 30 seconds to wake) shows the saved results. It calls no model.</p>')
+        if soon:
+            listed = soon[0] if len(soon) == 1 else ", ".join(soon[:-1]) + " and " + soon[-1]
+            text += (f'<p class="note" id="go-live"><strong>Link after go-live:</strong> {listed} '
+                     f'{"is" if len(soon) == 1 else "are"} not public yet. Until then, a button marked '
+                     f'“{SOON}” leads to this note.</p>')
+        return text
+    if kind == "actions":
+        texts = {"live_demo": "Try the live demo", "explorer": "Try the Results Explorer", "video": "Watch the demo",
+                 "github": "Code on GitHub"}
+        return "".join(
+            anchor(root, l, texts[k] if not l["url"].endswith("#go-live") else with_note(texts[k], ""),
+                   "btn primary" if i == 0 else "btn") for i, (k, l) in enumerate(here.items()))
+    raise ValueError(f"unknown stage block {kind!r}")
+
+
+PAGE_BLOCKS = ("demo", "narration", "note", "actions")
+STAGE_BLOCK_RE = re.compile(r"<!--s:stage-([a-z]+):(\w+)-->.*?<!--/s:stage-\1:\2-->", re.S)
+
+
+def sync_stage_blocks(text: str, root: str) -> str:
+    by_id = {str(s["stage"]): s for s in PROJECTS["stages"] if "targets" in s}
+    return STAGE_BLOCK_RE.sub(
+        lambda m: wrap(f"stage-{m.group(1)}:{m.group(2)}", stage_block(m.group(1), by_id[m.group(2)], root)), text)
+
+
+def target_problems() -> list[str]:
+    """Every stage with targets: its page has all generated parts, and its video files are there when switched on."""
+    problems = []
+    projects_page = (ROOT / "projects.html").read_text(encoding="utf-8")
+    for s in PROJECTS["stages"]:
+        if "targets" not in s:
+            continue
+        t, v, n = s["targets"], s["targets"]["video"], s["stage"]
+        page = ROOT / t["page"]
+        text = page.read_text(encoding="utf-8") if page.exists() else ""
+        problems += [f"{t['page']}: no <!--s:stage-{k}:{n}--> block" for k in PAGE_BLOCKS
+                     if f"<!--s:stage-{k}:{n}-->" not in text]
+        if f"<!--s:stage-card:{n}-->" not in projects_page:
+            problems.append(f"projects.html: no <!--s:stage-card:{n}--> block")
+        problems += [f"data/projects.json: stage {n}: {k} is not a full https address: {t[k]}"
+                     for k in ("live_demo", "explorer", "github") if t[k] and not t[k].startswith("https://")]
+        if v["length"]:
+            problems += [f"stage {n}: videos/{v['name']}{end} is missing" for end in (".mp4", ".vtt", "-poster.webp")
+                         if not (ROOT / f"videos/{v['name']}{end}").exists()]
+    return problems
 
 
 def stages(root: str, compact: bool) -> str:
@@ -277,6 +412,7 @@ def sync_page(path: Path) -> str:
     text = path.read_text(encoding="utf-8")
     for name, render in BLOCKS.items():
         text = re.sub(rf"<!--s:{name}-->.*?<!--/s:{name}-->", lambda m: wrap(name, render(root, active)), text, flags=re.S)
+    text = sync_stage_blocks(text, root)
     if rel in COUNT_PAGES:  # before the stage cards are rewritten, so their own text from projects.json is untouched
         text = sync_counts(text)
     text = re.sub(r'(<ol class="stages( compact)?" data-stages>).*?(</ol>)',
@@ -334,7 +470,7 @@ def validate() -> list[str]:
             if rows.get(str(s["stage"])) != s["status"]:
                 problems.append(f"start-here.html: stage {s['stage']} shows {rows.get(str(s['stage']))!r}, "
                                 f"data/projects.json says {s['status']!r}")
-    problems += tag_problems()
+    problems += tag_problems() + target_problems()
     stages_n, demos_n = stage_counts()
     for rel in COUNT_PAGES:
         page = ROOT / rel
@@ -368,7 +504,8 @@ def main(check: bool) -> int:
             print(p)
         print("sitemap.xml and feed.xml valid" if not problems else f"{len(problems)} problem(s)")
         return 1 if problems else 0
-    outputs = {ROOT / "sitemap.xml": sitemap(), ROOT / "feed.xml": feed()}
+    outputs = {ROOT / "sitemap.xml": sitemap(), ROOT / "feed.xml": feed(),
+               ROOT / "data/projects.json": json.dumps(PROJECTS, indent=2, ensure_ascii=False) + "\n"}
     for page in sorted([*ROOT.glob("*.html"), *ROOT.glob("projects/*.html"), *ROOT.glob("notes/*.html")]):
         outputs[page] = sync_page(page)
     stale = [p for p, text in outputs.items() if not p.exists() or p.read_text(encoding="utf-8") != text]

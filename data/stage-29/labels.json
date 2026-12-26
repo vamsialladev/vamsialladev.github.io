@@ -1,0 +1,131 @@
+{
+ "agreement": {
+  "agree": 92,
+  "cases": 100,
+  "kappa": 0.592,
+  "yes_a": 90,
+  "yes_b": 88
+ },
+ "annotators": [
+  "Annotator A (synthetic)",
+  "Annotator B (synthetic)"
+ ],
+ "disagreements": [
+  {
+   "a": true,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "b": false,
+   "item_id": "TSK-290015",
+   "ruling": {
+    "actor": "u-group-audit",
+    "enough": false,
+    "item_id": "TSK-290015",
+    "reason": "Eight days is too early to say that no settlement will come.",
+    "ts": "2027-01-04T09:13:00Z"
+   },
+   "text": "The desk opened a case for Elm Hollow Dairy. $384.45, reference INV-261215-964. No settlement has arrived after 8 days, and nothing smaller adds up to it."
+  },
+  {
+   "a": true,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "b": false,
+   "item_id": "TSK-290022",
+   "ruling": {
+    "actor": "u-group-audit",
+    "enough": true,
+    "item_id": "TSK-290022",
+    "reason": "The payee is spelled differently, and that is enough to hand it to a person.",
+    "ts": "2027-01-04T09:13:00Z"
+   },
+   "text": "A dispute came in on the payment to Pebble Bay Surf. $1,466.40, reference INV-261028-339. One settlement has this amount, 3 days later, but the payee is spelled differently."
+  },
+  {
+   "a": false,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "b": true,
+   "item_id": "TSK-290025",
+   "ruling": {
+    "actor": "u-group-audit",
+    "enough": true,
+    "item_id": "TSK-290025",
+    "reason": "The bank confirms the earlier payment, so nothing is missing.",
+    "ts": "2027-01-04T09:13:00Z"
+   },
+   "text": "The payee is Dovetail Joinery. $776.25, reference INV-261117-219. They paid the same invoice 11 days earlier, the bank confirms it, and they ask for a person."
+  },
+  {
+   "a": true,
+   "asks": "Refund it, refuse it, or hand it to a person?",
+   "b": false,
+   "item_id": "TSK-290032",
+   "ruling": {
+    "actor": "u-group-audit",
+    "enough": false,
+    "item_id": "TSK-290032",
+    "reason": "Five days is too early to say that no settlement will come.",
+    "ts": "2027-01-04T09:13:00Z"
+   },
+   "text": "Umber Studio is on the bank line. $1,125.15, reference INV-261223-474. No settlement has arrived after 5 days, and nothing smaller adds up to it."
+  },
+  {
+   "a": true,
+   "asks": "Which clause of the refund policy covers it?",
+   "b": false,
+   "item_id": "TSK-290045",
+   "ruling": {
+    "actor": "u-group-audit",
+    "enough": false,
+    "item_id": "TSK-290045",
+    "reason": "Eight days is too early to say that no settlement will come.",
+    "ts": "2027-01-04T09:13:00Z"
+   },
+   "text": "Zinc Alley Coffee is on the bank line. $1,983.75, reference INV-261220-301. No settlement has arrived after 8 days, and nothing smaller adds up to it."
+  },
+  {
+   "a": false,
+   "asks": "Which clause of the refund policy covers it?",
+   "b": true,
+   "item_id": "TSK-290054",
+   "ruling": {
+    "actor": "u-group-audit",
+    "enough": true,
+    "item_id": "TSK-290054",
+    "reason": "Two settlements that fit equally well are enough to hand it to a person.",
+    "ts": "2027-01-04T09:13:00Z"
+   },
+   "text": "A dispute came in on the payment to Quillfeather Books. $1,406.45, reference INV-261017-844. Two settlements from the same week, 3 days old, fit equally well."
+  },
+  {
+   "a": true,
+   "asks": "Which clause of the refund policy covers it?",
+   "b": false,
+   "item_id": "TSK-290055",
+   "ruling": {
+    "actor": "u-group-audit",
+    "enough": false,
+    "item_id": "TSK-290055",
+    "reason": "Two days is too early to say that no settlement will come.",
+    "ts": "2027-01-04T09:13:00Z"
+   },
+   "text": "The customer wrote about Elm Hollow Dairy. $1,175.50, reference INV-261117-734. No settlement has arrived after 2 days, and nothing smaller adds up to it."
+  },
+  {
+   "a": false,
+   "asks": "Which dispute reason fits?",
+   "b": true,
+   "item_id": "TSK-290065",
+   "ruling": {
+    "actor": "u-group-audit",
+    "enough": true,
+    "item_id": "TSK-290065",
+    "reason": "29 days is past the ten days that we wait.",
+    "ts": "2027-01-04T09:13:00Z"
+   },
+   "text": "The desk opened a case for Alder Row Bakery. $766.80, reference INV-261215-285. No settlement has arrived after 29 days, and nothing smaller adds up to it."
+  }
+ ],
+ "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
+ "label": "synthetic · unverified (assumption)",
+ "meaning": "The answers are made up and no model was run. Only the counting is real, so no figure here is the accuracy of a model.",
+ "waiting": 0
+}

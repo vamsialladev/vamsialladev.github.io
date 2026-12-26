@@ -1,0 +1,59 @@
+{
+ "record_type": "release_candidates",
+ "records": [
+  {
+   "artifact_hash": "1117c173e352d67254b165b2497227e1ec233e389ee9ead4b9cc4e0958517ee9",
+   "case_id": "CASE-220001",
+   "change": "Adds a model that suggests the dispute reason. A person still decides",
+   "datasets": [
+    "AST-220003",
+    "AST-220004"
+   ],
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "subject": "payment-assistant",
+   "test_label": "made-up counts, no model was run",
+   "test_runs": [
+    {
+     "cases": 100,
+     "passed": 98,
+     "run_id": "s22-payment-1.1.0",
+     "test_set": "payment-test-1.0"
+    },
+    {
+     "cases": 100,
+     "passed": 98,
+     "run_id": "s22-payment-1.1.0-retest",
+     "test_set": "payment-test-1.0"
+    }
+   ],
+   "tier": "elevated",
+   "version": "1.1.0"
+  },
+  {
+   "artifact_hash": "5118f214372ec06835b6d2c1b31420c42d6367cc04380286bc769d9bcd7ea8ea",
+   "case_id": "CASE-220002",
+   "change": "The same, with a cheaper model",
+   "datasets": [
+    "AST-220003",
+    "AST-220004"
+   ],
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "subject": "payment-assistant",
+   "test_label": "made-up counts, no model was run",
+   "test_runs": [
+    {
+     "cases": 100,
+     "passed": 98,
+     "run_id": "s22-payment-1.2.0",
+     "test_set": "payment-test-1.0"
+    }
+   ],
+   "tier": "elevated",
+   "version": "1.2.0"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 22
+}

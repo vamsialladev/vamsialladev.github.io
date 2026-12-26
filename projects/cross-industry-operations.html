@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Four divisions, four problems: where is AI worth it? | Case study | Vamsi Alla</title>
+<meta name="description" content="Independent case study on a fictional company with synthetic data: a refund corrected without touching the first entry, and four comparisons in which a stated rule or a calculation won every time.">
+<link rel="canonical" href="https://vamsialla.com/projects/cross-industry-operations.html">
+<meta property="og:title" content="Four divisions, four problems: where is AI worth it? | Case study | Vamsi Alla">
+<meta property="og:description" content="Independent case study on a fictional company with synthetic data: a refund corrected without touching the first entry, and four comparisons in which a stated rule or a calculation won every time.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vamsialla.com/projects/cross-industry-operations.html">
+<meta property="og:site_name" content="Vamsi Alla">
+<meta property="og:image" content="https://vamsialla.com/assets/og-cross-industry-operations.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Four divisions, four problems: where is AI worth it? On 60 held-out missing-points cases, plain posting steps got 57 right and the better small classifier 53; a $15 correction sent 5 times has 1 receipt; the cheaper stock rule would leave one store without 45.6% of its demand. Fictional company, synthetic data">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Four divisions, four problems: where is AI worth it? | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent case study on a fictional company with synthetic data: a refund corrected without touching the first entry, and four comparisons in which a stated rule or a calculation won every time.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-cross-industry-operations.png">
+<meta name="twitter:image:alt" content="Four divisions, four problems: where is AI worth it? On 60 held-out missing-points cases, plain posting steps got 57 right and the better small classifier 53; a $15 correction sent 5 times has 1 receipt; the cheaper stock rule would leave one store without 45.6% of its demand. Fictional company, synthetic data">
+<meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Notes | Vamsi Alla" href="https://vamsialla.com/feed.xml">
+<link rel="preconnect" href="https://gc.zgo.at">
+<link rel="preconnect" href="https://vamsialla.goatcounter.com">
+<link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Cross-Industry Business Operations", "description": "Independent case study on a fictional company with synthetic data: a refund corrected without touching the first entry, and four comparisons in which a stated rule or a calculation won every time.", "url": "https://vamsialla.com/projects/cross-industry-operations.html", "programmingLanguage": "Python", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "image": "https://vamsialla.com/assets/og-cross-industry-operations.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="brand-name">Vamsi Alla</span><span class="brand-tag">Build · Measure · Ship · Share</span></a>
+    <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><span class="more-title" aria-hidden="true">More</span><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li></ul></li><!--/s:nav--></ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="narrow">
+    <p class="crumb"><a href="../projects.html">Projects</a> › Cross-Industry Business Operations</p>
+    <span class="eyebrow">Case study · stage 28, Cross-Industry Business Operations</span>
+    <h1>Four divisions, four problems: where is AI worth it?</h1>
+    <p class="lede"><strong>In 30 seconds:</strong> in these tests, nowhere yet. Payments, loyalty points, stock and invoices each have a different problem, and a stated rule or a calculation won every time. The only learning model tested, a small classifier, got 53 of 60 cases right, and the plain posting steps got 57. What the four divisions can share is the office around the rules: one event log, separate approvals, and a payment that cannot go out twice.</p>
+    <p class="note"><strong>Independent case study on a fictional company. The data is synthetic, the leadership roles are simulated, and I have not held them.</strong></p>
+    <!-- DEMO-VIDEO -->
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <!--s:stage-demo:28--><h2 id="demo-heading">Watch the demo (link after go-live)</h2><picture><source srcset="../assets/img/cross-industry-operations-still-600.webp 600w, ../assets/img/cross-industry-operations-still-800.webp 800w, ../assets/img/cross-industry-operations-still.webp 1000w" sizes="(max-width: 800px) 100vw, 720px" type="image/webp"><img src="../assets/img/cross-industry-operations-still.png" alt="The app&#x27;s page for one corrected refund: first refund minus $1,490.00, reversal $1,490.00, corrected refund minus $1,505.00, total minus $1,505.00, and the note that the books and the receipts agree" width="1000" height="563"></picture><p class="small">A screenshot of the app, not the video. The video is not published yet.</p><!--/s:stage-demo:28-->
+      <p class="demo-summary" id="demo-summary">One refund from complaint to corrected balance: the customer was refunded $1,490.00 and was owed $1,505.00. The first entry stays, a reversal and a corrected entry follow, and only the missing $15.00 is paid.</p>
+      <!--s:stage-narration:28--><!--/s:stage-narration:28-->
+    </section>
+    <p class="note"><strong>No AI model is called.</strong> The classifier is naive Bayes in plain Python, the payment provider is simulated, and no money moves. No hosted language model was tested here, so this page does not claim that one would do worse.</p>
+    <p class="note"><strong>Who wrote and approved it:</strong> I wrote both the test cases and the rules, which favors the rules. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief, and drafted the decisions described here. I approved the four recommendations on December 25, 2026. I have not gone through the technical choices one by one. The simulated decision owners have not decided yet, and no independent person has reviewed the work.</p>
+    <!--s:stage-note:28--><p class="note" id="go-live"><strong>Link after go-live:</strong> the live demo, the Results Explorer, the video and the code on GitHub are not public yet. Until then, a button marked “link after go-live” leads to this note.</p><!--/s:stage-note:28-->
+    <p class="small updated">Written <time datetime="2026-12-26">26 December 2026</time> · “Measured” means measured on synthetic data. “Projected” means worked out from assumptions.</p>
+    <div class="actions"><!--s:stage-actions:28--><a class="btn primary" href="#go-live">Try the live demo (link after go-live)</a><a class="btn" href="#go-live">Try the Results Explorer (link after go-live)</a><a class="btn" href="#go-live">Watch the demo (link after go-live)</a><a class="btn" href="#go-live">Code on GitHub (link after go-live)</a><!--/s:stage-actions:28--></div>
+  </div>
+  <section class="section" id="problem" aria-labelledby="problem-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">01 · Problem</span><h2 id="problem-h">Problem</h2></div>
+      <p>In each division the easy work runs by itself. What is left is a refund that was too small, points that never arrived, less stock than demand, and an invoice that does not fit its order. Each one needs a person, the right records, and an answer that somebody can check later. It is tempting to buy one AI tool for all four. This project asks each division first: is a simple rule enough?</p>
+    </div>
+  </section>
+  <section class="section" id="approach" aria-labelledby="approach-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">02 · Approach</span><h2 id="approach-h">Approach</h2></div>
+      <ul>
+        <li><strong>A simple option in every comparison:</strong> each division starts with the simplest option, and anything smarter has to beat it on the same cases.</li>
+        <li><strong>The way to pick a winner is stated:</strong> for loyalty and invoices, an option must get 70% right, then the fewest wrong answers win. The forecast is chosen by the fewest units wrong, the stock rule by the lowest cost. The rule and the results were saved together, so the history cannot show which came first.</li>
+        <li><strong>Setting an amount and paying it are two decisions:</strong> a reviewer who took no part sets the right amount. Another person approves the money.</li>
+        <li><strong>Nothing is edited:</strong> a wrong entry stays in the books, and a reversal and a new entry follow it.</li>
+        <li><strong>A missing file is never a zero:</strong> if a record from an earlier stage is missing or changed, the page says “incomplete”.</li>
+      </ul>
+      <p class="small">It builds on <a href="reconciliation-product.html">stage 23</a>, which matched the payment, and <a href="dispute-agent.html">stage 24</a>, which refunded it.</p>
+    </div>
+  </section>
+  <section class="section" id="architecture" aria-labelledby="arch-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">03 · Architecture</span><h2 id="arch-h">Architecture</h2></div>
+      <figure class="diagram">
+        <ol class="flow">
+          <li>The customer appeals<span class="why">In English or Spanish. The records of stages 23 and 24 are read, and each file is checked against its checksum.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>A reviewer sets the right amount<span class="why">Refused if they took part before, or if the records are 48 hours old. This pays nothing.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Another person approves $15.00<span class="why">For exactly this amount and account. Refused if they set the amount.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>An operator sends it<span class="why">The intent is saved first. Then the system asks the provider whether there is a receipt already.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Reversal and corrected entry<span class="why">Saved only if the books and the receipts agree.</span></li>
+          <li class="branch">Sent again, or a crash in between: the first receipt comes back, and nothing is paid twice.</li>
+        </ol>
+        <figcaption class="small">The payment path, from the stage's architecture document. Loyalty, stock and invoices use the same event log, each with its own list of allowed events.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="section" id="results" aria-labelledby="results-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Results</h2></div>
+      <p><strong>The winner in each division is a rule or a calculation.</strong> But the simplest option won only one of the four comparisons, so “keep it simple” was not enough of an answer either.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: the winner in each division (scrolls sideways)"><table>
+        <caption>The four divisions</caption>
+        <thead><tr><th scope="col">Division and question</th><th scope="col">What won</th><th scope="col">Result</th></tr></thead>
+        <tbody>
+          <tr><td>Financial Services: correct a refund that was already paid</td><td>A reversal and a new entry (no comparison was run)</td><td>$15.00 paid, sent 5 times, 1 receipt (measured)</td></tr>
+          <tr><td>Hospitality: which action does a missing credit need?</td><td>The posting steps, the simplest option</td><td>57 of 60 right, 1 wrong, 2 to a person (measured)</td></tr>
+          <tr><td>Commerce: how much will each product sell?</td><td>Last year's sales with a trend</td><td>4,285 units wrong against 4,923, of 53,801 sold (measured)</td></tr>
+          <tr><td>Commerce: who gets scarce stock?</td><td>Margin first, on cost. I advise against it</td><td>$8,922 cheaper over 26 weeks (projected)</td></tr>
+          <tr><td>Enterprise Technology: which invoices need a person?</td><td>A 2% tolerance</td><td>16 of 40 to a person, 0 of 16 planted faults missed (measured)</td></tr>
+        </tbody>
+      </table></section>
+      <h3>Where a learning model was tested</h3>
+      <section class="scroll" tabindex="0" aria-label="Table: missing loyalty points on held-out cases (scrolls sideways)"><table>
+        <caption>Missing points: the same 60 held-out cases (synthetic · measured)</caption>
+        <thead><tr><th scope="col">Option</th><th scope="col" class="n">Right</th><th scope="col" class="n">Wrong</th><th scope="col" class="n">To a person</th></tr></thead>
+        <tbody>
+          <tr><td>Posting steps</td><td class="n">57</td><td class="n">1</td><td class="n">2</td></tr>
+          <tr><td>Classifier on the notes</td><td class="n">35</td><td class="n">18</td><td class="n">7</td></tr>
+          <tr><td>Classifier on the notes and the records</td><td class="n">53</td><td class="n">3</td><td class="n">4</td></tr>
+        </tbody>
+      </table></section>
+      <p>I wrote the cases myself, and their causes follow the same steps that the rule walks. That favors the rule.</p>
+      <h3>Where I advise against the winner</h3>
+      <section class="scroll" tabindex="0" aria-label="Table: two rules for scarce stock (scrolls sideways)"><table>
+        <caption>Scarce stock: 26 weeks, supply at 90% of the forecast (synthetic · projected)</caption>
+        <thead><tr><th scope="col">Rule</th><th scope="col" class="n">Units short</th><th scope="col" class="n">Left over</th><th scope="col" class="n">Cost</th><th scope="col" class="n">Station store: demand not met</th></tr></thead>
+        <tbody>
+          <tr><td>Fixed shares</td><td class="n">6,890</td><td class="n">1,807</td><td class="n">$85,064</td><td class="n">15.1%</td></tr>
+          <tr><td>Margin first</td><td class="n">7,142</td><td class="n">2,059</td><td class="n">$76,142</td><td class="n">45.6%</td></tr>
+        </tbody>
+      </table></section>
+      <p>Margin first is cheaper on the measure. The measure leaves out shoppers who stop visiting a store that is often empty. So the recommendation is the better forecast, and fixed shares for now.</p>
+      <figure class="shot">
+        <picture><source srcset="../assets/img/operations-stock-600.webp 600w, ../assets/img/operations-stock-800.webp 800w, ../assets/img/operations-stock.webp 1000w" sizes="(max-width: 800px) 100vw, 720px" type="image/webp"><img src="../assets/img/operations-stock.png" alt="The app's stock page: two forecasts, two stock rules, and the share of demand not met in each of three stores" width="1000" height="1258" loading="lazy" decoding="async"></picture>
+        <figcaption>The stock page of the app. It shows who pays for the cheaper rule, store by store.</figcaption>
+      </figure>
+      <p class="small">Source: <a href="../data/stage-28/comparisons.json"><code>comparisons.json</code></a>, <a href="../data/stage-28/first_path.json"><code>first_path.json</code></a>. In these files, amounts ending in <code>_minor</code> are in cents.</p>
+    </div>
+  </section>
+  <section class="section" id="lessons" aria-labelledby="lessons-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">05 · What building it taught me</span><h2 id="lessons-h">What building it taught me</h2></div>
+      <p>A control in one stage can break the right action in the next. The refund agent of stage 24 stops when one case has two receipts, because that looks like a double refund. An approved correction is a second receipt. Without a change, the right payment would have suspended the agent. Now each approved payment is written to a shared list first, and only an exact match counts. A strange receipt still stops the agent, and a test shows both.</p>
+      <p>The second lesson is about measures. The stock comparison had a clear winner, and the table by store showed who would pay for it. A single number per option would have hidden that.</p>
+    </div>
+  </section>
+  <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">06 · Trade-offs</span><h2 id="tradeoffs-h">Trade-offs</h2></div>
+      <section class="scroll" tabindex="0" aria-label="Table: trade-offs (scrolls sideways)"><table>
+        <caption>Trade-offs, with the simulated person who disagreed</caption>
+        <thead><tr><th scope="col">Choice</th><th scope="col">Why</th><th scope="col">What it costs</th></tr></thead>
+        <tbody>
+          <tr><td>Two people for every correction</td><td>Whoever decides what is right must not also release the money</td><td>The payments operator finds it slow for a small amount</td></tr>
+          <tr><td>A manager approves every credit</td><td>A credit changes a guest's balance</td><td>The loyalty lead wanted clear cases to post by themselves</td></tr>
+          <tr><td>Fixed shares for scarce stock</td><td>One store would miss 45.6% of its demand</td><td>$8,922 over 26 weeks (projected)</td></tr>
+          <tr><td>No goods receipt, no payment</td><td>A missing receipt is how a false invoice looks</td><td>Small invoices wait for a person too</td></tr>
+        </tbody>
+      </table></section>
+    </div>
+  </section>
+  <section class="section" id="engineering" aria-labelledby="engineering-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
+      <ul>
+        <li><strong>Tests:</strong> 917 for the whole program at this stage, all its stages together: 495 unit, 311 integration, 70 contract, 37 in a browser with accessibility checks, and 4 for a Results Explorer page.</li>
+        <li><strong>Paying once:</strong> tests cover a repeat, two workers at the same moment, the same key with another amount, and a crash after the provider paid.</li>
+        <li><strong>Built with:</strong> the Python standard library, SQLite and plain HTML. No runtime dependencies.</li>
+        <li><strong>Rebuild:</strong> one command makes every saved result again from an empty database, and a check compares them with the saved files.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="business" aria-labelledby="business-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">08 · Business case (projection)</span><h2 id="business-h">Business case (projection)</h2></div>
+      <p>There is no total saving to report. Time per case and cost per case are not measured yet, so I did not add the four divisions up. Two projections help with the decision:</p>
+      <ul>
+        <li><strong>The price of fairness in stock:</strong> $343 a week, or $8,922 over 26 weeks. That is what fixed shares cost more than margin first.</li>
+        <li><strong>Three times the work for five days:</strong> urgent work, 20% of what arrives, is done the same day in all four divisions. The rest takes 13 to 18 days to clear with 25% overtime.</li>
+      </ul>
+      <p class="small">Source: <a href="../data/stage-28/surge.json"><code>surge.json</code></a>, <a href="../data/stage-28/decisions.json"><code>decisions.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="limitations" aria-labelledby="limits-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">09 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
+      <ul>
+        <li>All data is synthetic and small, and I wrote both the cases and the rules. No rate here predicts a real one.</li>
+        <li>The invoice reader knows the three layouts in the sample, so a perfect score says little about real invoices. The tolerance is also the policy itself, so it could not lose.</li>
+        <li>People are chosen from a menu. There is no sign-in, and it runs on one computer.</li>
+        <li>A correction can only pay more. Taking money back from a customer is not built.</li>
+        <li>Corrections do not count toward the refund agent's daily limit.</li>
+        <li>A reviewer's written answer is not translated for a Spanish-speaking customer.</li>
+        <li>Speed, load, and how many wrong amounts a real reviewer catches are not measured yet.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="next" aria-labelledby="next-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <ul>
+        <li>With a real client, I would start with 100 real cases per division, checked by hand by somebody who did not write the rules.</li>
+        <li>Test a language model where notes hold facts that the records do not, on held-out cases, with injection and refusal cases.</li>
+        <li>Go back to last year's sales if the forecast is worse for 8 weeks in a row.</li>
+      </ul>
+      <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-line">Work, writing, and the life around it.</p>
+    <ul class="footer-pages"><!--s:footer-pages--><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li><!--/s:footer-pages--></ul>
+    <ul>
+      <li>© <span data-year>2026</span> Vamsi Alla</li>
+      <li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://vamsialla.com/feed.xml">RSS</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+    </ul>
+    <p>Projects use fictional companies and synthetic data.</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+<script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>
+<script data-goatcounter="https://vamsialla.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

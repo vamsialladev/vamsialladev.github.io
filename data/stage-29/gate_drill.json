@@ -1,0 +1,43 @@
+{
+ "after_changing_the_checksum_too": {
+  "approving_1.1.0": "Blocked",
+  "approving_1.2.0": "Blocked",
+  "open_for_1.2.0": [
+   "assurance"
+  ],
+  "releasing_1.1.0": "InvalidState",
+  "releasing_1.2.0": "InvalidState",
+  "says": {
+   "1.1.0": "No verdict for this version. Stage 29: the integrity code for version 1.2.0 does not fit",
+   "1.2.0": "No verdict for this version. Stage 29: the integrity code for version 1.2.0 does not fit"
+  }
+ },
+ "after_one_changed_figure": {
+  "approving_1.1.0": "Blocked",
+  "approving_1.2.0": "Blocked",
+  "open_for_1.2.0": [
+   "assurance"
+  ],
+  "releasing_1.1.0": "InvalidState",
+  "releasing_1.2.0": "InvalidState",
+  "says": {
+   "1.1.0": "No verdict for this version. Stage 29: release_verdicts does not match its checksum",
+   "1.2.0": "No verdict for this version. Stage 29: release_verdicts does not match its checksum"
+  }
+ },
+ "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
+ "label": "synthetic · measured",
+ "with_the_real_file": {
+  "approving_1.1.0": "allowed",
+  "approving_1.2.0": "Blocked",
+  "open_for_1.2.0": [
+   "assurance"
+  ],
+  "releasing_1.1.0": "allowed",
+  "releasing_1.2.0": "InvalidState",
+  "says": {
+   "1.1.0": "Allowed. Both floors are met.",
+   "1.2.0": "Refused. The critical cases miss their floor: 8 of 10, and 95% is needed."
+  }
+ }
+}

@@ -510,6 +510,47 @@
       ]
     },
     {
+      "stage": 22,
+      "name": "AI and Data Governance",
+      "status": "Next",
+      "summary": "A payment assistant scores 98 of 100 and is still blocked, because nobody can show the right to use its data.",
+      "delivers": "A release gate with nine checks for a fictional bank. Two versions of a payment assistant pass the same test, 98 of 100. The first is blocked until its data right is on record and somebody else approves it, and an incident later stops it. The second is cheaper and is refused, because it passes only 8 of 10 critical cases. An approval covers one exact version and ends after 90 days. The assistant was not built, no AI model is called and the test counts are made up. These are illustrative internal rules, not legal advice. Synthetic data and simulated roles.",
+      "targets": {
+        "page": "projects/ai-data-governance.html",
+        "live_demo": "",
+        "explorer": "",
+        "video": {
+          "name": "stage22-ai-governance-demo",
+          "length": "",
+          "still": "ai-data-governance-still",
+          "alt": "The app's page for version 1.2.0: nine checks, seven of them hold, and the assurance verdict and the independent approval do not"
+        },
+        "github": ""
+      },
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/ai-data-governance.html"
+        },
+        {
+          "label": "Live demo (link after go-live)",
+          "url": "projects/ai-data-governance.html#go-live"
+        },
+        {
+          "label": "Results Explorer (link after go-live)",
+          "url": "projects/ai-data-governance.html#go-live"
+        },
+        {
+          "label": "Watch the demo (link after go-live)",
+          "url": "projects/ai-data-governance.html#go-live"
+        },
+        {
+          "label": "GitHub (link after go-live)",
+          "url": "projects/ai-data-governance.html#go-live"
+        }
+      ]
+    },
+    {
       "stage": 23,
       "name": "AI Product and Commercial Strategy",
       "status": "Live demo",
@@ -548,6 +589,88 @@
         {
           "label": "Watch the demo (3:57, AI-narrated)",
           "url": "projects/dispute-agent.html#demo"
+        }
+      ]
+    },
+    {
+      "stage": 28,
+      "name": "Cross-Industry Business Operations",
+      "status": "Next",
+      "summary": "Four divisions, four problems: where is AI worth it? Nowhere yet. A stated rule or a calculation won each time, and the one classifier tested lost.",
+      "delivers": "One office for the exceptions of four divisions of a fictional company. Payments: a paid refund of $1,490 is corrected to $1,505, and the missing $15 is paid once although it was sent 5 times. Loyalty: the posting steps got 57 of 60 held-out cases right, a small classifier 53. Stock: last year's sales with a trend won the forecast, and I advise against the cheaper way to share stock because one store would miss 45.6% of its demand. Invoices: a 2% tolerance. I wrote the cases and the rules, which favors the rules. No AI model is called. Synthetic data and simulated roles.",
+      "targets": {
+        "page": "projects/cross-industry-operations.html",
+        "live_demo": "",
+        "explorer": "",
+        "video": {
+          "name": "stage28-operations-desk-demo",
+          "length": "",
+          "still": "cross-industry-operations-still",
+          "alt": "The app's page for one corrected refund: first refund minus $1,490.00, reversal $1,490.00, corrected refund minus $1,505.00, total minus $1,505.00, and the note that the books and the receipts agree"
+        },
+        "github": ""
+      },
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/cross-industry-operations.html"
+        },
+        {
+          "label": "Live demo (link after go-live)",
+          "url": "projects/cross-industry-operations.html#go-live"
+        },
+        {
+          "label": "Results Explorer (link after go-live)",
+          "url": "projects/cross-industry-operations.html#go-live"
+        },
+        {
+          "label": "Watch the demo (link after go-live)",
+          "url": "projects/cross-industry-operations.html#go-live"
+        },
+        {
+          "label": "GitHub (link after go-live)",
+          "url": "projects/cross-industry-operations.html#go-live"
+        }
+      ]
+    },
+    {
+      "stage": 29,
+      "name": "Independent AI Assurance",
+      "status": "Next",
+      "summary": "The cheaper model wins on average and gets 2 of 10 high-value refunds wrong. One author played both engineer and reviewer.",
+      "delivers": "A second look at a cheaper version of a payment assistant, for a fictional bank. The rule is frozen before the first answer is scored: 95% on all cases and 95% on the critical ones. The cheaper version gets 98 of 100 right against 96, costs 40% less, and is refused with 8 of 10 critical cases. A first test set had 7 cases that overlapped, so its result was marked invalid and kept. I wrote the answers, the cases and the check, so this is not independent assurance. No model was run, and the answers are made up. Synthetic data and simulated roles.",
+      "targets": {
+        "page": "projects/independent-ai-assurance.html",
+        "live_demo": "",
+        "explorer": "",
+        "video": {
+          "name": "stage29-ai-assurance-demo",
+          "length": "",
+          "still": "independent-ai-assurance-still",
+          "alt": "The app's answer page: version 1.2.0 is refused. A table shows version 1.1.0 with 96 of 100 and 10 of 10 critical cases, and version 1.2.0 with 98 of 100 and 8 of 10"
+        },
+        "github": ""
+      },
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/independent-ai-assurance.html"
+        },
+        {
+          "label": "Live demo (link after go-live)",
+          "url": "projects/independent-ai-assurance.html#go-live"
+        },
+        {
+          "label": "Results Explorer (link after go-live)",
+          "url": "projects/independent-ai-assurance.html#go-live"
+        },
+        {
+          "label": "Watch the demo (link after go-live)",
+          "url": "projects/independent-ai-assurance.html#go-live"
+        },
+        {
+          "label": "GitHub (link after go-live)",
+          "url": "projects/independent-ai-assurance.html#go-live"
         }
       ]
     }

@@ -34,6 +34,16 @@ dependencies at runtime. `.nojekyll` turns off Jekyll so `.well-known/` is serve
 2. Run `python scripts/site_sync.py`. Every page's nav, More menu, footer, Home cards, the sitemap and the feed update.
 3. Commit; CI fails if a page is out of step with `data/site.json` or links to an unpublished section.
 
+## Fill in a stage's links
+A stage with `"targets"` in `data/projects.json` has its four links in that one place: live demo, Results Explorer,
+video and GitHub. While a target is empty, its button leads to a note on the stage's page and is marked "link after
+go-live".
+
+1. Put the address in `live_demo`, `explorer` or `github`. For the video, add `videos/<name>.mp4`, `.vtt` and
+   `-poster.webp`, and set `length`. When the stage has a live demo of its own, change `"status"` from `"Next"`.
+2. Run `python scripts/site_sync.py`. The card, the page and `links` change together.
+3. `python scripts/site_sync.py --validate` fails if a video file or a generated part of a page is missing.
+
 ## Run it locally
 ```bash
 python -m http.server 8000

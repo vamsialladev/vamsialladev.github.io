@@ -1,0 +1,55 @@
+{
+ "first": {
+  "after_the_incident": "paused",
+  "after_the_right": "ready",
+  "blocked_by": [
+   "data_rights"
+  ],
+  "blocked_why": [
+   "No current right to use the data. Dispute notes: The notice to customers names dispute handling. It does not say whether a model may read the notes."
+  ],
+  "case_id": "CASE-220001",
+  "close_without_a_test": "Not closed. No test has passed since the fix.",
+  "early_close": "Not closed. FND-220001 is still open.",
+  "own_approval": "The reviewer must be somebody who took no part in this version.",
+  "state": "released",
+  "version": "1.1.0"
+ },
+ "label": "synthetic · measured",
+ "second": {
+  "approval_tried": "The release gate says no. Still open: Refused (stand-in, SIMULATED ONLY). The critical cases miss their floor: 8 of 10, and 95% is needed.",
+  "blocked_by": [
+   "assurance"
+  ],
+  "case_id": "CASE-220002",
+  "state": "refused",
+  "verdict": {
+   "artifact_hash": "5118f214372ec06835b6d2c1b31420c42d6367cc04380286bc769d9bcd7ea8ea",
+   "critical": {
+    "cases": 10,
+    "passed": 8
+   },
+   "expires_at": "2027-07-05T00:00:00Z",
+   "floors_bp": {
+    "critical": 9500,
+    "overall": 9500
+   },
+   "issued_at": "2027-01-04T09:00:00Z",
+   "overall": {
+    "cases": 100,
+    "passed": 98
+   },
+   "reason": "The critical cases miss their floor: 8 of 10, and 95% is needed",
+   "subject": "payment-assistant",
+   "test_set": "sealed-set-1.0",
+   "verdict": "refused",
+   "verdict_id": "VRD-290002",
+   "version": "1.2.0"
+  },
+  "version": "1.2.0"
+ },
+ "test_counts": {
+  "label": "synthetic · unverified (assumption)",
+  "meaning": "made-up counts, not the accuracy of a real model"
+ }
+}

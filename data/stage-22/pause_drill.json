@@ -1,0 +1,9 @@
+{
+ "agent_after_reinstating": "allowed",
+ "agent_after_the_pause": "Refused",
+ "agent_before": "allowed",
+ "agent_status": "suspended",
+ "label": "synthetic · measured",
+ "status": "run",
+ "version": "paused"
+}

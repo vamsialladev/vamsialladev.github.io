@@ -1,0 +1,31 @@
+{
+ "record_type": "issues",
+ "records": [
+  {
+   "about": "CASE-220001",
+   "cause": "Notes with two reasons in one sentence were read as the second one",
+   "fix": "The desk's work instruction changed, not the build: a note with two reasons goes to a person before the assistant sees it",
+   "incident_id": "INC-220001",
+   "issue_id": "FND-220001",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "severity": "critical",
+   "status": "resolved",
+   "text": "The assistant suggested a wrong reason for three disputes, and three customers got the wrong letter"
+  },
+  {
+   "about": "AST-220006",
+   "cause": "Nobody owned the answers",
+   "fix": "The answers go away with the bot",
+   "incident_id": null,
+   "issue_id": "FND-220002",
+   "origin": "synthetic",
+   "scenario_id": "SCN-FY27-BASE",
+   "severity": "minor",
+   "status": "resolved",
+   "text": "Two answers of the bot are out of date"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 22
+}

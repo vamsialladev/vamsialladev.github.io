@@ -1,0 +1,139 @@
+{
+ "record_type": "decisions",
+ "records": [
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Refuse it and keep 1.1.0",
+     "reason": "It got 2 of 10 large refunds wrong, and the floor is 95%."
+    },
+    {
+     "chosen": false,
+     "name": "Authorize it, because the average is better",
+     "reason": "98 of 100 against 96 of 100 hides where the errors are."
+    },
+    {
+     "chosen": false,
+     "name": "Authorize it and let a person catch the errors",
+     "reason": "A person does approve every refund. Nobody has measured how many wrong ones a reviewer misses."
+    }
+   ],
+   "appeal_owner": "AI governance committee (simulated)",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approver": "Model risk officer (simulated)",
+   "customer_impact": "Customers with large disputes keep the version that got those cases right.",
+   "decision_id": "DEC-290001",
+   "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
+   "dissent": "The engineering lead says that a person approves every refund, so the errors would be caught. The answer: that share was never measured.",
+   "evidence_ids": [
+    "EV-290001",
+    "EV-290002",
+    "EV-290003",
+    "EV-290004",
+    "EV-290005"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Payments operations manager (simulated)",
+   "question": "Should the bank authorize the cheaper version 1.2.0?",
+   "rationale": "It is right on 98 of 100 cases, and today's version on 96 of 100. On the critical ones it is 8 of 10 against 10 of 10. It costs 40% less an attempt, which is $16.00 on these cases. The two wrong refunds add up to $8,699.30, before a person catches them. All of these figures are made up.",
+   "recommendation": "Do not authorize version 1.2.0.",
+   "recommender": "the AI assistant that drafted it",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "Not authorized, so there is nothing to roll back. To reopen: a new sealed set that nobody has scored; at least 73 critical cases; no critical failure; a rule that is frozen before the run.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 29,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Allow it, with the limit written on the verdict",
+     "reason": "It meets both floors of the frozen rule, and a person decides every dispute."
+    },
+    {
+     "chosen": false,
+     "name": "Stop it until 73 critical cases exist",
+     "reason": "The rule was frozen without that condition. Changing it after the result would be the wrong order."
+    },
+    {
+     "chosen": false,
+     "name": "Allow it and say nothing about the ten cases",
+     "reason": "10 of 10 looks like proof, and it is not."
+    }
+   ],
+   "appeal_owner": "AI governance committee (simulated)",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approver": "Model risk officer (simulated)",
+   "customer_impact": "Nothing changes. A person decides every dispute.",
+   "decision_id": "DEC-290002",
+   "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
+   "dissent": "The audit lead would stop it now. The answer: that is a new rule, and it should be frozen before the next run, not after this one.",
+   "evidence_ids": [
+    "EV-290001",
+    "EV-290002"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Payments operations manager (simulated)",
+   "question": "May version 1.1.0 stay allowed on ten critical cases?",
+   "rationale": "10 of 10 meets the floor as a count. The 95% interval still starts at 72.2%. It takes 73 cases without a failure before the interval clears 95%. The next version has to bring them.",
+   "recommendation": "Keep version 1.1.0 allowed until the review, and collect more critical cases.",
+   "recommender": "the AI assistant that drafted it",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "One critical failure in new cases, a change of the build, or the end date of the verdict.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 29,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Mark it invalid, keep it, replace the faulty cases and score once more",
+     "reason": "The mistake stays visible, and the new result rests on clean cases."
+    },
+    {
+     "chosen": false,
+     "name": "Leave the seven cases out and count the rest",
+     "reason": "The groups would change size after the result was known."
+    },
+    {
+     "chosen": false,
+     "name": "Delete the first report",
+     "reason": "Nobody could see that the check found something."
+    }
+   ],
+   "appeal_owner": "AI governance committee (simulated)",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approver": "Model risk officer (simulated)",
+   "customer_impact": "None. No version was allowed on the first result.",
+   "decision_id": "DEC-290003",
+   "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
+   "dissent": "The engineering lead wanted to keep the first result, because seven cases change little. The answer: that is easy to say once you know the result.",
+   "evidence_ids": [
+    "EV-290006",
+    "EV-290007"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Payments operations manager (simulated)",
+   "question": "What happens to a result when its test cases overlap?",
+   "rationale": "7 of 100 cases overlapped: 4 with development and 3 were repeats. The report on them is unchanged and marked invalid. The new set has 0 overlaps.",
+   "recommendation": "Invalidate, keep, rebuild and score again.",
+   "recommender": "the AI assistant that drafted it",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "If the new set turns out to overlap as well, its verdicts stop counting in the same way.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 29,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 29
+}
