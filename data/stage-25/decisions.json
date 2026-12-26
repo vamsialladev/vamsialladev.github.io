@@ -1,0 +1,208 @@
+{
+ "record_type": "decisions",
+ "records": [
+  {
+   "adopted_by": "u-etec-director",
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Fund 39 positions, hired in waves",
+     "reason": "It costs $9,366,000 in a full year and $6,801,000 this year, inside the $9,500,000 full-year ceiling."
+    },
+    {
+     "chosen": false,
+     "name": "Fund 40 positions",
+     "reason": "It costs $9,560,000 in a full year and $6,852,500 this year. The full year is $60,000 over the $9,500,000 ceiling. The 40th seat changed an objective in 0 of 12 cases."
+    },
+    {
+     "chosen": false,
+     "name": "Fund 20 positions and stop",
+     "reason": "It costs $5,680,000 in a full year and $5,300,000 this year, and it keeps the same dates for the listed work. It leaves little margin: if objectives take 10% more work, that needs 24 seats."
+    },
+    {
+     "chosen": false,
+     "name": "Stay at 12",
+     "reason": "It costs $4,128,000 in a full year and $4,128,000 this year. These move: OBJ-05 to Q3, OBJ-06 to after FY2027, OBJ-07 to after FY2027, OBJ-08 to after FY2027."
+    },
+    {
+     "chosen": false,
+     "name": "Cut vendor spending to pay for the 40th seat",
+     "reason": "Nobody has found the cuts yet."
+    }
+   ],
+   "appeal_owner": "CTO (simulated)",
+   "approver": "CFO (simulated)",
+   "conditions": [
+    "The first wave goes ahead once the plan is approved",
+    "Each later wave needs an owner and named work for its seats, reviewed a month before it starts"
+   ],
+   "decided_at": null,
+   "decided_by": null,
+   "decision_id": "DEC-250001",
+   "decision_reason": null,
+   "dissent": "The CTO wanted all 40, because the overrun is small. Answer: the reserve is not a hiring fund. The 40th seat can come back when vendor spending falls.",
+   "evidence_ids": [
+    "EV-250001",
+    "EV-250002",
+    "EV-250006",
+    "EV-250005"
+   ],
+   "expiry": "2027-07-01T00:00:00Z",
+   "operator": "Engineering operations lead (simulated)",
+   "plan_id": "PLN-250001",
+   "proposed_by": [
+    "u-etec-director"
+   ],
+   "question": "How many positions do we fund, and how fast?",
+   "rationale": "The ceiling limits the full-year cost, because every seat must still be paid for next year. This year's lower cost is not room for one more seat. 39 is the most this plan may fund, not what the listed work needs: in the fourth quarter 259 of 345 engineer-weeks have no work assigned.",
+   "recommendation": "Fund up to 39 positions in waves: 9 on 1 April, then 9 on 1 July, then 9 on 1 October. Release each wave after the first only for named work.",
+   "recommender": "Director of AI Engineering (simulated)",
+   "review_date": "2027-04-01",
+   "rollback_trigger": "The full-year cost passes the ceiling, or a vendor price rises. Stop the next wave.",
+   "status": "proposed",
+   "supersedes": null,
+   "version": 1
+  },
+  {
+   "adopted_by": "u-etec-director",
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Keep every critical test, delay other work in a fixed order, and agree QA help in advance",
+     "reason": "The three critical tests stay in their quarter. Work that moves: OBJ-05 to Q3, OBJ-06 to after FY2027, OBJ-07 to after FY2027, OBJ-08 to after FY2027."
+    },
+    {
+     "chosen": false,
+     "name": "Cut test time to keep the dates",
+     "reason": "The critical tests protect guest balances. They are not spare capacity."
+    },
+    {
+     "chosen": false,
+     "name": "Keep every date and work longer hours",
+     "reason": "The plan would depend on overtime. That hides the shortage and wears people out."
+    }
+   ],
+   "appeal_owner": "HR partner (simulated)",
+   "approver": "CTO (simulated)",
+   "conditions": [
+    "QA help is agreed before the freeze starts",
+    "Retraining is offered, never assigned",
+    "Training counts only after proficiency is shown"
+   ],
+   "decided_at": null,
+   "decided_by": null,
+   "decision_id": "DEC-250002",
+   "decision_reason": null,
+   "dissent": "The HR partner did not want anybody retrained without a choice. Answer: the person in the seat may decline, and the plan then uses the slower dates.",
+   "evidence_ids": [
+    "EV-250003",
+    "EV-250004",
+    "EV-250005"
+   ],
+   "expiry": "2027-07-01T00:00:00Z",
+   "operator": "Engineering operations lead (simulated)",
+   "plan_id": "PLN-250001",
+   "proposed_by": [
+    "u-etec-director"
+   ],
+   "question": "What do we do if hiring freezes at 12, or two senior engineers leave?",
+   "rationale": "In a freeze, the critical tests need 12 QA weeks in the second quarter, and 12 are free. If work takes 20% longer, the outside help they need is: OBJ-03: 2.4 QA weeks. The price of help is not known.",
+   "recommendation": "Keep the critical tests. Move the rest in order. Offer one data seat backend training, by choice. If it works, wave 2 of the migration finishes in Q4 instead of after FY2027.",
+   "recommender": "Director of AI Engineering (simulated)",
+   "review_date": "2027-04-01",
+   "rollback_trigger": "A critical test is short of people, or the freeze ends. Work out the plan again.",
+   "status": "proposed",
+   "supersedes": null,
+   "version": 1
+  },
+  {
+   "adopted_by": "u-etec-director",
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Name an owner and a different backup for all five now",
+     "reason": "The identity service started with no backup. One departure would have left it with nobody."
+    },
+    {
+     "chosen": false,
+     "name": "Name backups only when somebody resigns",
+     "reason": "A handover after the resignation has no time for a succession exercise."
+    }
+   ],
+   "appeal_owner": "HR partner (simulated)",
+   "approver": "CTO (simulated)",
+   "decided_at": "2027-01-04T09:02:00Z",
+   "decided_by": "u-etec-cto",
+   "decision_id": "DEC-250003",
+   "decision_reason": "All five services have two different seats",
+   "dissent": "The platform lead worries that backup work lands on the same few seats. Answer: a seat owns at most one service and backs up at most two.",
+   "evidence_ids": [
+    "EV-250007"
+   ],
+   "expiry": "2027-07-01T00:00:00Z",
+   "operator": "Service owners (simulated)",
+   "plan_id": "PLN-250001",
+   "proposed_by": [
+    "u-etec-director",
+    "u-etec-ops"
+   ],
+   "question": "Who owns each critical service, and who backs it up?",
+   "rationale": "Being named is not being ready. A backup is ready only after running the service without the owner.",
+   "recommendation": "Approve the named owners and backups, and run a succession exercise for each backup.",
+   "recommender": "Engineering operations lead (simulated)",
+   "review_date": "2027-04-01",
+   "rollback_trigger": "An owner or a backup leaves or changes role.",
+   "status": "approved",
+   "supersedes": "DEC-250003@v1",
+   "version": 2
+  },
+  {
+   "adopted_by": "u-etec-director",
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "A separate budget line and a 100-day plan",
+     "reason": "With our plan the cost is $21,006,000 in a full year and $12,741,000 this year, against a ceiling of $9,500,000."
+    },
+    {
+     "chosen": false,
+     "name": "Take them into the current budget",
+     "reason": "It does not fit, in a full year or this year."
+    },
+    {
+     "chosen": false,
+     "name": "Leave the team as it is",
+     "reason": "1 of its 3 critical services has no instructions, so nobody else could run it."
+    }
+   ],
+   "appeal_owner": "HR partner (simulated)",
+   "approver": "CTO (simulated)",
+   "decided_at": null,
+   "decided_by": null,
+   "decision_id": "DEC-250004",
+   "decision_reason": null,
+   "dissent": "The finance partner says the outside-advice figures rest on nothing. Agreed: ask for quotes before the line is approved.",
+   "evidence_ids": [
+    "EV-250008",
+    "EV-250009"
+   ],
+   "expiry": "2027-07-01T00:00:00Z",
+   "operator": "Integration lead (simulated)",
+   "plan_id": "PLN-250001",
+   "proposed_by": [
+    "u-etec-director"
+   ],
+   "question": "How do we bring in 60 acquired engineers?",
+   "rationale": "Continuity comes first: owners, backups and the missing instructions, before any change of structure.",
+   "recommendation": "Approve a separate line. Plan $414,000 to $2,334,000 for the one-time integration, with $1,167,000 in the middle.",
+   "recommender": "Director of AI Engineering (simulated)",
+   "review_date": "2027-04-01",
+   "rollback_trigger": "Spending passes the high figure, or a service fails its day-100 recovery drill.",
+   "status": "proposed",
+   "supersedes": null,
+   "version": 1
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 25
+}
