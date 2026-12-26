@@ -1,0 +1,1897 @@
+{
+ "inputs": "synthetic · unverified (assumption)",
+ "label": "synthetic · projected",
+ "plans": {
+  "freeze": {
+   "cover_needed": {},
+   "label": "synthetic · projected",
+   "moved": {
+    "OBJ-05": 3,
+    "OBJ-06": "after FY2027",
+    "OBJ-07": "after FY2027",
+    "OBJ-08": "after FY2027"
+   },
+   "objectives": [
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-12",
+     "missing_weeks": {},
+     "name": "Release tests for every model change",
+     "needs": null,
+     "objective_id": "OBJ-01",
+     "owner_seat": "POS-11",
+     "planned_quarter": 1,
+     "protected": true,
+     "quality_measure": "Every model change in the quarter has a saved test result",
+     "quarter": 1,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "platform": 4,
+      "qa": 10
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {},
+     "name": "Recovery drill for each critical service",
+     "needs": null,
+     "objective_id": "OBJ-02",
+     "owner_seat": "POS-02",
+     "planned_quarter": 2,
+     "protected": true,
+     "quality_measure": "5 of 5 services restored by their backup",
+     "quarter": 2,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "platform": 8,
+      "qa": 8
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-12",
+     "missing_weeks": {},
+     "name": "Loyalty parity tests",
+     "needs": null,
+     "objective_id": "OBJ-03",
+     "owner_seat": "POS-10",
+     "planned_quarter": 2,
+     "protected": true,
+     "quality_measure": "At least 100 fixed transactions with the same result in both systems",
+     "quarter": 2,
+     "reason": null,
+     "restart_condition": null,
+     "stage": 26,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-08",
+     "missing_weeks": {},
+     "name": "Knowledge search for two more divisions",
+     "needs": null,
+     "objective_id": "OBJ-04",
+     "owner_seat": "POS-07",
+     "planned_quarter": 1,
+     "protected": false,
+     "quality_measure": "Answers cite a source the reader may open",
+     "quarter": 1,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 6,
+      "data": 12
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {
+      "platform": 2,
+      "qa": 6
+     },
+     "name": "Loyalty migration, wave 1",
+     "needs": "OBJ-03",
+     "objective_id": "OBJ-05",
+     "owner_seat": "POS-03",
+     "planned_quarter": 2,
+     "protected": false,
+     "quality_measure": "No difference in balances after the shadow run",
+     "quarter": 3,
+     "reason": "Moved because it needed 2 more platform engineer-weeks and 6 more QA engineer-weeks",
+     "restart_condition": null,
+     "stage": 26,
+     "status": "moved",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {
+      "backend": 6
+     },
+     "name": "Loyalty migration, wave 2",
+     "needs": "OBJ-05",
+     "objective_id": "OBJ-06",
+     "owner_seat": "POS-03",
+     "planned_quarter": 3,
+     "protected": false,
+     "quality_measure": "No difference in balances, and a rollback that was tried",
+     "quarter": "after FY2027",
+     "reason": "Moved because it needed 6 more backend engineer-weeks",
+     "restart_condition": "Restart when 6 more backend engineer-weeks are free in one quarter",
+     "stage": 26,
+     "status": "later",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-06",
+     "missing_weeks": {
+      "ml": 10
+     },
+     "name": "Demand forecasting assistant",
+     "needs": null,
+     "objective_id": "OBJ-07",
+     "owner_seat": "POS-05",
+     "planned_quarter": 3,
+     "protected": false,
+     "quality_measure": "Beats a plain seasonal baseline on later data",
+     "quarter": "after FY2027",
+     "reason": "Moved because it needed 10 more machine learning engineer-weeks",
+     "restart_condition": "Restart when 10 more machine learning engineer-weeks are free in one quarter",
+     "stage": null,
+     "status": "later",
+     "weeks_by_skill": {
+      "data": 12,
+      "ml": 30,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-02",
+     "missing_weeks": {
+      "backend": 6,
+      "platform": 6
+     },
+     "name": "Self-service developer platform",
+     "needs": null,
+     "objective_id": "OBJ-08",
+     "owner_seat": "POS-01",
+     "planned_quarter": 4,
+     "protected": false,
+     "quality_measure": "A team can deploy without a platform ticket",
+     "quarter": "after FY2027",
+     "reason": "Moved because it needed 6 more platform engineer-weeks and 6 more backend engineer-weeks",
+     "restart_condition": "Restart when 6 more platform engineer-weeks and 6 more backend engineer-weeks are free in one quarter",
+     "stage": null,
+     "status": "later",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 30
+     }
+    }
+   ],
+   "quarters": [
+    {
+     "quarter": 1,
+     "skills": {
+      "backend": {
+       "committed_weeks": 6,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 12,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 40,
+       "protected_test_weeks": 4,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 0,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 10,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 2,
+     "skills": {
+      "backend": {
+       "committed_weeks": 0,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 6,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 0,
+       "free_weeks": 16,
+       "gross_weeks": 40,
+       "protected_test_weeks": 8,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 0,
+       "free_weeks": 0,
+       "gross_weeks": 20,
+       "protected_test_weeks": 12,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 3,
+     "skills": {
+      "backend": {
+       "committed_weeks": 8,
+       "free_weeks": 6,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 18,
+       "free_weeks": 6,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 6,
+       "free_weeks": 6,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 4,
+     "skills": {
+      "backend": {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 0,
+       "free_weeks": 24,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 0,
+       "free_weeks": 12,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    }
+   ],
+   "services_short": [],
+   "standby": {
+    "OBJ-03": {
+     "qa": 2.4
+    }
+   },
+   "standby_pct": 20
+  },
+  "freeze_taught": {
+   "cover_needed": {},
+   "label": "synthetic · projected",
+   "moved": {
+    "OBJ-05": 3,
+    "OBJ-06": 4,
+    "OBJ-07": "after FY2027",
+    "OBJ-08": "after FY2027"
+   },
+   "objectives": [
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-12",
+     "missing_weeks": {},
+     "name": "Release tests for every model change",
+     "needs": null,
+     "objective_id": "OBJ-01",
+     "owner_seat": "POS-11",
+     "planned_quarter": 1,
+     "protected": true,
+     "quality_measure": "Every model change in the quarter has a saved test result",
+     "quarter": 1,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "platform": 4,
+      "qa": 10
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {},
+     "name": "Recovery drill for each critical service",
+     "needs": null,
+     "objective_id": "OBJ-02",
+     "owner_seat": "POS-02",
+     "planned_quarter": 2,
+     "protected": true,
+     "quality_measure": "5 of 5 services restored by their backup",
+     "quarter": 2,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "platform": 8,
+      "qa": 8
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-12",
+     "missing_weeks": {},
+     "name": "Loyalty parity tests",
+     "needs": null,
+     "objective_id": "OBJ-03",
+     "owner_seat": "POS-10",
+     "planned_quarter": 2,
+     "protected": true,
+     "quality_measure": "At least 100 fixed transactions with the same result in both systems",
+     "quarter": 2,
+     "reason": null,
+     "restart_condition": null,
+     "stage": 26,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-08",
+     "missing_weeks": {},
+     "name": "Knowledge search for two more divisions",
+     "needs": null,
+     "objective_id": "OBJ-04",
+     "owner_seat": "POS-07",
+     "planned_quarter": 1,
+     "protected": false,
+     "quality_measure": "Answers cite a source the reader may open",
+     "quarter": 1,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 6,
+      "data": 12
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {
+      "platform": 2,
+      "qa": 6
+     },
+     "name": "Loyalty migration, wave 1",
+     "needs": "OBJ-03",
+     "objective_id": "OBJ-05",
+     "owner_seat": "POS-03",
+     "planned_quarter": 2,
+     "protected": false,
+     "quality_measure": "No difference in balances after the shadow run",
+     "quarter": 3,
+     "reason": "Moved because it needed 2 more platform engineer-weeks and 6 more QA engineer-weeks",
+     "restart_condition": null,
+     "stage": 26,
+     "status": "moved",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {
+      "backend": 14,
+      "platform": 10,
+      "qa": 6
+     },
+     "name": "Loyalty migration, wave 2",
+     "needs": "OBJ-05",
+     "objective_id": "OBJ-06",
+     "owner_seat": "POS-03",
+     "planned_quarter": 3,
+     "protected": false,
+     "quality_measure": "No difference in balances, and a rollback that was tried",
+     "quarter": 4,
+     "reason": "Moved because OBJ-05 was not finished in an earlier quarter; and it needed 10 more platform engineer-weeks and 14 more backend engineer-weeks and 6 more QA engineer-weeks",
+     "restart_condition": null,
+     "stage": 26,
+     "status": "moved",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-06",
+     "missing_weeks": {
+      "data": 8,
+      "ml": 10,
+      "qa": 6
+     },
+     "name": "Demand forecasting assistant",
+     "needs": null,
+     "objective_id": "OBJ-07",
+     "owner_seat": "POS-05",
+     "planned_quarter": 3,
+     "protected": false,
+     "quality_measure": "Beats a plain seasonal baseline on later data",
+     "quarter": "after FY2027",
+     "reason": "Moved because it needed 10 more machine learning engineer-weeks and 8 more data engineer-weeks and 6 more QA engineer-weeks",
+     "restart_condition": "Restart when 10 more machine learning engineer-weeks and 8 more data engineer-weeks and 6 more QA engineer-weeks are free in one quarter",
+     "stage": null,
+     "status": "later",
+     "weeks_by_skill": {
+      "data": 12,
+      "ml": 30,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-02",
+     "missing_weeks": {
+      "backend": 16,
+      "platform": 22
+     },
+     "name": "Self-service developer platform",
+     "needs": null,
+     "objective_id": "OBJ-08",
+     "owner_seat": "POS-01",
+     "planned_quarter": 4,
+     "protected": false,
+     "quality_measure": "A team can deploy without a platform ticket",
+     "quarter": "after FY2027",
+     "reason": "Moved because it needed 22 more platform engineer-weeks and 16 more backend engineer-weeks",
+     "restart_condition": "Restart when 22 more platform engineer-weeks and 16 more backend engineer-weeks are free in one quarter",
+     "stage": null,
+     "status": "later",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 30
+     }
+    }
+   ],
+   "quarters": [
+    {
+     "quarter": 1,
+     "skills": {
+      "backend": {
+       "committed_weeks": 6,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 12,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 40,
+       "protected_test_weeks": 4,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 0,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 10,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 2,
+     "skills": {
+      "backend": {
+       "committed_weeks": 0,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 6,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 0,
+       "free_weeks": 16,
+       "gross_weeks": 40,
+       "protected_test_weeks": 8,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 0,
+       "free_weeks": 0,
+       "gross_weeks": 20,
+       "protected_test_weeks": 12,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 3,
+     "skills": {
+      "backend": {
+       "committed_weeks": 8,
+       "free_weeks": 6,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 0,
+       "free_weeks": 9,
+       "gross_weeks": 15,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 18,
+       "free_weeks": 6,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 6,
+       "free_weeks": 6,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 4,
+     "skills": {
+      "backend": {
+       "committed_weeks": 20,
+       "free_weeks": 4,
+       "gross_weeks": 30,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 0,
+       "free_weeks": 4,
+       "gross_weeks": 10,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 16,
+       "free_weeks": 8,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 12,
+       "free_weeks": 0,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    }
+   ],
+   "services_short": [],
+   "standby": {
+    "OBJ-03": {
+     "qa": 2.4
+    }
+   },
+   "standby_pct": 20
+  },
+  "fund": {
+   "cover_needed": {},
+   "label": "synthetic · projected",
+   "moved": {},
+   "objectives": [
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-12",
+     "missing_weeks": {},
+     "name": "Release tests for every model change",
+     "needs": null,
+     "objective_id": "OBJ-01",
+     "owner_seat": "POS-11",
+     "planned_quarter": 1,
+     "protected": true,
+     "quality_measure": "Every model change in the quarter has a saved test result",
+     "quarter": 1,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "platform": 4,
+      "qa": 10
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {},
+     "name": "Recovery drill for each critical service",
+     "needs": null,
+     "objective_id": "OBJ-02",
+     "owner_seat": "POS-02",
+     "planned_quarter": 2,
+     "protected": true,
+     "quality_measure": "5 of 5 services restored by their backup",
+     "quarter": 2,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "platform": 8,
+      "qa": 8
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-12",
+     "missing_weeks": {},
+     "name": "Loyalty parity tests",
+     "needs": null,
+     "objective_id": "OBJ-03",
+     "owner_seat": "POS-10",
+     "planned_quarter": 2,
+     "protected": true,
+     "quality_measure": "At least 100 fixed transactions with the same result in both systems",
+     "quarter": 2,
+     "reason": null,
+     "restart_condition": null,
+     "stage": 26,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-08",
+     "missing_weeks": {},
+     "name": "Knowledge search for two more divisions",
+     "needs": null,
+     "objective_id": "OBJ-04",
+     "owner_seat": "POS-07",
+     "planned_quarter": 1,
+     "protected": false,
+     "quality_measure": "Answers cite a source the reader may open",
+     "quarter": 1,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 6,
+      "data": 12
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {},
+     "name": "Loyalty migration, wave 1",
+     "needs": "OBJ-03",
+     "objective_id": "OBJ-05",
+     "owner_seat": "POS-03",
+     "planned_quarter": 2,
+     "protected": false,
+     "quality_measure": "No difference in balances after the shadow run",
+     "quarter": 2,
+     "reason": null,
+     "restart_condition": null,
+     "stage": 26,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {},
+     "name": "Loyalty migration, wave 2",
+     "needs": "OBJ-05",
+     "objective_id": "OBJ-06",
+     "owner_seat": "POS-03",
+     "planned_quarter": 3,
+     "protected": false,
+     "quality_measure": "No difference in balances, and a rollback that was tried",
+     "quarter": 3,
+     "reason": null,
+     "restart_condition": null,
+     "stage": 26,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-06",
+     "missing_weeks": {},
+     "name": "Demand forecasting assistant",
+     "needs": null,
+     "objective_id": "OBJ-07",
+     "owner_seat": "POS-05",
+     "planned_quarter": 3,
+     "protected": false,
+     "quality_measure": "Beats a plain seasonal baseline on later data",
+     "quarter": 3,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "data": 12,
+      "ml": 30,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-02",
+     "missing_weeks": {},
+     "name": "Self-service developer platform",
+     "needs": null,
+     "objective_id": "OBJ-08",
+     "owner_seat": "POS-01",
+     "planned_quarter": 4,
+     "protected": false,
+     "quality_measure": "A team can deploy without a platform ticket",
+     "quarter": 4,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 30
+     }
+    }
+   ],
+   "quarters": [
+    {
+     "quarter": 1,
+     "skills": {
+      "backend": {
+       "committed_weeks": 6,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 12,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 40,
+       "protected_test_weeks": 4,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 0,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 10,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 2,
+     "skills": {
+      "backend": {
+       "committed_weeks": 8,
+       "free_weeks": 5,
+       "gross_weeks": 25,
+       "protected_test_weeks": 6,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 0,
+       "free_weeks": 19,
+       "gross_weeks": 25,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 25,
+       "gross_weeks": 25,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 18,
+       "free_weeks": 13,
+       "gross_weeks": 55,
+       "protected_test_weeks": 8,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 6,
+       "free_weeks": 9,
+       "gross_weeks": 35,
+       "protected_test_weeks": 12,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 3,
+     "skills": {
+      "backend": {
+       "committed_weeks": 20,
+       "free_weeks": 14,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 12,
+       "free_weeks": 22,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 30,
+       "free_weeks": 10,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 16,
+       "free_weeks": 48,
+       "gross_weeks": 80,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 18,
+       "free_weeks": 29,
+       "gross_weeks": 55,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 4,
+     "skills": {
+      "backend": {
+       "committed_weeks": 20,
+       "free_weeks": 39,
+       "gross_weeks": 65,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 0,
+       "free_weeks": 54,
+       "gross_weeks": 60,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 65,
+       "gross_weeks": 65,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 30,
+       "free_weeks": 49,
+       "gross_weeks": 95,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 0,
+       "free_weeks": 52,
+       "gross_weeks": 60,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    }
+   ],
+   "services_short": [],
+   "standby": {},
+   "standby_pct": 20
+  },
+  "two_leave": {
+   "cover_needed": {},
+   "label": "synthetic · projected",
+   "moved": {
+    "OBJ-05": 3,
+    "OBJ-06": 4
+   },
+   "objectives": [
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-12",
+     "missing_weeks": {},
+     "name": "Release tests for every model change",
+     "needs": null,
+     "objective_id": "OBJ-01",
+     "owner_seat": "POS-11",
+     "planned_quarter": 1,
+     "protected": true,
+     "quality_measure": "Every model change in the quarter has a saved test result",
+     "quarter": 1,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "platform": 4,
+      "qa": 10
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {},
+     "name": "Recovery drill for each critical service",
+     "needs": null,
+     "objective_id": "OBJ-02",
+     "owner_seat": "POS-02",
+     "planned_quarter": 2,
+     "protected": true,
+     "quality_measure": "5 of 5 services restored by their backup",
+     "quarter": 2,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "platform": 8,
+      "qa": 8
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-12",
+     "missing_weeks": {},
+     "name": "Loyalty parity tests",
+     "needs": null,
+     "objective_id": "OBJ-03",
+     "owner_seat": "POS-10",
+     "planned_quarter": 2,
+     "protected": true,
+     "quality_measure": "At least 100 fixed transactions with the same result in both systems",
+     "quarter": 2,
+     "reason": null,
+     "restart_condition": null,
+     "stage": 26,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-08",
+     "missing_weeks": {},
+     "name": "Knowledge search for two more divisions",
+     "needs": null,
+     "objective_id": "OBJ-04",
+     "owner_seat": "POS-07",
+     "planned_quarter": 1,
+     "protected": false,
+     "quality_measure": "Answers cite a source the reader may open",
+     "quarter": 1,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 6,
+      "data": 12
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {
+      "backend": 5
+     },
+     "name": "Loyalty migration, wave 1",
+     "needs": "OBJ-03",
+     "objective_id": "OBJ-05",
+     "owner_seat": "POS-03",
+     "planned_quarter": 2,
+     "protected": false,
+     "quality_measure": "No difference in balances after the shadow run",
+     "quarter": 3,
+     "reason": "Moved because it needed 5 more backend engineer-weeks",
+     "restart_condition": null,
+     "stage": 26,
+     "status": "moved",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {},
+     "name": "Loyalty migration, wave 2",
+     "needs": "OBJ-05",
+     "objective_id": "OBJ-06",
+     "owner_seat": "POS-03",
+     "planned_quarter": 3,
+     "protected": false,
+     "quality_measure": "No difference in balances, and a rollback that was tried",
+     "quarter": 4,
+     "reason": "Moved because OBJ-05 was not finished in an earlier quarter",
+     "restart_condition": null,
+     "stage": 26,
+     "status": "moved",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-06",
+     "missing_weeks": {},
+     "name": "Demand forecasting assistant",
+     "needs": null,
+     "objective_id": "OBJ-07",
+     "owner_seat": "POS-05",
+     "planned_quarter": 3,
+     "protected": false,
+     "quality_measure": "Beats a plain seasonal baseline on later data",
+     "quarter": 3,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "data": 12,
+      "ml": 30,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-02",
+     "missing_weeks": {},
+     "name": "Self-service developer platform",
+     "needs": null,
+     "objective_id": "OBJ-08",
+     "owner_seat": "POS-01",
+     "planned_quarter": 4,
+     "protected": false,
+     "quality_measure": "A team can deploy without a platform ticket",
+     "quarter": 4,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 30
+     }
+    }
+   ],
+   "quarters": [
+    {
+     "quarter": 1,
+     "skills": {
+      "backend": {
+       "committed_weeks": 6,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 12,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 40,
+       "protected_test_weeks": 4,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 0,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 10,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 2,
+     "skills": {
+      "backend": {
+       "committed_weeks": 0,
+       "free_weeks": 3,
+       "gross_weeks": 15,
+       "protected_test_weeks": 6,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 0,
+       "free_weeks": 19,
+       "gross_weeks": 25,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 25,
+       "gross_weeks": 25,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 0,
+       "free_weeks": 21,
+       "gross_weeks": 45,
+       "protected_test_weeks": 8,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 0,
+       "free_weeks": 15,
+       "gross_weeks": 35,
+       "protected_test_weeks": 12,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 3,
+     "skills": {
+      "backend": {
+       "committed_weeks": 8,
+       "free_weeks": 21,
+       "gross_weeks": 35,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 12,
+       "free_weeks": 22,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 30,
+       "free_weeks": 10,
+       "gross_weeks": 40,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 18,
+       "free_weeks": 41,
+       "gross_weeks": 75,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 12,
+       "free_weeks": 35,
+       "gross_weeks": 55,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 4,
+     "skills": {
+      "backend": {
+       "committed_weeks": 40,
+       "free_weeks": 19,
+       "gross_weeks": 65,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 0,
+       "free_weeks": 54,
+       "gross_weeks": 60,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 65,
+       "gross_weeks": 65,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 46,
+       "free_weeks": 33,
+       "gross_weeks": 95,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 12,
+       "free_weeks": 40,
+       "gross_weeks": 60,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    }
+   ],
+   "services_short": [],
+   "standby": {},
+   "standby_pct": 20
+  },
+  "two_leave_in_a_freeze": {
+   "cover_needed": {
+    "OBJ-03": {
+     "backend": 2
+    }
+   },
+   "label": "synthetic · projected",
+   "moved": {
+    "OBJ-05": "after FY2027",
+    "OBJ-06": "after FY2027",
+    "OBJ-07": "after FY2027",
+    "OBJ-08": "after FY2027"
+   },
+   "objectives": [
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-12",
+     "missing_weeks": {},
+     "name": "Release tests for every model change",
+     "needs": null,
+     "objective_id": "OBJ-01",
+     "owner_seat": "POS-11",
+     "planned_quarter": 1,
+     "protected": true,
+     "quality_measure": "Every model change in the quarter has a saved test result",
+     "quarter": 1,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "platform": 4,
+      "qa": 10
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {},
+     "name": "Recovery drill for each critical service",
+     "needs": null,
+     "objective_id": "OBJ-02",
+     "owner_seat": "POS-02",
+     "planned_quarter": 2,
+     "protected": true,
+     "quality_measure": "5 of 5 services restored by their backup",
+     "quarter": 2,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "platform": 8,
+      "qa": 8
+     }
+    },
+    {
+     "cover_needed": {
+      "backend": 2
+     },
+     "deputy_seat": "POS-12",
+     "missing_weeks": {},
+     "name": "Loyalty parity tests",
+     "needs": null,
+     "objective_id": "OBJ-03",
+     "owner_seat": "POS-10",
+     "planned_quarter": 2,
+     "protected": true,
+     "quality_measure": "At least 100 fixed transactions with the same result in both systems",
+     "quarter": 2,
+     "reason": null,
+     "restart_condition": null,
+     "stage": 26,
+     "status": "needs_cover",
+     "weeks_by_skill": {
+      "backend": 6,
+      "qa": 4
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-08",
+     "missing_weeks": {},
+     "name": "Knowledge search for two more divisions",
+     "needs": null,
+     "objective_id": "OBJ-04",
+     "owner_seat": "POS-07",
+     "planned_quarter": 1,
+     "protected": false,
+     "quality_measure": "Answers cite a source the reader may open",
+     "quarter": 1,
+     "reason": null,
+     "restart_condition": null,
+     "stage": null,
+     "status": "kept",
+     "weeks_by_skill": {
+      "backend": 6,
+      "data": 12
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {
+      "backend": 4,
+      "platform": 4
+     },
+     "name": "Loyalty migration, wave 1",
+     "needs": "OBJ-03",
+     "objective_id": "OBJ-05",
+     "owner_seat": "POS-03",
+     "planned_quarter": 2,
+     "protected": false,
+     "quality_measure": "No difference in balances after the shadow run",
+     "quarter": "after FY2027",
+     "reason": "Moved because it needed 4 more platform engineer-weeks and 4 more backend engineer-weeks",
+     "restart_condition": "Restart when 4 more platform engineer-weeks and 4 more backend engineer-weeks are free in one quarter",
+     "stage": 26,
+     "status": "later",
+     "weeks_by_skill": {
+      "backend": 8,
+      "platform": 18,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-04",
+     "missing_weeks": {
+      "backend": 16,
+      "platform": 2
+     },
+     "name": "Loyalty migration, wave 2",
+     "needs": "OBJ-05",
+     "objective_id": "OBJ-06",
+     "owner_seat": "POS-03",
+     "planned_quarter": 3,
+     "protected": false,
+     "quality_measure": "No difference in balances, and a rollback that was tried",
+     "quarter": "after FY2027",
+     "reason": "Moved because OBJ-05 was not finished in an earlier quarter; and it needed 2 more platform engineer-weeks and 16 more backend engineer-weeks",
+     "restart_condition": "Restart when OBJ-05 is finished; and 2 more platform engineer-weeks and 16 more backend engineer-weeks are free in one quarter",
+     "stage": 26,
+     "status": "later",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 16,
+      "qa": 12
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-06",
+     "missing_weeks": {
+      "ml": 10
+     },
+     "name": "Demand forecasting assistant",
+     "needs": null,
+     "objective_id": "OBJ-07",
+     "owner_seat": "POS-05",
+     "planned_quarter": 3,
+     "protected": false,
+     "quality_measure": "Beats a plain seasonal baseline on later data",
+     "quarter": "after FY2027",
+     "reason": "Moved because it needed 10 more machine learning engineer-weeks",
+     "restart_condition": "Restart when 10 more machine learning engineer-weeks are free in one quarter",
+     "stage": null,
+     "status": "later",
+     "weeks_by_skill": {
+      "data": 12,
+      "ml": 30,
+      "qa": 6
+     }
+    },
+    {
+     "cover_needed": {},
+     "deputy_seat": "POS-02",
+     "missing_weeks": {
+      "backend": 16,
+      "platform": 16
+     },
+     "name": "Self-service developer platform",
+     "needs": null,
+     "objective_id": "OBJ-08",
+     "owner_seat": "POS-02",
+     "planned_quarter": 4,
+     "protected": false,
+     "quality_measure": "A team can deploy without a platform ticket",
+     "quarter": "after FY2027",
+     "reason": "Moved because it needed 16 more platform engineer-weeks and 16 more backend engineer-weeks",
+     "restart_condition": "Restart when 16 more platform engineer-weeks and 16 more backend engineer-weeks are free in one quarter",
+     "stage": null,
+     "status": "later",
+     "weeks_by_skill": {
+      "backend": 20,
+      "platform": 30
+     }
+    }
+   ],
+   "quarters": [
+    {
+     "quarter": 1,
+     "skills": {
+      "backend": {
+       "committed_weeks": 6,
+       "free_weeks": 8,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 12,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 40,
+       "protected_test_weeks": 4,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 0,
+       "free_weeks": 2,
+       "gross_weeks": 20,
+       "protected_test_weeks": 10,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 2,
+     "skills": {
+      "backend": {
+       "committed_weeks": 0,
+       "free_weeks": 0,
+       "gross_weeks": 10,
+       "protected_test_weeks": 4,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 0,
+       "free_weeks": 6,
+       "gross_weeks": 30,
+       "protected_test_weeks": 8,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 0,
+       "free_weeks": 0,
+       "gross_weeks": 20,
+       "protected_test_weeks": 12,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 3,
+     "skills": {
+      "backend": {
+       "committed_weeks": 0,
+       "free_weeks": 4,
+       "gross_weeks": 10,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 30,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 0,
+       "free_weeks": 12,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    },
+    {
+     "quarter": 4,
+     "skills": {
+      "backend": {
+       "committed_weeks": 0,
+       "free_weeks": 4,
+       "gross_weeks": 10,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "data": {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 6,
+       "service_shortfall_weeks": 0
+      },
+      "ml": {
+       "committed_weeks": 0,
+       "free_weeks": 20,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 0,
+       "service_shortfall_weeks": 0
+      },
+      "platform": {
+       "committed_weeks": 0,
+       "free_weeks": 14,
+       "gross_weeks": 30,
+       "protected_test_weeks": 0,
+       "run_weeks": 16,
+       "service_shortfall_weeks": 0
+      },
+      "qa": {
+       "committed_weeks": 0,
+       "free_weeks": 12,
+       "gross_weeks": 20,
+       "protected_test_weeks": 0,
+       "run_weeks": 8,
+       "service_shortfall_weeks": 0
+      }
+     }
+    }
+   ],
+   "services_short": [],
+   "standby": {
+    "OBJ-03": {
+     "backend": 3.2,
+     "qa": 2.4
+    }
+   },
+   "standby_pct": 20
+  }
+ },
+ "scenario_id": "SCN-FY27-VB69951F1",
+ "stage": 25
+}
