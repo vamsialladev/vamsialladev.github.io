@@ -512,17 +512,25 @@
     {
       "stage": 23,
       "name": "AI Product and Commercial Strategy",
-      "status": "Published",
+      "status": "Live demo",
       "summary": "Should a payment-matching product sell a better model at a premium? Both models earn the same, so the answer is to hold and test.",
-      "delivers": "A product decision with the working software behind it, for a fictional payment-matching product. The better model settles 94% of payments instead of 85% but earns the same $5,250 per 5,000, so the premium launch is on hold. Customers can challenge a match in English or Spanish, and a reviewer who did not make it decides. No AI model is called: the better model is simulated with ordinary code, at an assumed price. Synthetic data and simulated roles. The app runs locally; the code is not published yet.",
+      "delivers": "A product decision with the working software behind it, for a fictional payment-matching product. The better model settles 94% of payments instead of 85% but earns the same $5,250 per 5,000, so the premium launch is on hold. Customers can challenge a match in English or Spanish, and a reviewer who did not make it decides. No AI model is called: the better model is simulated with ordinary code, at an assumed price. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
       "links": [
         {
           "label": "Case study",
           "url": "projects/reconciliation-product.html"
         },
         {
+          "label": "Results Explorer (live)",
+          "url": "https://stage23-ledgerline-explorer.streamlit.app/"
+        },
+        {
           "label": "Watch the demo (2:44, AI-narrated)",
           "url": "projects/reconciliation-product.html#demo"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage23-ledgerline"
         }
       ]
     }
