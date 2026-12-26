@@ -56,7 +56,7 @@
    "expiry": "2027-07-05T00:00:00Z",
    "guardrails": [
     "No refund without a current approval of the exact amount and account. It ends if the records behind it change",
-    "The agent only drafts until a risk officer lets it send, and then stops at $5,000 of refunds a day",
+    "The agent only drafts until a risk officer lets it send, and then stops at $7,000 of refunds a day",
     "Two people at $2,000 or more",
     "One refund per case, checked after every refund against the provider's receipts",
     "Any duplicate, unapproved refund or cross-division read suspends the agent"

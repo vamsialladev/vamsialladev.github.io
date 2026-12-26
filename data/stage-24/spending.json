@@ -30,7 +30,8 @@
      "times": 53
     }
    ],
-   "daily_refund_limit_minor": 500000,
+   "daily_limit_alert": false,
+   "daily_refund_limit_minor": 700000,
    "left_minor": 2607,
    "mode": "drafts_only",
    "name": "Dispute refund agent",
@@ -60,6 +61,7 @@
      "times": 8
     }
    ],
+   "daily_limit_alert": false,
    "daily_refund_limit_minor": 0,
    "left_minor": 840,
    "mode": "drafts_only",
@@ -74,6 +76,7 @@
    "agent_id": "AGT-240003",
    "allowance_minor": 0,
    "by_step": [],
+   "daily_limit_alert": false,
    "daily_refund_limit_minor": 0,
    "left_minor": 0,
    "mode": "drafts_only",
@@ -85,7 +88,8 @@
    "tenant": "t-fins"
   }
  ],
- "daily_limit_note": "Fictional. $5,000 is room for two of the largest refund this agent proposes. It counts every refund in the division that day, sent by the agent or by hand.",
+ "daily_limit_alert_percent": 80,
+ "daily_limit_note": "Fictional. The default is just above the planned volume of about $6,300 a working day. It counts every refund in the division that day, sent by the agent or by hand.",
  "label": "synthetic · measured",
  "month": "2027-01",
  "note": "Fictional cost per step, charged to the agent's monthly allowance. No model is called and nothing is paid.",
