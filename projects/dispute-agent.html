@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Can an agent complete a disputed payment workflow exactly once?", "description": "Independent, simulated workflow with synthetic data: 27 repeated requests led to 0 second refunds, but 8 of 27 proposals were wrong. So a person approves every refund.", "url": "https://vamsialla.com/projects/dispute-agent.html", "programmingLanguage": "Python", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "image": "https://vamsialla.com/assets/og-dispute-agent.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Can an agent complete a disputed payment workflow exactly once?", "description": "Independent, simulated workflow with synthetic data: 27 repeated requests led to 0 second refunds, but 8 of 27 proposals were wrong. So a person approves every refund.", "url": "https://vamsialla.com/projects/dispute-agent.html", "codeRepository": "https://github.com/vamsialladev/stage24-dispute-agent", "programmingLanguage": "Python", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "image": "https://vamsialla.com/assets/og-dispute-agent.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -56,7 +56,9 @@
     <p class="meta">Published <time datetime="2026-12-25">December 25, 2026</time> · Last updated <time datetime="2026-12-25">December 25, 2026</time></p>
     <p class="lede"><strong>In 30 seconds:</strong> in these tests, yes. After 27 repeated requests, a crash and a 24-hour outage, no refund was paid twice. But paying once does not make a refund right. The agent was wrong in 8 of its 27 proposals, because it cannot see when a payment settled in two parts. So the recommendation is to test the reviewers first, let it draft refunds if they pass, have a person approve every one, and let it send them only after three conditions are met.</p>
     <p class="note">Independent project: a simulated workflow with synthetic data. Meridian Global Group, its product Ledgerline, and every customer, person and price here are fictional. The leadership roles are simulated, not titles I hold. <strong>No AI model is called anywhere in this project.</strong> The agent's steps are ordinary code, the payment provider is simulated, and no money moves. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief, and drafted the decisions described here. I reviewed and approved those decisions on December 25, 2026. No independent person has reviewed the work.</p>
-    <p class="small">The code is not public yet. Each source line links to a copy of the saved report its numbers come from. In those files, amounts ending in <code>_minor</code> are in cents, and rates ending in <code>_bp</code> are in hundredths of a percent. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
+    <p><strong>Try it live:</strong> the <a href="https://stage24-dispute-agent-explorer.streamlit.app/" rel="noopener noreferrer">Results Explorer</a> (free hosting: may take about 30 seconds to wake) shows the saved results, with a Source button on every headline figure. It is read-only and calls no model. The dispute app itself is not hosted, because it has no real sign-in.</p>
+    <div class="actions"><a class="btn primary" href="https://stage24-dispute-agent-explorer.streamlit.app/" rel="noopener noreferrer">Try the Results Explorer</a><a class="btn" href="https://github.com/vamsialladev/stage24-dispute-agent" rel="noopener noreferrer">Code on GitHub</a></div>
+    <p class="small">Each source line links to the saved report its numbers come from. In those files, amounts ending in <code>_minor</code> are in cents, and rates ending in <code>_bp</code> are in hundredths of a percent. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
     <section id="brief" aria-labelledby="brief-h">
       <h2 id="brief-h">Two-minute executive brief</h2>
       <p><strong>Decision asked for:</strong> may an agent send dispute refunds after a person approves each one?</p>
@@ -69,7 +71,7 @@
         <li><strong>Main risk:</strong> if reviewers miss more than 3.5% of the wrong proposals, drafting costs more than it saves. The plan assumes 1%. Nobody has been tested.</li>
         <li><strong>Next review:</strong> April 7, 2027 on the project's simulated calendar.</li>
       </ul>
-      <p class="small">Source: <a href="../data/stage-24/decisions.json"><code>decisions.json</code></a>, <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>, <a href="../data/stage-24/business_case.json"><code>business_case.json</code></a>.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/exports/stage-24/decisions.json" rel="noopener noreferrer"><code>decisions.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/workflow_metrics.json" rel="noopener noreferrer"><code>workflow_metrics.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/business_case.json" rel="noopener noreferrer"><code>business_case.json</code></a>.</p>
     </section>
     <!-- DEMO-VIDEO -->
     <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
@@ -81,6 +83,7 @@
       </video>
       <p class="demo-summary" id="demo-summary">The working app on one computer: a refund that waits for a person, the same request sent twice, a crash after the payment, an outage, a spent allowance, and the recommendation. The company is fictional, the data is synthetic, and no AI model is called.</p>
       <details class="transcript"><summary>Read the narration</summary><p>AI-narrated demo. Fictional company, synthetic data. No AI model is called.</p><p>A customer says they already paid this $1,490, and asks for a person. In this fictional payments team, an analyst works that dispute by hand. Could an agent do it, and send the refund after a person approves? The hard part is to pay exactly once.</p><p>First, the agent needs someone to act for. It has an owner, a list of permitted actions, a monthly allowance, and a daily limit on refunds.</p><p>As the analyst, I lend it my authority for 48 hours. After that, it can't act for me.</p><p>Now it works the case. It checks who it acts for, reads the records, finds the policy clause, and proposes a refund. Every step is saved before the next one starts.</p><p>I try to send it straight away. Refused. It waits for a person. And because I asked for it, that person can't be me.</p><p>This is the reviewer. The approval covers this exact amount and account, and the records on this page, for 36 hours. The reviewer has to confirm one named check, and give a reason.</p><p>Back to the analyst. The checks run again, and the refund is sent.</p><p>What if the same request arrives twice? Nothing is sent. It returns the first receipt.</p><p>Now, the bad day. I set our worker to crash after the next payment.</p><p>This refund was approved earlier. The provider pays it, but our side never writes that down. Pay it again, and the customer gets it twice.</p><p>Then the payment provider goes down.</p><p>Another approved refund can't go out. So all refunds pause, and this one waits.</p><p>24 hours later, the provider is back. Recovery asks for receipts first. Only then does it send what is still approved.</p><p>The crashed refund was recorded from its receipt. It was not paid again.</p><p>Spending has a limit too. I use up the agent's allowance for the month.</p><p>The next refund is approved, but it's refused: budget exceeded.</p><p>This page shows the saved run of 53 disputes. 27 repeated requests, and no second refund. But 8 of the 27 proposals were wrong. Those payments had already settled in two parts, and the agent can't see that. My scripted reviewers stopped all 8, because they had the answer key. Real reviewers have not been tested.</p><p>So my recommendation is to test the reviewers first. If they pass, the agent drafts, and a person sends. That's worth $1,387 a month, time and cash together. In cash alone, it costs more than it saves. Letting it send adds only $210 a month, so that waits for three conditions. And it never refunds alone, at any amount. Paying once held in every test. Paying only what's owed still needs a person.</p></details>
+      <div class="actions"><a class="btn primary" href="https://stage24-dispute-agent-explorer.streamlit.app/" rel="noopener noreferrer">Try the live Explorer</a></div>
       <p class="small">AI-narrated screen recording (a built-in Windows voice) with captions. It shows the app, which runs on one computer and is not hosted. The app also has the agents' permissions, the full recovery timeline and a business case you can change. The video does not show those in full.</p>
     </section>
   </div>
@@ -90,7 +93,7 @@
       <p>A customer disputes a payment. An analyst reads the case, looks up the policy, decides, and sends the refund. In this simulated plan, 1,200 disputes a month take 442.6 analyst hours. That keeps 3.4 of 4 analysts busy. The plan assumes a customer waits about five days. That wait is not measured yet.</p>
       <p>An agent could do the reading and the lookup. Two things can go wrong. It could pay the same refund twice, for example when a message is sent again or a program crashes halfway. Or it could pay a refund that was never owed. This project tests the first and measures the second.</p>
       <p class="small">The figures are synthetic · projected.</p>
-      <p class="small">Source: <a href="../data/stage-24/business_case.json"><code>business_case.json</code></a>.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/business_case.json" rel="noopener noreferrer"><code>business_case.json</code></a>.</p>
     </div>
   </section>
   <section class="section" id="decision" aria-labelledby="decision-h">
@@ -122,7 +125,7 @@
       </ul>
       <h3>What this decision cannot tell you</h3>
       <p>It rests on two untested numbers: how many wrong proposals a real reviewer misses, and how long a dispute takes by hand. There is also a trap in the model. With the split check in place, it shows that no approval at all would be $2,475 a month cheaper than approving each refund. That is only because the model counts the mistakes that were planted. It does not show that there are no others.</p>
-      <p class="small">Source: <a href="../data/stage-24/decisions.json"><code>decisions.json</code></a>, <a href="../data/stage-24/business_case.json"><code>business_case.json</code></a>.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/exports/stage-24/decisions.json" rel="noopener noreferrer"><code>decisions.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/business_case.json" rel="noopener noreferrer"><code>business_case.json</code></a>.</p>
     </div>
   </section>
   <section class="section" id="business-case" aria-labelledby="business-case-h">
@@ -161,7 +164,7 @@
         </tbody>
       </table></section>
       <p>Two of the assumptions start from public figures. The 0.8% of hand-sent refunds that go wrong is a stand-in, taken from a benchmark for supplier payments. The 45 minutes to fix a wrong refund is one expert estimate for a bank payment error. Volumes, minutes and software costs are fictional.</p>
-      <p class="small">Source: <a href="../data/stage-24/business_case.json"><code>business_case.json</code></a>.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/business_case.json" rel="noopener noreferrer"><code>business_case.json</code></a>.</p>
     </div>
   </section>
   <section class="section" id="people" aria-labelledby="people-h">
@@ -185,7 +188,7 @@
         </tbody>
       </table></section>
       <p class="small">Hours are synthetic · projected. The 26 of 53 and the appeal are synthetic · measured.</p>
-      <p class="small">Source: <a href="../data/stage-24/business_case.json"><code>business_case.json</code></a>, <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>, <a href="../data/stage-24/decisions.json"><code>decisions.json</code></a>, <a href="../data/stage-24/action_requests.json"><code>action_requests.json</code></a>.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/business_case.json" rel="noopener noreferrer"><code>business_case.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/workflow_metrics.json" rel="noopener noreferrer"><code>workflow_metrics.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/exports/stage-24/decisions.json" rel="noopener noreferrer"><code>decisions.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/exports/stage-24/action_requests.json" rel="noopener noreferrer"><code>action_requests.json</code></a>.</p>
     </div>
   </section>
   <section class="section" id="results" aria-labelledby="results-h">
@@ -215,7 +218,7 @@
         <li><strong>Step costs:</strong> $13.93 of a $40.00 monthly allowance, or about $1.00 for each refund paid. These costs are fictional. They exist so that the spending limit has something to stop.</li>
       </ul>
       <p class="small">All synthetic · measured.</p>
-      <p class="small">Source: <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>, <a href="../data/stage-24/action_requests.json"><code>action_requests.json</code></a>, <a href="../data/stage-24/spending.json"><code>spending.json</code></a>.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/workflow_metrics.json" rel="noopener noreferrer"><code>workflow_metrics.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/exports/stage-24/action_requests.json" rel="noopener noreferrer"><code>action_requests.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/spending.json" rel="noopener noreferrer"><code>spending.json</code></a>.</p>
     </div>
   </section>
   <section class="section" id="engineering" aria-labelledby="engineering-h">
@@ -239,13 +242,13 @@
       <h3>The one-refund rule</h3>
       <p>Each case has one action key for life. It stays the same however often the request arrives. Three separate places refuse a second refund: the agent's desk returns the old receipt, the ledger allows one row per case, and the simulated provider keeps its own list of keys. The same key with a different amount or account is refused.</p>
       <p>In the run, 27 repeated requests led to 0 new refunds. In a load test, 20 clients sent 300 requests for 18 approved refunds. The provider paid 18, and the other 282 requests got the first receipt back. The median answer took 62 ms and the 95th percentile 229 ms, on one laptop with a simulated provider. Six such runs gave 229 to 368 ms. That says nothing about a hosted service.</p>
-      <p class="small">Source: <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>, <a href="../data/stage-24/bench.json"><code>bench.json</code></a>. Synthetic · measured.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/workflow_metrics.json" rel="noopener noreferrer"><code>workflow_metrics.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/bench.json" rel="noopener noreferrer"><code>bench.json</code></a>. Synthetic · measured.</p>
       <h3>The gate at the moment of sending</h3>
       <p>Approval and sending can be hours apart. A second worker could also change the case in between. An AI review of this work found exactly that gap: with two workers, a refund could go out after a decline. It is fixed and tested. The gate now reads the facts again just before the provider is called: is the agent active, is the person's delegation still live, is it the right division, is the policy version the same, does the amount match, are the bank records still the ones the reviewer saw, is the approval younger than 36 hours, is there money left in the agent's allowance, and is the day's refund limit ($8,000 by default) not yet reached? If the provider does not answer, all refunds pause until someone runs recovery.</p>
       <p>In one case the amount changed by $15.00 after approval. The old approval was refused, and the refund went out only after a new one. If the agent ever makes a duplicate, pays without approval or reads across divisions, it is suspended. Only a risk officer can bring it back. None of the three happened in the run.</p>
       <h3>Drafting only, unless a risk officer says otherwise</h3>
       <p>Every agent starts by drafting. A person then says "I will send this refund", keys it in at the provider, and the app records it from the provider's receipt. Saying so first is what stops a second person. Nobody's word is enough to record a refund. The scripted run switched sending on to test it, and switched it off at the end.</p>
-      <p class="small">Source: <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>, <a href="../data/stage-24/action_requests.json"><code>action_requests.json</code></a>, <a href="../data/stage-24/decisions.json"><code>decisions.json</code></a>, <a href="../data/stage-24/recovery_drills.json"><code>recovery_drills.json</code></a>.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/workflow_metrics.json" rel="noopener noreferrer"><code>workflow_metrics.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/exports/stage-24/action_requests.json" rel="noopener noreferrer"><code>action_requests.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/exports/stage-24/decisions.json" rel="noopener noreferrer"><code>decisions.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/recovery_drills.json" rel="noopener noreferrer"><code>recovery_drills.json</code></a>.</p>
       <h3>The outage and the recovery</h3>
       <p>The worst moment for a crash is after the provider has paid and before that is written down. The run does exactly that, then takes the provider away for 24 hours.</p>
       <ol>
@@ -255,7 +258,7 @@
         <li><strong>It gives 5 cases to a person.</strong> In 3 the approval had expired, and in 2 the delegation had. The agent never extends its own authority. A person later worked 2 of the 5.</li>
         <li><strong>It lists 28 unresolved cases</strong> and finds 0 duplicates. A second recovery changes nothing.</li>
       </ol>
-      <p class="small">Source: <a href="../data/stage-24/recovery_timeline.json"><code>recovery_timeline.json</code></a>, <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>. Synthetic · measured, on a simulated clock.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/recovery_timeline.json" rel="noopener noreferrer"><code>recovery_timeline.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/workflow_metrics.json" rel="noopener noreferrer"><code>workflow_metrics.json</code></a>. Synthetic · measured, on a simulated clock.</p>
       <h3>Tests</h3>
       <section class="scroll" tabindex="0" aria-label="Table: acceptance and recovery tests and their results (scrolls sideways)"><table>
         <caption>Saved test results (synthetic · measured)</caption>
@@ -266,7 +269,7 @@
         </tbody>
       </table></section>
       <p>The outage drill is in both rows, so its 7 checks are counted twice. These tests cannot prove that a second refund is impossible. The business case still plans for a small rate of agent errors.</p>
-      <p class="small">Source: <a href="../data/stage-24/acceptance.json"><code>acceptance.json</code></a>, <a href="../data/stage-24/recovery_drills.json"><code>recovery_drills.json</code></a>, <a href="../data/stage-24/business_case.json"><code>business_case.json</code></a>.</p>
+      <p class="small">Source: <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/acceptance.json" rel="noopener noreferrer"><code>acceptance.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/recovery_drills.json" rel="noopener noreferrer"><code>recovery_drills.json</code></a>, <a href="https://github.com/vamsialladev/stage24-dispute-agent/blob/main/reports/stage-24/business_case.json" rel="noopener noreferrer"><code>business_case.json</code></a>.</p>
     </div>
   </section>
   <section class="section" id="screens" aria-labelledby="screens-h">

@@ -1,0 +1,71 @@
+{
+ "inputs": "synthetic · unverified (assumption)",
+ "label": "synthetic · projected",
+ "scenario_id": "SCN-FY27-VB69951F1",
+ "services": [
+  {
+   "backup": "POS-02",
+   "backup_state": "ready",
+   "hotel_stage": "12",
+   "name": "Model gateway",
+   "owner": "POS-01",
+   "problems": [],
+   "service_id": "SVC-01",
+   "skills": [
+    "platform"
+   ]
+  },
+  {
+   "backup": "POS-03",
+   "backup_state": "ready",
+   "hotel_stage": "17",
+   "name": "Monitoring and traffic control",
+   "owner": "POS-02",
+   "problems": [],
+   "service_id": "SVC-02",
+   "skills": [
+    "platform"
+   ]
+  },
+  {
+   "backup": "POS-08",
+   "backup_state": "ready",
+   "hotel_stage": "16",
+   "name": "Knowledge search",
+   "owner": "POS-07",
+   "problems": [],
+   "service_id": "SVC-03",
+   "skills": [
+    "data",
+    "ml"
+   ]
+  },
+  {
+   "backup": "POS-12",
+   "backup_state": "ready",
+   "hotel_stage": "3",
+   "name": "Release tests",
+   "owner": "POS-11",
+   "problems": [],
+   "service_id": "SVC-04",
+   "skills": [
+    "qa",
+    "ml"
+   ]
+  },
+  {
+   "backup": "POS-04",
+   "backup_state": "named",
+   "hotel_stage": "18",
+   "name": "Identity and guest-data access",
+   "owner": "POS-09",
+   "problems": [],
+   "service_id": "SVC-05",
+   "skills": [
+    "backend",
+    "platform"
+   ]
+  }
+ ],
+ "stage": 25
+}
