@@ -544,6 +544,10 @@
         {
           "label": "Case study",
           "url": "projects/dispute-agent.html"
+        },
+        {
+          "label": "Watch the demo (3:57, AI-narrated)",
+          "url": "projects/dispute-agent.html#demo"
         }
       ]
     }
