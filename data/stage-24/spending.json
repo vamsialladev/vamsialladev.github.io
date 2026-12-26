@@ -31,7 +31,7 @@
     }
    ],
    "daily_limit_alert": false,
-   "daily_refund_limit_minor": 700000,
+   "daily_refund_limit_minor": 800000,
    "left_minor": 2607,
    "mode": "drafts_only",
    "name": "Dispute refund agent",
@@ -88,8 +88,8 @@
    "tenant": "t-fins"
   }
  ],
- "daily_limit_alert_percent": 80,
- "daily_limit_note": "Fictional. The default is just above the planned volume of about $6,300 a working day. It counts every refund in the division that day, sent by the agent or by hand.",
+ "daily_limit_alert_percent": 85,
+ "daily_limit_note": "Fictional. The planned volume averages about $6,300 a working day. The warning comes above that, at $6,800, and the agent stops at $8,000. It counts every refund in the division that day, sent by the agent or by hand.",
  "label": "synthetic · measured",
  "month": "2027-01",
  "note": "Fictional cost per step, charged to the agent's monthly allowance. No model is called and nothing is paid.",

@@ -55,7 +55,7 @@
     <h1>Can an agent complete a disputed payment workflow exactly once?</h1>
     <p class="meta">Published <time datetime="2026-12-25">December 25, 2026</time> · Last updated <time datetime="2026-12-25">December 25, 2026</time></p>
     <p class="lede"><strong>In 30 seconds:</strong> in these tests, yes. After 27 repeated requests, a crash and a 24-hour outage, no refund was paid twice. But paying once does not make a refund right. The agent was wrong in 8 of its 27 proposals, because it cannot see when a payment settled in two parts. So the recommendation is to test the reviewers first, let it draft refunds if they pass, have a person approve every one, and let it send them only after three conditions are met.</p>
-    <p class="note">Independent project: a simulated workflow with synthetic data. Meridian Global Group, its product Ledgerline, and every customer, person and price here are fictional. The leadership roles are simulated, not titles I hold. <strong>No AI model is called anywhere in this project.</strong> The agent's steps are ordinary code, the payment provider is simulated, and no money moves. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief, and drafted the decisions described here. Those decisions are waiting for my review. I have not approved them yet.</p>
+    <p class="note">Independent project: a simulated workflow with synthetic data. Meridian Global Group, its product Ledgerline, and every customer, person and price here are fictional. The leadership roles are simulated, not titles I hold. <strong>No AI model is called anywhere in this project.</strong> The agent's steps are ordinary code, the payment provider is simulated, and no money moves. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief, and drafted the decisions described here. I reviewed and approved those decisions on December 25, 2026. No independent person has reviewed the work.</p>
     <p class="small">The code is not public yet. Each source line links to a copy of the saved report its numbers come from. In those files, amounts ending in <code>_minor</code> are in cents, and rates ending in <code>_bp</code> are in hundredths of a percent. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
     <section id="brief" aria-labelledby="brief-h">
       <h2 id="brief-h">Two-minute executive brief</h2>
@@ -230,7 +230,7 @@
       <p>In the run, 27 repeated requests led to 0 new refunds. In a load test, 20 clients sent 300 requests for 18 approved refunds. The provider paid 18, and the other 282 requests got the first receipt back. The median answer took 62 ms and the 95th percentile 229 ms, on one laptop with a simulated provider. Six such runs gave 229 to 368 ms. That says nothing about a hosted service.</p>
       <p class="small">Source: <a href="../data/stage-24/workflow_metrics.json"><code>workflow_metrics.json</code></a>, <a href="../data/stage-24/bench.json"><code>bench.json</code></a>. Synthetic · measured.</p>
       <h3>The gate at the moment of sending</h3>
-      <p>Approval and sending can be hours apart. A second worker could also change the case in between. An AI review of this work found exactly that gap: with two workers, a refund could go out after a decline. It is fixed and tested. The gate now reads the facts again just before the provider is called: is the agent active, is the person's delegation still live, is it the right division, is the policy version the same, does the amount match, are the bank records still the ones the reviewer saw, is the approval younger than 36 hours, is there money left in the agent's allowance, and is the day's refund limit ($7,000 by default) not yet reached? If the provider does not answer, all refunds pause until someone runs recovery.</p>
+      <p>Approval and sending can be hours apart. A second worker could also change the case in between. An AI review of this work found exactly that gap: with two workers, a refund could go out after a decline. It is fixed and tested. The gate now reads the facts again just before the provider is called: is the agent active, is the person's delegation still live, is it the right division, is the policy version the same, does the amount match, are the bank records still the ones the reviewer saw, is the approval younger than 36 hours, is there money left in the agent's allowance, and is the day's refund limit ($8,000 by default) not yet reached? If the provider does not answer, all refunds pause until someone runs recovery.</p>
       <p>In one case the amount changed by $15.00 after approval. The old approval was refused, and the refund went out only after a new one. If the agent ever makes a duplicate, pays without approval or reads across divisions, it is suspended. Only a risk officer can bring it back. None of the three happened in the run.</p>
       <h3>Drafting only, unless a risk officer says otherwise</h3>
       <p>Every agent starts by drafting. A person then says "I will send this refund", keys it in at the provider, and the app records it from the provider's receipt. Saying so first is what stops a second person. Nobody's word is enough to record a refund. The scripted run switched sending on to test it, and switched it off at the end.</p>
@@ -276,13 +276,13 @@
         <li>The payment provider and the clock are simulated. No real provider's test system has been tried.</li>
         <li>"Exactly once" was tested with two workers on one database and one machine. Several servers have not been tested.</li>
         <li>While people send refunds by hand, the app cannot stop somebody who sends one without saying so first, or who leaves out the reference.</li>
-        <li>The daily limit is a setting, $7,000 by default. The planned volume averages about $6,300 a working day, so a busy day would reach it, and the warning at 80% would be routine. The limit stops the agent. Refunds sent by hand are counted, not stopped.</li>
+        <li>The daily limit is a setting, $8,000 by default, with a warning at $6,800. The planned volume averages about $6,300 a working day. How far a busy day goes above that is not measured yet. The limit stops the agent. Refunds sent by hand are counted, not stopped.</li>
         <li>An approval ends when the settlements on the reviewer's page change. A settlement under a very different payee name would not be on that page.</li>
         <li>No AI model is called. How a model would behave in the agent's place is not measured yet.</li>
         <li>People in the app are simulated personas. There is no real sign-in.</li>
         <li>The app was tested only in Chromium.</li>
         <li>Nobody has timed a dispute by hand. How long a customer waits is not measured yet.</li>
-        <li>The decisions are drafts that wait for my review, and no independent person has reviewed the work.</li>
+        <li>I approved the decisions, and I also directed the work. No independent person has reviewed it.</li>
       </ul>
     </div>
   </section>
@@ -302,7 +302,6 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
-        <li>My review of the decisions on this page.</li>
         <li>A test of real reviewers with planted wrong proposals.</li>
         <li>A check in Ledgerline that flags payments settled in two parts, with an estimate of its cost.</li>
         <li>An independent human review of the numbers and the controls.</li>

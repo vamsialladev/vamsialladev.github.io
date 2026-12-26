@@ -25,7 +25,7 @@
     }
    ],
    "appeal_owner": "Customer resolution lead (simulated)",
-   "approval_status": "Proposed. Waiting for the Head of Payments Operations (simulated).",
+   "approval_status": "Recommendation approved by the owner of this project on 2026-12-25. The Head of Payments Operations (simulated) has not decided yet, and nothing has been spent.",
    "approver": "Head of Payments Operations (simulated)",
    "conditions_for_sending": [
     "Ledgerline flags payments that may have settled in two parts, so the agent hands them over",
@@ -56,7 +56,7 @@
    "expiry": "2027-07-05T00:00:00Z",
    "guardrails": [
     "No refund without a current approval of the exact amount and account. It ends if the records behind it change",
-    "The agent only drafts until a risk officer lets it send, and then stops at $7,000 of refunds a day",
+    "The agent only drafts until a risk officer lets it send, and then stops at $8,000 of refunds a day",
     "Two people at $2,000 or more",
     "One refund per case, checked after every refund against the provider's receipts",
     "Any duplicate, unapproved refund or cross-division read suspends the agent"
@@ -93,6 +93,7 @@
     }
    ],
    "appeal_owner": "Customer resolution lead (simulated)",
+   "approval_status": "Recommendation approved by the owner of this project on 2026-12-25. The Head of Payments Operations (simulated) has not decided yet, and nothing has been spent.",
    "approver": "Head of Payments Operations (simulated)",
    "customer_impact": "Small refunds wait for a person like all others.",
    "decision_id": "DEC-240002",
