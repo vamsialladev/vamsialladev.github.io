@@ -550,6 +550,19 @@
           "url": "projects/dispute-agent.html#demo"
         }
       ]
+    },
+    {
+      "stage": 25,
+      "name": "Organization and Workforce Planning",
+      "status": "Next",
+      "summary": "What happens if hiring freezes or two senior engineers leave? Critical tests keep their dates, other work moves in a fixed order, and no plan is adopted until every service has an owner and a backup.",
+      "delivers": "A workforce plan for a fictional company, with the working app behind it. 39 seats fit a $9.5M full-year ceiling and 40 do not: 39 cost $9.366M in a full year and $6.801M this year. But the listed work needs only 20, so later hiring waves wait for named work. In a freeze at 12, three critical tests stay on time and four other objectives move. The app plans positions, never people: no names, rankings or automated employment decisions. No AI model is called. Synthetic data and simulated roles. The app runs locally; the code is not published yet.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/organization-workforce.html"
+        }
+      ]
     }
   ]
 }
