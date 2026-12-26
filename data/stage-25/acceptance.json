@@ -1,0 +1,119 @@
+{
+ "checks": [
+  {
+   "acceptance": "S25-A1",
+   "check": "40 positions: full year, this year, ceiling",
+   "expected": [
+    9560000,
+    6852500,
+    9500000
+   ],
+   "observed": [
+    9560000,
+    6852500,
+    9500000
+   ],
+   "passed": true
+  },
+  {
+   "acceptance": "S25-A1",
+   "check": "39 positions: full year, this year, ceiling",
+   "expected": [
+    9366000,
+    6801000,
+    9500000
+   ],
+   "observed": [
+    9366000,
+    6801000,
+    9500000
+   ],
+   "passed": true
+  },
+  {
+   "acceptance": "S25-A1",
+   "check": "the most positions that fit",
+   "expected": 39,
+   "observed": 39,
+   "passed": true
+  },
+  {
+   "acceptance": "S25-A2",
+   "check": "a freeze at 12 delays these commitments",
+   "expected": {
+    "OBJ-05": 3,
+    "OBJ-06": "after FY2027",
+    "OBJ-07": "after FY2027",
+    "OBJ-08": "after FY2027"
+   },
+   "observed": {
+    "OBJ-05": 3,
+    "OBJ-06": "after FY2027",
+    "OBJ-07": "after FY2027",
+    "OBJ-08": "after FY2027"
+   },
+   "passed": true
+  },
+  {
+   "acceptance": "S25-A2",
+   "check": "critical tests kept in their quarter in a freeze",
+   "expected": 3,
+   "observed": 3,
+   "passed": true
+  },
+  {
+   "acceptance": "S25-A2",
+   "check": "QA weeks to agree in advance in a freeze",
+   "expected": {
+    "OBJ-03": {
+     "qa": 2.4
+    }
+   },
+   "observed": {
+    "OBJ-03": {
+     "qa": 2.4
+    }
+   },
+   "passed": true
+  },
+  {
+   "acceptance": "S25-A2",
+   "check": "critical services covered after two departures",
+   "expected": 5,
+   "observed": 5,
+   "passed": true
+  },
+  {
+   "acceptance": "S25-A3",
+   "check": "100-day plan: workstreams and dates",
+   "expected": [
+    4,
+    4
+   ],
+   "observed": [
+    4,
+    4
+   ],
+   "passed": true
+  },
+  {
+   "acceptance": "S25-A3",
+   "check": "integration cost, low, mid and high",
+   "expected": [
+    414000,
+    1167000,
+    2334000
+   ],
+   "observed": [
+    414000,
+    1167000,
+    2334000
+   ],
+   "passed": true
+  }
+ ],
+ "inputs": "synthetic · unverified (assumption)",
+ "label": "synthetic · projected",
+ "scenario_id": "SCN-FY27-VB69951F1",
+ "stage": 25
+}
