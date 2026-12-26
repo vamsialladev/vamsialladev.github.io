@@ -561,6 +561,18 @@
         {
           "label": "Case study",
           "url": "projects/loyalty-migration.html"
+        },
+        {
+          "label": "Live demo: Results Explorer (link after go-live)",
+          "url": "projects/loyalty-migration.html#go-live"
+        },
+        {
+          "label": "Watch the demo (link after go-live)",
+          "url": "projects/loyalty-migration.html#go-live"
+        },
+        {
+          "label": "GitHub (link after go-live)",
+          "url": "projects/loyalty-migration.html#go-live"
         }
       ]
     }

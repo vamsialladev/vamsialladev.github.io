@@ -23,17 +23,17 @@
   {
    "criterion": "rollback_tried",
    "met": true,
-   "text": "The way back to the old service was tried in the last wave"
+   "text": "The way back to the old service was tried (so far in a drill)"
   },
   {
    "criterion": "archive_restored",
    "met": true,
-   "text": "The archive was restored and gave the saved answers"
+   "text": "The archive was restored and gave the saved answers (so far in a drill)"
   }
  ],
  "funded": false,
  "label": "synthetic · measured",
- "note": "The capacity plan has no engineer-weeks for retirement.",
+ "note": "What counts as shown was shown in a drill or on the fixed records. The rest is open because nobody has shown it. The capacity plan has no engineer-weeks for retirement.",
  "open": [
   "every_member_moved",
   "parity_held_a_quarter_end",

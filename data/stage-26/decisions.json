@@ -16,7 +16,7 @@
     {
      "chosen": false,
      "name": "Keep the old service, and run it on Java 21",
-     "reason": "It gave the same answers there, for almost no work. But it takes one sender at a time and keeps no history of a balance. It is the fallback if no yearly saving can be shown."
+     "reason": "It gave the same answers to the 120 records there, with no change to the program. But it takes one sender at a time, and its file keeps no batch, order or reject reason. It is the fallback if no yearly saving can be shown."
     }
    ],
    "appeal_owner": "Loyalty business owner (simulated)",
@@ -152,7 +152,7 @@
     {
      "chosen": true,
      "name": "Yes, with the same gate as for people, and a person who owns each change",
-     "reason": "A saved change that AI wrote was stopped by the gate. It looked right, and the service still agreed with its own totals."
+     "reason": "A wrong change that an AI model wrote, planted on purpose, was stopped by the gate. The service still agreed with its own totals."
     },
     {
      "chosen": false,

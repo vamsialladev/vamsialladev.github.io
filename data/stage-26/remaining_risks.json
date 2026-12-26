@@ -12,7 +12,6 @@
    "risk_id": "RSK-260001",
    "scenario_id": "SCN-FY27-BASE",
    "state": "open",
-   "status": "projected",
    "tenant": "t-etec",
    "what": "An AI model wrote both services from the same two pages, so both could share one mistake"
   },
@@ -27,7 +26,6 @@
    "risk_id": "RSK-260002",
    "scenario_id": "SCN-FY27-BASE",
    "state": "open",
-   "status": "projected",
    "tenant": "t-etec",
    "what": "Somebody may read the old service's files without anybody knowing"
   },
@@ -42,7 +40,6 @@
    "risk_id": "RSK-260003",
    "scenario_id": "SCN-FY27-BASE",
    "state": "open",
-   "status": "projected",
    "tenant": "t-etec",
    "what": "Nobody knows what the old service costs to run, so the move may never pay back"
   },
@@ -57,7 +54,6 @@
    "risk_id": "RSK-260004",
    "scenario_id": "SCN-FY27-BASE",
    "state": "open",
-   "status": "projected",
    "tenant": "t-etec",
    "what": "Two services may run side by side for longer than planned"
   },
@@ -72,9 +68,8 @@
    "risk_id": "RSK-260005",
    "scenario_id": "SCN-FY27-BASE",
    "state": "open",
-   "status": "projected",
    "tenant": "t-etec",
-   "what": "Only 120 records and 12 members were tried, on one computer"
+   "what": "Only 170 records and 12 members were tried, on one computer"
   },
   {
    "evidence_id": "EV-260001",
@@ -87,7 +82,6 @@
    "risk_id": "RSK-260006",
    "scenario_id": "SCN-FY27-BASE",
    "state": "open",
-   "status": "projected",
    "tenant": "t-etec",
    "what": "Support staff use two systems during the waves"
   }
