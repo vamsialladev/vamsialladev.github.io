@@ -164,7 +164,8 @@
     "projects/model-customization.html",
     "projects/voice-receptionist.html",
     "projects/small-model-routing.html",
-    "projects/reconciliation-product.html"
+    "projects/reconciliation-product.html",
+    "projects/dispute-agent.html"
   ],
   "note_categories": [
     "Evals",
