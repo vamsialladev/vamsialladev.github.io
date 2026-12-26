@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>When may a new service take over old loyalty points? | Case study | Vamsi Alla</title>
+<meta name="description" content="Independent, simulated migration with synthetic data: all 120 answers matched. Then a planted mistake changed 14 of them, and each service still agreed with its own totals.">
+<link rel="canonical" href="https://vamsialla.com/projects/loyalty-migration.html">
+<meta property="og:title" content="When may a new service take over old loyalty points? | Case study | Vamsi Alla">
+<meta property="og:description" content="Independent, simulated migration with synthetic data: all 120 answers matched. Then a planted mistake changed 14 of them, and each service still agreed with its own totals.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vamsialla.com/projects/loyalty-migration.html">
+<meta property="og:site_name" content="Vamsi Alla">
+<meta property="og:image" content="https://vamsialla.com/assets/og-loyalty-migration.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Loyalty migration case study: 120 of 120 records with the same answer; a planted mistake changed 14 answers while each service agreed with its own totals; $109,615 a year must be saved; nothing deployed">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="When may a new service take over old loyalty points? | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent, simulated migration with synthetic data: all 120 answers matched. Then a planted mistake changed 14 of them, and each service still agreed with its own totals.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-loyalty-migration.png">
+<meta name="twitter:image:alt" content="Loyalty migration case study: 120 of 120 records with the same answer; a planted mistake changed 14 answers while each service agreed with its own totals; $109,615 a year must be saved; nothing deployed">
+<meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Notes | Vamsi Alla" href="https://vamsialla.com/feed.xml">
+<link rel="preconnect" href="https://gc.zgo.at">
+<link rel="preconnect" href="https://vamsialla.goatcounter.com">
+<link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "When may a new service take over old loyalty points?", "description": "Independent, simulated migration with synthetic data: all 120 answers matched. Then a planted mistake changed 14 of them, and each service still agreed with its own totals.", "url": "https://vamsialla.com/projects/loyalty-migration.html", "programmingLanguage": ["Java", "Python"], "datePublished": "2026-12-26", "dateModified": "2026-12-26", "image": "https://vamsialla.com/assets/og-loyalty-migration.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="brand-name">Vamsi Alla</span><span class="brand-tag">Build · Measure · Ship · Share</span></a>
+    <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><span class="more-title" aria-hidden="true">More</span><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li></ul></li><!--/s:nav--></ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="narrow">
+    <p class="crumb"><a href="../projects.html">Projects</a> › Software Engineering and Modernization</p>
+    <span class="eyebrow">Case study · stage 26</span>
+    <h1>When may a new service take over old loyalty points?</h1>
+    <p class="meta">Published <time datetime="2026-12-26">December 26, 2026</time> · Last updated <time datetime="2026-12-26">December 26, 2026</time></p>
+    <p class="lede"><strong>In 30 seconds:</strong> when both give the same answer for every record. I had an old Java 8 service and a new Java 21 service built from the same rules, and ran the same 120 records through both. All 120 answers matched. Then I planted a rounding mistake. Each service still agreed with its own totals, but 14 records had two answers. The record-by-record comparison named each one. The recommendation is to move members in two groups, and to approve only the first one, because nobody has shown a yearly saving yet.</p>
+    <p class="note">Independent project: a simulated migration with synthetic data. Meridian Global Group, its loyalty program and every member and figure here are fictional. The leadership roles are simulated, not titles I hold. Nothing is deployed. The member directory and the event broker are MOCKS. <strong>The services call no AI model.</strong> Built AI-assisted: an AI coding assistant (Claude Code) wrote both services, the tests, the records worked out by hand and the documents. I approved the plan and the loyalty rules before the build. No independent person has reviewed the work.</p>
+    <p class="small">The code is not public yet. Each source line links to a copy of the saved report its numbers come from. In those files, amounts ending in <code>_minor</code> are in cents. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
+    <section id="brief" aria-labelledby="brief-h">
+      <h2 id="brief-h">Two-minute executive brief</h2>
+      <p><strong>Decision asked for:</strong> how should a store chain's loyalty points move from the old service to the new one?</p>
+      <p><strong>Recommendation:</strong> move members in two groups. Approve the first now. Approve the second once invoices show what the old service costs.</p>
+      <ul>
+        <li><strong>What works:</strong> 120 of 120 fixed records and 50 of 50 records worked out by hand got the same answer in both services. (synthetic · measured)</li>
+        <li><strong>What the usual check misses:</strong> with a planted rounding mistake, both services still agreed with their own totals. 14 of 120 answers were different. (synthetic · measured)</li>
+        <li><strong>Way back:</strong> 2 of 12 members were moved, the new service crashed in the middle of a batch, and they were moved back with every balance right. (synthetic · measured)</li>
+        <li><strong>What it costs:</strong> 90 engineer-weeks, worth $328,846. To pay back in 3 years, the move must save $109,615 a year. (synthetic · projected)</li>
+        <li><strong>Main gap:</strong> nobody knows what the old service costs to run. So no saving is claimed.</li>
+        <li><strong>Next review:</strong> April 7, 2027 on the project's simulated calendar.</li>
+      </ul>
+      <p class="small">Source: <a href="../data/stage-26/decisions.json"><code>decisions.json</code></a>, <a href="../data/stage-26/parity_results.json"><code>parity_results.json</code></a>, <a href="../data/stage-26/business_case.json"><code>business_case.json</code></a>.</p>
+    </section>
+    <!-- DEMO-VIDEO: Stage 26 has no video yet -->
+  </div>
+  <section class="section" id="problem" aria-labelledby="problem-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">01 · Problem</span><h2 id="problem-h">Problem</h2></div>
+      <p>The points of a fictional chain of general stores live in an old batch job. It keeps all balances in one file, only one program at a time may use it, and nobody can see how a balance came about. It was built for Java 8. That alone is no reason to replace it: in a test it gave the same answers on Java 21.</p>
+      <p>A new service is easy to write. The hard part is to prove that it gives the same answers. Old rules have corners: half a point, a refund that arrives before its purchase, the same record sent twice. If one rule differs, some members have the wrong points, and the totals can still look right.</p>
+    </div>
+  </section>
+  <section class="section" id="decision" aria-labelledby="decision-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">02 · The decision</span><h2 id="decision-h">The decision and who disagreed</h2></div>
+      <p>Everyone in this story is simulated. The CTO has not decided yet.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: the alternatives and why each was chosen or not (scrolls sideways)"><table>
+        <caption>The alternatives</caption>
+        <thead><tr><th scope="col">Option</th><th scope="col">Recommendation</th><th scope="col">Why</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Prove the same answers, then move members in two groups</th><td>Recommended</td><td>Each member has one service at a time, and a group can go back</td></tr>
+          <tr><th scope="row">Move everybody in one night</th><td>Not recommended</td><td>One mistake reaches every member, and there is no small way back</td></tr>
+          <tr><th scope="row">Keep the old service, and run it on Java 21</th><td>Not recommended</td><td>Almost no work, and the same answers. But one sender at a time and no history. The fallback if no saving can be shown</td></tr>
+        </tbody>
+      </table></section>
+      <h3>Who disagreed</h3>
+      <ul>
+        <li><strong>The loyalty business owner wants one move for everybody,</strong> so that support staff learn one system. The answer: both services use the same reject codes, so staff see the same words. The owner accepted the first group and may appeal the second.</li>
+        <li><strong>The same owner said that nobody misses one point.</strong> The answer: a member with one point too few can be refused a reward. So the release gate allows no difference at all.</li>
+      </ul>
+      <h3>If hiring stops</h3>
+      <p>Fewer members move this year. The tests stay the same in every plan, and so does the quarter in which they run. The capacity plans are stand-ins until the stage that makes them is finished.</p>
+      <p class="small">Source: <a href="../data/stage-26/decisions.json"><code>decisions.json</code></a>, <a href="../data/stage-26/wave_plan.json"><code>wave_plan.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="business-case" aria-labelledby="business-case-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">03 · Business case (projection)</span><h2 id="business-case-h">What the move must save</h2></div>
+      <section class="scroll" tabindex="0" aria-label="Table: saving needed each year for three levels of effort (scrolls sideways)"><table>
+        <caption>Saving needed each year to pay the move back (synthetic · projected)</caption>
+        <thead><tr><th scope="col">Effort</th><th scope="col" class="n">Engineer time</th><th scope="col" class="n">In 2 years</th><th scope="col" class="n">In 3 years</th><th scope="col" class="n">In 5 years</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">20% less, 72 weeks</th><td class="n">$263,077</td><td class="n">$131,538</td><td class="n">$87,692</td><td class="n">$52,615</td></tr>
+          <tr><th scope="row">As planned, 90 weeks</th><td class="n">$328,846</td><td class="n">$164,423</td><td class="n">$109,615</td><td class="n">$65,769</td></tr>
+          <tr><th scope="row">20% more, 108 weeks</th><td class="n">$394,615</td><td class="n">$197,308</td><td class="n">$131,538</td><td class="n">$78,923</td></tr>
+        </tbody>
+      </table></section>
+      <ul>
+        <li><strong>This is time, not new cash.</strong> The engineers are already paid for.</li>
+        <li><strong>Not included:</strong> hosting, running both services for a while, and switching the old one off.</li>
+        <li><strong>The inputs are assumptions:</strong> 90 weeks and $190,000 a year for an engineer.</li>
+      </ul>
+      <p class="small">Source: <a href="../data/stage-26/business_case.json"><code>business_case.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="results" aria-labelledby="results-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">The books balance, and 14 answers are wrong</h2></div>
+      <p>The planted mistake is a common one. The old service rounds half a point to the even number, so 56.5 becomes 56. The changed version rounds it up to 57.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: the 120 records in the old service, the new one and the one with the planted mistake (scrolls sideways)"><table>
+        <caption>The same 120 records in three versions (synthetic · measured)</caption>
+        <thead><tr><th scope="col">Result</th><th scope="col" class="n">Old service</th><th scope="col" class="n">New service</th><th scope="col" class="n">With the planted mistake</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Posted</th><td class="n">79</td><td class="n">79</td><td class="n">80</td></tr>
+          <tr><th scope="row">Ignored as repeats</th><td class="n">8</td><td class="n">8</td><td class="n">8</td></tr>
+          <tr><th scope="row">Rejected</th><td class="n">33</td><td class="n">33</td><td class="n">32</td></tr>
+          <tr><th scope="row">Agrees with its own totals</th><td class="n">Yes</td><td class="n">Yes</td><td class="n">Yes</td></tr>
+          <tr><th scope="row">Another answer than the old service</th><td class="n"></td><td class="n">0</td><td class="n">14</td></tr>
+        </tbody>
+      </table></section>
+      <p>Side by side, the counts hint that something is wrong: 80 posted and not 79. They don't say which members have the wrong points. The comparison names all 14 records.</p>
+      <p>One of the 14 is not a rounding case at all. A member got one point more than they should, and that was enough for a reward the old service refuses. That is how a small mistake turns into a wrong promise.</p>
+      <p>The gate stopped this version, four other planted mistakes, and a saved change that an AI model wrote. That change looked reasonable. It posted, ignored and rejected exactly as many records as the right version, and 14 of the 120 answers were still different.</p>
+      <p>The 120 records alone would have missed one of the five planted mistakes. Its counts and points were exactly the old service's. Only two records worked out by hand found it, because the reason for a rejection was wrong. So both sets decide a release.</p>
+      <p class="small">Source: <a href="../data/stage-26/parity_results.json"><code>parity_results.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="engineering" aria-labelledby="engineering-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">05 · Engineering evidence</span><h2 id="engineering-h">What was tried</h2></div>
+      <p>Both services are real programs. They ran in containers: the old one on Java 8, the new one on Java 21 with Spring Boot and PostgreSQL. The answers of the old service were saved before the new one was brought in. In the saved run, 150 of 150 checks passed.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: failures that were tried and what happened (scrolls sideways)"><table>
+        <caption>Bad days, on purpose (synthetic · measured)</caption>
+        <thead><tr><th scope="col">What went wrong</th><th scope="col">What happened</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">The service crashed in the middle of a batch</th><td>After a restart the same batch posted once</td></tr>
+          <tr><th scope="row">Eight senders posted the same records at once</th><td>Each record posted once</td></tr>
+          <tr><th scope="row">The member directory did not answer</th><td>The whole batch was refused and nothing posted</td></tr>
+          <tr><th scope="row">A database change failed halfway</th><td>Nothing of it stayed, and the earlier version still worked</td></tr>
+          <tr><th scope="row">A group of members had to go back</th><td>The old service's file matched, byte for byte, one that never moved anybody</td></tr>
+        </tbody>
+      </table></section>
+      <p>Points also expire after 24 months without activity. The tests check that both services count calendar months and not 730 days. The two differ when a leap day lies in between.</p>
+      <h3>Who may release</h3>
+      <p>The gate can stop a release, and only a person can approve one. The server refuses an approval by the person who recommended it. The loyalty owner can appeal. The history cannot be edited.</p>
+      <p class="small">Source: <a href="../data/stage-26/acceptance.json"><code>acceptance.json</code></a>, <a href="../data/stage-26/releases.json"><code>releases.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="screens" aria-labelledby="screens-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">06 · Screens</span><h2 id="screens-h">The local app</h2></div>
+      <figure class="shot"><img src="../assets/img/loyalty-migration-stopped.webp" alt="Page of a stopped release. Both services agree with themselves, and a table lists the records with two answers." width="1280" height="900" loading="lazy"><figcaption>A stopped version, with each record that has two answers. The app runs on one computer and is not hosted.</figcaption></figure>
+    </div>
+  </section>
+  <section class="section" id="limitations" aria-labelledby="limitations-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">07 · Limitations</span><h2 id="limitations-h">Limitations</h2></div>
+      <ul>
+        <li><strong>One AI model wrote both services</strong> and worked out the records by hand, in separate sessions that did not see each other's work. They could still share a mistake.</li>
+        <li><strong>120 records and 12 made-up members.</strong> That says nothing about speed or size.</li>
+        <li><strong>No claim that AI made this faster.</strong> Nobody did the same work without it, so there is nothing to compare.</li>
+        <li><strong>The libraries of the new service are listed but not scanned</strong> for known flaws yet.</li>
+        <li><strong>Two inputs are stand-ins:</strong> the capacity plan and one loyalty case come from stages that are not finished.</li>
+        <li><strong>The old service may not be switched off yet.</strong> The conditions for it are written down, and some are open.</li>
+      </ul>
+      <p class="small">Source: <a href="../data/stage-26/remaining_risks.json"><code>remaining_risks.json</code></a>, <a href="../data/stage-26/retirement.json"><code>retirement.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="next" aria-labelledby="next-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">08 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <ol>
+        <li>A review by a person who did not build it.</li>
+        <li>A scan of the libraries for known flaws.</li>
+        <li>The real capacity plan in place of the stand-in.</li>
+      </ol>
+      <p>Earlier in this series: <a href="dispute-agent.html">an agent that works payment disputes</a>. An earlier project with the same idea of comparing old and new answers: <a href="loyalty-safe-ai-caching.html">loyalty-safe AI caching</a>.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-line">Work, writing, and the life around it.</p>
+    <ul class="footer-pages"><!--s:footer-pages--><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li><!--/s:footer-pages--></ul>
+    <ul>
+      <li>© <span data-year>2026</span> Vamsi Alla</li>
+      <li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://vamsialla.com/feed.xml">RSS</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+    </ul>
+    <p>Projects use fictional companies and synthetic data.</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+<script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>
+<script data-goatcounter="https://vamsialla.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

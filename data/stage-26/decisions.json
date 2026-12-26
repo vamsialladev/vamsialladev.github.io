@@ -1,0 +1,196 @@
+{
+ "record_type": "decisions",
+ "records": [
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Prove the same answers first, then move members in two waves",
+     "reason": "Both services gave the same answer for 120 of 120 records, and a group of members was moved and moved back without a wrong balance."
+    },
+    {
+     "chosen": false,
+     "name": "Move everybody in one night",
+     "reason": "There is no small way back. One mistake would reach every member at once."
+    },
+    {
+     "chosen": false,
+     "name": "Keep the old service, and run it on Java 21",
+     "reason": "It gave the same answers there, for almost no work. But it takes one sender at a time and keeps no history of a balance. It is the fallback if no yearly saving can be shown."
+    }
+   ],
+   "appeal_owner": "Loyalty business owner (simulated)",
+   "approval_status": "Not decided yet. The Chief Technology Officer (simulated) has the recommendation. Nothing is deployed and nothing has been spent.",
+   "approver": "Chief Technology Officer (simulated)",
+   "capacity": {
+    "active_plan": "The adopted plan",
+    "if_worst": "Only the parity tests are done. The old service stays the writer for everybody.",
+    "input": "SIMULATED ONLY",
+    "scope": "all_members"
+   },
+   "customer_impact": "Members see the same points on the day of the move. If a wave goes back, their points go back with them.",
+   "decision_id": "DEC-260001",
+   "dissent": "The loyalty business owner wants one cutover, because support staff would have to learn two systems. The answer: one cutover has no small way back, and both services use the same reject codes, so staff see the same words. The owner accepted wave 1 and may appeal wave 2.",
+   "evidence_ids": [
+    "EV-260001",
+    "EV-260002",
+    "EV-260005",
+    "EV-260007",
+    "EV-260008",
+    "EV-260009",
+    "EV-260010",
+    "EV-260011"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "guardrails": [
+    "Each member has one writer at any time",
+    "No wave without the same answers in both services",
+    "The way back is tried before each wave"
+   ],
+   "operator": "Engineering operations lead (simulated)",
+   "question": "How should the store's loyalty points move to the new service?",
+   "rationale": "The move takes 90 engineer-weeks, worth $328,846 of engineer time. To pay back in 3 years it must save $109,615 a year. Nobody has shown that saving yet. So the first wave buys proof, and the second waits for an invoice.",
+   "recommendation": "Move in two waves, by member. Approve wave 1 only. Approve wave 2 once invoices show what the old service costs.",
+   "recommender": "Head of Platform (simulated)",
+   "reopen_trigger": "The capacity plan changes, or the yearly cost of the old service is known.",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "One wrong balance, or one record with two answers. The old service becomes the writer for that group again.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 26,
+   "supersedes": null,
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "None. Every record and every file must match",
+     "reason": "The planted rounding mistake changed 14 of 120 answers. Both services still agreed with their own totals."
+    },
+    {
+     "chosen": false,
+     "name": "Allow a small share of differences",
+     "reason": "Each difference is a member with the wrong points. A share hides who that is."
+    },
+    {
+     "chosen": false,
+     "name": "Compare only the totals",
+     "reason": "Mistakes hide each other: with 14 wrong answers, the total moved by -46 points."
+    }
+   ],
+   "appeal_owner": "Loyalty business owner (simulated)",
+   "approval_status": "Not decided yet. The Chief Technology Officer (simulated) has the recommendation. Nothing is deployed and nothing has been spent.",
+   "approver": "Chief Technology Officer (simulated)",
+   "customer_impact": "No member gains or loses points because of the move.",
+   "decision_id": "DEC-260002",
+   "dissent": "The loyalty business owner said that a member will not miss one point. The answer: a member with one point too few can be refused a reward. The owner agreed, but wants differences decided in a day.",
+   "evidence_ids": [
+    "EV-260001",
+    "EV-260003",
+    "EV-260004",
+    "EV-260005"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Engineering operations lead (simulated)",
+   "question": "How many differences between the two services may a release have?",
+   "rationale": "Points are exact arithmetic with one right answer, so any difference is a mistake in one of the two services or in the rules.",
+   "recommendation": "Allow no difference.",
+   "recommender": "Head of Platform (simulated)",
+   "reopen_trigger": "The rules change. Then both services get the same new version first.",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "None needed: the gate only stops releases.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 26,
+   "supersedes": null,
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "When all six conditions are met",
+     "reason": "Today 3 of 6 are open."
+    },
+    {
+     "chosen": false,
+     "name": "Right after the last wave",
+     "reason": "Unknown readers of its files would break, and nobody would have the old answers."
+    },
+    {
+     "chosen": false,
+     "name": "Never",
+     "reason": "Two services for one program cost more every year."
+    }
+   ],
+   "appeal_owner": "Loyalty business owner (simulated)",
+   "approval_status": "Not decided yet. The Chief Technology Officer (simulated) has the recommendation. Nothing is deployed and nothing has been spent.",
+   "approver": "Chief Technology Officer (simulated)",
+   "customer_impact": "None while both services run.",
+   "decision_id": "DEC-260003",
+   "dissent": "Finance wants a date now, to stop paying for two services. The answer: a date without engineers is a wish. Finance accepted conditions, and asked for the cost of running both by the next review.",
+   "evidence_ids": [
+    "EV-260007",
+    "EV-260011",
+    "EV-260012"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Head of Platform (simulated)",
+   "question": "When may the old service be switched off?",
+   "rationale": "The archive was restored and gave the saved answers. The other conditions need members to have moved, and the capacity plan has no time for retirement.",
+   "recommendation": "Keep the old service this year. Give its retirement an owner, a date and engineer-weeks in the next capacity plan.",
+   "recommender": "Engineering operations lead (simulated)",
+   "reopen_trigger": "Every member has moved, or a quarter-end has passed with the same answers.",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "Restore the archive and run it on Java 8.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 26,
+   "supersedes": null,
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Yes, with the same gate as for people, and a person who owns each change",
+     "reason": "A saved change that AI wrote was stopped by the gate. It looked right, and the service still agreed with its own totals."
+    },
+    {
+     "chosen": false,
+     "name": "Yes, and trust its own tests",
+     "reason": "The same writer makes the same mistake in the code and in its test."
+    },
+    {
+     "chosen": false,
+     "name": "No",
+     "reason": "The gate checks the answers, whoever wrote the code."
+    }
+   ],
+   "appeal_owner": "Loyalty business owner (simulated)",
+   "approval_status": "Not decided yet. The Chief Technology Officer (simulated) has the recommendation. Nothing is deployed and nothing has been spent.",
+   "approver": "Chief Technology Officer (simulated)",
+   "customer_impact": "None. The service itself calls no AI model.",
+   "decision_id": "DEC-260004",
+   "dissent": "The engineering operations lead expects review to become the slow part. The answer: writing time and review time are two figures and are never added up. The lead wants both measured before any target is set.",
+   "evidence_ids": [
+    "EV-260003",
+    "EV-260004",
+    "EV-260012"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Engineering operations lead (simulated)",
+   "question": "May AI write the code of the loyalty service?",
+   "rationale": "No fair comparison was run, so no productivity claim is made. What was shown is that the gate finds mistakes.",
+   "recommendation": "Allow it with the coding standards. Make no claim about speed.",
+   "recommender": "Head of Platform (simulated)",
+   "reopen_trigger": "A fair comparison was run, or a mistake got past the gate.",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "One wrong answer in use from a change that AI wrote. Such changes stop until it is understood.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 26,
+   "supersedes": null,
+   "version": 1
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 26
+}

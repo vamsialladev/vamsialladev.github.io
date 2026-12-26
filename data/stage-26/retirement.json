@@ -1,0 +1,43 @@
+{
+ "criteria": [
+  {
+   "criterion": "every_member_moved",
+   "met": false,
+   "text": "Every member is on the new service"
+  },
+  {
+   "criterion": "parity_held_a_quarter_end",
+   "met": false,
+   "text": "Parity held for a full quarter-end"
+  },
+  {
+   "criterion": "every_reader_moved",
+   "met": false,
+   "text": "Every reader of the old files is listed and moved"
+  },
+  {
+   "criterion": "nothing_open",
+   "met": true,
+   "text": "No open difference and no waiting reversal"
+  },
+  {
+   "criterion": "rollback_tried",
+   "met": true,
+   "text": "The way back to the old service was tried in the last wave"
+  },
+  {
+   "criterion": "archive_restored",
+   "met": true,
+   "text": "The archive was restored and gave the saved answers"
+  }
+ ],
+ "funded": false,
+ "label": "synthetic · measured",
+ "note": "The capacity plan has no engineer-weeks for retirement.",
+ "open": [
+  "every_member_moved",
+  "parity_held_a_quarter_end",
+  "every_reader_moved"
+ ],
+ "verdict": "refused"
+}

@@ -4,7 +4,7 @@
   "name": "Vamsi Alla",
   "tagline": "Build · Measure · Ship · Share",
   "footer_line": "Work, writing, and the life around it.",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "sections": [
     {
       "id": "home",
@@ -165,7 +165,8 @@
     "projects/voice-receptionist.html",
     "projects/small-model-routing.html",
     "projects/reconciliation-product.html",
-    "projects/dispute-agent.html"
+    "projects/dispute-agent.html",
+    "projects/loyalty-migration.html"
   ],
   "note_categories": [
     "Evals",

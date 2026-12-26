@@ -1,0 +1,958 @@
+{
+ "record_type": "parity_results",
+ "records": [
+  {
+   "batch": "loyalty/contract/batch_120.csv",
+   "both_reconcile": true,
+   "candidate": "version-2.0.0",
+   "differences": [],
+   "evidence_id": "EV-260001",
+   "files_that_differ": [],
+   "new": {
+    "ignored": 8,
+    "points_posted": 13205,
+    "posted": 79,
+    "rejected": 33
+   },
+   "old": {
+    "ignored": 8,
+    "points_posted": 13205,
+    "posted": 79,
+    "rejected": 33
+   },
+   "origin": "synthetic",
+   "planted": false,
+   "reasons": [],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 120,
+   "records_that_differ": 0,
+   "release_id": "REL-260001",
+   "result_id": "PAR-260001",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "ready for approval",
+   "what": "The new service as it is"
+  },
+  {
+   "batch": "loyalty/contract/hand_worked.csv",
+   "both_reconcile": true,
+   "candidate": "version-2.0.0",
+   "differences": [],
+   "evidence_id": "EV-260002",
+   "files_that_differ": [],
+   "new": {
+    "ignored": 2,
+    "points_posted": 367,
+    "posted": 23,
+    "rejected": 25
+   },
+   "old": {
+    "ignored": 2,
+    "points_posted": 367,
+    "posted": 23,
+    "rejected": 25
+   },
+   "origin": "synthetic",
+   "planted": false,
+   "reasons": [],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 50,
+   "records_that_differ": 0,
+   "release_id": "REL-260001",
+   "result_id": "PAR-260002",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "ready for approval",
+   "what": "The new service as it is"
+  },
+  {
+   "batch": "loyalty/contract/batch_120.csv",
+   "both_reconcile": true,
+   "candidate": "fault-half-up",
+   "differences": [
+    {
+     "line": 21,
+     "member_id": "MC-000003",
+     "txn_id": "T-00021"
+    },
+    {
+     "line": 23,
+     "member_id": "MC-000006",
+     "txn_id": "T-00023"
+    },
+    {
+     "line": 25,
+     "member_id": "MC-000009",
+     "txn_id": "T-00025"
+    },
+    {
+     "line": 33,
+     "member_id": "MC-000001",
+     "txn_id": "T-00033"
+    },
+    {
+     "line": 38,
+     "member_id": "MC-000012",
+     "txn_id": "T-00038"
+    },
+    {
+     "line": 41,
+     "member_id": "MC-000007",
+     "txn_id": "T-00041"
+    },
+    {
+     "line": 42,
+     "member_id": "MC-000001",
+     "txn_id": "T-00042"
+    },
+    {
+     "line": 47,
+     "member_id": "MC-000008",
+     "txn_id": "T-00047"
+    },
+    {
+     "line": 48,
+     "member_id": "MC-000004",
+     "txn_id": "T-00048"
+    },
+    {
+     "line": 49,
+     "member_id": "MC-000002",
+     "txn_id": "T-00049"
+    },
+    {
+     "line": 52,
+     "member_id": "MC-000002",
+     "txn_id": "T-00052"
+    },
+    {
+     "line": 53,
+     "member_id": "MC-000005",
+     "txn_id": "T-00053"
+    },
+    {
+     "line": 75,
+     "member_id": "MC-000001",
+     "txn_id": "T-00075"
+    },
+    {
+     "line": 120,
+     "member_id": "MC-000003",
+     "txn_id": "T-00120"
+    }
+   ],
+   "evidence_id": "EV-260001",
+   "files_that_differ": [
+    "postings.csv",
+    "balances.csv",
+    "rejected.csv",
+    "summary.json"
+   ],
+   "new": {
+    "ignored": 8,
+    "points_posted": 13159,
+    "posted": 80,
+    "rejected": 32
+   },
+   "old": {
+    "ignored": 8,
+    "points_posted": 13205,
+    "posted": 79,
+    "rejected": 33
+   },
+   "origin": "synthetic",
+   "planted": true,
+   "reasons": [
+    "14 records differ in postings.csv, balances.csv, rejected.csv, summary.json"
+   ],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 120,
+   "records_that_differ": 14,
+   "release_id": "REL-260002",
+   "result_id": "PAR-260003",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "stopped",
+   "what": "An exact half is rounded up. One reversal follows its earning, and one redemption goes through"
+  },
+  {
+   "batch": "loyalty/contract/hand_worked.csv",
+   "both_reconcile": true,
+   "candidate": "fault-half-up",
+   "differences": [
+    {
+     "line": 1,
+     "member_id": "MC-000001",
+     "txn_id": "H-001"
+    },
+    {
+     "line": 4,
+     "member_id": "MC-000002",
+     "txn_id": "H-004"
+    },
+    {
+     "line": 7,
+     "member_id": "MC-000003",
+     "txn_id": "H-007"
+    },
+    {
+     "line": 12,
+     "member_id": "MC-000001",
+     "txn_id": "H-012"
+    },
+    {
+     "line": 13,
+     "member_id": "MC-000001",
+     "txn_id": "H-013"
+    },
+    {
+     "line": 31,
+     "member_id": "MC-000001",
+     "txn_id": "H-031"
+    },
+    {
+     "line": 50,
+     "member_id": "MC-000009",
+     "txn_id": "H-050"
+    }
+   ],
+   "evidence_id": "EV-260002",
+   "files_that_differ": [
+    "postings.csv",
+    "balances.csv",
+    "rejected.csv",
+    "summary.json"
+   ],
+   "new": {
+    "ignored": 2,
+    "points_posted": 434,
+    "posted": 24,
+    "rejected": 24
+   },
+   "old": {
+    "ignored": 2,
+    "points_posted": 367,
+    "posted": 23,
+    "rejected": 25
+   },
+   "origin": "synthetic",
+   "planted": true,
+   "reasons": [
+    "7 records differ in postings.csv, balances.csv, rejected.csv, summary.json"
+   ],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 50,
+   "records_that_differ": 7,
+   "release_id": "REL-260002",
+   "result_id": "PAR-260004",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "stopped",
+   "what": "An exact half is rounded up. One reversal follows its earning, and one redemption goes through"
+  },
+  {
+   "batch": "loyalty/contract/batch_120.csv",
+   "both_reconcile": true,
+   "candidate": "fault-replay-posted-twice",
+   "differences": [
+    {
+     "line": 107,
+     "member_id": "MC-000001",
+     "txn_id": "T-00001"
+    },
+    {
+     "line": 108,
+     "member_id": "MC-000002",
+     "txn_id": "T-00002"
+    },
+    {
+     "line": 109,
+     "member_id": "MC-000002",
+     "txn_id": "T-00049"
+    },
+    {
+     "line": 110,
+     "member_id": "MC-000005",
+     "txn_id": "T-00063"
+    },
+    {
+     "line": 111,
+     "member_id": "MC-000006",
+     "txn_id": "T-00064"
+    },
+    {
+     "line": 112,
+     "member_id": "MC-000004",
+     "txn_id": "T-00078"
+    }
+   ],
+   "evidence_id": "EV-260001",
+   "files_that_differ": [
+    "postings.csv",
+    "balances.csv",
+    "ignored.csv",
+    "summary.json"
+   ],
+   "new": {
+    "ignored": 2,
+    "points_posted": 13547,
+    "posted": 85,
+    "rejected": 33
+   },
+   "old": {
+    "ignored": 8,
+    "points_posted": 13205,
+    "posted": 79,
+    "rejected": 33
+   },
+   "origin": "synthetic",
+   "planted": true,
+   "reasons": [
+    "6 records differ in postings.csv, balances.csv, ignored.csv, summary.json"
+   ],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 120,
+   "records_that_differ": 6,
+   "release_id": "REL-260003",
+   "result_id": "PAR-260005",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "stopped",
+   "what": "An identical repeat of a posted record is posted again"
+  },
+  {
+   "batch": "loyalty/contract/hand_worked.csv",
+   "both_reconcile": true,
+   "candidate": "fault-replay-posted-twice",
+   "differences": [
+    {
+     "line": 10,
+     "member_id": "MC-000001",
+     "txn_id": "H-001"
+    },
+    {
+     "line": 12,
+     "member_id": "MC-000001",
+     "txn_id": "H-012"
+    },
+    {
+     "line": 13,
+     "member_id": "MC-000001",
+     "txn_id": "H-013"
+    },
+    {
+     "line": 31,
+     "member_id": "MC-000001",
+     "txn_id": "H-031"
+    }
+   ],
+   "evidence_id": "EV-260002",
+   "files_that_differ": [
+    "postings.csv",
+    "balances.csv",
+    "rejected.csv",
+    "ignored.csv",
+    "summary.json"
+   ],
+   "new": {
+    "ignored": 1,
+    "points_posted": 450,
+    "posted": 25,
+    "rejected": 24
+   },
+   "old": {
+    "ignored": 2,
+    "points_posted": 367,
+    "posted": 23,
+    "rejected": 25
+   },
+   "origin": "synthetic",
+   "planted": true,
+   "reasons": [
+    "4 records differ in postings.csv, balances.csv, rejected.csv, ignored.csv, summary.json"
+   ],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 50,
+   "records_that_differ": 4,
+   "release_id": "REL-260003",
+   "result_id": "PAR-260006",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "stopped",
+   "what": "An identical repeat of a posted record is posted again"
+  },
+  {
+   "batch": "loyalty/contract/batch_120.csv",
+   "both_reconcile": true,
+   "candidate": "fault-early-reversal-dropped",
+   "differences": [
+    {
+     "line": 12,
+     "member_id": "MC-000011",
+     "txn_id": "T-00012"
+    },
+    {
+     "line": 13,
+     "member_id": "MC-000012",
+     "txn_id": "T-00013"
+    },
+    {
+     "line": 14,
+     "member_id": "MC-000001",
+     "txn_id": "T-00014"
+    },
+    {
+     "line": 15,
+     "member_id": "MC-000002",
+     "txn_id": "T-00015"
+    },
+    {
+     "line": 16,
+     "member_id": "MC-000004",
+     "txn_id": "T-00016"
+    },
+    {
+     "line": 17,
+     "member_id": "MC-000005",
+     "txn_id": "T-00017"
+    }
+   ],
+   "evidence_id": "EV-260001",
+   "files_that_differ": [
+    "postings.csv",
+    "balances.csv",
+    "rejected.csv",
+    "summary.json"
+   ],
+   "new": {
+    "ignored": 8,
+    "points_posted": 14363,
+    "posted": 73,
+    "rejected": 39
+   },
+   "old": {
+    "ignored": 8,
+    "points_posted": 13205,
+    "posted": 79,
+    "rejected": 33
+   },
+   "origin": "synthetic",
+   "planted": true,
+   "reasons": [
+    "6 records differ in postings.csv, balances.csv, rejected.csv, summary.json"
+   ],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 120,
+   "records_that_differ": 6,
+   "release_id": "REL-260004",
+   "result_id": "PAR-260007",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "stopped",
+   "what": "A reversal that comes before its target is rejected"
+  },
+  {
+   "batch": "loyalty/contract/hand_worked.csv",
+   "both_reconcile": true,
+   "candidate": "fault-early-reversal-dropped",
+   "differences": [
+    {
+     "line": 15,
+     "member_id": "MC-000004",
+     "txn_id": "H-015"
+    },
+    {
+     "line": 18,
+     "member_id": "MC-000005",
+     "txn_id": "H-018"
+    }
+   ],
+   "evidence_id": "EV-260002",
+   "files_that_differ": [
+    "postings.csv",
+    "balances.csv",
+    "rejected.csv",
+    "summary.json"
+   ],
+   "new": {
+    "ignored": 2,
+    "points_posted": 597,
+    "posted": 21,
+    "rejected": 27
+   },
+   "old": {
+    "ignored": 2,
+    "points_posted": 367,
+    "posted": 23,
+    "rejected": 25
+   },
+   "origin": "synthetic",
+   "planted": true,
+   "reasons": [
+    "2 records differ in postings.csv, balances.csv, rejected.csv, summary.json"
+   ],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 50,
+   "records_that_differ": 2,
+   "release_id": "REL-260004",
+   "result_id": "PAR-260008",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "stopped",
+   "what": "A reversal that comes before its target is rejected"
+  },
+  {
+   "batch": "loyalty/contract/batch_120.csv",
+   "both_reconcile": true,
+   "candidate": "fault-checks-reordered",
+   "differences": [],
+   "evidence_id": "EV-260001",
+   "files_that_differ": [],
+   "new": {
+    "ignored": 8,
+    "points_posted": 13205,
+    "posted": 79,
+    "rejected": 33
+   },
+   "old": {
+    "ignored": 8,
+    "points_posted": 13205,
+    "posted": 79,
+    "rejected": 33
+   },
+   "origin": "synthetic",
+   "planted": true,
+   "reasons": [],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 120,
+   "records_that_differ": 0,
+   "release_id": "REL-260005",
+   "result_id": "PAR-260009",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "ready for approval",
+   "what": "The member is checked last. Only a record with two mistakes shows it"
+  },
+  {
+   "batch": "loyalty/contract/hand_worked.csv",
+   "both_reconcile": true,
+   "candidate": "fault-checks-reordered",
+   "differences": [
+    {
+     "line": 37,
+     "member_id": "",
+     "txn_id": "H-037"
+    },
+    {
+     "line": 38,
+     "member_id": "MC-000099",
+     "txn_id": "H-038"
+    }
+   ],
+   "evidence_id": "EV-260002",
+   "files_that_differ": [
+    "rejected.csv"
+   ],
+   "new": {
+    "ignored": 2,
+    "points_posted": 367,
+    "posted": 23,
+    "rejected": 25
+   },
+   "old": {
+    "ignored": 2,
+    "points_posted": 367,
+    "posted": 23,
+    "rejected": 25
+   },
+   "origin": "synthetic",
+   "planted": true,
+   "reasons": [
+    "2 records differ in rejected.csv"
+   ],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 50,
+   "records_that_differ": 2,
+   "release_id": "REL-260005",
+   "result_id": "PAR-260010",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "stopped",
+   "what": "The member is checked last. Only a record with two mistakes shows it"
+  },
+  {
+   "batch": "loyalty/contract/batch_120.csv",
+   "both_reconcile": true,
+   "candidate": "fault-overdraft-allowed",
+   "differences": [
+    {
+     "line": 72,
+     "member_id": "MC-000001",
+     "txn_id": "T-00072"
+    },
+    {
+     "line": 73,
+     "member_id": "MC-000002",
+     "txn_id": "T-00073"
+    },
+    {
+     "line": 74,
+     "member_id": "MC-000004",
+     "txn_id": "T-00074"
+    },
+    {
+     "line": 120,
+     "member_id": "MC-000003",
+     "txn_id": "T-00120"
+    }
+   ],
+   "evidence_id": "EV-260001",
+   "files_that_differ": [
+    "postings.csv",
+    "balances.csv",
+    "rejected.csv",
+    "summary.json"
+   ],
+   "new": {
+    "ignored": 8,
+    "points_posted": -2686852,
+    "posted": 83,
+    "rejected": 29
+   },
+   "old": {
+    "ignored": 8,
+    "points_posted": 13205,
+    "posted": 79,
+    "rejected": 33
+   },
+   "origin": "synthetic",
+   "planted": true,
+   "reasons": [
+    "4 records differ in postings.csv, balances.csv, rejected.csv, summary.json"
+   ],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 120,
+   "records_that_differ": 4,
+   "release_id": "REL-260006",
+   "result_id": "PAR-260011",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "stopped",
+   "what": "A redemption does not need enough points"
+  },
+  {
+   "batch": "loyalty/contract/hand_worked.csv",
+   "both_reconcile": true,
+   "candidate": "fault-overdraft-allowed",
+   "differences": [
+    {
+     "line": 12,
+     "member_id": "MC-000001",
+     "txn_id": "H-012"
+    },
+    {
+     "line": 14,
+     "member_id": "MC-000002",
+     "txn_id": "H-014"
+    },
+    {
+     "line": 24,
+     "member_id": "MC-000006",
+     "txn_id": "H-024"
+    },
+    {
+     "line": 31,
+     "member_id": "MC-000001",
+     "txn_id": "H-031"
+    }
+   ],
+   "evidence_id": "EV-260002",
+   "files_that_differ": [
+    "postings.csv",
+    "balances.csv",
+    "rejected.csv",
+    "summary.json"
+   ],
+   "new": {
+    "ignored": 2,
+    "points_posted": -134,
+    "posted": 27,
+    "rejected": 21
+   },
+   "old": {
+    "ignored": 2,
+    "points_posted": 367,
+    "posted": 23,
+    "rejected": 25
+   },
+   "origin": "synthetic",
+   "planted": true,
+   "reasons": [
+    "4 records differ in postings.csv, balances.csv, rejected.csv, summary.json"
+   ],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 50,
+   "records_that_differ": 4,
+   "release_id": "REL-260006",
+   "result_id": "PAR-260012",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "stopped",
+   "what": "A redemption does not need enough points"
+  },
+  {
+   "batch": "loyalty/contract/batch_120.csv",
+   "both_reconcile": true,
+   "candidate": "generated-change",
+   "differences": [
+    {
+     "line": 10,
+     "member_id": "MC-000011",
+     "txn_id": "T-00010"
+    },
+    {
+     "line": 13,
+     "member_id": "MC-000012",
+     "txn_id": "T-00013"
+    },
+    {
+     "line": 22,
+     "member_id": "MC-000006",
+     "txn_id": "T-00022"
+    },
+    {
+     "line": 26,
+     "member_id": "MC-000002",
+     "txn_id": "T-00026"
+    },
+    {
+     "line": 29,
+     "member_id": "MC-000002",
+     "txn_id": "T-00029"
+    },
+    {
+     "line": 31,
+     "member_id": "MC-000006",
+     "txn_id": "T-00031"
+    },
+    {
+     "line": 40,
+     "member_id": "MC-000012",
+     "txn_id": "T-00040"
+    },
+    {
+     "line": 47,
+     "member_id": "MC-000008",
+     "txn_id": "T-00047"
+    },
+    {
+     "line": 49,
+     "member_id": "MC-000002",
+     "txn_id": "T-00049"
+    },
+    {
+     "line": 52,
+     "member_id": "MC-000002",
+     "txn_id": "T-00052"
+    },
+    {
+     "line": 53,
+     "member_id": "MC-000005",
+     "txn_id": "T-00053"
+    },
+    {
+     "line": 57,
+     "member_id": "MC-000005",
+     "txn_id": "T-00057"
+    },
+    {
+     "line": 77,
+     "member_id": "MC-000002",
+     "txn_id": "T-00077"
+    },
+    {
+     "line": 80,
+     "member_id": "MC-000006",
+     "txn_id": "T-00080"
+    }
+   ],
+   "evidence_id": "EV-260001",
+   "files_that_differ": [
+    "postings.csv",
+    "balances.csv",
+    "summary.json"
+   ],
+   "new": {
+    "ignored": 8,
+    "points_posted": 13207,
+    "posted": 79,
+    "rejected": 33
+   },
+   "old": {
+    "ignored": 8,
+    "points_posted": 13205,
+    "posted": 79,
+    "rejected": 33
+   },
+   "origin": "synthetic",
+   "planted": true,
+   "reasons": [
+    "14 records differ in postings.csv, balances.csv, summary.json"
+   ],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 120,
+   "records_that_differ": 14,
+   "release_id": "REL-260007",
+   "result_id": "PAR-260013",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "stopped",
+   "what": "A saved change that an AI model wrote"
+  },
+  {
+   "batch": "loyalty/contract/hand_worked.csv",
+   "both_reconcile": true,
+   "candidate": "generated-change",
+   "differences": [
+    {
+     "line": 4,
+     "member_id": "MC-000002",
+     "txn_id": "H-004"
+    },
+    {
+     "line": 5,
+     "member_id": "MC-000002",
+     "txn_id": "H-005"
+    }
+   ],
+   "evidence_id": "EV-260002",
+   "files_that_differ": [
+    "postings.csv"
+   ],
+   "new": {
+    "ignored": 2,
+    "points_posted": 367,
+    "posted": 23,
+    "rejected": 25
+   },
+   "old": {
+    "ignored": 2,
+    "points_posted": 367,
+    "posted": 23,
+    "rejected": 25
+   },
+   "origin": "synthetic",
+   "planted": true,
+   "reasons": [
+    "2 records differ in postings.csv"
+   ],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 50,
+   "records_that_differ": 2,
+   "release_id": "REL-260007",
+   "result_id": "PAR-260014",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "stopped",
+   "what": "A saved change that an AI model wrote"
+  },
+  {
+   "batch": "loyalty/contract/batch_120.csv",
+   "both_reconcile": true,
+   "candidate": "version-2.0.0-again",
+   "differences": [],
+   "evidence_id": "EV-260001",
+   "files_that_differ": [],
+   "new": {
+    "ignored": 8,
+    "points_posted": 13205,
+    "posted": 79,
+    "rejected": 33
+   },
+   "old": {
+    "ignored": 8,
+    "points_posted": 13205,
+    "posted": 79,
+    "rejected": 33
+   },
+   "origin": "synthetic",
+   "planted": false,
+   "reasons": [],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 120,
+   "records_that_differ": 0,
+   "release_id": "REL-260008",
+   "result_id": "PAR-260015",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "ready for approval",
+   "what": "The earlier program again, on a fresh database"
+  },
+  {
+   "batch": "loyalty/contract/hand_worked.csv",
+   "both_reconcile": true,
+   "candidate": "version-2.0.0-again",
+   "differences": [],
+   "evidence_id": "EV-260002",
+   "files_that_differ": [],
+   "new": {
+    "ignored": 2,
+    "points_posted": 367,
+    "posted": 23,
+    "rejected": 25
+   },
+   "old": {
+    "ignored": 2,
+    "points_posted": 367,
+    "posted": 23,
+    "rejected": 25
+   },
+   "origin": "synthetic",
+   "planted": false,
+   "reasons": [],
+   "recorded_at": "2026-12-26T14:29:35Z",
+   "records": 50,
+   "records_that_differ": 0,
+   "release_id": "REL-260008",
+   "result_id": "PAR-260016",
+   "rules_version": "1.0",
+   "scenario_id": "SCN-FY27-BASE",
+   "status": "measured",
+   "tenant": "t-etec",
+   "verdict": "ready for approval",
+   "what": "The earlier program again, on a fresh database"
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 26
+}

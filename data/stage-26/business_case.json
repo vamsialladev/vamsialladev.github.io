@@ -1,0 +1,78 @@
+{
+ "as_planned": {
+  "effort_pct": 0,
+  "engineer_time_minor": 32884615,
+  "saving_needed_each_year_minor": {
+   "2": 16442308,
+   "3": 10961538,
+   "5": 6576923
+  },
+  "weeks": 90
+ },
+ "inputs": {
+  "annual_cost_per_engineer_minor": 19000000,
+  "effort_range_pct": [
+   -20,
+   0,
+   20
+  ],
+  "note": "assumption",
+  "origin": "synthetic",
+  "payback_years": [
+   2,
+   3,
+   5
+  ],
+  "reason": "Engineer-weeks and yearly cost are those of the Stage 25 plan. The range is ours. No running cost of the old service is known, so none is assumed.",
+  "status": "unverified",
+  "weeks": {
+   "parity_tests": 10,
+   "wave_1": 32,
+   "wave_2": 48
+  },
+  "weeks_a_year": 52
+ },
+ "label": "synthetic · projected",
+ "not_included": [
+  "Hosting",
+  "Running both services at once",
+  "Retirement",
+  "Support training"
+ ],
+ "rows": [
+  {
+   "effort_pct": -20,
+   "engineer_time_minor": 26307692,
+   "saving_needed_each_year_minor": {
+    "2": 13153846,
+    "3": 8769231,
+    "5": 5261538
+   },
+   "weeks": 72
+  },
+  {
+   "effort_pct": 0,
+   "engineer_time_minor": 32884615,
+   "saving_needed_each_year_minor": {
+    "2": 16442308,
+    "3": 10961538,
+    "5": 6576923
+   },
+   "weeks": 90
+  },
+  {
+   "effort_pct": 20,
+   "engineer_time_minor": 39461538,
+   "saving_needed_each_year_minor": {
+    "2": 19730769,
+    "3": 13153846,
+    "5": 7892308
+   },
+   "weeks": 108
+  }
+ ],
+ "saving": null,
+ "saving_note": "Whether it does is not known, because nobody has the running cost of the old service.",
+ "summary": "90 engineer-weeks are worth $328,846 of engineer time. To pay back in 3 years, the move must save $109,615 a year.",
+ "weeks": 90
+}
