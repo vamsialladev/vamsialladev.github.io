@@ -1,0 +1,151 @@
+WEBVTT
+
+00:00:00.420 --> 00:00:02.410
+AI-narrated demo.
+
+00:00:02.350 --> 00:00:05.640
+Fictional company, synthetic data.
+
+00:00:05.580 --> 00:00:08.245
+No AI model is called.
+
+00:00:09.296 --> 00:00:11.966
+What happens to the plan if hiring freezes,
+
+00:00:11.906 --> 00:00:14.601
+or two senior engineers leave?
+
+00:00:14.541 --> 00:00:17.041
+This app answers that for a made-up team of 12
+
+00:00:16.981 --> 00:00:19.056
+that wants to be 40.
+
+00:00:18.996 --> 00:00:21.476
+It plans seats, not people:
+
+00:00:21.416 --> 00:00:25.631
+no names, no ratings, no rankings.
+
+00:00:25.876 --> 00:00:30.711
+The answer comes first. Fund up to 39 seats.
+
+00:00:30.651 --> 00:00:35.406
+They cost $9,366,000 in a full year,
+
+00:00:35.346 --> 00:00:39.406
+and $6,801,000 this year.
+
+00:00:39.346 --> 00:00:43.786
+The full-year ceiling is $9,500,000.
+
+00:00:43.726 --> 00:00:48.036
+A 40th seat would go over it by $60,000.
+
+00:00:48.261 --> 00:00:51.686
+But 39 is a limit, not a target.
+
+00:00:51.626 --> 00:00:54.776
+The listed work needs only 20 seats.
+
+00:00:54.716 --> 00:00:58.551
+So each later wave of hiring waits for named work.
+
+00:00:59.558 --> 00:01:03.433
+Now, what if hiring freezes on the first of April?
+
+00:01:03.373 --> 00:01:05.533
+I try it as a what-if.
+
+00:01:05.473 --> 00:01:08.433
+The adopted plan doesn't change.
+
+00:01:08.673 --> 00:01:10.958
+The team stays at 12.
+
+00:01:10.898 --> 00:01:14.868
+The cost is $4,128,000,
+
+00:01:14.808 --> 00:01:17.258
+in a full year and this year.
+
+00:01:18.074 --> 00:01:21.129
+The three critical tests keep their dates.
+
+00:01:21.069 --> 00:01:23.024
+Four other objectives move,
+
+00:01:22.964 --> 00:01:25.764
+and each one says what it was short of.
+
+00:01:25.704 --> 00:01:28.174
+But testing has no slack.
+
+00:01:28.114 --> 00:01:33.739
+If work takes 20% longer, one critical test is short of QA help.
+
+00:01:33.679 --> 00:01:37.054
+So the app asks for that help in advance.
+
+00:01:37.983 --> 00:01:41.143
+What if two senior engineers leave instead?
+
+00:01:41.083 --> 00:01:43.963
+That day, two services have no owner:
+
+00:01:43.903 --> 00:01:48.268
+the model gateway, and the service that controls guest data.
+
+00:01:48.208 --> 00:01:50.178
+The app refuses to adopt that plan
+
+00:01:50.118 --> 00:01:53.978
+until every service has an owner and a different backup.
+
+00:01:55.587 --> 00:02:00.612
+Back to the freeze. I'm the Director, so I can adopt it.
+
+00:02:00.552 --> 00:02:04.032
+First I confirm that the outside help is agreed.
+
+00:02:03.972 --> 00:02:08.132
+The app records my word. It can't check it.
+
+00:02:09.070 --> 00:02:12.715
+But I proposed this, so I can't approve it.
+
+00:02:12.655 --> 00:02:16.335
+The CTO decides, and gives a reason.
+
+00:02:17.740 --> 00:02:20.955
+Then the price of cloud and vendors goes up.
+
+00:02:20.895 --> 00:02:23.925
+The CFO records the new figure.
+
+00:02:24.918 --> 00:02:27.553
+Now every decision needs review.
+
+00:02:27.493 --> 00:02:30.528
+Nobody can approve on old evidence.
+
+00:02:31.938 --> 00:02:35.563
+So my recommendation is to fund up to 39 seats,
+
+00:02:35.503 --> 00:02:39.053
+and release each hiring wave only for named work.
+
+00:02:38.993 --> 00:02:41.863
+Name a backup for every critical service now,
+
+00:02:41.803 --> 00:02:44.048
+before anybody leaves.
+
+00:02:43.988 --> 00:02:48.783
+One warning: the 20 seats rest on eight made-up objectives.
+
+00:02:48.723 --> 00:02:51.408
+Real work would give a different number.
+
+00:02:51.348 --> 00:02:54.948
+And no independent person has reviewed this yet.
