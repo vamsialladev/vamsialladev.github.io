@@ -331,7 +331,8 @@ def stages(root: str, compact: bool) -> str:
 
 # ---------- stage counts ----------
 WORDS = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
-         "seventeen eighteen nineteen twenty twenty-one twenty-two twenty-three twenty-four twenty-five").split()
+         "seventeen eighteen nineteen twenty twenty-one twenty-two twenty-three twenty-four twenty-five "
+         "twenty-six twenty-seven twenty-eight twenty-nine thirty thirty-one").split()
 NUMBER = "|".join(sorted(WORDS, key=len, reverse=True))
 COUNT_PAGES = ("projects.html", "start-here.html")
 STAGES_RE = re.compile(rf"\b({NUMBER})(?= stages\b)", re.I)

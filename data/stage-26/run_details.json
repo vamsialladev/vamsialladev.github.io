@@ -1,0 +1,265 @@
+{
+ "label": "synthetic · measured",
+ "what": "Two parts of the saved contract run: both answers for each record that the planted rounding mistake changed, and the drill that moved members and moved them back",
+ "recorded_at": "2026-12-26T20:36:43Z",
+ "planted_rounding_mistake": [
+  {
+   "line": 21,
+   "txn_id": "T-00021",
+   "member_id": "MC-000003",
+   "old": {
+    "result": "posted",
+    "points": "56",
+    "reason": ""
+   },
+   "new": {
+    "result": "posted",
+    "points": "57",
+    "reason": ""
+   }
+  },
+  {
+   "line": 23,
+   "txn_id": "T-00023",
+   "member_id": "MC-000006",
+   "old": {
+    "result": "posted",
+    "points": "298",
+    "reason": ""
+   },
+   "new": {
+    "result": "posted",
+    "points": "299",
+    "reason": ""
+   }
+  },
+  {
+   "line": 25,
+   "txn_id": "T-00025",
+   "member_id": "MC-000009",
+   "old": {
+    "result": "posted",
+    "points": "476",
+    "reason": ""
+   },
+   "new": {
+    "result": "posted",
+    "points": "477",
+    "reason": ""
+   }
+  },
+  {
+   "line": 33,
+   "txn_id": "T-00033",
+   "member_id": "MC-000001",
+   "old": {
+    "result": "posted",
+    "points": "84",
+    "reason": ""
+   },
+   "new": {
+    "result": "posted",
+    "points": "85",
+    "reason": ""
+   }
+  },
+  {
+   "line": 38,
+   "txn_id": "T-00038",
+   "member_id": "MC-000012",
+   "old": {
+    "result": "posted",
+    "points": "386",
+    "reason": ""
+   },
+   "new": {
+    "result": "posted",
+    "points": "387",
+    "reason": ""
+   }
+  },
+  {
+   "line": 41,
+   "txn_id": "T-00041",
+   "member_id": "MC-000007",
+   "old": {
+    "result": "posted",
+    "points": "90",
+    "reason": ""
+   },
+   "new": {
+    "result": "posted",
+    "points": "91",
+    "reason": ""
+   }
+  },
+  {
+   "line": 42,
+   "txn_id": "T-00042",
+   "member_id": "MC-000001",
+   "old": {
+    "result": "posted",
+    "points": "170",
+    "reason": ""
+   },
+   "new": {
+    "result": "posted",
+    "points": "171",
+    "reason": ""
+   }
+  },
+  {
+   "line": 47,
+   "txn_id": "T-00047",
+   "member_id": "MC-000008",
+   "old": {
+    "result": "posted",
+    "points": "382",
+    "reason": ""
+   },
+   "new": {
+    "result": "posted",
+    "points": "383",
+    "reason": ""
+   }
+  },
+  {
+   "line": 48,
+   "txn_id": "T-00048",
+   "member_id": "MC-000004",
+   "old": {
+    "result": "posted",
+    "points": "228",
+    "reason": ""
+   },
+   "new": {
+    "result": "posted",
+    "points": "229",
+    "reason": ""
+   }
+  },
+  {
+   "line": 49,
+   "txn_id": "T-00049",
+   "member_id": "MC-000002",
+   "old": {
+    "result": "posted",
+    "points": "88",
+    "reason": ""
+   },
+   "new": {
+    "result": "posted",
+    "points": "89",
+    "reason": ""
+   }
+  },
+  {
+   "line": 52,
+   "txn_id": "T-00052",
+   "member_id": "MC-000002",
+   "old": {
+    "result": "posted",
+    "points": "70",
+    "reason": ""
+   },
+   "new": {
+    "result": "posted",
+    "points": "71",
+    "reason": ""
+   }
+  },
+  {
+   "line": 53,
+   "txn_id": "T-00053",
+   "member_id": "MC-000005",
+   "old": {
+    "result": "posted",
+    "points": "406",
+    "reason": ""
+   },
+   "new": {
+    "result": "posted",
+    "points": "407",
+    "reason": ""
+   }
+  },
+  {
+   "line": 75,
+   "txn_id": "T-00075",
+   "member_id": "MC-000001",
+   "old": {
+    "result": "posted",
+    "points": "-170",
+    "reason": ""
+   },
+   "new": {
+    "result": "posted",
+    "points": "-171",
+    "reason": ""
+   }
+  },
+  {
+   "line": 120,
+   "txn_id": "T-00120",
+   "member_id": "MC-000003",
+   "old": {
+    "result": "rejected",
+    "points": "",
+    "reason": "INSUFFICIENT_BALANCE"
+   },
+   "new": {
+    "result": "posted",
+    "points": "-57",
+    "reason": ""
+   }
+  }
+ ],
+ "members_moved_and_moved_back": {
+  "members": [
+   "MC-000002",
+   "MC-000005"
+  ],
+  "of": 12,
+  "steps": [
+   {
+    "step": 1,
+    "what": "Move the state of the group to the new service",
+    "members": [
+     "MC-000002",
+     "MC-000005"
+    ],
+    "points": 2131
+   },
+   {
+    "step": 2,
+    "what": "Post a batch, each record at its member's writer",
+    "old_records": 41,
+    "new_records": 9
+   },
+   {
+    "step": 3,
+    "what": "The new service crashes in the middle of the next batch",
+    "unfinished_records": 12
+   },
+   {
+    "step": 4,
+    "what": "Stop new batches there and export its state",
+    "points": 1666
+   },
+   {
+    "step": 5,
+    "what": "Make the old service the writer for the group again"
+   },
+   {
+    "step": 6,
+    "what": "Send the unfinished part to the old service",
+    "posted": 5
+   },
+   {
+    "step": 7,
+    "what": "Reconcile, and reopen",
+    "points": 12709
+   }
+  ]
+ }
+}

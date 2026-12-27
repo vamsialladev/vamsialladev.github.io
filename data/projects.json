@@ -667,6 +667,31 @@
       ]
     },
     {
+      "stage": 26,
+      "name": "Software Engineering and Modernization",
+      "status": "Live demo",
+      "summary": "When may a new service take over old loyalty points? When every answer matches. A planted mistake changed 14 of 120 answers, and each service still agreed with its own totals.",
+      "delivers": "Two real loyalty services for a fictional store chain, the old one on Java 8 and the new one on Java 21, and a release gate that compares every answer. 120 of 120 synthetic records matched. A planted rounding mistake changed 14 answers while both services still agreed with their own totals, and the gate named each one. A group of members was moved and moved back after a crash. The recommendation is to approve the first group only, because nobody has shown the $109,615 a year that the move must save to pay back in 3 years. An AI model wrote both services; no claim is made about speed. Synthetic data and simulated roles. The services run locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
+      "links": [
+        {
+          "label": "Case study",
+          "url": "projects/loyalty-migration.html"
+        },
+        {
+          "label": "Results Explorer (live)",
+          "url": "https://stage26-loyalty-migration-explorer.streamlit.app/"
+        },
+        {
+          "label": "Watch the demo",
+          "url": "projects/loyalty-migration.html#demo"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage26-loyalty-migration"
+        }
+      ]
+    },
+    {
       "stage": 27,
       "name": "Infrastructure and AI Economics",
       "status": "Next",
