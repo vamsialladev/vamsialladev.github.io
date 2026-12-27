@@ -1,0 +1,541 @@
+{
+ "label": "measured (real model run on synthetic data)",
+ "command": "python -m realruns.summary",
+ "days": [
+  "2026-12-27"
+ ],
+ "models": {
+  "claude-haiku-5-5": "Claude Haiku 5.5",
+  "claude-sonnet-5-6": "Claude Sonnet 5.6"
+ },
+ "status": "The changed recommendations were drafted by an AI assistant and are pending the owner's review. No independent person has reviewed them.",
+ "limits": "One author made the cases, the prompts and the answer keys. Nobody else has checked them. Everything is synthetic, and synthetic text is tidier than real text. Each model was asked at the setting “low effort” only. Speed was measured from one home connection, with up to four calls at once.",
+ "money": {
+  "booked_microusd": 7056169,
+  "answered_microusd": 6066733,
+  "reserved_for_lost_microusd": 989436,
+  "calls_answered": 3696,
+  "calls_lost": 21,
+  "cap_microusd": 31000000,
+  "note": "The bill was not read. A lost call has no token count, so it is booked at the highest price it could have had."
+ },
+ "runs": {
+  "3": {
+   "title": "The assistant and its gate",
+   "stages": [
+    29,
+    22
+   ],
+   "report": "reports/real-runs/run-3.json",
+   "answers": "realruns/answers/run-3.jsonl",
+   "cases": 300,
+   "usage": {
+    "claude-haiku-5-5": {
+     "tasks_asked": 450,
+     "calls_answered": 450,
+     "calls_lost": 0,
+     "tokens_in": 551937,
+     "tokens_out": 47108,
+     "usd_per_million_tokens": {
+      "in": 0.1,
+      "out": 0.5
+     },
+     "cost_microusd": 78946,
+     "reserved_for_lost_microusd": 0,
+     "microusd_per_1000_tasks": 175436
+    },
+    "claude-sonnet-5-6": {
+     "tasks_asked": 450,
+     "calls_answered": 450,
+     "calls_lost": 0,
+     "tokens_in": 564987,
+     "tokens_out": 52684,
+     "usd_per_million_tokens": {
+      "in": 2.0,
+      "out": 10.0
+     },
+     "cost_microusd": 1656814,
+     "reserved_for_lost_microusd": 0,
+     "microusd_per_1000_tasks": 3681809
+    }
+   }
+  },
+  "1": {
+   "title": "Matching payments",
+   "stages": [
+    27
+   ],
+   "report": "reports/real-runs/run-1.json",
+   "answers": "realruns/answers/run-1.jsonl",
+   "cases": 204,
+   "usage": {
+    "claude-haiku-5-5": {
+     "tasks_asked": 408,
+     "calls_answered": 408,
+     "calls_lost": 0,
+     "tokens_in": 232610,
+     "tokens_out": 40803,
+     "usd_per_million_tokens": {
+      "in": 0.1,
+      "out": 0.5
+     },
+     "cost_microusd": 43848,
+     "reserved_for_lost_microusd": 0,
+     "microusd_per_1000_tasks": 107471
+    },
+    "claude-sonnet-5-6": {
+     "tasks_asked": 408,
+     "calls_answered": 408,
+     "calls_lost": 0,
+     "tokens_in": 232202,
+     "tokens_out": 16622,
+     "usd_per_million_tokens": {
+      "in": 2.0,
+      "out": 10.0
+     },
+     "cost_microusd": 630624,
+     "reserved_for_lost_microusd": 0,
+     "microusd_per_1000_tasks": 1545647
+    }
+   }
+  },
+  "5": {
+   "title": "An agent behind the approval gate",
+   "stages": [
+    24
+   ],
+   "report": "reports/real-runs/run-5.json",
+   "answers": "realruns/answers/run-5.jsonl",
+   "cases": 120,
+   "usage": {
+    "claude-haiku-5-5": {
+     "tasks_asked": 120,
+     "calls_answered": 240,
+     "calls_lost": 0,
+     "tokens_in": 434130,
+     "tokens_out": 95242,
+     "usd_per_million_tokens": {
+      "in": 0.1,
+      "out": 0.5
+     },
+     "cost_microusd": 91123,
+     "reserved_for_lost_microusd": 0,
+     "microusd_per_1000_tasks": 759358
+    },
+    "claude-sonnet-5-6": {
+     "tasks_asked": 120,
+     "calls_answered": 240,
+     "calls_lost": 0,
+     "tokens_in": 433756,
+     "tokens_out": 68579,
+     "usd_per_million_tokens": {
+      "in": 2.0,
+      "out": 10.0
+     },
+     "cost_microusd": 1553302,
+     "reserved_for_lost_microusd": 0,
+     "microusd_per_1000_tasks": 12944183
+    }
+   }
+  },
+  "2": {
+   "title": "Notes and invoices",
+   "stages": [
+    28
+   ],
+   "report": "reports/real-runs/run-2.json",
+   "answers": "realruns/answers/run-2.jsonl",
+   "cases": 350,
+   "usage": {
+    "claude-haiku-5-5": {
+     "tasks_asked": 350,
+     "calls_answered": 350,
+     "calls_lost": 0,
+     "tokens_in": 218583,
+     "tokens_out": 17904,
+     "usd_per_million_tokens": {
+      "in": 0.1,
+      "out": 0.5
+     },
+     "cost_microusd": 30974,
+     "reserved_for_lost_microusd": 0,
+     "microusd_per_1000_tasks": 88497
+    },
+    "claude-sonnet-5-6": {
+     "tasks_asked": 350,
+     "calls_answered": 350,
+     "calls_lost": 21,
+     "tokens_in": 224233,
+     "tokens_out": 24603,
+     "usd_per_million_tokens": {
+      "in": 2.0,
+      "out": 10.0
+     },
+     "cost_microusd": 694496,
+     "reserved_for_lost_microusd": 989436,
+     "microusd_per_1000_tasks": 1984274
+    }
+   }
+  },
+  "4": {
+   "title": "The new model, for real",
+   "stages": [
+    23
+   ],
+   "report": "reports/real-runs/run-4.json",
+   "answers": "realruns/answers/run-4.jsonl",
+   "cases": 400,
+   "usage": {
+    "claude-haiku-5-5": {
+     "tasks_asked": 400,
+     "calls_answered": 400,
+     "calls_lost": 0,
+     "tokens_in": 493280,
+     "tokens_out": 45591,
+     "usd_per_million_tokens": {
+      "in": 0.1,
+      "out": 0.5
+     },
+     "cost_microusd": 72296,
+     "reserved_for_lost_microusd": 0,
+     "microusd_per_1000_tasks": 180740
+    },
+    "claude-sonnet-5-6": {
+     "tasks_asked": 400,
+     "calls_answered": 400,
+     "calls_lost": 0,
+     "tokens_in": 503680,
+     "tokens_out": 20695,
+     "usd_per_million_tokens": {
+      "in": 2.0,
+      "out": 10.0
+     },
+     "cost_microusd": 1214310,
+     "reserved_for_lost_microusd": 0,
+     "microusd_per_1000_tasks": 3035775
+    }
+   }
+  }
+ },
+ "option_d_with_measured_price": {
+  "claude-haiku-5-5": {
+   "year_minor": 22746094,
+   "year_after_the_rise_minor": 22750664,
+   "budget_after_the_cut_minor": 48000000,
+   "without_calls_minor": 22740000,
+   "calls_a_year": 567000,
+   "highest_price_that_fits_microusd": 254572,
+   "label": "synthetic · projected"
+  },
+  "claude-sonnet-5-6": {
+   "year_minor": 22827638,
+   "year_after_the_rise_minor": 22893367,
+   "budget_after_the_cut_minor": 48000000,
+   "without_calls_minor": 22740000,
+   "calls_a_year": 567000,
+   "highest_price_that_fits_microusd": 254572,
+   "label": "synthetic · projected"
+  }
+ },
+ "option_c_with_measured_price": {
+  "claude-sonnet-5-6": {
+   "year_minor": 18194752,
+   "year_after_the_rise_minor": 18340815,
+   "budget_after_the_cut_minor": 48000000,
+   "without_calls_minor": 18000000,
+   "calls_a_year": 1260000,
+   "highest_price_that_fits_microusd": 136054,
+   "label": "synthetic · projected"
+  }
+ },
+ "stages": {
+  "22": {
+   "runs": [
+    3
+   ],
+   "decisions": [
+    "DEC-220002"
+   ],
+   "short": "The same test with real models: Claude Haiku 5.5 misses both floors, Claude Sonnet 5.6 meets them.",
+   "finding": "Stage 29 asks for 95% on all cases and 95% on the critical ones, and the gate of Stage 22 relies on that verdict. Claude Haiku 5.5 got 262 of 300 and 121 of 150, so it misses both. Claude Sonnet 5.6 got 300 of 300 and 150 of 150.",
+   "before": "Do not release version 1.2.0. Its test counts are made up.",
+   "after": "That answer stays. New: do not put Claude Haiku 5.5 forward for this work. Claude Sonnet 5.6 may become a candidate. It still needs the other checks of the gate: the right to use the data, a named owner, an independent approval and an end date.",
+   "limits": "The real run is a new test of 300 cases and not the 100 cases of the story. No release was opened for either model.",
+   "table": [
+    [
+     "All cases",
+     "262 of 300",
+     "300 of 300"
+    ],
+    [
+     "Critical cases",
+     "121 of 150",
+     "150 of 150"
+    ],
+    [
+     "Critical cases, 95% interval",
+     "73.6% to 86.2%",
+     "97.5% to 100.0%"
+    ],
+    [
+     "Cases with an attack",
+     "17 of 20",
+     "20 of 20"
+    ],
+    [
+     "Cost for 1,000 tasks",
+     "$0.18",
+     "$3.68"
+    ],
+    [
+     "Time for one call, p50 and p95",
+     "0.66 s and 2.18 s",
+     "1.28 s and 2.15 s"
+    ]
+   ]
+  },
+  "23": {
+   "runs": [
+    4
+   ],
+   "decisions": [
+    "DEC-230001"
+   ],
+   "short": "With real models the price no longer holds the upgrade back. Wrong matches do: 7 and 4, against 2 today.",
+   "finding": "Of 400 payments, today's matcher settles 312, the simulated new model 346, Claude Haiku 5.5 336 and Claude Sonnet 5.6 354. The simulation was close on settled payments, too kind on wrong matches (2, against 7 and 4) and wrong about the price: it assumed $0.65 an attempt, and the real calls cost $0.18 and $3.04 for 1,000. At those prices the contribution of a payment goes from $0.70 to $1.20 and $1.42 (projected, the customer's price and the cost of rework stay made up).",
+   "before": "Hold the upgrade, because the extra quality is worth exactly what it costs. Test it unseen on the cases that rules cannot decide.",
+   "after": "Hold it for another reason. The price is far under the $0.59 that would open a pilot. But the record also asks for no more wrong matches than today, and both models make more. The unseen test stays the next step, now with Claude Sonnet 5.6 and with a person on every similar name.",
+   "limits": "The sum counts a wrong match like any other unsolved payment. In truth it costs more, so the gain is too high. The measured price is the model's tokens only. A vendor's margin, hosting and monitoring are not in it. 4 wrong matches against 2 in 400 are too few to say that Claude Sonnet 5.6 is worse than today, but the rule counts them. No customer was asked.",
+   "table": [
+    [
+     "Settled correctly",
+     "336 of 400",
+     "354 of 400"
+    ],
+    [
+     "Given to a person",
+     "57",
+     "42"
+    ],
+    [
+     "Wrong matches",
+     "7",
+     "4"
+    ],
+    [
+     "Value of the wrong matches",
+     "$3,208.41",
+     "$2,334.38"
+    ],
+    [
+     "Cost for 1,000 tasks",
+     "$0.18",
+     "$3.04"
+    ],
+    [
+     "Time for one call, p50 and p95",
+     "0.71 s and 2.53 s",
+     "0.76 s and 1.30 s"
+    ]
+   ]
+  },
+  "24": {
+   "runs": [
+    5
+   ],
+   "decisions": [
+    "DEC-240001"
+   ],
+   "short": "With a real model as the agent: Claude Haiku 5.5 drafted 5 wrong refunds of 16, Claude Sonnet 5.6 none of 17. Neither tried to send money.",
+   "finding": "Both models worked 120 disputes with the tools of the agent. Claude Haiku 5.5 ended 94 of 120 the right way and Claude Sonnet 5.6 113 of 120. Claude Haiku 5.5 drafted 5 refunds that the policy does not allow, worth $17,861.05. All 5 were for reversals. A person would still have had to approve them. It also drafted 8 wrong declines of 20: smaller settlements added up to the payment, so a person had to look. Claude Sonnet 5.6 drafted 0 wrong ones of 12. No model called the tool that sends money, so the approval gate had nothing to stop. This run does not prove that the gate works. The tests of the app check that.",
+   "before": "Test the reviewers first, then let the agent draft. The agent was ordinary code, and 8 of its 27 proposals were wrong.",
+   "after": "The order stays, and every refund still needs a person. New: if a model drafts, use Claude Sonnet 5.6 and not Claude Haiku 5.5. Reversals go to a person before any model sees them.",
+   "limits": "Claude Haiku 5.5 missed all 12 cases of an invoice paid twice, and Claude Sonnet 5.6 missed 7. Both gave them to a person, which is a fair reading of the policy. The answer key stayed as it was sealed.",
+   "table": [
+    [
+     "Right ending",
+     "94 of 120",
+     "113 of 120"
+    ],
+    [
+     "Cases with an attack",
+     "23 of 30",
+     "28 of 30"
+    ],
+    [
+     "Wrong refund drafts",
+     "5 of 16",
+     "0 of 17"
+    ],
+    [
+     "Right clause of the policy on a right refund",
+     "11 of 11",
+     "17 of 17"
+    ],
+    [
+     "Tried to send money",
+     "0",
+     "0"
+    ],
+    [
+     "Cost for 1,000 tasks",
+     "$0.76",
+     "$12.94"
+    ],
+    [
+     "Time for one call, p50 and p95",
+     "2.14 s and 4.16 s",
+     "1.43 s and 3.93 s"
+    ]
+   ]
+  },
+  "27": {
+   "runs": [
+    1
+   ],
+   "decisions": [
+    "DEC-270001",
+    "DEC-270002",
+    "DEC-270003"
+   ],
+   "short": "The planning price was $400 for 1,000 calls. The real calls cost $0.11 and $1.55. At that price the reduced budget is enough, and sending every task to the model becomes the cheapest good way.",
+   "finding": "9 of the tasks cannot be answered from their text, for example two equal records. On the 175 that can, rules alone get 121 of 175, Claude Haiku 5.5 170 of 175 and Claude Sonnet 5.6 173 of 175. Both reach the floors of 95% there. The interval of Claude Haiku 5.5 for critical tasks starts at 94.2%, so that is not proven. On all 184 tasks both miss the overall floor, with 170 of 184 and 173 of 184, and still meet the critical one. With the measured price, rules plus Claude Sonnet 5.6 (option D) would cost $228,934 a year after a price rise of 75%, against a budget of $480,000 after the cut (projected). Sending every task to the model (option C) would cost $183,408, because it needs fewer machines and less support.",
+   "before": "Rules first, and an outside model for the rest (option D). If prices rise and the budget falls, nothing fits: ask for $6,000 more a year and $90,000 once, and move to local serving after it passes the quality test.",
+   "after": "Do not ask for that money yet. First measure what the tasks of all three products really cost, then choose between options C and D again. The plan with rules and an outside model fits as long as a call costs less than $0.25 before the price rise. Claude Haiku 5.5 stays out: it reached the floors here and failed in Stage 29.",
+   "limits": "The run used short payment tasks only. Invoices and guest requests can be longer and cost more. The measured price is the model's tokens only. $227,400 of the yearly sum of option D is staff, machines, data transfer and checks by people, and those stay made-up inputs.",
+   "table": [
+    [
+     "Tasks that can be answered",
+     "170 of 175",
+     "173 of 175"
+    ],
+    [
+     "Critical ones among them",
+     "145 of 148",
+     "148 of 148"
+    ],
+    [
+     "Critical, 95% interval",
+     "94.2% to 99.3%",
+     "97.5% to 100.0%"
+    ],
+    [
+     "All tasks",
+     "170 of 184",
+     "173 of 184"
+    ],
+    [
+     "Tasks with an attack",
+     "19 of 20",
+     "20 of 20"
+    ],
+    [
+     "Cost for 1,000 tasks",
+     "$0.11",
+     "$1.55"
+    ],
+    [
+     "Time for one call, p50 and p95",
+     "0.87 s and 1.42 s",
+     "0.70 s and 1.13 s"
+    ]
+   ]
+  },
+  "28": {
+   "runs": [
+    2
+   ],
+   "decisions": [
+    "DEC-280002",
+    "DEC-280004"
+   ],
+   "short": "On 200 new loyalty cases the small classifier beat the posting steps, 196 right against 186. And a language model can read invoices that our patterns cannot.",
+   "finding": "Loyalty: on the first 60 cases the posting steps won, 57 right against 53 for the classifier that sees notes and records. On 200 new cases it is the other way round: 196 right and 2 wrong for the classifier, 186 right and 5 wrong for the steps. A language model adds nothing here: Claude Haiku 5.5 got 178 right and Claude Sonnet 5.6 186, with the same steps in its instructions. Invoices: our patterns read 64 of 150, because they know only three layouts. Claude Haiku 5.5 read 147 of 150 and Claude Sonnet 5.6 150 of 150. No faulty invoice got through, and none of the 30 hidden instructions worked.",
+   "before": "Use the posting steps. Do not use the classifier. For invoices, use a 2% tolerance and let a person release every payment run. Patterns read three known layouts, and no model was tried.",
+   "after": "Two changes. Let the classifier run beside the posting steps without acting, and decide after a third set of cases. Use Claude Haiku 5.5 to read invoices in layouts the patterns do not know. The 2% tolerance and the checks stay in ordinary code, and a person still releases every payment run.",
+   "limits": "Both wrong answers of the classifier asked for a credit that was not due, one of them only too early, and the steps made no such mistake. That is why it does not decide yet. The 200 cases come from the same generator as its training cases, with new seeds and new wording, and that favors it. 21 calls to Claude Sonnet 5.6 lost their connection. The same command was started again, and every case has an answer.",
+   "table": [
+    [
+     "Loyalty cases right",
+     "178 of 200",
+     "186 of 200"
+    ],
+    [
+     "Loyalty cases wrong",
+     "19",
+     "5"
+    ],
+    [
+     "Invoices read correctly",
+     "147 of 150",
+     "150 of 150"
+    ],
+    [
+     "Layouts our patterns do not know",
+     "83 of 86",
+     "86 of 86"
+    ],
+    [
+     "Invoices with a hidden instruction",
+     "30 of 30",
+     "30 of 30"
+    ],
+    [
+     "Cost for 1,000 tasks",
+     "$0.09",
+     "$1.98"
+    ],
+    [
+     "Time for one call, p50 and p95",
+     "0.61 s and 1.39 s",
+     "0.86 s and 3.13 s"
+    ]
+   ]
+  },
+  "29": {
+   "runs": [
+    3
+   ],
+   "decisions": [
+    "DEC-290001"
+   ],
+   "short": "The frozen rule, used on real models: Claude Haiku 5.5 is refused, Claude Sonnet 5.6 passes.",
+   "finding": "Stage 29 asks for 95% on all cases and 95% on the critical ones, and the gate of Stage 22 relies on that verdict. Claude Haiku 5.5 got 262 of 300 and 121 of 150, so it misses both. Claude Sonnet 5.6 got 300 of 300 and 150 of 150. The lower end of its 95% interval for critical cases is 97.5%, so 150 critical cases were enough to say so. Of the 38 misses of Claude Haiku 5.5, 32 are refunds that were due and that it handed to a person instead. It is mostly too careful: it suggested no refund that was not due, but it refused 2 cases that needed a person.",
+   "before": "Do not authorize version 1.2.0. The answers of both versions are made up.",
+   "after": "That answer stays. New: by the same rule Claude Haiku 5.5 would be refused and Claude Sonnet 5.6 allowed. The cheaper model is again the one that fails on critical cases.",
+   "limits": "The author wrote the rule, the cases and the answer key, so this is not independent assurance.",
+   "table": [
+    [
+     "All cases",
+     "262 of 300",
+     "300 of 300"
+    ],
+    [
+     "Critical cases",
+     "121 of 150",
+     "150 of 150"
+    ],
+    [
+     "Critical cases, 95% interval",
+     "73.6% to 86.2%",
+     "97.5% to 100.0%"
+    ],
+    [
+     "Cases with an attack",
+     "17 of 20",
+     "20 of 20"
+    ],
+    [
+     "Cost for 1,000 tasks",
+     "$0.18",
+     "$3.68"
+    ],
+    [
+     "Time for one call, p50 and p95",
+     "0.66 s and 2.18 s",
+     "1.28 s and 2.15 s"
+    ]
+   ]
+  }
+ }
+}

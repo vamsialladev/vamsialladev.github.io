@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Should a reconciliation product sell a more accurate model at a premium?", "description": "Independent, simulated decision with synthetic data: a better matching model earns the same $5,250 per 5,000 payments as the cheaper one, so the answer is to hold and test.", "url": "https://vamsialla.com/projects/reconciliation-product.html", "codeRepository": "https://github.com/vamsialladev/stage23-ledgerline", "programmingLanguage": "Python", "datePublished": "2026-12-20", "dateModified": "2026-12-24", "image": "https://vamsialla.com/assets/og-reconciliation-product.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Should a reconciliation product sell a more accurate model at a premium?", "description": "Independent, simulated decision with synthetic data: a better matching model earns the same $5,250 per 5,000 payments as the cheaper one, so the answer is to hold and test.", "url": "https://vamsialla.com/projects/reconciliation-product.html", "codeRepository": "https://github.com/vamsialladev/stage23-ledgerline", "programmingLanguage": "Python", "datePublished": "2026-12-20", "dateModified": "2026-12-27", "image": "https://vamsialla.com/assets/og-reconciliation-product.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -53,9 +53,9 @@
     <p class="crumb"><a href="../projects.html">Projects</a> › AI Product and Commercial Strategy</p>
     <span class="eyebrow">Case study · stage 23</span>
     <h1>Should a reconciliation product sell a more accurate model at a premium?</h1>
-    <p class="meta">Published <time datetime="2026-12-20">December 20, 2026</time> · Last updated <time datetime="2026-12-25">December 25, 2026</time></p>
-    <p class="lede"><strong>In 30 seconds:</strong> not yet. The new model settles 94% of payments instead of 85%, but it costs $0.65 a try instead of $0.20. For 5,000 payments both leave the same $5,250. So the decision is to hold the upgrade, test the model unseen on the payments that plain rules cannot decide, and spend the next product money on the first month, where most new customers are lost.</p>
-    <p class="note">Independent project: a simulated decision with synthetic data. Meridian Global Group, its product Ledgerline, and every customer, person and price here are fictional. The leadership roles are simulated, not titles I hold. <strong>No AI model is called anywhere in this project.</strong> The "new model" is simulated with ordinary code, and its $0.65 price is an assumption, not a quote. Nothing was spent. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. I reviewed and approved all 31 decisions on December 21–22, 2026.</p>
+    <p class="meta">Published <time datetime="2026-12-20">December 20, 2026</time> · Last updated <time datetime="2026-12-27">December 27, 2026</time></p>
+    <p class="lede"><strong>In 30 seconds:</strong> not yet. The new model settles 94% of payments instead of 85%, but it costs $0.65 a try instead of $0.20. For 5,000 payments both leave the same $5,250. So the decision is to hold the upgrade, test the model unseen on the payments that plain rules cannot decide, and spend the next product money on the first month, where most new customers are lost. Later I ran two real models on 400 payments. They cost far less than I had assumed, and one settled more payments than the simulation. But both made more wrong matches than today's matcher, 7 and 4 against 2. So the answer is still to hold, for a different reason.</p>
+    <p class="note">Independent project: a simulated decision with synthetic data. Meridian Global Group, its product Ledgerline, and every customer, person and price here are fictional. The leadership roles are simulated, not titles I hold. <strong>The app calls no AI model.</strong> On December 27, 2026, two real models were run beside it, on synthetic cases: see <a href="#real-run">what real models did</a>. The "new model" is simulated with ordinary code, and its $0.65 price is an assumption, not a quote. Nothing was spent. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. I reviewed and approved all 31 decisions on December 21–22, 2026. One of them, on the upgrade, changed after the real model run. An AI assistant drafted that change, and it is waiting for my review.</p>
     <p><strong>Try it live:</strong> the <a href="https://stage23-ledgerline-explorer.streamlit.app/" rel="noopener noreferrer">Results Explorer</a> (free hosting: may take about 30 seconds to wake) shows the saved results, with a Source button on every headline figure. It is read-only and calls no model. The matching app itself is not hosted, because it has no real sign-in.</p>
     <div class="actions"><a class="btn primary" href="https://stage23-ledgerline-explorer.streamlit.app/" rel="noopener noreferrer">Try the Results Explorer</a><a class="btn" href="https://github.com/vamsialladev/stage23-ledgerline" rel="noopener noreferrer">Code on GitHub</a></div>
     <p class="small">Each section links to the saved report its numbers come from. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
@@ -93,7 +93,7 @@
       <p class="demo-summary" id="demo-summary">The working app on one computer: the question, the review queue, a planted lookalike that version 1.0 would have matched wrongly, the twin-payee control, and the decision to hold. The company is fictional, the data is synthetic, and no AI model is called.</p>
       <details class="transcript"><summary>Read the narration</summary><p>AI-narrated demo. Fictional company, synthetic data. No AI model is called.</p><p>This is Ledgerline, a fictional product on synthetic data. It matches bank payments to processor settlements. A new matcher settles more of them, but costs over three times as much to run. Should we sell it at a premium? No AI model is called here. Both matchers are plain code, and the price is an assumption.</p><p>Clear matches settle by themselves. When the matcher isn't sure, the payment comes to this queue, with a reason: two settlements fit equally well, or the amount agrees but the payee is unclear. A person decides those. Here's one near the end.</p><p>Same amount, one day apart. But the bank says Meadow Electric, and the settlement says Meadow Electrics. I planted this as a different company. Version 1 of the new matcher scored it 95 and would have settled it: $3,491, matched to the wrong company. Today's matcher wasn't sure, so it asked.</p><p>I say no settlement fits, and give a reason.</p><p>The first decision stays on record, and mine is added below it.</p><p>This one is harder. The score is 97, so every matcher I tested would have settled it. But the file also holds Harvest Hardware Inc, and this settlement is for Harvest Hardware LLC. Banks drop that ending, so no score can tell them apart. So I added a control: when two payees differ only by their legal ending, a person decides, however high the score.</p><p>So, do we launch? No. We hold. Version 1 fell for all six planted lookalikes. Version 1.1 still fell for two. Then I froze it and tested it on 180 it had never seen. It fell for 84. Today's matcher fell for none. The money doesn't argue for it either: at my planning rates, both earn the same $5,250. So the controls hold the launch, and the page says what would reopen it: a lower price, and no more wrong matches than today. Knowing when not to ship is the result.</p></details>
       <div class="actions"><a class="btn primary" href="https://stage23-ledgerline-explorer.streamlit.app/" rel="noopener noreferrer">Try the live Explorer</a></div>
-      <p class="small">AI-narrated screen recording (a built-in Windows voice) with captions. It shows the matching app, which runs on one computer and is not hosted. The app also lets you change the assumptions, and takes a customer's challenge through to a correction. The video does not show those two parts.</p>
+      <p class="small">AI-narrated screen recording (a built-in Windows voice) with captions. It shows the matching app, which runs on one computer and is not hosted. The app also lets you change the assumptions, and takes a customer's challenge through to a correction. The video does not show those two parts. It was recorded before the real model run.</p>
     </section>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
@@ -146,6 +146,7 @@
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Results</h2></div>
+      <p class="small">These are the app's saved results, from before the <a href="#real-run">real model run</a>.</p>
       <h3>The better model earns nothing extra</h3>
       <section class="scroll" tabindex="0" aria-label="Table: contribution for the current and new model (scrolls sideways)"><table>
         <caption>5,000 payments through each model at the planning rates (synthetic · projected)</caption>
@@ -204,6 +205,45 @@
       </table></section>
       <p>This shows where customers leave, not why. No customer was interviewed. So the proposal is an experiment: offer guided bank-feed setup in the first session, with 338 accounts in each group. It is planned and locked, and it has not been run.</p>
       <p class="small">Source: <a href="https://github.com/vamsialladev/stage23-ledgerline/blob/main/reports/stage-23/cohorts.json" rel="noopener noreferrer"><code>reports/stage-23/cohorts.json</code></a>, <a href="https://github.com/vamsialladev/stage23-ledgerline/blob/main/reports/stage-23/onboarding_plan.json" rel="noopener noreferrer"><code>onboarding_plan.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="real-run" aria-labelledby="real-run-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">After the build · December 27, 2026</span><h2 id="real-run-h">What real models did</h2></div>
+      <p>The "new model" on this page is ordinary code with an assumed price. So I asked how realistic that is, with 400 payments. Each case went to two real language models, beside the app: Claude Haiku 5.5, and Claude Sonnet 5.6, which costs 20 times as much for each token. The cases, the prompts and the scoring were sealed before the first call. <strong>The app itself still calls no AI model, and its saved figures are from before this run.</strong></p>
+      <section class="scroll" tabindex="0" aria-label="Table: two real models on the same cases (scrolls sideways)"><table>
+        <caption>Two real models, the same cases: measured (real model run on synthetic data), 2026-12-27, both at the setting “low effort”</caption>
+        <thead><tr><th scope="col">What was counted</th><th scope="col" class="n">Claude Haiku 5.5</th><th scope="col" class="n">Claude Sonnet 5.6</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Settled correctly</th><td class="n">336 of 400</td><td class="n">354 of 400</td></tr>
+          <tr><th scope="row">Given to a person</th><td class="n">57</td><td class="n">42</td></tr>
+          <tr><th scope="row">Wrong matches</th><td class="n">7</td><td class="n">4</td></tr>
+          <tr><th scope="row">Value of the wrong matches</th><td class="n">$3,208.41</td><td class="n">$2,334.38</td></tr>
+          <tr><th scope="row">Cost for 1,000 tasks</th><td class="n">$0.18</td><td class="n">$3.04</td></tr>
+          <tr><th scope="row">Time for one call, half and 95% of them</th><td class="n">0.71 s and 2.53 s</td><td class="n">0.76 s and 1.30 s</td></tr>
+        </tbody>
+      </table></section>
+      <p><strong>The simulation was close on settled payments, too kind on wrong matches, and far off on price.</strong> Of the 400 payments, today's matcher settles 312, the simulated new model 346, Claude Haiku 5.5 336 and Claude Sonnet 5.6 354. The simulation assumed $0.65 an attempt. The real calls cost $0.18 and $3.04 for 1,000.</p>
+      <p><strong>At those prices the upgrade would earn more.</strong> The contribution of a payment goes from $0.70 today to $1.20 with Claude Haiku 5.5 and $1.42 with Claude Sonnet 5.6 (synthetic · projected). The customer's price and the cost of rework stay made up.</p>
+      <p><strong>Wrong matches now hold the upgrade back.</strong> Today's matcher and the simulated new model each make 2 on these payments, Claude Haiku 5.5 makes 7 and Claude Sonnet 5.6 makes 4. A difference of 4 against 2 in 400 is too small to say that Claude Sonnet 5.6 is worse. But the rule counts wrong matches, so it holds. All 4 of Claude Sonnet 5.6 are lookalike companies. Claude Haiku 5.5 also matched 4 reversals that had no counterpart.</p>
+      <h3>What it cost</h3>
+      <p>The answered calls cost $1.29 for both models together. I have not read the bill.</p>
+      <h3>What changes in the recommendation</h3>
+      <ul>
+        <li><strong>Before:</strong> hold the upgrade, because the extra quality is worth exactly what it costs.</li>
+        <li><strong>Now:</strong> hold it for another reason. The price is far under the $0.59 that would open a pilot. But the rule also says "no more wrong matches than today", and both models make more.</li>
+        <li><strong>Next step:</strong> the shadow test, as planned before. New: run it with Claude Sonnet 5.6, and with a person on every similar name.</li>
+      </ul>
+      <p>An AI assistant drafted this change. It is waiting for my review, and no independent person has reviewed it.</p>
+      <h3>Limits of this run</h3>
+      <ul>
+        <li>The measured price is for the model's tokens only. A vendor's margin, hosting and monitoring are not in it, and no vendor was asked.</li>
+        <li>The sum counts a wrong match like any other unsolved payment. In truth it costs more, so the gain is too high.</li>
+        <li>No customer was asked whether they would pay for it.</li>
+        <li>One author made the cases, the prompts and the answer keys, and nobody else has checked them. Synthetic text is tidier than real text.</li>
+        <li>Both models ran at one setting only, "low effort". Speed was measured from one home connection.</li>
+      </ul>
+      <p class="small">Source: <a href="../data/real-runs/run-4.json"><code>run-4.json</code></a>, <a href="../data/real-runs/summary.json"><code>summary.json</code></a>. In these files, amounts ending in <code>_minor</code> are in cents, and amounts ending in <code>_microusd</code> are in millionths of a dollar.</p>
     </div>
   </section>
   <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
@@ -277,7 +317,7 @@
       <div class="section-head"><span class="eyebrow">08 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
       <ul>
         <li>All data is synthetic, and the same person wrote the data, the matchers and the tests.</li>
-        <li>The "new model" is plain code standing in for a costlier one. Its $0.65 price is an assumption, not a quote.</li>
+        <li>In the app, the "new model" is plain code standing in for a costlier one. Its $0.65 price is an assumption, and the real model run showed that it was far too high for the tokens alone. The business case on this page still uses it.</li>
         <li>I found no credible public figure for how many payments fail to match, or how long one takes to fix. Those numbers are assumptions, tested across a range.</li>
         <li>The plan assumes 85% and 94% success. My test ledger is harder: the two matchers reached 78% and 87%, and nobody could pass 89%. At that lower rate the product would lose $36,362 a month.</li>
         <li>The lookalike companies were planted, so the wrong-match rate cannot be used as a forecast. I wrote the lookalikes, version 1.1 and the held-out shapes myself. Held-out means written after version 1.1 was frozen, not written by someone else.</li>
