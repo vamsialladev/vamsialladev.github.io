@@ -548,19 +548,19 @@
     {
       "stage": 22,
       "name": "AI and Data Governance",
-      "status": "Next",
+      "status": "Live demo",
       "summary": "A payment assistant scores 98 of 100 and is still blocked, because nobody can show the right to use its data.",
-      "delivers": "A release gate for a payment assistant of a fictional bank, with the working app behind it. Two versions pass the same made-up test, 98 of 100. One waits until its data right is on record and somebody else approves it. The cheaper one is refused, with 8 of 10 critical cases. On 300 new cases, Claude Haiku 5.5 got 121 of 150 critical ones right and Claude Sonnet 5.6 all 150; 95% is needed (measured, real model run on synthetic data). Neither was released. The rules are illustrative, not legal advice. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
+      "delivers": "A release gate for a payment assistant of a fictional bank, with the working app behind it. Two versions pass the same made-up test, 98 of 100. One waits until its data right is on record and somebody else approves it. The cheaper one is refused, with 8 of 10 critical cases. On 300 new cases, Claude Haiku 5.5 got 121 of 150 critical ones right and Claude Sonnet 5.6 all 150; 95% is needed (measured, real model run on synthetic data). Neither was released. The rules are illustrative, not legal advice. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
       "targets": {
         "page": "projects/ai-data-governance.html",
-        "explorer": "",
+        "explorer": "https://stage22-ai-governance-explorer.streamlit.app/",
         "video": {
           "name": "stage22-ai-governance-demo",
-          "length": "",
+          "length": "2:54",
           "still": "ai-data-governance-still",
           "alt": "The app's page for version 1.2.0: nine checks, seven of them hold, and the assurance verdict and the independent approval do not"
         },
-        "github": ""
+        "github": "https://github.com/vamsialladev/stage22-ai-governance"
       },
       "links": [
         {
@@ -568,16 +568,16 @@
           "url": "projects/ai-data-governance.html"
         },
         {
-          "label": "Results Explorer (link after go-live)",
-          "url": "projects/ai-data-governance.html#go-live"
+          "label": "Results Explorer (live)",
+          "url": "https://stage22-ai-governance-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (link after go-live)",
-          "url": "projects/ai-data-governance.html#go-live"
+          "label": "Watch the demo (2:54, AI-narrated)",
+          "url": "projects/ai-data-governance.html#demo"
         },
         {
-          "label": "GitHub (link after go-live)",
-          "url": "projects/ai-data-governance.html#go-live"
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage22-ai-governance"
         }
       ]
     },
