@@ -1,0 +1,165 @@
+{
+ "inputs": "synthetic · unverified (assumption)",
+ "label": "synthetic · projected",
+ "plans": {
+  "forty": {
+   "ceiling_applies_to": "full_year",
+   "ceiling_minor": 950000000,
+   "fits": false,
+   "full_year": {
+    "compensation_minor": 760000000,
+    "left_minor": -6000000,
+    "seats": 40,
+    "total_minor": 956000000,
+    "training_minor": 16000000,
+    "vendor_minor": 180000000
+   },
+   "label": "synthetic · projected",
+   "most_seats": 39,
+   "seats_at_year_end": 40,
+   "seats_now": 12,
+   "this_year": {
+    "compensation_minor": 489250000,
+    "left_minor": 264750000,
+    "people_trained": 40,
+    "seat_quarters": 103,
+    "total_minor": 685250000,
+    "training_minor": 16000000,
+    "vendor_minor": 180000000
+   }
+  },
+  "freeze": {
+   "ceiling_applies_to": "full_year",
+   "ceiling_minor": 950000000,
+   "fits": true,
+   "full_year": {
+    "compensation_minor": 228000000,
+    "left_minor": 537200000,
+    "seats": 12,
+    "total_minor": 412800000,
+    "training_minor": 4800000,
+    "vendor_minor": 180000000
+   },
+   "label": "synthetic · projected",
+   "most_seats": 39,
+   "seats_at_year_end": 12,
+   "seats_now": 12,
+   "this_year": {
+    "compensation_minor": 228000000,
+    "left_minor": 537200000,
+    "people_trained": 12,
+    "seat_quarters": 48,
+    "total_minor": 412800000,
+    "training_minor": 4800000,
+    "vendor_minor": 180000000
+   }
+  },
+  "freeze_taught": {
+   "ceiling_applies_to": "full_year",
+   "ceiling_minor": 950000000,
+   "fits": true,
+   "full_year": {
+    "compensation_minor": 228000000,
+    "left_minor": 537200000,
+    "seats": 12,
+    "total_minor": 412800000,
+    "training_minor": 4800000,
+    "vendor_minor": 180000000
+   },
+   "label": "synthetic · projected",
+   "most_seats": 39,
+   "seats_at_year_end": 12,
+   "seats_now": 12,
+   "this_year": {
+    "compensation_minor": 228000000,
+    "left_minor": 537200000,
+    "people_trained": 12,
+    "seat_quarters": 48,
+    "total_minor": 412800000,
+    "training_minor": 4800000,
+    "vendor_minor": 180000000
+   }
+  },
+  "fund": {
+   "ceiling_applies_to": "full_year",
+   "ceiling_minor": 950000000,
+   "fits": true,
+   "full_year": {
+    "compensation_minor": 741000000,
+    "left_minor": 13400000,
+    "seats": 39,
+    "total_minor": 936600000,
+    "training_minor": 15600000,
+    "vendor_minor": 180000000
+   },
+   "label": "synthetic · projected",
+   "most_seats": 39,
+   "seats_at_year_end": 39,
+   "seats_now": 12,
+   "this_year": {
+    "compensation_minor": 484500000,
+    "left_minor": 269900000,
+    "people_trained": 39,
+    "seat_quarters": 102,
+    "total_minor": 680100000,
+    "training_minor": 15600000,
+    "vendor_minor": 180000000
+   }
+  },
+  "two_leave": {
+   "ceiling_applies_to": "full_year",
+   "ceiling_minor": 950000000,
+   "fits": true,
+   "full_year": {
+    "compensation_minor": 741000000,
+    "left_minor": 13400000,
+    "seats": 39,
+    "total_minor": 936600000,
+    "training_minor": 15600000,
+    "vendor_minor": 180000000
+   },
+   "label": "synthetic · projected",
+   "most_seats": 39,
+   "seats_at_year_end": 39,
+   "seats_now": 12,
+   "this_year": {
+    "compensation_minor": 475000000,
+    "left_minor": 278600000,
+    "people_trained": 41,
+    "seat_quarters": 100,
+    "total_minor": 671400000,
+    "training_minor": 16400000,
+    "vendor_minor": 180000000
+   }
+  },
+  "two_leave_in_a_freeze": {
+   "ceiling_applies_to": "full_year",
+   "ceiling_minor": 950000000,
+   "fits": true,
+   "full_year": {
+    "compensation_minor": 190000000,
+    "left_minor": 576000000,
+    "seats": 10,
+    "total_minor": 374000000,
+    "training_minor": 4000000,
+    "vendor_minor": 180000000
+   },
+   "label": "synthetic · projected",
+   "most_seats": 39,
+   "seats_at_year_end": 10,
+   "seats_now": 12,
+   "this_year": {
+    "compensation_minor": 199500000,
+    "left_minor": 565700000,
+    "people_trained": 12,
+    "seat_quarters": 42,
+    "total_minor": 384300000,
+    "training_minor": 4800000,
+    "vendor_minor": 180000000
+   }
+  }
+ },
+ "scenario_id": "SCN-FY27-VB69951F1",
+ "stage": 25,
+ "summary": "$9,366,000 in a full year and $6,801,000 this year"
+}
