@@ -756,19 +756,19 @@
     {
       "stage": 29,
       "name": "Independent AI Assurance",
-      "status": "Next",
+      "status": "Live demo",
       "summary": "The cheaper model wins on average and gets 2 of 10 high-value refunds wrong. With real models, the cheaper one failed the same rule. One author played both engineer and reviewer.",
-      "delivers": "A second look at a cheaper version of a payment assistant, for a fictional bank, with the working app behind it. With made-up answers it gets 98 of 100 right against 96, and is refused with 8 of 10 critical cases, because the frozen rule asks for 95%. On 300 new cases the same rule refuses Claude Haiku 5.5, with 121 of 150 critical ones, and passes Claude Sonnet 5.6, with all 150 (measured, real model run on synthetic data). I wrote the rule, the cases and the check, so this is not independent assurance. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
+      "delivers": "A second look at a cheaper version of a payment assistant, for a fictional bank, with the working app behind it. With made-up answers it gets 98 of 100 right against 96, and is refused with 8 of 10 critical cases, because the frozen rule asks for 95%. On 300 new cases the same rule refuses Claude Haiku 5.5, with 121 of 150 critical ones, and passes Claude Sonnet 5.6, with all 150 (measured, real model run on synthetic data). I wrote the rule, the cases and the check, so this is not independent assurance. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
       "targets": {
         "page": "projects/independent-ai-assurance.html",
-        "explorer": "",
+        "explorer": "https://stage29-ai-assurance-explorer.streamlit.app/",
         "video": {
           "name": "stage29-ai-assurance-demo",
-          "length": "",
+          "length": "2:51",
           "still": "independent-ai-assurance-still",
           "alt": "The app's answer page: version 1.2.0 is refused. A table shows version 1.1.0 with 96 of 100 and 10 of 10 critical cases, and version 1.2.0 with 98 of 100 and 8 of 10"
         },
-        "github": ""
+        "github": "https://github.com/vamsialladev/stage29-ai-assurance"
       },
       "links": [
         {
@@ -776,16 +776,16 @@
           "url": "projects/independent-ai-assurance.html"
         },
         {
-          "label": "Results Explorer (link after go-live)",
-          "url": "projects/independent-ai-assurance.html#go-live"
+          "label": "Results Explorer (live)",
+          "url": "https://stage29-ai-assurance-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (link after go-live)",
-          "url": "projects/independent-ai-assurance.html#go-live"
+          "label": "Watch the demo (2:51, AI-narrated)",
+          "url": "projects/independent-ai-assurance.html#demo"
         },
         {
-          "label": "GitHub (link after go-live)",
-          "url": "projects/independent-ai-assurance.html#go-live"
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage29-ai-assurance"
         }
       ]
     },
