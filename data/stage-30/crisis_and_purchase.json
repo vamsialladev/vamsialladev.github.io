@@ -1,0 +1,181 @@
+{
+ "acquisition": {
+  "answer": "Prepare to buy, and sign nothing yet",
+  "company": "Northlake Systems (fictional)",
+  "engineers": 60,
+  "open": [
+   {
+    "id": "rights",
+    "text": "A lawyer has read the licences and says who owns the software"
+   },
+   {
+    "id": "price",
+    "text": "There is a price, and money for it outside this year's budget"
+   },
+   {
+    "id": "people",
+    "text": "The people who run the three critical services have said whether they stay"
+   }
+  ],
+  "options": [
+   {
+    "cost": "Integration costs $414,000 to $2,334,000 once (Stage 25). The price of the company is not known",
+    "debt": "One of its three critical services has no instructions",
+    "id": "buy",
+    "name": "Buy the company",
+    "people": "60 people may leave. Nobody has asked them",
+    "rights": "Not known. Nobody has read its licences",
+    "vendor": "Less dependence on others, if the rights are ours"
+   },
+   {
+    "cost": "A yearly fee. Nobody has asked for a quote",
+    "debt": "Stays with the partner",
+    "id": "partner",
+    "name": "Work with it as a partner",
+    "people": "Nobody moves",
+    "rights": "A right to use, not to change",
+    "vendor": "One more supplier. Stage 27 shows what a 75% price rise does"
+   },
+   {
+    "cost": "People we do not have. Stage 25 hires in three waves until October",
+    "debt": "New code, and no old code",
+    "id": "build",
+    "name": "Build it ourselves",
+    "people": "The team must grow again after this year",
+    "rights": "All ours",
+    "vendor": "None new"
+   }
+  ],
+  "plan": [
+   {
+    "date": "2027-07-01",
+    "day": 1,
+    "owner": "Integration lead (simulated)",
+    "what": "Name an owner and a backup for each of the three critical services"
+   },
+   {
+    "date": "2027-07-30",
+    "day": 30,
+    "owner": "Owner of that service (simulated)",
+    "what": "Write the missing instructions for the service that has none"
+   },
+   {
+    "date": "2027-08-29",
+    "day": 60,
+    "owner": "Security lead (simulated)",
+    "what": "Give the new team access, and remove what nobody needs"
+   },
+   {
+    "date": "2027-10-08",
+    "day": 100,
+    "owner": "Integration lead (simulated)",
+    "what": "Hold a recovery drill on each service, and report to the board"
+   }
+  ],
+  "stage25": {
+   "decision_id": "DEC-250004",
+   "evidence_ids": [
+    "EV-250008",
+    "EV-250009"
+   ],
+   "recommendation": "Approve a separate line. Plan $414,000 to $2,334,000 for the one-time integration, with $1,167,000 in the middle.",
+   "status": "proposed"
+  }
+ },
+ "crisis": {
+  "closed": {
+   "action_key": "demo:close",
+   "actor": "u-group-ops",
+   "case_id": "CRISIS",
+   "event_id": "EVT-300011",
+   "payload": {
+    "reason": "Every letter was read again, and the one customer has a new answer"
+   },
+   "payload_hash": "e742858d31cb01629d9c887dfc5d7b8c0da678d23e07d2a8649b9c1cc37fa785",
+   "prior_event_id": "EVT-300010",
+   "state": "closed",
+   "tenant": "t-group",
+   "ts": "2027-01-07T09:11:00Z",
+   "type": "closed"
+  },
+  "deputy": "Dispute team lead (simulated)",
+  "messages": [
+   {
+    "audience": "staff",
+    "by": "u-group-ops",
+    "known": "One customer got a wrong reason for a large refund. The assistant may only draft now",
+    "next_at": "2027-01-07T13:00:00Z",
+    "ts": "2027-01-07T09:08:00Z",
+    "unknown": "Whether other customers got one too"
+   },
+   {
+    "audience": "customers",
+    "by": "u-group-ops",
+    "known": "One letter gave a wrong reason. No money was taken. A person checks every refund",
+    "next_at": "2027-01-07T17:00:00Z",
+    "ts": "2027-01-07T09:09:00Z",
+    "unknown": "Whether your letter is right. You can ask, and a person answers"
+   },
+   {
+    "audience": "board",
+    "by": "u-group-ops",
+    "known": "The assistant is on drafting only. The head of the desk leads, with a named deputy",
+    "next_at": "2027-01-07T18:00:00Z",
+    "ts": "2027-01-07T09:10:00Z",
+    "unknown": "The number of wrong letters, and what the correction costs"
+   }
+  ],
+  "number": 1,
+  "opened": {
+   "action_key": "demo:crisis",
+   "actor": "u-group-ops",
+   "case_id": "CRISIS",
+   "event_id": "EVT-300007",
+   "payload": {
+    "facts": [
+     "The review refused version 1.2.0. The critical cases miss their floor: 8 of 10, and 95% is needed",
+     "Dispute refund agent may only draft. It cannot send a refund",
+     "Loyalty reader may only draft. It cannot send a refund",
+     "An earlier incident is on record: The assistant suggested a wrong reason for three disputes, and three customers got the wrong letter. It is resolved"
+    ],
+    "what": "The payment assistant gave a wrong reason for a large refund"
+   },
+   "payload_hash": "ccae4aed7238c4923c783099577a084f8004ff4f58dccf6b79856416f807bcf3",
+   "prior_event_id": null,
+   "state": "open",
+   "tenant": "t-group",
+   "ts": "2027-01-07T09:07:00Z",
+   "type": "opened"
+  },
+  "state": "closed",
+  "what": "The payment assistant gave a wrong reason for a large refund"
+ },
+ "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company.",
+ "facts": [
+  "The review refused version 1.2.0. The critical cases miss their floor: 8 of 10, and 95% is needed",
+  "Dispute refund agent may only draft. It cannot send a refund",
+  "Loyalty reader may only draft. It cannot send a refund",
+  "An earlier incident is on record: The assistant suggested a wrong reason for three disputes, and three customers got the wrong letter. It is resolved"
+ ],
+ "label": "synthetic · measured",
+ "retirements": [
+  {
+   "asset_id": "AST-220302",
+   "by": "u-group-caio",
+   "moves_to": null,
+   "name": "Payment date finder",
+   "owner": "Payments operations manager (simulated)",
+   "reason": "It overlaps with the work of the payment assistant",
+   "ts": "2027-01-07T09:06:00Z",
+   "until": "2027-06-30"
+  }
+ ],
+ "roles": "None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+ "start_after_the_crisis": "No integration work yet. It waits for: A lawyer has read the licences and says who owns the software; There is a price, and money for it outside this year's budget; The people who run the three critical services have said whether they stay.",
+ "start_during_the_crisis": "No integration work yet. It waits for: the crisis to be closed; A lawyer has read the licences and says who owns the software; There is a price, and money for it outside this year's budget; The people who run the three critical services have said whether they stay.",
+ "waiting_for": [
+  "A lawyer has read the licences and says who owns the software",
+  "There is a price, and money for it outside this year's budget",
+  "The people who run the three critical services have said whether they stay"
+ ]
+}

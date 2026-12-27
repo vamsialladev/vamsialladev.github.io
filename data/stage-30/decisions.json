@@ -1,0 +1,226 @@
+{
+ "record_type": "decisions",
+ "records": [
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "The recommended set",
+     "reason": "It fits the lower ceiling and keeps the mandatory controls. Outlook $91,736,700, five-year value $22,316,279."
+    },
+    {
+     "chosen": false,
+     "name": "Fund everything that fits $50,000,000",
+     "reason": "The board has cut the money. Outlook $83,557,800, five-year value $33,313,153, both without the price rise. With the cut alone it is $91,906,800 and $22,961,091."
+    },
+    {
+     "chosen": false,
+     "name": "Stop all spending on AI",
+     "reason": "It gives the best single year, $114,000,000. It gives up the five-year value and leaves P-01, P-02 without money."
+    }
+   ],
+   "appeal_owner": "CFO (simulated)",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approver": "Board chair (simulated)",
+   "customer_impact": "Nothing that customers use today is switched off. A person still approves every refund.",
+   "decision_id": "DEC-300001",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "dissent": "The CFO (simulated) says that the cut makes this year look better and the next five worse. That is true: the cut alone lifts this year's outlook by $8,349,000 and takes $10,352,062 off the five-year value. The price rise takes $170,100 and $644,813 more. For one year alone, stopping all AI spending would look best, with $114,000,000 against $91,736,700. It would also give up $22,316,279 over five years and leave 2 mandatory controls without money.",
+   "evidence_ids": [
+    "EV-300002",
+    "EV-300003",
+    "EV-300004",
+    "EV-300005",
+    "EV-300008"
+   ],
+   "expiry": "2027-07-07T00:00:00Z",
+   "operator": "the owner named on each line (simulated)",
+   "question": "What should the board fund, pause or retire next year?",
+   "rationale": "Page version 1, dataset DS-4abb1217cf57. Savings with an invoice: $1,150,000. The board challenged one of them. Each line rests on the decision of the stage that owns it.",
+   "recommendation": "Fund 30 proposals inside $35,000,000 ($34,950,000 for change). Pause, each until its condition is met: 5 proposals that no longer fit: P-13, P-15, P-07, P-31, P-39; P-06 Group forecasting and stock allocation, until P-07 is funded; The hotel assistant stays in its pilot; Version 1.2.0 of the payment assistant. Retire P-08 Legacy call-centre bot upgrade.",
+   "recommender": "the AI assistant that drafted it, as Chief AI Officer (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "One of the records behind the page changes. Then this version is out of date, and a new one is needed.",
+   "scenario_id": "SCN-FY27-V6878FBED",
+   "stage": 30,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "The recommended set",
+     "reason": "It fits the lower ceiling and keeps the mandatory controls. Outlook $91,736,700, five-year value $22,316,279."
+    },
+    {
+     "chosen": false,
+     "name": "Fund everything that fits $50,000,000",
+     "reason": "The board has cut the money. Outlook $83,557,800, five-year value $33,313,153, both without the price rise. With the cut alone it is $91,906,800 and $22,961,091."
+    },
+    {
+     "chosen": false,
+     "name": "Stop all spending on AI",
+     "reason": "It gives the best single year, $114,000,000. It gives up the five-year value and leaves P-01, P-02 without money."
+    }
+   ],
+   "appeal_owner": "CFO (simulated)",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approver": "Board chair (simulated)",
+   "customer_impact": "Nothing that customers use today is switched off. A person still approves every refund.",
+   "decision_id": "DEC-300001",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "dissent": "The CFO (simulated) says that the cut makes this year look better and the next five worse. That is true: the cut alone lifts this year's outlook by $8,349,000 and takes $10,352,062 off the five-year value. The price rise takes $170,100 and $644,813 more. For one year alone, stopping all AI spending would look best, with $114,000,000 against $91,736,700. It would also give up $22,316,279 over five years and leave 2 mandatory controls without money.",
+   "evidence_ids": [
+    "EV-300002",
+    "EV-300003",
+    "EV-300004",
+    "EV-300005",
+    "EV-300008",
+    "EV-300006"
+   ],
+   "expiry": "2027-07-07T00:00:00Z",
+   "operator": "the owner named on each line (simulated)",
+   "question": "What should the board fund, pause or retire next year?",
+   "rationale": "Page version 2, dataset DS-8efbf1f9667e. Savings with an invoice: $730,000. The CFO withdrew one of $420,000, because its invoice belongs to another year. Not up for approval: 39 seats in Enterprise Technology, from its running budget. The CFO (simulated) has not decided DEC-250001 yet. The retirement of the old loyalty service. Stage 26 says: Keep the old service this year. Give its retirement an owner, a date and engineer-weeks in the next capacity plan. The Chief Technology Officer (simulated) has not decided DEC-260003 yet. Each line rests on the decision of the stage that owns it.",
+   "recommendation": "Fund 30 proposals inside $35,000,000 ($34,950,000 for change). Pause, each until its condition is met: 5 proposals that no longer fit: P-13, P-15, P-07, P-31, P-39; P-06 Group forecasting and stock allocation, until P-07 is funded; The hotel assistant stays in its pilot; Version 1.2.0 of the payment assistant. Retire P-08 Legacy call-centre bot upgrade.",
+   "recommender": "the AI assistant that drafted it, as Chief AI Officer (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "One of the records behind the page changes. Then this version is out of date, and a new one is needed.",
+   "scenario_id": "SCN-FY27-V6878FBED",
+   "stage": 30,
+   "supersedes": "DEC-300001@v1",
+   "tenant": "t-group",
+   "version": 2
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "No. The agent drafts and a person approves",
+     "reason": "Stage 24 gives the direct reason: a person stopped wrong refunds. Stages 22 and 29 share one test of another system, the payment assistant."
+    },
+    {
+     "chosen": false,
+     "name": "Yes, for every refund",
+     "reason": "8 of 27 refund proposals were wrong, and a person stopped them. Without that person, the business case loses $49,342 a month."
+    },
+    {
+     "chosen": false,
+     "name": "Yes, for small refunds only",
+     "reason": "Stage 24 looked at that and kept the approval on every refund (DEC-240002)."
+    }
+   ],
+   "appeal_owner": "CFO (simulated)",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approver": "Board chair (simulated)",
+   "customer_impact": "A customer waits for a person, and does not get a wrong refund from a machine.",
+   "decision_id": "DEC-300002",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "dissent": "A division head (simulated) says that waiting for a person costs time. That is true, and the time is in Stage 24's business case.",
+   "evidence_ids": [
+    "EV-240006",
+    "EV-240010",
+    "EV-290004",
+    "EV-220004"
+   ],
+   "expiry": "2027-07-07T00:00:00Z",
+   "operator": "Payments operations manager (simulated)",
+   "question": "May the refund agent work without a person?",
+   "rationale": "Stage 24: 8 of 27 refund proposals were wrong, and a person stopped them. Without that person, the business case loses $49,342 a month. Stage 29: The review refused version 1.2.0: 8 of 10 critical cases right. Stage 22: Governance did not release version 1.2.0, because of the same test.",
+   "recommendation": "No. Keep a person on every refund.",
+   "recommender": "the AI assistant that drafted it, as Chief AI Officer (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "To look again: No wrong refund gets past the test of the reviewers in Stage 24; A new version passes a sealed set in Stage 29; Stage 22 releases that version, with an owner who can switch it off.",
+   "scenario_id": "SCN-FY27-GROUP",
+   "stage": 30,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Prepare to buy, and sign nothing yet",
+     "reason": "Three questions are open: who owns the software, the price, and who stays."
+    },
+    {
+     "chosen": false,
+     "name": "Work with it as a partner",
+     "reason": "Nobody moves, and one more supplier can raise its price."
+    },
+    {
+     "chosen": false,
+     "name": "Build it ourselves",
+     "reason": "The code would be ours. The people are not there: Stage 25 hires until October."
+    }
+   ],
+   "appeal_owner": "CFO (simulated)",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approver": "Board chair (simulated)",
+   "customer_impact": "None before 1 July 2027.",
+   "decision_id": "DEC-300003",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "dissent": "The CTO (simulated) says that a year of talks loses the best people. The answer: then ask them now, because that is one of the three questions.",
+   "evidence_ids": [
+    "EV-250008",
+    "EV-250009"
+   ],
+   "expiry": "2027-07-07T00:00:00Z",
+   "operator": "Integration lead (simulated)",
+   "question": "Should the group buy Northlake Systems (fictional) with its 60 engineers?",
+   "rationale": "Stage 25 says: Approve a separate line. Plan $414,000 to $2,334,000 for the one-time integration, with $1,167,000 in the middle. The price of the company is not known, so no return can be stated.",
+   "recommendation": "Prepare to buy, and sign nothing yet.",
+   "recommender": "the AI assistant that drafted it, as Chief AI Officer (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "One of the three answers is no, or a crisis is open again.",
+   "scenario_id": "SCN-FY27-GROUP",
+   "stage": 30,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "No. First the crisis, then the integration",
+     "reason": "The same people run both."
+    },
+    {
+     "chosen": false,
+     "name": "Yes, with another team",
+     "reason": "There is no other team: Stage 25 names one owner and one backup for each service."
+    }
+   ],
+   "appeal_owner": "CFO (simulated)",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approver": "Board chair (simulated)",
+   "customer_impact": "The customers with a wrong letter come first.",
+   "decision_id": "DEC-300004",
+   "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+   "dissent": "The integration lead (simulated) says that day 1 is a fixed date. The answer: day 1 is in July, and the crisis has a next message today.",
+   "evidence_ids": [
+    "EV-300007",
+    "EV-250007"
+   ],
+   "expiry": "2027-07-07T00:00:00Z",
+   "operator": "Payments operations manager (simulated)",
+   "question": "May the integration start while the payment crisis is open?",
+   "rationale": "The run tried it. The answer was: No integration work yet. It waits for: the crisis to be closed; A lawyer has read the licences and says who owns the software; There is a price, and money for it outside this year's budget; The people who run the three critical services have said whether they stay.",
+   "recommendation": "No. The recovery owner closes the crisis first.",
+   "recommender": "the AI assistant that drafted it, as Chief AI Officer (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "None. The rule only delays work.",
+   "scenario_id": "SCN-FY27-GROUP",
+   "stage": 30,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 30
+}

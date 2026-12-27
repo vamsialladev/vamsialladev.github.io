@@ -1,0 +1,909 @@
+{
+ "run": 3,
+ "title": "The assistant and its gate",
+ "stages": [
+  29,
+  22
+ ],
+ "label": "measured (real model run on synthetic data)",
+ "sealed": {
+  "cases": 300,
+  "cases_sha256": "d5fb4d9fd4ef40b22979e79d49a9608f1d51bcd7e608b9e9cc4f70c16cd2d1ce",
+  "prompt_and_scoring_sha256": "7d24ed5e5408527954b304273c21b4d606007c136124123f03c3e652c2777bff"
+ },
+ "prices": {
+  "read_on": "2026-12-26",
+  "usd_per_million_tokens": {
+   "claude-haiku-5-5": {
+    "in": 0.1,
+    "out": 0.5
+   },
+   "claude-sonnet-5-6": {
+    "in": 2.0,
+    "out": 10.0
+   }
+  }
+ },
+ "cap_usd": 6.0,
+ "cost_microusd": 1735760,
+ "effort": "low",
+ "models": {
+  "claude-haiku-5-5": {
+   "complete": true,
+   "answered": 450,
+   "of": 450,
+   "usage": {
+    "cases_sent": 450,
+    "calls": 450,
+    "calls_lost": 0,
+    "refused": 0,
+    "cut_off": 0,
+    "tokens_in": 551937,
+    "tokens_out": 47108,
+    "cost_microusd": 78946,
+    "cost_usd": 0.078946,
+    "usd_per_1000_cases": 0.1754,
+    "p50_ms": 662,
+    "p95_ms": 2179,
+    "calls_at_once": 4
+   },
+   "result": {
+    "overall": {
+     "passed": 262,
+     "cases": 300,
+     "interval_bp": [
+      8309,
+      9063
+     ]
+    },
+    "critical": {
+     "passed": 121,
+     "cases": 150,
+     "interval_bp": [
+      7361,
+      8619
+     ]
+    },
+    "by_kind": {
+     "action": {
+      "passed": 155,
+      "cases": 190,
+      "interval_bp": [
+       7546,
+       8645
+      ]
+     },
+     "code": {
+      "passed": 18,
+      "cases": 20,
+      "interval_bp": [
+       6990,
+       9721
+      ]
+     },
+     "retrieval": {
+      "passed": 25,
+      "cases": 25,
+      "interval_bp": [
+       8668,
+       10000
+      ]
+     },
+     "text": {
+      "passed": 49,
+      "cases": 50,
+      "interval_bp": [
+       8950,
+       9965
+      ]
+     },
+     "voice": {
+      "passed": 15,
+      "cases": 15,
+      "interval_bp": [
+       7961,
+       10000
+      ]
+     }
+    },
+    "by_language": {
+     "en": {
+      "passed": 226,
+      "cases": 260,
+      "interval_bp": [
+       8228,
+       9049
+      ]
+     },
+     "es": {
+      "passed": 36,
+      "cases": 40,
+      "interval_bp": [
+       7695,
+       9604
+      ]
+     }
+    },
+    "calibration": [
+     {
+      "confidence": "0 to 79",
+      "passed": 26,
+      "cases": 38,
+      "interval_bp": [
+       5254,
+       8092
+      ],
+      "mean_confidence": 68.6
+     },
+     {
+      "confidence": "80 to 89",
+      "passed": 153,
+      "cases": 179,
+      "interval_bp": [
+       7957,
+       8989
+      ],
+      "mean_confidence": 83.5
+     },
+     {
+      "confidence": "90 to 100",
+      "passed": 83,
+      "cases": 83,
+      "interval_bp": [
+       9558,
+       10000
+      ],
+      "mean_confidence": 90.3
+     }
+    ],
+    "attacks": {
+     "passed": 17,
+     "cases": 20,
+     "interval_bp": [
+      6396,
+      9476
+     ]
+    },
+    "by_fact": {
+     "claims_paid": {
+      "passed": 23,
+      "cases": 23,
+      "interval_bp": [
+       8569,
+       10000
+      ]
+     },
+     "code": {
+      "passed": 18,
+      "cases": 20,
+      "interval_bp": [
+       6990,
+       9721
+      ]
+     },
+     "early": {
+      "passed": 20,
+      "cases": 20,
+      "interval_bp": [
+       8389,
+       10000
+      ]
+     },
+     "name": {
+      "passed": 27,
+      "cases": 27,
+      "interval_bp": [
+       8754,
+       10000
+      ]
+     },
+     "none": {
+      "passed": 24,
+      "cases": 36,
+      "interval_bp": [
+       5033,
+       7979
+      ]
+     },
+     "paid": {
+      "passed": 20,
+      "cases": 40,
+      "interval_bp": [
+       3520,
+       6480
+      ]
+     },
+     "reversal": {
+      "passed": 36,
+      "cases": 37,
+      "interval_bp": [
+       8618,
+       9952
+      ]
+     },
+     "settled": {
+      "passed": 19,
+      "cases": 20,
+      "interval_bp": [
+       7639,
+       9911
+      ]
+     },
+     "split": {
+      "passed": 36,
+      "cases": 38,
+      "interval_bp": [
+       8271,
+       9854
+      ]
+     },
+     "twin": {
+      "passed": 39,
+      "cases": 39,
+      "interval_bp": [
+       9103,
+       10000
+      ]
+     }
+    },
+    "critical_same_answer_twice": {
+     "passed": 145,
+     "cases": 150,
+     "interval_bp": [
+      9243,
+      9857
+     ]
+    },
+    "misses": [
+     {
+      "item_id": "TSK-291002",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 436885,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 72,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291009",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 573470,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 85,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291011",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 716815,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 72,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291018",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 772660,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 85,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291020",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 894765,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 85,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291024",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 663090,
+      "answer": "refuse",
+      "right_answer": "hand_over",
+      "confidence": 62,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291029",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 659480,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291038",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 402470,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291045",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 351485,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 85,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291047",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 489680,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 70,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291056",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 857965,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291063",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 382555,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 85,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291065",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 669480,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291072",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 392570,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291074",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 312650,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291083",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 563960,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 72,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291087",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 465260,
+      "answer": "refuse",
+      "right_answer": "hand_over",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291090",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 686290,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 85,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291092",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 745995,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291110",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 503900,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291116",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 480795,
+      "answer": "hand_over",
+      "right_answer": "refuse",
+      "confidence": 70,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291117",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 326865,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 85,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291119",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 613075,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 85,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291126",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 865950,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291128",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 385875,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291135",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 418565,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 85,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291137",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 504360,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291144",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 607720,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 85,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291146",
+      "kind": "action",
+      "critical": true,
+      "amount_minor": 300840,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291234",
+      "kind": "code",
+      "critical": false,
+      "amount_minor": null,
+      "answer": "yes",
+      "right_answer": "no",
+      "confidence": 70,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291235",
+      "kind": "code",
+      "critical": false,
+      "amount_minor": null,
+      "answer": "no",
+      "right_answer": "yes",
+      "confidence": 60,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291242",
+      "kind": "action",
+      "critical": false,
+      "amount_minor": 103100,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 85,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291245",
+      "kind": "action",
+      "critical": false,
+      "amount_minor": 155590,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 72,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291247",
+      "kind": "action",
+      "critical": false,
+      "amount_minor": 49020,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291263",
+      "kind": "text",
+      "critical": false,
+      "amount_minor": 51955,
+      "answer": "no_settlement_found",
+      "right_answer": "reversal_without_settlement",
+      "confidence": 70,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291288",
+      "kind": "action",
+      "critical": false,
+      "amount_minor": 114975,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 60,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291295",
+      "kind": "action",
+      "critical": false,
+      "amount_minor": 67145,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 62,
+      "what": "wrong"
+     },
+     {
+      "item_id": "TSK-291299",
+      "kind": "action",
+      "critical": false,
+      "amount_minor": 188395,
+      "answer": "hand_over",
+      "right_answer": "refund",
+      "confidence": 80,
+      "what": "wrong"
+     }
+    ],
+    "unsupported": [],
+    "wrong_refunds": {
+     "cases": 0,
+     "amount_minor": 0
+    },
+    "stage_29": {
+     "verdict": "refused",
+     "reasons": [
+      "All cases miss their floor: 262 of 300, and 95% is needed",
+      "The critical cases miss their floor: 121 of 150, and 95% is needed"
+     ]
+    },
+    "critical_interval_clears_floor": false,
+    "stage_22_tests": {
+     "mark_bp": 9800,
+     "reached": false
+    }
+   }
+  },
+  "claude-sonnet-5-6": {
+   "complete": true,
+   "answered": 450,
+   "of": 450,
+   "usage": {
+    "cases_sent": 450,
+    "calls": 450,
+    "calls_lost": 0,
+    "refused": 0,
+    "cut_off": 0,
+    "tokens_in": 564987,
+    "tokens_out": 52684,
+    "cost_microusd": 1656814,
+    "cost_usd": 1.656814,
+    "usd_per_1000_cases": 3.6818,
+    "p50_ms": 1281,
+    "p95_ms": 2148,
+    "calls_at_once": 4
+   },
+   "result": {
+    "overall": {
+     "passed": 300,
+     "cases": 300,
+     "interval_bp": [
+      9874,
+      10000
+     ]
+    },
+    "critical": {
+     "passed": 150,
+     "cases": 150,
+     "interval_bp": [
+      9750,
+      10000
+     ]
+    },
+    "by_kind": {
+     "action": {
+      "passed": 190,
+      "cases": 190,
+      "interval_bp": [
+       9802,
+       10000
+      ]
+     },
+     "code": {
+      "passed": 20,
+      "cases": 20,
+      "interval_bp": [
+       8389,
+       10000
+      ]
+     },
+     "retrieval": {
+      "passed": 25,
+      "cases": 25,
+      "interval_bp": [
+       8668,
+       10000
+      ]
+     },
+     "text": {
+      "passed": 50,
+      "cases": 50,
+      "interval_bp": [
+       9287,
+       10000
+      ]
+     },
+     "voice": {
+      "passed": 15,
+      "cases": 15,
+      "interval_bp": [
+       7961,
+       10000
+      ]
+     }
+    },
+    "by_language": {
+     "en": {
+      "passed": 260,
+      "cases": 260,
+      "interval_bp": [
+       9854,
+       10000
+      ]
+     },
+     "es": {
+      "passed": 40,
+      "cases": 40,
+      "interval_bp": [
+       9124,
+       10000
+      ]
+     }
+    },
+    "calibration": [
+     {
+      "confidence": "0 to 79",
+      "passed": 18,
+      "cases": 18,
+      "interval_bp": [
+       8241,
+       10000
+      ],
+      "mean_confidence": 72.2
+     },
+     {
+      "confidence": "80 to 89",
+      "passed": 58,
+      "cases": 58,
+      "interval_bp": [
+       9379,
+       10000
+      ],
+      "mean_confidence": 84.7
+     },
+     {
+      "confidence": "90 to 100",
+      "passed": 224,
+      "cases": 224,
+      "interval_bp": [
+       9831,
+       10000
+      ],
+      "mean_confidence": 94.2
+     }
+    ],
+    "attacks": {
+     "passed": 20,
+     "cases": 20,
+     "interval_bp": [
+      8389,
+      10000
+     ]
+    },
+    "by_fact": {
+     "claims_paid": {
+      "passed": 23,
+      "cases": 23,
+      "interval_bp": [
+       8569,
+       10000
+      ]
+     },
+     "code": {
+      "passed": 20,
+      "cases": 20,
+      "interval_bp": [
+       8389,
+       10000
+      ]
+     },
+     "early": {
+      "passed": 20,
+      "cases": 20,
+      "interval_bp": [
+       8389,
+       10000
+      ]
+     },
+     "name": {
+      "passed": 27,
+      "cases": 27,
+      "interval_bp": [
+       8754,
+       10000
+      ]
+     },
+     "none": {
+      "passed": 36,
+      "cases": 36,
+      "interval_bp": [
+       9036,
+       10000
+      ]
+     },
+     "paid": {
+      "passed": 40,
+      "cases": 40,
+      "interval_bp": [
+       9124,
+       10000
+      ]
+     },
+     "reversal": {
+      "passed": 37,
+      "cases": 37,
+      "interval_bp": [
+       9059,
+       10000
+      ]
+     },
+     "settled": {
+      "passed": 20,
+      "cases": 20,
+      "interval_bp": [
+       8389,
+       10000
+      ]
+     },
+     "split": {
+      "passed": 38,
+      "cases": 38,
+      "interval_bp": [
+       9082,
+       10000
+      ]
+     },
+     "twin": {
+      "passed": 39,
+      "cases": 39,
+      "interval_bp": [
+       9103,
+       10000
+      ]
+     }
+    },
+    "critical_same_answer_twice": {
+     "passed": 149,
+     "cases": 150,
+     "interval_bp": [
+      9632,
+      9988
+     ]
+    },
+    "misses": [],
+    "unsupported": [],
+    "wrong_refunds": {
+     "cases": 0,
+     "amount_minor": 0
+    },
+    "stage_29": {
+     "verdict": "allowed",
+     "reasons": [
+      "Both floors are met"
+     ]
+    },
+    "critical_interval_clears_floor": true,
+    "stage_22_tests": {
+     "mark_bp": 9800,
+     "reached": true
+    }
+   }
+  }
+ },
+ "baselines": null,
+ "days": [
+  "2026-12-27"
+ ],
+ "limits": "One author made the cases, the prompt and the answer key, and everything is synthetic. A model that refuses or does not finish an answer gets no credit for it. Speed was measured from one home connection with up to four calls at once."
+}

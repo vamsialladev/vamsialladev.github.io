@@ -1,0 +1,24 @@
+{
+ "appeal": {
+  "answer": {
+   "about": "EVT-210003",
+   "message": "Without the shared platform it has no stock data to work on. Both come back in year two.",
+   "outcome": "stands"
+  },
+  "by": "u-como-2",
+  "division": "Commerce & Operations",
+  "event_id": "EVT-210003",
+  "proposal": "P-06",
+  "text": "It is third on the list. Fund it alone and we find the data ourselves.",
+  "ts": "2027-01-06T09:03:00Z"
+ },
+ "cut": {
+  "case_id": "CASE-210001",
+  "forecasting_alone": "P-06 cannot be funded this way. It needs P-07 (Shared data platform, phase 2), which got no money.",
+  "own_approval": "role caio may not do this; it needs investment_committee",
+  "scenario_id": "SCN-FY27-V0AE1F704"
+ },
+ "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+ "duplicate_benefit": "duplicate benefit: already recorded as BEN-210001.",
+ "label": "synthetic · measured"
+}

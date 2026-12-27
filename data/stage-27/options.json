@@ -1,0 +1,385 @@
+{
+ "after_the_shock": {
+  "budget_minor": 48000000,
+  "choice": null,
+  "floor_simulated_only": false,
+  "floor_source": "exports/stage-29/quality_constraints.json",
+  "floors_bp": {
+   "critical": 9500,
+   "overall": 9500
+  },
+  "label": "synthetic · projected",
+  "least_budget_minor": 48600000,
+  "nearest": "E",
+  "options": [
+   {
+    "cost_per_success_minor_x100": 1705,
+    "critical_bp": 9000,
+    "fits": true,
+    "good_enough": false,
+    "lines": {
+     "api_calls": 0,
+     "egress": 0,
+     "idle": 0,
+     "infrastructure": 2400000,
+     "review": 12000000,
+     "support": 3600000
+    },
+    "misses": [
+     "All tasks 88%, and 95% is needed",
+     "Critical tasks 90%, and 95% is needed"
+    ],
+    "name": "Rules only",
+    "needs_a_test": false,
+    "option": "A",
+    "over_minor": 0,
+    "overall_bp": 8800,
+    "successes": 1056000,
+    "total_minor": 18000000,
+    "version": null,
+    "why": null
+   },
+   {
+    "cost_per_success_minor_x100": 4231,
+    "critical_bp": 9000,
+    "fits": true,
+    "good_enough": false,
+    "lines": {
+     "api_calls": 26460000,
+     "egress": 360000,
+     "idle": 0,
+     "infrastructure": 3600000,
+     "review": 12000000,
+     "support": 4800000
+    },
+    "misses": [
+     "All tasks 93%, and 95% is needed",
+     "Critical tasks 90%, and 95% is needed"
+    ],
+    "name": "Rules with selective AI",
+    "needs_a_test": false,
+    "option": "B",
+    "over_minor": 0,
+    "overall_bp": 9300,
+    "successes": 1116000,
+    "total_minor": 47220000,
+    "version": null,
+    "why": null
+   },
+   {
+    "cost_per_success_minor_x100": 9124,
+    "critical_bp": 10000,
+    "fits": false,
+    "good_enough": true,
+    "lines": {
+     "api_calls": 88200000,
+     "egress": 1200000,
+     "idle": 0,
+     "infrastructure": 1200000,
+     "review": 12000000,
+     "support": 3600000
+    },
+    "misses": [],
+    "name": "Commercial API",
+    "needs_a_test": false,
+    "option": "C",
+    "over_minor": 58200000,
+    "overall_bp": 9700,
+    "successes": 1164000,
+    "total_minor": 106200000,
+    "version": "1.1.0",
+    "why": null
+   },
+   {
+    "cost_per_success_minor_x100": 5419,
+    "critical_bp": 10000,
+    "fits": false,
+    "good_enough": true,
+    "lines": {
+     "api_calls": 39690000,
+     "egress": 540000,
+     "idle": 0,
+     "infrastructure": 4800000,
+     "review": 12000000,
+     "support": 5400000
+    },
+    "misses": [],
+    "name": "Hybrid routing",
+    "needs_a_test": false,
+    "option": "D",
+    "over_minor": 14430000,
+    "overall_bp": 9600,
+    "successes": 1152000,
+    "total_minor": 62430000,
+    "version": "1.1.0",
+    "why": null
+   },
+   {
+    "cost_per_success_minor_x100": 4241,
+    "critical_bp": 10000,
+    "fits": false,
+    "good_enough": true,
+    "lines": {
+     "api_calls": 0,
+     "egress": 0,
+     "idle": 8640000,
+     "infrastructure": 12960000,
+     "review": 12000000,
+     "support": 15000000
+    },
+    "misses": [],
+    "name": "Local serving",
+    "needs_a_test": true,
+    "option": "E",
+    "over_minor": 600000,
+    "overall_bp": 9550,
+    "successes": 1146000,
+    "total_minor": 48600000,
+    "version": null,
+    "why": null
+   },
+   {
+    "cost_per_success_minor_x100": 3959,
+    "critical_bp": 8000,
+    "fits": true,
+    "good_enough": false,
+    "lines": {
+     "api_calls": 23814000,
+     "egress": 540000,
+     "idle": 0,
+     "infrastructure": 4800000,
+     "review": 12000000,
+     "support": 5400000
+    },
+    "misses": [
+     "Critical tasks 80%, and 95% is needed",
+     "Stage 29 refused version 1.2.0"
+    ],
+    "name": "Hybrid routing, cheaper model",
+    "needs_a_test": false,
+    "option": "F",
+    "over_minor": 0,
+    "overall_bp": 9800,
+    "successes": 1176000,
+    "total_minor": 46554000,
+    "version": "1.2.0",
+    "why": null
+   }
+  ],
+  "price_changes_bp": [
+   7500
+  ],
+  "scenario_id": "SCN-FY27-VCB97C9A5",
+  "short_by_minor": 600000,
+  "tariff": 1,
+  "works": []
+ },
+ "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+ "effect_on_stage_25": {
+  "after_moving_to_local": 39,
+  "after_the_price_rise": 38,
+  "label": "synthetic · projected",
+  "seat_minor": 19400000,
+  "today": 39,
+  "whole_line_up_75_percent": 32
+ },
+ "inputs": "synthetic · unverified (assumption)",
+ "label": "synthetic · projected",
+ "move_to_local": {
+  "exit_cost_minor": 3000000,
+  "first_year_minor": 57600000,
+  "first_year_saving_minor": 4830000,
+  "months_x10": 78,
+  "months_x10_with_exit_cost": 104,
+  "once_minor": 9000000,
+  "saves_a_year_minor": 13830000
+ },
+ "share_sent_out": {
+  "break_even_bp": 5116,
+  "break_even_with_reserve_bp": 4651,
+  "in_the_benchmark_bp": 6363,
+  "lead_minor": 3180000,
+  "lead_with_reserve_minor": 780000,
+  "of": 132,
+  "planned_bp": 4500,
+  "reserve_minor": 2400000,
+  "undecided": 84,
+  "with_reserve_minor": 47820000
+ },
+ "today": {
+  "budget_minor": 60000000,
+  "choice": "D",
+  "floor_simulated_only": false,
+  "floor_source": "exports/stage-29/quality_constraints.json",
+  "floors_bp": {
+   "critical": 9500,
+   "overall": 9500
+  },
+  "label": "synthetic · projected",
+  "least_budget_minor": 45420000,
+  "nearest": "D",
+  "options": [
+   {
+    "cost_per_success_minor_x100": 1705,
+    "critical_bp": 9000,
+    "fits": true,
+    "good_enough": false,
+    "lines": {
+     "api_calls": 0,
+     "egress": 0,
+     "idle": 0,
+     "infrastructure": 2400000,
+     "review": 12000000,
+     "support": 3600000
+    },
+    "misses": [
+     "All tasks 88%, and 95% is needed",
+     "Critical tasks 90%, and 95% is needed"
+    ],
+    "name": "Rules only",
+    "needs_a_test": false,
+    "option": "A",
+    "over_minor": 0,
+    "overall_bp": 8800,
+    "successes": 1056000,
+    "total_minor": 18000000,
+    "version": null,
+    "why": null
+   },
+   {
+    "cost_per_success_minor_x100": 3215,
+    "critical_bp": 9000,
+    "fits": true,
+    "good_enough": false,
+    "lines": {
+     "api_calls": 15120000,
+     "egress": 360000,
+     "idle": 0,
+     "infrastructure": 3600000,
+     "review": 12000000,
+     "support": 4800000
+    },
+    "misses": [
+     "All tasks 93%, and 95% is needed",
+     "Critical tasks 90%, and 95% is needed"
+    ],
+    "name": "Rules with selective AI",
+    "needs_a_test": false,
+    "option": "B",
+    "over_minor": 0,
+    "overall_bp": 9300,
+    "successes": 1116000,
+    "total_minor": 35880000,
+    "version": null,
+    "why": null
+   },
+   {
+    "cost_per_success_minor_x100": 5876,
+    "critical_bp": 10000,
+    "fits": false,
+    "good_enough": true,
+    "lines": {
+     "api_calls": 50400000,
+     "egress": 1200000,
+     "idle": 0,
+     "infrastructure": 1200000,
+     "review": 12000000,
+     "support": 3600000
+    },
+    "misses": [],
+    "name": "Commercial API",
+    "needs_a_test": false,
+    "option": "C",
+    "over_minor": 8400000,
+    "overall_bp": 9700,
+    "successes": 1164000,
+    "total_minor": 68400000,
+    "version": "1.1.0",
+    "why": null
+   },
+   {
+    "cost_per_success_minor_x100": 3943,
+    "critical_bp": 10000,
+    "fits": true,
+    "good_enough": true,
+    "lines": {
+     "api_calls": 22680000,
+     "egress": 540000,
+     "idle": 0,
+     "infrastructure": 4800000,
+     "review": 12000000,
+     "support": 5400000
+    },
+    "misses": [],
+    "name": "Hybrid routing",
+    "needs_a_test": false,
+    "option": "D",
+    "over_minor": 0,
+    "overall_bp": 9600,
+    "successes": 1152000,
+    "total_minor": 45420000,
+    "version": "1.1.0",
+    "why": null
+   },
+   {
+    "cost_per_success_minor_x100": 4241,
+    "critical_bp": 10000,
+    "fits": true,
+    "good_enough": true,
+    "lines": {
+     "api_calls": 0,
+     "egress": 0,
+     "idle": 8640000,
+     "infrastructure": 12960000,
+     "review": 12000000,
+     "support": 15000000
+    },
+    "misses": [],
+    "name": "Local serving",
+    "needs_a_test": true,
+    "option": "E",
+    "over_minor": 0,
+    "overall_bp": 9550,
+    "successes": 1146000,
+    "total_minor": 48600000,
+    "version": null,
+    "why": null
+   },
+   {
+    "cost_per_success_minor_x100": 3091,
+    "critical_bp": 8000,
+    "fits": true,
+    "good_enough": false,
+    "lines": {
+     "api_calls": 13608000,
+     "egress": 540000,
+     "idle": 0,
+     "infrastructure": 4800000,
+     "review": 12000000,
+     "support": 5400000
+    },
+    "misses": [
+     "Critical tasks 80%, and 95% is needed",
+     "Stage 29 refused version 1.2.0"
+    ],
+    "name": "Hybrid routing, cheaper model",
+    "needs_a_test": false,
+    "option": "F",
+    "over_minor": 0,
+    "overall_bp": 9800,
+    "successes": 1176000,
+    "total_minor": 36348000,
+    "version": "1.2.0",
+    "why": null
+   }
+  ],
+  "price_changes_bp": [],
+  "scenario_id": "SCN-FY27-GROUP",
+  "short_by_minor": 0,
+  "tariff": 1,
+  "works": [
+   "D",
+   "E"
+  ]
+ }
+}

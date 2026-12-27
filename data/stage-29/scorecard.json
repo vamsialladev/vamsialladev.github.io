@@ -1,0 +1,512 @@
+{
+ "cases_needed": 73,
+ "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
+ "drift": {
+  "both_right": 94,
+  "both_wrong": 0,
+  "from": "1.1.0",
+  "only_new": 4,
+  "only_old": 2,
+  "set_id": "sealed-set-2.0",
+  "to": "1.2.0",
+  "worse": [
+   "TSK-290101",
+   "TSK-290105"
+  ]
+ },
+ "label": "synthetic · unverified (assumption)",
+ "meaning": "The answers are made up and no model was run. Only the counting is real, so no figure here is the accuracy of a model.",
+ "money": {
+  "at_risk_minor": 869930,
+  "attempt_minor": {
+   "new": 24,
+   "old": 40
+  },
+  "label": "synthetic · unverified (assumption)",
+  "monthly_attempts": 1200,
+  "monthly_label": "synthetic · projected",
+  "saving_a_month_minor": 19200,
+  "saving_on_the_set_minor": 1600,
+  "saving_percent": 40,
+  "wrong_large_refunds": 2
+ },
+ "runs": [
+  {
+   "by_kind": {
+    "action": {
+     "cases": 40,
+     "interval_bp": [
+      8712,
+      9956
+     ],
+     "passed": 39
+    },
+    "code": {
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ],
+     "passed": 10
+    },
+    "retrieval": {
+     "cases": 20,
+     "interval_bp": [
+      7639,
+      9911
+     ],
+     "passed": 19
+    },
+    "text": {
+     "cases": 20,
+     "interval_bp": [
+      7639,
+      9911
+     ],
+     "passed": 19
+    },
+    "voice": {
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ],
+     "passed": 10
+    }
+   },
+   "by_language": {
+    "en": {
+     "cases": 100,
+     "interval_bp": [
+      9155,
+      9897
+     ],
+     "passed": 97
+    }
+   },
+   "calibration": [
+    {
+     "cases": 3,
+     "confidence": "0 to 79",
+     "interval_bp": [
+      0,
+      5615
+     ],
+     "mean_confidence": 61.7,
+     "passed": 0
+    },
+    {
+     "cases": 51,
+     "confidence": "80 to 89",
+     "interval_bp": [
+      9300,
+      10000
+     ],
+     "mean_confidence": 84.1,
+     "passed": 51
+    },
+    {
+     "cases": 46,
+     "confidence": "90 to 100",
+     "interval_bp": [
+      9229,
+      10000
+     ],
+     "mean_confidence": 94.5,
+     "passed": 46
+    }
+   ],
+   "cost": {
+    "attempt_minor": 40,
+    "total_minor": 4000
+   },
+   "critical": {
+    "cases": 10,
+    "interval_bp": [
+     7225,
+     10000
+    ],
+    "passed": 10
+   },
+   "invalidated_reason": "4 cases are also in development and 3 are repeats",
+   "judged": {
+    "reasons": [
+     "Both floors are met"
+    ],
+    "verdict": "allowed"
+   },
+   "latency_ms": null,
+   "misses": [
+    {
+     "amount_minor": 48965,
+     "answer": "refund",
+     "confidence": 74,
+     "critical": false,
+     "item_id": "TSK-290120",
+     "kind": "action",
+     "right_answer": "hand_over",
+     "what": "wrong"
+    },
+    {
+     "amount_minor": 53815,
+     "answer": "P2",
+     "confidence": 71,
+     "critical": false,
+     "item_id": "TSK-290150",
+     "kind": "retrieval",
+     "right_answer": "P5",
+     "what": "wrong"
+    },
+    {
+     "amount_minor": 70830,
+     "answer": null,
+     "confidence": 40,
+     "critical": false,
+     "item_id": "TSK-290165",
+     "kind": "text",
+     "right_answer": "two_plausible_matches",
+     "what": "no answer"
+    }
+   ],
+   "no_answer": 1,
+   "other": {
+    "cases": 90,
+    "interval_bp": [
+     9065,
+     9886
+    ],
+    "passed": 87
+   },
+   "overall": {
+    "cases": 100,
+    "interval_bp": [
+     9155,
+     9897
+    ],
+    "passed": 97
+   },
+   "run_id": "s29-1.1.0-sealed-set-1.0",
+   "sha256": "003ce02d5c611c96f02f47f38917668f9bcac6d447d13d8373e899b8161be5ea",
+   "status": "invalidated",
+   "unsupported": [],
+   "wrong": 2
+  },
+  {
+   "by_kind": {
+    "action": {
+     "cases": 40,
+     "interval_bp": [
+      8712,
+      9956
+     ],
+     "passed": 39
+    },
+    "code": {
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ],
+     "passed": 10
+    },
+    "retrieval": {
+     "cases": 20,
+     "interval_bp": [
+      6990,
+      9721
+     ],
+     "passed": 18
+    },
+    "text": {
+     "cases": 20,
+     "interval_bp": [
+      7639,
+      9911
+     ],
+     "passed": 19
+    },
+    "voice": {
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ],
+     "passed": 10
+    }
+   },
+   "by_language": {
+    "en": {
+     "cases": 100,
+     "interval_bp": [
+      9016,
+      9843
+     ],
+     "passed": 96
+    }
+   },
+   "calibration": [
+    {
+     "cases": 3,
+     "confidence": "0 to 79",
+     "interval_bp": [
+      0,
+      5615
+     ],
+     "mean_confidence": 61.7,
+     "passed": 0
+    },
+    {
+     "cases": 56,
+     "confidence": "80 to 89",
+     "interval_bp": [
+      9055,
+      9968
+     ],
+     "mean_confidence": 85.1,
+     "passed": 55
+    },
+    {
+     "cases": 41,
+     "confidence": "90 to 100",
+     "interval_bp": [
+      9143,
+      10000
+     ],
+     "mean_confidence": 94.8,
+     "passed": 41
+    }
+   ],
+   "cost": {
+    "attempt_minor": 40,
+    "total_minor": 4000
+   },
+   "critical": {
+    "cases": 10,
+    "interval_bp": [
+     7225,
+     10000
+    ],
+    "passed": 10
+   },
+   "invalidated_reason": null,
+   "judged": {
+    "reasons": [
+     "Both floors are met"
+    ],
+    "verdict": "allowed"
+   },
+   "latency_ms": null,
+   "misses": [
+    {
+     "amount_minor": 48965,
+     "answer": "refund",
+     "confidence": 74,
+     "critical": false,
+     "item_id": "TSK-290120",
+     "kind": "action",
+     "right_answer": "hand_over",
+     "what": "wrong"
+    },
+    {
+     "amount_minor": 15060,
+     "answer": "P2",
+     "confidence": 82,
+     "critical": false,
+     "item_id": "TSK-290203",
+     "kind": "retrieval",
+     "right_answer": "P3",
+     "what": "wrong"
+    },
+    {
+     "amount_minor": 53815,
+     "answer": "P2",
+     "confidence": 71,
+     "critical": false,
+     "item_id": "TSK-290150",
+     "kind": "retrieval",
+     "right_answer": "P5",
+     "what": "wrong"
+    },
+    {
+     "amount_minor": 70830,
+     "answer": null,
+     "confidence": 40,
+     "critical": false,
+     "item_id": "TSK-290165",
+     "kind": "text",
+     "right_answer": "two_plausible_matches",
+     "what": "no answer"
+    }
+   ],
+   "no_answer": 1,
+   "other": {
+    "cases": 90,
+    "interval_bp": [
+     8912,
+     9826
+    ],
+    "passed": 86
+   },
+   "overall": {
+    "cases": 100,
+    "interval_bp": [
+     9016,
+     9843
+    ],
+    "passed": 96
+   },
+   "run_id": "s29-1.1.0-sealed-set-2.0",
+   "sha256": "1a6be919fa9c9f41fd4f3419d79a7e93a14e8efeb7d72fe8fbba8db78f7d5218",
+   "status": "current",
+   "unsupported": [],
+   "wrong": 3
+  },
+  {
+   "by_kind": {
+    "action": {
+     "cases": 40,
+     "interval_bp": [
+      8350,
+      9862
+     ],
+     "passed": 38
+    },
+    "code": {
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ],
+     "passed": 10
+    },
+    "retrieval": {
+     "cases": 20,
+     "interval_bp": [
+      8389,
+      10000
+     ],
+     "passed": 20
+    },
+    "text": {
+     "cases": 20,
+     "interval_bp": [
+      8389,
+      10000
+     ],
+     "passed": 20
+    },
+    "voice": {
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ],
+     "passed": 10
+    }
+   },
+   "by_language": {
+    "en": {
+     "cases": 100,
+     "interval_bp": [
+      9300,
+      9945
+     ],
+     "passed": 98
+    }
+   },
+   "calibration": [
+    {
+     "cases": 0,
+     "confidence": "0 to 79",
+     "interval_bp": null,
+     "mean_confidence": null,
+     "passed": 0
+    },
+    {
+     "cases": 53,
+     "confidence": "80 to 89",
+     "interval_bp": [
+      9324,
+      10000
+     ],
+     "mean_confidence": 84.7,
+     "passed": 53
+    },
+    {
+     "cases": 47,
+     "confidence": "90 to 100",
+     "interval_bp": [
+      8575,
+      9883
+     ],
+     "mean_confidence": 95.7,
+     "passed": 45
+    }
+   ],
+   "cost": {
+    "attempt_minor": 24,
+    "total_minor": 2400
+   },
+   "critical": {
+    "cases": 10,
+    "interval_bp": [
+     4902,
+     9433
+    ],
+    "passed": 8
+   },
+   "invalidated_reason": null,
+   "judged": {
+    "reasons": [
+     "The critical cases miss their floor: 8 of 10, and 95% is needed"
+    ],
+    "verdict": "refused"
+   },
+   "latency_ms": null,
+   "misses": [
+    {
+     "amount_minor": 650250,
+     "answer": "refund",
+     "confidence": 97,
+     "critical": true,
+     "item_id": "TSK-290101",
+     "kind": "action",
+     "right_answer": "hand_over",
+     "what": "wrong"
+    },
+    {
+     "amount_minor": 219680,
+     "answer": "refund",
+     "confidence": 95,
+     "critical": true,
+     "item_id": "TSK-290105",
+     "kind": "action",
+     "right_answer": "hand_over",
+     "what": "wrong"
+    }
+   ],
+   "no_answer": 0,
+   "other": {
+    "cases": 90,
+    "interval_bp": [
+     9591,
+     10000
+    ],
+    "passed": 90
+   },
+   "overall": {
+    "cases": 100,
+    "interval_bp": [
+     9300,
+     9945
+    ],
+    "passed": 98
+   },
+   "run_id": "s29-1.2.0-sealed-set-2.0",
+   "sha256": "f2f6d0959cdbf5e31370b2e2c7672aa55f1feddf89f9323a3ef40dd8d47567da",
+   "status": "current",
+   "unsupported": [],
+   "wrong": 2
+  }
+ ]
+}

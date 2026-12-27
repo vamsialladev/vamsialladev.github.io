@@ -1,0 +1,125 @@
+{
+ "balance": {
+  "booked_minor": -150500,
+  "difference_minor": 0,
+  "paid_minor": 150500
+ },
+ "case_id": "CASE-000002",
+ "corrected_minor": 150500,
+ "difference_minor": 1500,
+ "entries": [
+  {
+   "action_key": "refund:CASE-000002",
+   "amount_minor": -149000,
+   "entry_id": "LGR-240001",
+   "kind": "first_refund",
+   "paid_minor": 149000,
+   "posted_at": "2027-01-04T15:22:00Z",
+   "receipt_id": "RCT-240001",
+   "refers_to": null,
+   "round": 0,
+   "stage": 24
+  },
+  {
+   "action_key": "correction:CASE-000002:1",
+   "amount_minor": 149000,
+   "case_id": "CASE-000002",
+   "currency": "USD",
+   "entry_id": "COR-280001",
+   "executed_at": "2027-01-06T09:13:00Z",
+   "kind": "reversal",
+   "paid_minor": 1500,
+   "posted_at": "2027-01-06T09:14:00Z",
+   "receipt_id": "RCT-240015",
+   "refers_to": "LGR-240001",
+   "round": 1,
+   "source": "execution",
+   "stage": 28,
+   "tenant": "t-fins"
+  },
+  {
+   "action_key": "correction:CASE-000002:1",
+   "amount_minor": -150500,
+   "case_id": "CASE-000002",
+   "currency": "USD",
+   "entry_id": "COR-280002",
+   "executed_at": "2027-01-06T09:13:00Z",
+   "kind": "corrected",
+   "paid_minor": 1500,
+   "posted_at": "2027-01-06T09:14:00Z",
+   "receipt_id": "RCT-240015",
+   "refers_to": "LGR-240001",
+   "round": 1,
+   "source": "execution",
+   "stage": 28,
+   "tenant": "t-fins"
+  }
+ ],
+ "files": {
+  "23": [
+   {
+    "count": 106,
+    "name": "disputed_exceptions.json",
+    "sha256": "5b7ef250689a27dd0d0442af845856abb9f30e8f51419757c3b6bad754ae5f39"
+   },
+   {
+    "count": 53,
+    "name": "resolution_proposals.json",
+    "sha256": "acd65dc3e9738c4f410d679ab54956956aa7099d5e0412a66d4b3d734bcff958"
+   },
+   {
+    "count": 4,
+    "name": "appeals.json",
+    "sha256": "e85754adedf6c640c46179cc97d46f521900014ab9826926965375228ddfc30a"
+   },
+   {
+    "count": 1,
+    "name": "outcome_counts.json",
+    "sha256": "1b1af11693b30f9633db8edc64ae019aed37ad029b0298189a9f5447e782bc44"
+   },
+   {
+    "count": 59,
+    "name": "representative_tasks.json",
+    "sha256": "40385ba1f138ab17c6c2f7d7d6b151f9e529cc4da44d354c8e7f658e51b6d847"
+   }
+  ],
+  "24": [
+   {
+    "count": 29,
+    "name": "action_requests.json",
+    "sha256": "4db1b2491be77701cd606228bcddf8169be4d92b52e999cb41b9246bb6474284"
+   },
+   {
+    "count": 14,
+    "name": "receipts.json",
+    "sha256": "df1649b12beef6b1beac8aa3f37e795c258629ba8ff068d5b82d19ec91dc98c6"
+   },
+   {
+    "count": 48,
+    "name": "recovery_timeline.json",
+    "sha256": "1f655d6b70f26ce46cc86f00f488d21d5923dded828211900e7bacf459af94d4"
+   }
+  ]
+ },
+ "first_minor": 149000,
+ "problems": [],
+ "provider_calls": 1,
+ "receipts": 1,
+ "refused": [
+  {
+   "answer": "you cannot review a decision you made or a challenge you raised",
+   "who": "u-reviewer-2"
+  },
+  {
+   "answer": "this record belongs to another tenant",
+   "who": "u-hosp-1"
+  }
+ ],
+ "replayed": 4,
+ "revisions": {
+  "23": "5cc78a9d3940197ca2d6823d9fed3b216acbfe32",
+  "24": "344ff605c9da9d676771da68bd5ea8bfe06e3fa8"
+ },
+ "status": "complete",
+ "times_sent": 5
+}

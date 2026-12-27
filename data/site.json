@@ -167,7 +167,13 @@
     "projects/reconciliation-product.html",
     "projects/dispute-agent.html",
     "projects/organization-workforce.html",
-    "projects/loyalty-migration.html"
+    "projects/loyalty-migration.html",
+    "projects/transformation-investment.html",
+    "projects/ai-data-governance.html",
+    "projects/ai-serving-economics.html",
+    "projects/cross-industry-operations.html",
+    "projects/executive-office.html",
+    "projects/independent-ai-assurance.html"
   ],
   "note_categories": [
     "Evals",

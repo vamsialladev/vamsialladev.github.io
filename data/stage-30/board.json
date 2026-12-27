@@ -1,0 +1,2101 @@
+{
+ "dataset_id": "DS-8efbf1f9667e",
+ "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company.",
+ "gaps": [
+  {
+   "kind": "Withdrawn",
+   "stage": 30,
+   "text": "$420,000 of savings (FIN-300002, second data store licence). The invoice belongs to FY2026, so this year saved nothing with it."
+  },
+  {
+   "kind": "Failed control",
+   "stage": 29,
+   "text": "Version 1.2.0 of the payment assistant was refused. The critical cases miss their floor: 8 of 10, and 95% is needed."
+  },
+  {
+   "kind": "Weak evidence",
+   "stage": 29,
+   "text": "Version 1.1.0 is allowed, and 10 critical cases do not prove 95%. That takes 73 without a failure."
+  },
+  {
+   "kind": "Limit",
+   "stage": 24,
+   "text": "Dispute refund agent may only draft. A person has to act."
+  },
+  {
+   "kind": "Limit",
+   "stage": 24,
+   "text": "Loyalty reader may only draft. A person has to act."
+  },
+  {
+   "kind": "Failed control",
+   "stage": 24,
+   "text": "8 of 27 refund proposals of the agent were wrong. A person stopped them."
+  },
+  {
+   "kind": "Past incident",
+   "stage": 22,
+   "text": "FND-220001, resolved: The assistant suggested a wrong reason for three disputes, and three customers got the wrong letter."
+  },
+  {
+   "kind": "Failed control",
+   "stage": 27,
+   "text": "With prices up 75%, budget down 20%, no way of serving fits. It is $6,000 a year short."
+  },
+  {
+   "kind": "Price of a rule",
+   "stage": 21,
+   "text": "The ranking goes by points. The best list by value alone would be worth $6,414,731 more over five years."
+  },
+  {
+   "kind": "No money",
+   "stage": 21,
+   "text": "13 more proposals got no money before the cut either."
+  },
+  {
+   "kind": "Not verified",
+   "stage": 21,
+   "text": "The hotel pilot has no document for any dollar it is said to save."
+  },
+  {
+   "kind": "Not decided",
+   "stage": 25,
+   "text": "DEC-250001: How many positions do we fund, and how fast? It is waiting for the CFO (simulated)."
+  },
+  {
+   "kind": "Not decided",
+   "stage": 25,
+   "text": "DEC-250002: What do we do if hiring freezes at 12, or two senior engineers leave? It is waiting for the CTO (simulated)."
+  },
+  {
+   "kind": "Not decided",
+   "stage": 25,
+   "text": "DEC-250004: How do we bring in 60 acquired engineers? It is waiting for the CTO (simulated)."
+  },
+  {
+   "kind": "Open work",
+   "stage": 23,
+   "text": "53 payments worth $32,399.39 are still unresolved."
+  },
+  {
+   "kind": "Open risk",
+   "stage": 26,
+   "text": "RSK-260001: An AI model wrote both services from the same two pages, so both could share one mistake."
+  },
+  {
+   "kind": "Open risk",
+   "stage": 26,
+   "text": "RSK-260002: Somebody may read the old service's files without anybody knowing."
+  },
+  {
+   "kind": "Open risk",
+   "stage": 26,
+   "text": "RSK-260003: Nobody knows what the old service costs to run, so the move may never pay back."
+  },
+  {
+   "kind": "Open risk",
+   "stage": 26,
+   "text": "RSK-260004: Two services may run side by side for longer than planned."
+  },
+  {
+   "kind": "Open risk",
+   "stage": 26,
+   "text": "RSK-260005: Only 170 records and 12 members were tried, on one computer."
+  },
+  {
+   "kind": "Open risk",
+   "stage": 26,
+   "text": "RSK-260006: Support staff use two systems during the waves."
+  }
+ ],
+ "headlines": {
+  "H-01": {
+   "added_up": 100000000000,
+   "id": "H-01",
+   "label": "synthetic · unverified (assumption)",
+   "note": "What the divisions charge each other is left out.",
+   "of": null,
+   "oldest_days": 0,
+   "rows": [
+    {
+     "amount": 42000000000,
+     "artifact": "config/stage30.json",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "record_id": "Hospitality",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Hospitality"
+    },
+    {
+     "amount": 26000000000,
+     "artifact": "config/stage30.json",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "record_id": "Financial Services",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Financial Services"
+    },
+    {
+     "amount": 9000000000,
+     "artifact": "config/stage30.json",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "record_id": "Enterprise Technology",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Enterprise Technology"
+    },
+    {
+     "amount": 23000000000,
+     "artifact": "config/stage30.json",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "record_id": "Commerce & Operations",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Commerce & Operations"
+    }
+   ],
+   "stages": [],
+   "state": "integrated",
+   "status": "unverified",
+   "title": "Revenue from outside the group",
+   "unit": "money",
+   "value": 100000000000,
+   "why": null
+  },
+  "H-02": {
+   "added_up": 11400000000,
+   "id": "H-02",
+   "label": "synthetic · unverified (assumption)",
+   "note": "Made-up base figures.",
+   "of": null,
+   "oldest_days": 0,
+   "rows": [
+    {
+     "amount": 4000000000,
+     "artifact": "config/stage30.json",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "record_id": "Hospitality",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Hospitality"
+    },
+    {
+     "amount": 4400000000,
+     "artifact": "config/stage30.json",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "record_id": "Financial Services",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Financial Services"
+    },
+    {
+     "amount": 1200000000,
+     "artifact": "config/stage30.json",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "record_id": "Enterprise Technology",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Enterprise Technology"
+    },
+    {
+     "amount": 1800000000,
+     "artifact": "config/stage30.json",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300001",
+     "file": "config/stage30.json",
+     "record_id": "Commerce & Operations",
+     "stage": 30,
+     "status": "unverified",
+     "what": "Commerce & Operations"
+    }
+   ],
+   "stages": [],
+   "state": "integrated",
+   "status": "unverified",
+   "title": "Result of the four divisions, before the AI work",
+   "unit": "money",
+   "value": 11400000000,
+   "why": null
+  },
+  "H-03": {
+   "added_up": 3495000000,
+   "id": "H-03",
+   "label": "synthetic · projected",
+   "note": "Spent once, this year.",
+   "of": null,
+   "oldest_days": 1,
+   "rows": [
+    {
+     "amount": 180000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-01",
+     "stage": 21,
+     "status": "projected",
+     "what": "Payment access and audit controls"
+    },
+    {
+     "amount": 140000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-02",
+     "stage": 21,
+     "status": "projected",
+     "what": "Privacy and retention controls"
+    },
+    {
+     "amount": 150000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-03",
+     "stage": 21,
+     "status": "projected",
+     "what": "Payment dispute assistant"
+    },
+    {
+     "amount": 130000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-05",
+     "stage": 21,
+     "status": "projected",
+     "what": "Guest request drafts"
+    },
+    {
+     "amount": 120000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-04",
+     "stage": 21,
+     "status": "projected",
+     "what": "Invoice checking"
+    },
+    {
+     "amount": 145000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-44",
+     "stage": 21,
+     "status": "projected",
+     "what": "Warehouse slot planning"
+    },
+    {
+     "amount": 80000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-19",
+     "stage": 21,
+     "status": "projected",
+     "what": "Loyalty letter drafts"
+    },
+    {
+     "amount": 115000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-46",
+     "stage": 21,
+     "status": "projected",
+     "what": "Shelf photo checks"
+    },
+    {
+     "amount": 195000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-11",
+     "stage": 21,
+     "status": "projected",
+     "what": "Guest review summaries"
+    },
+    {
+     "amount": 50000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-34",
+     "stage": 21,
+     "status": "projected",
+     "what": "Outage summaries"
+    },
+    {
+     "amount": 175000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-35",
+     "stage": 21,
+     "status": "projected",
+     "what": "Contract search"
+    },
+    {
+     "amount": 150000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-32",
+     "stage": 21,
+     "status": "projected",
+     "what": "Code review hints"
+    },
+    {
+     "amount": 160000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-29",
+     "stage": 21,
+     "status": "projected",
+     "what": "Credit limit reviews"
+    },
+    {
+     "amount": 125000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-28",
+     "stage": 21,
+     "status": "projected",
+     "what": "Audit sample picker"
+    },
+    {
+     "amount": 135000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-47",
+     "stage": 21,
+     "status": "projected",
+     "what": "Promotion planning"
+    },
+    {
+     "amount": 125000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-25",
+     "stage": 21,
+     "status": "projected",
+     "what": "Cash forecast by site"
+    },
+    {
+     "amount": 60000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-12",
+     "stage": 21,
+     "status": "projected",
+     "what": "Late check-out offers"
+    },
+    {
+     "amount": 70000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-14",
+     "stage": 21,
+     "status": "projected",
+     "what": "Menu waste forecast"
+    },
+    {
+     "amount": 150000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-23",
+     "stage": 21,
+     "status": "projected",
+     "what": "Fraud alert triage"
+    },
+    {
+     "amount": 70000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-36",
+     "stage": 21,
+     "status": "projected",
+     "what": "Software licence tracking"
+    },
+    {
+     "amount": 60000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-20",
+     "stage": 21,
+     "status": "projected",
+     "what": "Card fee analysis"
+    },
+    {
+     "amount": 65000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-37",
+     "stage": 21,
+     "status": "projected",
+     "what": "Test data maker"
+    },
+    {
+     "amount": 95000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-38",
+     "stage": 21,
+     "status": "projected",
+     "what": "Device repair forecast"
+    },
+    {
+     "amount": 50000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-27",
+     "stage": 21,
+     "status": "projected",
+     "what": "Refund pattern alerts"
+    },
+    {
+     "amount": 60000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-09",
+     "stage": 21,
+     "status": "projected",
+     "what": "Room price suggestions"
+    },
+    {
+     "amount": 75000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-16",
+     "stage": 21,
+     "status": "projected",
+     "what": "Group booking quotes"
+    },
+    {
+     "amount": 185000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-21",
+     "stage": 21,
+     "status": "projected",
+     "what": "Merchant onboarding checks"
+    },
+    {
+     "amount": 180000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-43",
+     "stage": 21,
+     "status": "projected",
+     "what": "Product text drafts"
+    },
+    {
+     "amount": 155000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-26",
+     "stage": 21,
+     "status": "projected",
+     "what": "Statement explanations"
+    },
+    {
+     "amount": 45000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210003",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-40",
+     "stage": 21,
+     "status": "projected",
+     "what": "Meeting notes"
+    }
+   ],
+   "stages": [
+    21
+   ],
+   "state": "integrated",
+   "status": "projected",
+   "title": "Money for change, after the cut",
+   "unit": "money",
+   "value": 3495000000,
+   "why": null
+  },
+  "H-04": {
+   "added_up": 1527680000,
+   "id": "H-04",
+   "label": "synthetic · projected",
+   "note": "Benefit less running cost, before the price rise. A projection.",
+   "of": null,
+   "oldest_days": 1,
+   "rows": [
+    {
+     "amount": -15000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-01",
+     "stage": 21,
+     "status": "projected",
+     "what": "Payment access and audit controls"
+    },
+    {
+     "amount": -12000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-02",
+     "stage": 21,
+     "status": "projected",
+     "what": "Privacy and retention controls"
+    },
+    {
+     "amount": 96075000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-03",
+     "stage": 21,
+     "status": "projected",
+     "what": "Payment dispute assistant"
+    },
+    {
+     "amount": 73645000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-05",
+     "stage": 21,
+     "status": "projected",
+     "what": "Guest request drafts"
+    },
+    {
+     "amount": 74860000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-04",
+     "stage": 21,
+     "status": "projected",
+     "what": "Invoice checking"
+    },
+    {
+     "amount": 81200000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-44",
+     "stage": 21,
+     "status": "projected",
+     "what": "Warehouse slot planning"
+    },
+    {
+     "amount": 35200000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-19",
+     "stage": 21,
+     "status": "projected",
+     "what": "Loyalty letter drafts"
+    },
+    {
+     "amount": 54100000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-46",
+     "stage": 21,
+     "status": "projected",
+     "what": "Shelf photo checks"
+    },
+    {
+     "amount": 128700000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-11",
+     "stage": 21,
+     "status": "projected",
+     "what": "Guest review summaries"
+    },
+    {
+     "amount": 26000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-34",
+     "stage": 21,
+     "status": "projected",
+     "what": "Outage summaries"
+    },
+    {
+     "amount": 101500000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-35",
+     "stage": 21,
+     "status": "projected",
+     "what": "Contract search"
+    },
+    {
+     "amount": 58500000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-32",
+     "stage": 21,
+     "status": "projected",
+     "what": "Code review hints"
+    },
+    {
+     "amount": 68800000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-29",
+     "stage": 21,
+     "status": "projected",
+     "what": "Credit limit reviews"
+    },
+    {
+     "amount": 66300000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-28",
+     "stage": 21,
+     "status": "projected",
+     "what": "Audit sample picker"
+    },
+    {
+     "amount": 63400000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-47",
+     "stage": 21,
+     "status": "projected",
+     "what": "Promotion planning"
+    },
+    {
+     "amount": 42500000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-25",
+     "stage": 21,
+     "status": "projected",
+     "what": "Cash forecast by site"
+    },
+    {
+     "amount": 30600000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-12",
+     "stage": 21,
+     "status": "projected",
+     "what": "Late check-out offers"
+    },
+    {
+     "amount": 39200000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-14",
+     "stage": 21,
+     "status": "projected",
+     "what": "Menu waste forecast"
+    },
+    {
+     "amount": 94500000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-23",
+     "stage": 21,
+     "status": "projected",
+     "what": "Fraud alert triage"
+    },
+    {
+     "amount": 33600000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-36",
+     "stage": 21,
+     "status": "projected",
+     "what": "Software licence tracking"
+    },
+    {
+     "amount": 15600000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-20",
+     "stage": 21,
+     "status": "projected",
+     "what": "Card fee analysis"
+    },
+    {
+     "amount": 37700000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-37",
+     "stage": 21,
+     "status": "projected",
+     "what": "Test data maker"
+    },
+    {
+     "amount": 59800000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-38",
+     "stage": 21,
+     "status": "projected",
+     "what": "Device repair forecast"
+    },
+    {
+     "amount": 23500000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-27",
+     "stage": 21,
+     "status": "projected",
+     "what": "Refund pattern alerts"
+    },
+    {
+     "amount": 15600000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-09",
+     "stage": 21,
+     "status": "projected",
+     "what": "Room price suggestions"
+    },
+    {
+     "amount": 16500000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-16",
+     "stage": 21,
+     "status": "projected",
+     "what": "Group booking quotes"
+    },
+    {
+     "amount": 74000000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-21",
+     "stage": 21,
+     "status": "projected",
+     "what": "Merchant onboarding checks"
+    },
+    {
+     "amount": 48600000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-43",
+     "stage": 21,
+     "status": "projected",
+     "what": "Product text drafts"
+    },
+    {
+     "amount": 74400000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-26",
+     "stage": 21,
+     "status": "projected",
+     "what": "Statement explanations"
+    },
+    {
+     "amount": 20300000,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-40",
+     "stage": 21,
+     "status": "projected",
+     "what": "Meeting notes"
+    }
+   ],
+   "stages": [
+    21
+   ],
+   "state": "integrated",
+   "status": "projected",
+   "title": "What the funded proposals bring a year",
+   "unit": "money",
+   "value": 1527680000,
+   "why": null
+  },
+  "H-05": {
+   "added_up": 2231627850,
+   "id": "H-05",
+   "label": "synthetic · projected",
+   "note": "At 10% a year, with the price rise.",
+   "of": null,
+   "oldest_days": 1,
+   "rows": [
+    {
+     "amount": -236861802,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-01",
+     "stage": 21,
+     "status": "projected",
+     "what": "Payment access and audit controls"
+    },
+    {
+     "amount": -185489441,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-02",
+     "stage": 21,
+     "status": "projected",
+     "what": "Privacy and retention controls"
+    },
+    {
+     "amount": 214199839,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-03",
+     "stage": 21,
+     "status": "projected",
+     "what": "Payment dispute assistant"
+    },
+    {
+     "amount": 149172492,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-05",
+     "stage": 21,
+     "status": "projected",
+     "what": "Guest request drafts"
+    },
+    {
+     "amount": 163778298,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-04",
+     "stage": 21,
+     "status": "projected",
+     "what": "Invoice checking"
+    },
+    {
+     "amount": 162811886,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-44",
+     "stage": 21,
+     "status": "projected",
+     "what": "Warehouse slot planning"
+    },
+    {
+     "amount": 53435694,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-19",
+     "stage": 21,
+     "status": "projected",
+     "what": "Loyalty letter drafts"
+    },
+    {
+     "amount": 90081564,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-46",
+     "stage": 21,
+     "status": "projected",
+     "what": "Shelf photo checks"
+    },
+    {
+     "amount": 292874257,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-11",
+     "stage": 21,
+     "status": "projected",
+     "what": "Guest review summaries"
+    },
+    {
+     "amount": 48560456,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-34",
+     "stage": 21,
+     "status": "projected",
+     "what": "Outage summaries"
+    },
+    {
+     "amount": 209764857,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-35",
+     "stage": 21,
+     "status": "projected",
+     "what": "Contract search"
+    },
+    {
+     "amount": 71761026,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-32",
+     "stage": 21,
+     "status": "projected",
+     "what": "Code review hints"
+    },
+    {
+     "amount": 100806130,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-29",
+     "stage": 21,
+     "status": "projected",
+     "what": "Credit limit reviews"
+    },
+    {
+     "amount": 126329163,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-28",
+     "stage": 21,
+     "status": "projected",
+     "what": "Audit sample picker"
+    },
+    {
+     "amount": 105335881,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-47",
+     "stage": 21,
+     "status": "projected",
+     "what": "Promotion planning"
+    },
+    {
+     "amount": 36108438,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-25",
+     "stage": 21,
+     "status": "projected",
+     "what": "Cash forecast by site"
+    },
+    {
+     "amount": 55998075,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-12",
+     "stage": 21,
+     "status": "projected",
+     "what": "Late check-out offers"
+    },
+    {
+     "amount": 78598841,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-14",
+     "stage": 21,
+     "status": "projected",
+     "what": "Menu waste forecast"
+    },
+    {
+     "amount": 208229350,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-23",
+     "stage": 21,
+     "status": "projected",
+     "what": "Fraud alert triage"
+    },
+    {
+     "amount": 57370435,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-36",
+     "stage": 21,
+     "status": "projected",
+     "what": "Software licence tracking"
+    },
+    {
+     "amount": -863726,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-20",
+     "stage": 21,
+     "status": "projected",
+     "what": "Card fee analysis"
+    },
+    {
+     "amount": 77912661,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-37",
+     "stage": 21,
+     "status": "projected",
+     "what": "Test data maker"
+    },
+    {
+     "amount": 131689049,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-38",
+     "stage": 21,
+     "status": "projected",
+     "what": "Device repair forecast"
+    },
+    {
+     "amount": 39083489,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-27",
+     "stage": 21,
+     "status": "projected",
+     "what": "Refund pattern alerts"
+    },
+    {
+     "amount": -863726,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-09",
+     "stage": 21,
+     "status": "projected",
+     "what": "Room price suggestions"
+    },
+    {
+     "amount": -12452018,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-16",
+     "stage": 21,
+     "status": "projected",
+     "what": "Group booking quotes"
+    },
+    {
+     "amount": 95518221,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-21",
+     "stage": 21,
+     "status": "projected",
+     "what": "Merchant onboarding checks"
+    },
+    {
+     "amount": 4232237,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-43",
+     "stage": 21,
+     "status": "projected",
+     "what": "Product text drafts"
+    },
+    {
+     "amount": 127034536,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-26",
+     "stage": 21,
+     "status": "projected",
+     "what": "Statement explanations"
+    },
+    {
+     "amount": 31952971,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210004",
+     "file": "exports/stage-21/funding_decision.json",
+     "record_id": "P-40",
+     "stage": 21,
+     "status": "projected",
+     "what": "Meeting notes"
+    },
+    {
+     "amount": -64481283,
+     "artifact": "reports/stage-21/portfolio.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210007",
+     "file": "exports/stage-21/evidence.json",
+     "record_id": "FIN-270006",
+     "stage": 21,
+     "status": "projected",
+     "what": "The price rise, over five years"
+    }
+   ],
+   "stages": [
+    21,
+    27
+   ],
+   "state": "integrated",
+   "status": "projected",
+   "title": "Value of the funded proposals over five years",
+   "unit": "money",
+   "value": 2231627850,
+   "why": null
+  },
+  "H-06": {
+   "added_up": -17010000,
+   "id": "H-06",
+   "label": "synthetic · projected",
+   "note": "One ledger entry of Stage 27, counted once.",
+   "of": null,
+   "oldest_days": 2,
+   "rows": [
+    {
+     "amount": -17010000,
+     "artifact": "reports/stage-27/options.json",
+     "days": 2,
+     "evidence": "current",
+     "evidence_id": "EV-270003",
+     "file": "exports/stage-27/cost_ledger.json",
+     "record_id": "FIN-270006",
+     "stage": 27,
+     "status": "projected",
+     "what": "Outside AI model, 75% dearer"
+    }
+   ],
+   "stages": [
+    21,
+    27
+   ],
+   "state": "integrated",
+   "status": "projected",
+   "title": "Price rise of the outside AI model, a year",
+   "unit": "money",
+   "value": -17010000,
+   "why": null
+  },
+  "H-07": {
+   "added_up": -242000000,
+   "id": "H-07",
+   "label": "synthetic · projected",
+   "note": "Its money is not part of the money for change. It counts all users from the first day, which is generous (Stage 21).",
+   "of": null,
+   "oldest_days": 1,
+   "rows": [
+    {
+     "amount": -550000000,
+     "artifact": "reports/stage-21/pilot.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210001",
+     "file": "exports/stage-21/pilot_bridge.json",
+     "record_id": "plan: cost",
+     "stage": 21,
+     "status": "projected",
+     "what": "Cost of the pilot"
+    },
+    {
+     "amount": 308000000,
+     "artifact": "reports/stage-21/pilot.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-210001",
+     "file": "exports/stage-21/pilot_bridge.json",
+     "record_id": "plan: modelled cash",
+     "stage": 21,
+     "status": "projected",
+     "what": "Cash in a model, not verified"
+    }
+   ],
+   "stages": [
+    21
+   ],
+   "state": "integrated",
+   "status": "projected",
+   "title": "Hotel pilot, first year",
+   "unit": "money",
+   "value": -242000000,
+   "why": null
+  },
+  "H-08": {
+   "added_up": 9173670000,
+   "id": "H-08",
+   "label": "synthetic · unverified (assumption)",
+   "note": "Result of the divisions, less the money for change, plus a full year of its benefit. The first year is not the whole story: see the five-year value.",
+   "of": null,
+   "oldest_days": 0,
+   "rows": [
+    {
+     "amount": 11400000000,
+     "artifact": "exports/stage-30/headlines.json",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300002",
+     "file": "exports/stage-30/headlines.json",
+     "record_id": "H-02",
+     "stage": 30,
+     "status": "projected",
+     "what": "Result of the four divisions, before the AI work"
+    },
+    {
+     "amount": -3495000000,
+     "artifact": "exports/stage-30/headlines.json",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300002",
+     "file": "exports/stage-30/headlines.json",
+     "record_id": "H-03",
+     "stage": 30,
+     "status": "projected",
+     "what": "Money for change, after the cut"
+    },
+    {
+     "amount": 1527680000,
+     "artifact": "exports/stage-30/headlines.json",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300002",
+     "file": "exports/stage-30/headlines.json",
+     "record_id": "H-04",
+     "stage": 30,
+     "status": "projected",
+     "what": "What the funded proposals bring a year"
+    },
+    {
+     "amount": -17010000,
+     "artifact": "exports/stage-30/headlines.json",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300002",
+     "file": "exports/stage-30/headlines.json",
+     "record_id": "H-06",
+     "stage": 30,
+     "status": "projected",
+     "what": "Price rise of the outside AI model, a year"
+    },
+    {
+     "amount": -242000000,
+     "artifact": "exports/stage-30/headlines.json",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300002",
+     "file": "exports/stage-30/headlines.json",
+     "record_id": "H-07",
+     "stage": 30,
+     "status": "projected",
+     "what": "Hotel pilot, first year"
+    }
+   ],
+   "stages": [
+    21,
+    27
+   ],
+   "state": "integrated",
+   "status": "unverified",
+   "title": "Outlook for the year, after both shocks",
+   "unit": "money",
+   "value": 9173670000,
+   "why": null
+  },
+  "H-09": {
+   "added_up": 73000000,
+   "id": "H-09",
+   "label": "synthetic · measured",
+   "left_out": [
+    {
+     "amount_minor": 42000000,
+     "benefit_id": "BEN-300002",
+     "entry_id": "FIN-300002",
+     "evidence_id": "EV-300102",
+     "process": "second data store licence",
+     "reason": "withdrawn: The invoice belongs to FY2026, so this year saved nothing with it"
+    }
+   ],
+   "note": "Made-up invoices. It is not added to the outlook, because the costs of the divisions already include it.",
+   "of": null,
+   "oldest_days": 0,
+   "rows": [
+    {
+     "amount": 48000000,
+     "artifact": "config/stage30.json",
+     "benefit_id": "BEN-300001",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300101",
+     "file": "config/stage30.json",
+     "record_id": "FIN-300001",
+     "stage": 30,
+     "status": "measured",
+     "what": "phone routing contract, INV-3001 for FY2027"
+    },
+    {
+     "amount": 25000000,
+     "artifact": "config/stage30.json",
+     "benefit_id": "BEN-300003",
+     "days": 0,
+     "evidence": "current",
+     "evidence_id": "EV-300103",
+     "file": "config/stage30.json",
+     "record_id": "FIN-300003",
+     "stage": 30,
+     "status": "measured",
+     "what": "old test servers, INV-3003 for FY2027"
+    }
+   ],
+   "stages": [],
+   "state": "integrated",
+   "status": "measured",
+   "title": "Cost avoided, with an invoice",
+   "unit": "money",
+   "value": 73000000,
+   "why": null
+  },
+  "H-10": {
+   "added_up": 39,
+   "id": "H-10",
+   "label": "synthetic · projected",
+   "note": "From Stage 25's plan for a hiring freeze. The gaps say whether somebody has decided it.",
+   "of": null,
+   "oldest_days": 3,
+   "rows": [
+    {
+     "amount": 39,
+     "artifact": "reports/stage-25/budget.json",
+     "days": 3,
+     "evidence": "current",
+     "evidence_id": "EV-250002",
+     "file": "exports/stage-25/capacity_plan.json",
+     "record_id": "PLN-250001",
+     "stage": 25,
+     "status": "projected",
+     "what": "The adopted plan"
+    }
+   ],
+   "stages": [
+    25
+   ],
+   "state": "integrated",
+   "status": "projected",
+   "title": "Seats in the plan at the end of the year",
+   "unit": "count",
+   "value": 39,
+   "why": null
+  },
+  "H-11": {
+   "added_up": 0,
+   "id": "H-11",
+   "label": "synthetic · measured",
+   "note": "Out of the requests that were sent again.",
+   "of": 27,
+   "oldest_days": 1,
+   "rows": [
+    {
+     "amount": 0,
+     "artifact": "reports/stage-24/workflow_metrics.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-240001",
+     "file": "exports/stage-24/workflow_metrics.json",
+     "record_id": "duplicate_effects",
+     "stage": 24,
+     "status": "measured",
+     "what": "Second refunds after a repeated request"
+    }
+   ],
+   "stages": [
+    24
+   ],
+   "state": "integrated",
+   "status": "measured",
+   "title": "Refunds paid twice",
+   "unit": "of",
+   "value": 0,
+   "why": null
+  },
+  "H-12": {
+   "added_up": 1,
+   "id": "H-12",
+   "label": "synthetic · unverified (assumption)",
+   "note": "The answers of both versions are made up.",
+   "of": 2,
+   "oldest_days": 3,
+   "rows": [
+    {
+     "amount": 0,
+     "artifact": "reports/stage-29/scorecard.json",
+     "days": 3,
+     "evidence": "current",
+     "evidence_id": "EV-290002",
+     "file": "exports/stage-29/release_verdicts.json",
+     "record_id": "VRD-290001",
+     "stage": 29,
+     "status": "unverified",
+     "what": "Version 1.1.0: allowed"
+    },
+    {
+     "amount": 1,
+     "artifact": "reports/stage-29/scorecard.json",
+     "days": 3,
+     "evidence": "current",
+     "evidence_id": "EV-290004",
+     "file": "exports/stage-29/release_verdicts.json",
+     "record_id": "VRD-290002",
+     "stage": 29,
+     "status": "unverified",
+     "what": "Version 1.2.0: refused"
+    }
+   ],
+   "stages": [
+    29
+   ],
+   "state": "integrated",
+   "status": "unverified",
+   "title": "Versions that the review refused",
+   "unit": "of",
+   "value": 1,
+   "why": null
+  },
+  "H-13": {
+   "added_up": 0,
+   "id": "H-13",
+   "label": "synthetic · measured",
+   "note": "Without the mistakes that Stage 26 planted.",
+   "of": 170,
+   "oldest_days": 1,
+   "rows": [
+    {
+     "amount": 0,
+     "artifact": "reports/stage-26/contract_run.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-260001",
+     "file": "exports/stage-26/parity_results.json",
+     "record_id": "PAR-260001",
+     "stage": 26,
+     "status": "measured",
+     "what": "The new service as it is"
+    },
+    {
+     "amount": 0,
+     "artifact": "reports/stage-26/contract_run.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-260002",
+     "file": "exports/stage-26/parity_results.json",
+     "record_id": "PAR-260002",
+     "stage": 26,
+     "status": "measured",
+     "what": "The new service as it is"
+    }
+   ],
+   "stages": [
+    26
+   ],
+   "state": "integrated",
+   "status": "measured",
+   "title": "Loyalty records where old and new service differ",
+   "unit": "of",
+   "value": 0,
+   "why": null
+  },
+  "H-14": {
+   "added_up": 4,
+   "id": "H-14",
+   "label": "synthetic · measured",
+   "note": "One for each division.",
+   "of": 4,
+   "oldest_days": 1,
+   "rows": [
+    {
+     "amount": 1,
+     "artifact": "reports/stage-28/first_path.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-280001",
+     "file": "exports/stage-28/division_summaries.json",
+     "record_id": "DEC-280001",
+     "stage": 28,
+     "status": "measured",
+     "what": "Financial Services: A refund was paid, and it was short"
+    },
+    {
+     "amount": 1,
+     "artifact": "reports/stage-28/comparisons.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-280002",
+     "file": "exports/stage-28/division_summaries.json",
+     "record_id": "DEC-280002",
+     "stage": 28,
+     "status": "measured",
+     "what": "Hospitality: A member says their points are missing"
+    },
+    {
+     "amount": 1,
+     "artifact": "reports/stage-28/comparisons.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-280007",
+     "file": "exports/stage-28/division_summaries.json",
+     "record_id": "DEC-280003",
+     "stage": 28,
+     "status": "measured",
+     "what": "Commerce & Operations: There is less stock than demand"
+    },
+    {
+     "amount": 1,
+     "artifact": "reports/stage-28/comparisons.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-280005",
+     "file": "exports/stage-28/division_summaries.json",
+     "record_id": "DEC-280004",
+     "stage": 28,
+     "status": "measured",
+     "what": "Enterprise Technology: An invoice does not fit its order"
+    }
+   ],
+   "stages": [
+    28
+   ],
+   "state": "integrated",
+   "status": "measured",
+   "title": "Daily problems worked from start to end",
+   "unit": "of",
+   "value": 4,
+   "why": null
+  },
+  "H-15": {
+   "added_up": -1892000,
+   "id": "H-15",
+   "label": "synthetic · projected",
+   "note": "The product does not carry its fixed costs yet.",
+   "of": null,
+   "oldest_days": 3,
+   "rows": [
+    {
+     "amount": 1386000,
+     "artifact": "reports/stage-23/book.json",
+     "days": 3,
+     "evidence": "current",
+     "evidence_id": "EV-230009",
+     "file": "exports/stage-23/product_economics.json",
+     "record_id": "baseline, selfserve",
+     "stage": 23,
+     "status": "projected",
+     "what": "Usage: contribution after support"
+    },
+    {
+     "amount": 2046000,
+     "artifact": "reports/stage-23/book.json",
+     "days": 3,
+     "evidence": "current",
+     "evidence_id": "EV-230009",
+     "file": "exports/stage-23/product_economics.json",
+     "record_id": "baseline, midmarket",
+     "stage": 23,
+     "status": "projected",
+     "what": "Subscription: contribution after support"
+    },
+    {
+     "amount": 1176000,
+     "artifact": "reports/stage-23/book.json",
+     "days": 3,
+     "evidence": "current",
+     "evidence_id": "EV-230009",
+     "file": "exports/stage-23/product_economics.json",
+     "record_id": "baseline, enterprise",
+     "stage": 23,
+     "status": "projected",
+     "what": "Usage, enterprise terms: contribution after support"
+    },
+    {
+     "amount": -6500000,
+     "artifact": "reports/stage-23/book.json",
+     "days": 3,
+     "evidence": "current",
+     "evidence_id": "EV-230009",
+     "file": "config/baseline.json",
+     "record_id": "monthly_overhead_minor",
+     "stage": 23,
+     "status": "projected",
+     "what": "Fixed costs of the product"
+    }
+   ],
+   "stages": [
+    23
+   ],
+   "state": "integrated",
+   "status": "projected",
+   "title": "Ledgerline, one month after all its costs",
+   "unit": "money",
+   "value": -1892000,
+   "why": null
+  },
+  "H-16": {
+   "added_up": 11,
+   "id": "H-16",
+   "label": "synthetic · measured",
+   "note": "Tried on purpose in the runs of Stages 22 and 29.",
+   "of": 11,
+   "oldest_days": 3,
+   "rows": [
+    {
+     "amount": 5,
+     "artifact": "reports/stage-22/release_story.json and reports/stage-22/other_work.json",
+     "days": 3,
+     "evidence": "current",
+     "evidence_id": "EV-220005",
+     "file": "exports/stage-22/evidence.json",
+     "record_id": "EV-220005",
+     "stage": 22,
+     "status": "measured",
+     "what": "Stage 22: steps that must be refused, tried in the run"
+    },
+    {
+     "amount": 6,
+     "artifact": "reports/stage-29/story.json",
+     "days": 3,
+     "evidence": "current",
+     "evidence_id": "EV-290007",
+     "file": "exports/stage-29/evidence.json",
+     "record_id": "EV-290007",
+     "stage": 29,
+     "status": "measured",
+     "what": "Stage 29: steps that must be refused, tried in the run"
+    }
+   ],
+   "stages": [
+    22,
+    29
+   ],
+   "state": "integrated",
+   "status": "measured",
+   "title": "Forbidden steps that were refused",
+   "unit": "of",
+   "value": 11,
+   "why": null
+  }
+ },
+ "integrated": true,
+ "items": [
+  {
+   "action": "fund",
+   "amount_minor": 3495000000,
+   "can_decide": true,
+   "decision_id": "DEC-210002",
+   "owner": "Transformation director (simulated)",
+   "stages": [
+    21,
+    27
+   ],
+   "until": null,
+   "what": "30 proposals inside $35,000,000",
+   "why_not": null
+  },
+  {
+   "action": "fund",
+   "amount_minor": null,
+   "can_decide": false,
+   "decision_id": "DEC-250001",
+   "owner": "Director of AI Engineering (simulated)",
+   "stages": [
+    25
+   ],
+   "until": null,
+   "what": "39 seats in Enterprise Technology, from its running budget",
+   "why_not": "The CFO (simulated) has not decided DEC-250001 yet"
+  },
+  {
+   "action": "pause",
+   "amount_minor": 925000000,
+   "can_decide": true,
+   "decision_id": "DEC-210002",
+   "owner": "Transformation director (simulated)",
+   "stages": [
+    21
+   ],
+   "until": "Money is there in year two",
+   "what": "5 proposals that no longer fit: P-13, P-15, P-07, P-31, P-39",
+   "why_not": null
+  },
+  {
+   "action": "pause",
+   "amount_minor": 320000000,
+   "can_decide": true,
+   "decision_id": "DEC-210002",
+   "owner": "Commerce lead (simulated)",
+   "stages": [
+    21
+   ],
+   "until": "P-07 is funded",
+   "what": "P-06 Group forecasting and stock allocation, until P-07 is funded",
+   "why_not": null
+  },
+  {
+   "action": "pause",
+   "amount_minor": null,
+   "can_decide": true,
+   "decision_id": "DEC-210001",
+   "owner": "Hospitality operations lead (simulated)",
+   "stages": [
+    21
+   ],
+   "until": "Finance has seen documents for half of the forecast",
+   "what": "The hotel assistant stays in its pilot",
+   "why_not": null
+  },
+  {
+   "action": "pause",
+   "amount_minor": null,
+   "can_decide": true,
+   "decision_id": "DEC-290001",
+   "owner": "Group engineering lead (simulated)",
+   "stages": [
+    29
+   ],
+   "until": "It passes a new sealed test set",
+   "what": "Version 1.2.0 of the payment assistant",
+   "why_not": null
+  },
+  {
+   "action": "retire",
+   "amount_minor": 260000000,
+   "can_decide": true,
+   "decision_id": "DEC-210003",
+   "owner": "Hospitality lead (simulated)",
+   "stages": [
+    21
+   ],
+   "until": null,
+   "what": "P-08 Legacy call-centre bot upgrade",
+   "why_not": null
+  },
+  {
+   "action": "pause",
+   "amount_minor": null,
+   "can_decide": false,
+   "decision_id": "DEC-260003",
+   "owner": "Head of Platform (simulated)",
+   "stages": [
+    26
+   ],
+   "until": "All conditions of Stage 26 are met",
+   "what": "The retirement of the old loyalty service. Stage 26 says: Keep the old service this year. Give its retirement an owner, a date and engineer-weeks in the next capacity plan",
+   "why_not": "The Chief Technology Officer (simulated) has not decided DEC-260003 yet"
+  }
+ ],
+ "roles": "None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+ "stages": [
+  {
+   "code_revision": "2aa24865261446549fa8b307490bea579be006f1",
+   "source": "exports/stage-21",
+   "stage": 21,
+   "state": "real local export",
+   "why": null
+  },
+  {
+   "code_revision": "c9ca73190a00ca9253d8f805933694a268d8f5ba",
+   "source": "exports/stage-22",
+   "stage": 22,
+   "state": "real local export",
+   "why": null
+  },
+  {
+   "code_revision": "5cc78a9d3940197ca2d6823d9fed3b216acbfe32",
+   "source": "exports/stage-23",
+   "stage": 23,
+   "state": "real local export",
+   "why": null
+  },
+  {
+   "code_revision": "344ff605c9da9d676771da68bd5ea8bfe06e3fa8",
+   "source": "exports/stage-24",
+   "stage": 24,
+   "state": "real local export",
+   "why": null
+  },
+  {
+   "code_revision": "127403208318ac396e296a19d7c79df0c4c19319",
+   "source": "exports/stage-25",
+   "stage": 25,
+   "state": "real local export",
+   "why": null
+  },
+  {
+   "code_revision": "ff78f3c55bcce69d77b628e84b3104681fb3078c",
+   "source": "exports/stage-26",
+   "stage": 26,
+   "state": "real local export",
+   "why": null
+  },
+  {
+   "code_revision": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
+   "source": "exports/stage-27",
+   "stage": 27,
+   "state": "real local export",
+   "why": null
+  },
+  {
+   "code_revision": "540ce0e708f6fc303b1e09851e60fb128445773b",
+   "source": "exports/stage-28",
+   "stage": 28,
+   "state": "real local export",
+   "why": null
+  },
+  {
+   "code_revision": "c9ca73190a00ca9253d8f805933694a268d8f5ba",
+   "source": "exports/stage-29",
+   "stage": 29,
+   "state": "real local export",
+   "why": null
+  }
+ ]
+}

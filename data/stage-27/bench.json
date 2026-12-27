@@ -1,0 +1,61 @@
+{
+ "command": "python -m meridian bench --stage 27",
+ "error": "any status but 200, or no reply. The answers were not checked here",
+ "label": "synthetic · measured",
+ "limits": "One laptop, one process, client and server on the same machine, with other programs running, measured once. It says nothing about a hosted service or a language model.",
+ "loads": [
+  {
+   "clients": 1,
+   "errors": 0,
+   "p50_ms": 3.7,
+   "p95_ms": 9.6,
+   "p99_ms": 20.3,
+   "requests": 400,
+   "requests_per_second": 217
+  },
+  {
+   "clients": 2,
+   "errors": 0,
+   "p50_ms": 7.5,
+   "p95_ms": 26.0,
+   "p99_ms": 38.8,
+   "requests": 400,
+   "requests_per_second": 190
+  },
+  {
+   "clients": 4,
+   "errors": 0,
+   "p50_ms": 16.4,
+   "p95_ms": 38.0,
+   "p99_ms": 66.3,
+   "requests": 400,
+   "requests_per_second": 197
+  },
+  {
+   "clients": 8,
+   "errors": 0,
+   "p50_ms": 21.4,
+   "p95_ms": 55.4,
+   "p99_ms": 104.7,
+   "requests": 400,
+   "requests_per_second": 288
+  },
+  {
+   "clients": 16,
+   "errors": 0,
+   "p50_ms": 41.8,
+   "p95_ms": 75.8,
+   "p99_ms": 113.1,
+   "requests": 400,
+   "requests_per_second": 343
+  }
+ ],
+ "machine": {
+  "cpus": 8,
+  "gpu": "none used",
+  "python": "3.12.10",
+  "system": "Windows"
+ },
+ "software": "ordinary Python on a CPU. No GPU and no hosted model was used",
+ "what": "GET one task: the rule, then the small classifier"
+}
