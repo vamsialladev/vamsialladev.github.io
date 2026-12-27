@@ -2,11 +2,9 @@
  "checks": [
   {
    "check": "manifests",
-   "details": [
-    "Stage 26 has published nothing yet"
-   ],
+   "details": [],
    "label": "synthetic · measured",
-   "result": "gap",
+   "result": "ok",
    "what": "Every file matches its checksum, with the same period and currency. Stage 25 plans under its own variant of the scenario"
   },
   {
@@ -32,41 +30,35 @@
   },
   {
    "check": "scenarios",
-   "details": [
-    "Scenario 16 of Stage 26 is not here yet",
-    "Scenario 17 of Stage 26 is not here yet",
-    "Scenario 18 of Stage 26 is not here yet"
-   ],
+   "details": [],
    "label": "synthetic · measured",
    "of": 30,
-   "result": "gap",
-   "seen": 27,
+   "result": "ok",
+   "seen": 30,
    "what": "30 scenarios, three for each stage, each with an expected and an observed result"
   },
   {
    "check": "private data",
    "details": [],
-   "files": 162,
+   "files": 172,
    "label": "synthetic · measured",
    "result": "ok",
    "what": "No private file name, credential, personal address or invented experience in any export or report"
   },
   {
    "check": "headlines",
-   "details": [
-    "H-13 Loyalty records where old and new service differ: Stage 26 is not merged yet, so this is a stand-in (SIMULATED ONLY)"
-   ],
+   "details": [],
    "label": "synthetic · measured",
-   "result": "gap",
+   "result": "ok",
    "what": "Every headline is the sum of its records"
   }
  ],
  "command": "python -m meridian audit",
- "complete": false,
+ "complete": true,
  "count": {
   "failed": 0,
-  "gap": 3,
-  "ok": 4
+  "gap": 0,
+  "ok": 7
  },
  "note": "A self-review by the author's own code. Nobody from outside has checked it.",
  "stages_with_real_exports": [
@@ -75,6 +67,7 @@
   23,
   24,
   25,
+  26,
   27,
   28,
   29

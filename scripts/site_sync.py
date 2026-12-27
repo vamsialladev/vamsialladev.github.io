@@ -17,8 +17,8 @@ count disagrees with the tags. A stage tagged "Next" gets a card but is not publ
 on Start here, and may link only to pages of this site. Add a stage to data/projects.json, run this script, and
 the counts follow; CI's --check fails if a page is behind.
 
-A stage with "targets" (live demo, Results Explorer, video, GitHub) gets its card links and page buttons from there.
-See "the four targets of a stage" below.
+A stage with "targets" (Results Explorer, video, GitHub) gets its card links and page buttons from there.
+See "the three targets of a stage" below.
 """
 
 import html
@@ -175,17 +175,20 @@ WAKE = "Free hosting: if the app is asleep, click ‘wake up’ and give it abou
 
 
 def is_live_link(label: str) -> bool:
-    return label.endswith("(live)") or label in ("Live app", "Live demo", "Dashboard")
+    return label.endswith("(live)") or label in ("Live app", "Dashboard")
 
 
-# ---------- the four targets of a stage ----------
+# ---------- the three targets of a stage ----------
 # A stage with "targets" in data/projects.json gets its card links and the buttons on its page from there:
-#   page: its case study;  live_demo, explorer, github: a full address, or "" while there is none yet;
+#   page: its case study;  explorer, github: a full address, or "" while there is none yet;
 #   video: {"name": files videos/<name>.mp4, .vtt and -poster.webp, "length": "2:31", or "" to keep it switched off,
 #           "still": the picture assets/img/<still>-800.webp (and -600) shown until then, "alt": its text}.
 # An empty target is a link to the #go-live note on the stage's own page, marked "link after go-live". Fill it in,
-# run this script, and the card, the page and "links" in data/projects.json change together.
+# run this script, and the card, the page and "links" in data/projects.json change together. The explorer also decides
+# the last sentence of "delivers": RUNS_SOON or RUNS_LIVE. The order and the words are those of the Stage 25 card.
 SOON = "link after go-live"
+RUNS_LIVE = "The app itself runs locally; a read-only Results Explorer shows the saved results."
+RUNS_SOON = "The app itself runs locally; a read-only Results Explorer with the saved results is not public yet."
 
 
 def with_note(label: str, target: str) -> str:
@@ -193,10 +196,9 @@ def with_note(label: str, target: str) -> str:
 
 
 def target_links(t: dict, page: str) -> dict[str, dict]:
-    """The four links, in the order of the cards. `page` is the case study, or "" on that page itself."""
+    """The three links, in the order of the cards. `page` is the case study, or "" on that page itself."""
     explorer, length = t["explorer"], t["video"]["length"]
     return {
-        "live_demo": {"label": with_note("Live demo", t["live_demo"]), "url": t["live_demo"] or f"{page}#go-live"},
         "explorer": {"label": "Results Explorer (live)" if explorer else with_note("Results Explorer", ""),
                      "url": explorer or f"{page}#go-live"},
         "video": {"label": f"Watch the demo ({length}, AI-narrated)" if length else with_note("Watch the demo", ""),
@@ -209,6 +211,8 @@ for _s in PROJECTS["stages"]:
     if "targets" in _s:
         _s["links"] = [{"label": "Case study", "url": _s["targets"]["page"]},
                        *target_links(_s["targets"], _s["targets"]["page"]).values()]
+        _said = _s["delivers"].removesuffix(RUNS_LIVE).removesuffix(RUNS_SOON).rstrip()
+        _s["delivers"] = f'{_said} {RUNS_LIVE if _s["targets"]["explorer"] else RUNS_SOON}'
 
 
 def anchor(root: str, link_: dict, text: str = "", cls: str = "") -> str:
@@ -228,13 +232,9 @@ def transcript(name: str) -> str:
 
 
 def stage_block(kind: str, s: dict, root: str) -> str:
-    """One generated part of a stage's page or of its large card on projects.html."""
+    """One generated part of a stage's page."""
     t, v = s["targets"], s["targets"]["video"]
     here = target_links(t, "")
-    if kind == "card":  # the same order as the Stage 20 card
-        far = target_links(t, t["page"])
-        row = [far["live_demo"], far["explorer"], {"label": "Case study", "url": t["page"]}, far["video"], far["github"]]
-        return "".join(anchor(root, l, l["label"] + " →") for l in row)
     if kind == "demo":
         if not v["length"]:
             pic = f'{root}assets/img/{v["still"]}'
@@ -255,26 +255,24 @@ def stage_block(kind: str, s: dict, root: str) -> str:
         return (f'<details class="transcript"><summary>Read the narration</summary>{transcript(v["name"])}</details>'
                 '<p class="small">AI-narrated screen recording (an AI voice) with captions.</p>')
     if kind == "note":
-        names = {"live_demo": "the live demo", "explorer": "the Results Explorer", "video": "the video",
-                 "github": "the code on GitHub"}
+        names = {"explorer": "the Results Explorer", "video": "the video", "github": "the code on GitHub"}
         ready = {k: bool(v["length"] if k == "video" else t[k]) for k in names}
         soon = [names[k] for k in names if not ready[k]]
         text = ""
         if t["explorer"]:
             text = (f'<p><strong>Try it live:</strong> the {anchor(root, here["explorer"], "Results Explorer")} (free '
-                    'hosting: may take about 30 seconds to wake) shows the saved results. It calls no model.</p>')
+                    'hosting: may take about 30 seconds to wake) shows the saved results. It is read-only and calls no model. The app itself is not hosted.</p>')
         if soon:
             listed = soon[0] if len(soon) == 1 else ", ".join(soon[:-1]) + " and " + soon[-1]
             text += (f'<p class="note" id="go-live"><strong>Link after go-live:</strong> {listed} '
                      f'{"is" if len(soon) == 1 else "are"} not public yet. Until then, a button marked '
                      f'“{SOON}” leads to this note.</p>')
         return text
-    if kind == "actions":
-        texts = {"live_demo": "Try the live demo", "explorer": "Try the Results Explorer", "video": "Watch the demo",
-                 "github": "Code on GitHub"}
+    if kind == "actions":  # the two buttons of the Stage 25 page
+        texts = {"explorer": "Try the Results Explorer", "github": "Code on GitHub"}
         return "".join(
             anchor(root, l, texts[k] if not l["url"].endswith("#go-live") else with_note(texts[k], ""),
-                   "btn primary" if i == 0 else "btn") for i, (k, l) in enumerate(here.items()))
+                   "btn primary" if k == "explorer" else "btn") for k, l in here.items() if k in texts)
     raise ValueError(f"unknown stage block {kind!r}")
 
 
@@ -291,7 +289,6 @@ def sync_stage_blocks(text: str, root: str) -> str:
 def target_problems() -> list[str]:
     """Every stage with targets: its page has all generated parts, and its video files are there when switched on."""
     problems = []
-    projects_page = (ROOT / "projects.html").read_text(encoding="utf-8")
     for s in PROJECTS["stages"]:
         if "targets" not in s:
             continue
@@ -300,10 +297,8 @@ def target_problems() -> list[str]:
         text = page.read_text(encoding="utf-8") if page.exists() else ""
         problems += [f"{t['page']}: no <!--s:stage-{k}:{n}--> block" for k in PAGE_BLOCKS
                      if f"<!--s:stage-{k}:{n}-->" not in text]
-        if f"<!--s:stage-card:{n}-->" not in projects_page:
-            problems.append(f"projects.html: no <!--s:stage-card:{n}--> block")
         problems += [f"data/projects.json: stage {n}: {k} is not a full https address: {t[k]}"
-                     for k in ("live_demo", "explorer", "github") if t[k] and not t[k].startswith("https://")]
+                     for k in ("explorer", "github") if t[k] and not t[k].startswith("https://")]
         if v["length"]:
             problems += [f"stage {n}: videos/{v['name']}{end} is missing" for end in (".mp4", ".vtt", "-poster.webp")
                          if not (ROOT / f"videos/{v['name']}{end}").exists()]
@@ -332,7 +327,7 @@ def stages(root: str, compact: bool) -> str:
 # ---------- stage counts ----------
 WORDS = ("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
          "seventeen eighteen nineteen twenty twenty-one twenty-two twenty-three twenty-four twenty-five "
-         "twenty-six twenty-seven twenty-eight twenty-nine thirty thirty-one").split()
+         "twenty-six twenty-seven twenty-eight twenty-nine thirty thirty-one thirty-two").split()
 NUMBER = "|".join(sorted(WORDS, key=len, reverse=True))
 COUNT_PAGES = ("projects.html", "start-here.html")
 STAGES_RE = re.compile(rf"\b({NUMBER})(?= stages\b)", re.I)

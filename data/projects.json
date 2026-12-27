@@ -514,10 +514,9 @@
       "name": "Transformation and Investment",
       "status": "Next",
       "summary": "Time saved is not cash. A pilot that frees 440,000 hours returns -44% in the plan and -66.87% with the monthly counts, and a project ranked third loses its money. All 50 proposals are made up.",
-      "delivers": "An investment office for a fictional company. The money for change falls from $50,000,000 to $35,000,000, and 30 of 50 made-up proposals keep theirs. Number 3 loses, because the platform it needs is number 35. The rule has a price: the best list by value would be worth $6,414,731 more over five years. A hotel pilot frees 440,000 hours a year, and hours are not cash: the first-year return is -44% in the plan and -66.87% with the monthly counts. No saving is verified. No AI model is called. The recommendations are drafted by AI and pending my review. Synthetic data and simulated roles.",
+      "delivers": "An investment office for a fictional company, with the working app behind it. The money for change falls from $50,000,000 to $35,000,000, and 30 of 50 made-up proposals keep theirs (projected). Number 3 loses, because the platform it needs is number 35. The rule has a price: the best list by value would be worth $6,414,731 more over five years (projected). A hotel pilot frees 440,000 hours a year, and hours are not cash: the first-year return is -44% in the plan and -66.87% with the monthly counts (projected). No saving is verified. The app gives a reason for each loss and moves no money. No AI model is called. The recommendations are drafted by AI and pending my review. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
       "targets": {
         "page": "projects/transformation-investment.html",
-        "live_demo": "",
         "explorer": "",
         "video": {
           "name": "stage21-investment-office-demo",
@@ -531,10 +530,6 @@
         {
           "label": "Case study",
           "url": "projects/transformation-investment.html"
-        },
-        {
-          "label": "Live demo (link after go-live)",
-          "url": "projects/transformation-investment.html#go-live"
         },
         {
           "label": "Results Explorer (link after go-live)",
@@ -555,10 +550,9 @@
       "name": "AI and Data Governance",
       "status": "Next",
       "summary": "A payment assistant scores 98 of 100 and is still blocked, because nobody can show the right to use its data.",
-      "delivers": "A release gate with nine checks for a fictional bank. Two versions of a payment assistant pass the same test, 98 of 100. The first is blocked until its data right is on record and somebody else approves it, and an incident later stops it. The second is cheaper and is refused, because it passes only 8 of 10 critical cases. An approval covers one exact version and ends after 90 days. The assistant was not built, no AI model is called and the test counts are made up. These are illustrative internal rules, not legal advice. Synthetic data and simulated roles.",
+      "delivers": "A release gate with nine checks for a fictional bank, with the working app behind it. Two versions of a payment assistant pass the same test, 98 of 100. The first is blocked until its data right is on record and somebody else approves it, and an incident later stops it. The second is cheaper and is refused, because it passes only 8 of 10 critical cases. The gate's steps are measured in a saved run; the test counts are made up. The assistant itself was not built. These are illustrative internal rules, not legal advice. No AI model is called. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
       "targets": {
         "page": "projects/ai-data-governance.html",
-        "live_demo": "",
         "explorer": "",
         "video": {
           "name": "stage22-ai-governance-demo",
@@ -572,10 +566,6 @@
         {
           "label": "Case study",
           "url": "projects/ai-data-governance.html"
-        },
-        {
-          "label": "Live demo (link after go-live)",
-          "url": "projects/ai-data-governance.html#go-live"
         },
         {
           "label": "Results Explorer (link after go-live)",
@@ -696,10 +686,9 @@
       "name": "Infrastructure and AI Economics",
       "status": "Next",
       "summary": "Six ways to run the same AI work. After a price rise and a budget cut, none is both good enough and affordable. Prices and quality are inputs.",
-      "delivers": "A cost office for a fictional company. It compares six ways to do the same 1,200,000 AI tasks a year, and checks quality before cost. Today, rules first and an outside model for the rest costs $454,200 of a $600,000 budget. If prices rise 75% and the budget falls 20%, nothing fits: the closest way is $6,000 a year over, and needs $90,000 once. The cheaper model fits and is refused, because it misses the floor for critical cases. The outside and local language models are simulated, prices and quality are inputs, and nothing was spent. The recommendations are drafted by AI and pending my review. Synthetic data and simulated roles.",
+      "delivers": "A cost office for a fictional company, with the working app behind it. It compares six ways to do the same 1,200,000 AI tasks a year, and checks quality before cost. Today, rules first and an outside model for the rest costs $454,200 of a $600,000 budget (projected). If prices rise 75% and the budget falls 20%, nothing fits: the closest way is $6,000 a year over (projected). The cheaper model fits and is refused, because it misses the floor for critical cases. The outside and local language models are simulated, prices and quality are inputs, and nothing was spent. No AI model is called. The recommendations are drafted by AI and pending my review. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
       "targets": {
         "page": "projects/ai-serving-economics.html",
-        "live_demo": "",
         "explorer": "",
         "video": {
           "name": "stage27-serving-economics-demo",
@@ -713,10 +702,6 @@
         {
           "label": "Case study",
           "url": "projects/ai-serving-economics.html"
-        },
-        {
-          "label": "Live demo (link after go-live)",
-          "url": "projects/ai-serving-economics.html#go-live"
         },
         {
           "label": "Results Explorer (link after go-live)",
@@ -737,10 +722,9 @@
       "name": "Cross-Industry Business Operations",
       "status": "Next",
       "summary": "Four divisions, four problems: where is AI worth it? Nowhere yet. A stated rule or a calculation won each time, and the one classifier tested lost.",
-      "delivers": "One office for the exceptions of four divisions of a fictional company. Payments: a paid refund of $1,490 is corrected to $1,505, and the missing $15 is paid once although it was sent 5 times. Loyalty: the posting steps got 57 of 60 held-out cases right, a small classifier 53. Stock: last year's sales with a trend won the forecast, and I advise against the cheaper way to share stock because one store would miss 45.6% of its demand. Invoices: a 2% tolerance. I wrote the cases and the rules, which favors the rules. No AI model is called. Synthetic data and simulated roles.",
+      "delivers": "One office for the exceptions of four divisions of a fictional company, with the working app behind it. Payments: a paid refund of $1,490 is corrected to $1,505, and the missing $15 is paid once although it was sent 5 times (measured). Loyalty: the posting steps got 57 of 60 held-out cases right and a small classifier 53 (measured). Stock: I advise against the cheaper way to share it, because one store would miss 45.6% of its demand (projected). Invoices: a 2% tolerance. The payment provider is simulated, and no money moves. I wrote the cases and the rules, which favors the rules. No AI model is called. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
       "targets": {
         "page": "projects/cross-industry-operations.html",
-        "live_demo": "",
         "explorer": "",
         "video": {
           "name": "stage28-operations-desk-demo",
@@ -754,10 +738,6 @@
         {
           "label": "Case study",
           "url": "projects/cross-industry-operations.html"
-        },
-        {
-          "label": "Live demo (link after go-live)",
-          "url": "projects/cross-industry-operations.html#go-live"
         },
         {
           "label": "Results Explorer (link after go-live)",
@@ -778,10 +758,9 @@
       "name": "Independent AI Assurance",
       "status": "Next",
       "summary": "The cheaper model wins on average and gets 2 of 10 high-value refunds wrong. One author played both engineer and reviewer.",
-      "delivers": "A second look at a cheaper version of a payment assistant, for a fictional bank. The rule is frozen before the first answer is scored: 95% on all cases and 95% on the critical ones. The cheaper version gets 98 of 100 right against 96, costs 40% less, and is refused with 8 of 10 critical cases. A first test set had 7 cases that overlapped, so its result was marked invalid and kept. I wrote the answers, the cases and the check, so this is not independent assurance. No model was run, and the answers are made up. Synthetic data and simulated roles.",
+      "delivers": "A second look at a cheaper version of a payment assistant, for a fictional bank, with the working app behind it. The rule is frozen before the first answer is scored: 95% on all cases and 95% on the critical ones. The cheaper version gets 98 of 100 right against 96, costs 40% less, and is refused with 8 of 10 critical cases. Only the counting is real: the answers and the prices are made up (unverified). A first test set had 7 cases that overlapped, so its result was marked invalid and kept. I wrote the answers, the cases and the check, so this is not independent assurance. No AI model is called. The recommendations are drafted by AI and pending my review. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
       "targets": {
         "page": "projects/independent-ai-assurance.html",
-        "live_demo": "",
         "explorer": "",
         "video": {
           "name": "stage29-ai-assurance-demo",
@@ -795,10 +774,6 @@
         {
           "label": "Case study",
           "url": "projects/independent-ai-assurance.html"
-        },
-        {
-          "label": "Live demo (link after go-live)",
-          "url": "projects/independent-ai-assurance.html#go-live"
         },
         {
           "label": "Results Explorer (link after go-live)",
@@ -819,10 +794,9 @@
       "name": "Executive Office (simulated)",
       "status": "Next",
       "summary": "One simulated board page for the whole program. Each total opens down to its records, and the gaps are on the page. None of these roles is part of anybody's employment history.",
-      "delivers": "One page for a simulated board of a fictional company: what to fund, pause or retire after a budget cut and a price rise. The cut alone adds $8,349,000 this year and takes $10,352,062 off the five-year value. Stopping all AI spending would give the best single year. When an invoice is challenged, savings fall from $1,150,000 to $730,000 and the old version of the page stops counting. All 13 role views show the same 19 gaps. The division figures, the invoices and the company to buy are made up, and Stage 26 is a stand-in marked SIMULATED ONLY. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated. The recommendations are drafted by AI and pending my review. No AI model is called. Synthetic data.",
+      "delivers": "One page for a simulated board of a fictional company: what to fund, pause or retire after a budget cut and a price rise. The cut alone adds $8,349,000 this year and takes $10,352,062 off the five-year value (projected). Stopping all AI spending would give the best single year. All 16 totals match their records, and all 13 role views show the same 21 gaps. When an invoice is challenged, savings fall from $1,150,000 to $730,000 and the old page stops counting (measured on made-up invoices). The division figures and the company to buy are made up too. None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated. The app moves no money and sends no messages. No AI model is called. The recommendations are drafted by AI and pending my review. Synthetic data. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
       "targets": {
         "page": "projects/executive-office.html",
-        "live_demo": "",
         "explorer": "",
         "video": {
           "name": "stage30-executive-office-demo",
@@ -836,10 +810,6 @@
         {
           "label": "Case study",
           "url": "projects/executive-office.html"
-        },
-        {
-          "label": "Live demo (link after go-live)",
-          "url": "projects/executive-office.html#go-live"
         },
         {
           "label": "Results Explorer (link after go-live)",

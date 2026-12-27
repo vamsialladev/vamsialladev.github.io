@@ -1,12 +1,7 @@
 {
- "dataset_id": "DS-9e6663f4ad20",
+ "dataset_id": "DS-8efbf1f9667e",
  "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company.",
  "gaps": [
-  {
-   "kind": "Simulated input",
-   "stage": 26,
-   "text": "Stage 26 is not merged yet, so this is a stand-in (SIMULATED ONLY)."
-  },
   {
    "kind": "Withdrawn",
    "stage": 30,
@@ -85,17 +80,32 @@
   {
    "kind": "Open risk",
    "stage": 26,
-   "text": "RSK-260001: One AI model wrote both services from the same rules, so both could share one mistake."
+   "text": "RSK-260001: An AI model wrote both services from the same two pages, so both could share one mistake."
   },
   {
    "kind": "Open risk",
    "stage": 26,
-   "text": "RSK-260002: Somebody may read the files of the old service without anybody knowing."
+   "text": "RSK-260002: Somebody may read the old service's files without anybody knowing."
   },
   {
    "kind": "Open risk",
    "stage": 26,
    "text": "RSK-260003: Nobody knows what the old service costs to run, so the move may never pay back."
+  },
+  {
+   "kind": "Open risk",
+   "stage": 26,
+   "text": "RSK-260004: Two services may run side by side for longer than planned."
+  },
+  {
+   "kind": "Open risk",
+   "stage": 26,
+   "text": "RSK-260005: Only 170 records and 12 members were tried, on one computer."
+  },
+  {
+   "kind": "Open risk",
+   "stage": 26,
+   "text": "RSK-260006: Support staff use two systems during the waves."
   }
  ],
  "headlines": {
@@ -1695,33 +1705,45 @@
   "H-13": {
    "added_up": 0,
    "id": "H-13",
-   "label": "synthetic · unverified (assumption)",
+   "label": "synthetic · measured",
    "note": "Without the mistakes that Stage 26 planted.",
-   "of": 120,
-   "oldest_days": 3,
+   "of": 170,
+   "oldest_days": 1,
    "rows": [
     {
      "amount": 0,
-     "artifact": "fixtures/upstream/stage-26/parity_results.json",
-     "days": 3,
+     "artifact": "reports/stage-26/contract_run.json",
+     "days": 1,
      "evidence": "current",
      "evidence_id": "EV-260001",
-     "file": "fixtures/upstream/stage-26/parity_results.json",
+     "file": "exports/stage-26/parity_results.json",
      "record_id": "PAR-260001",
      "stage": 26,
-     "status": "unverified",
-     "what": "Batch of 120 records, new service against old"
+     "status": "measured",
+     "what": "The new service as it is"
+    },
+    {
+     "amount": 0,
+     "artifact": "reports/stage-26/contract_run.json",
+     "days": 1,
+     "evidence": "current",
+     "evidence_id": "EV-260002",
+     "file": "exports/stage-26/parity_results.json",
+     "record_id": "PAR-260002",
+     "stage": 26,
+     "status": "measured",
+     "what": "The new service as it is"
     }
    ],
    "stages": [
     26
    ],
-   "state": "simulated input",
-   "status": "unverified",
+   "state": "integrated",
+   "status": "measured",
    "title": "Loyalty records where old and new service differ",
    "unit": "of",
    "value": 0,
-   "why": "Stage 26 is not merged yet, so this is a stand-in (SIMULATED ONLY)"
+   "why": null
   },
   "H-14": {
    "added_up": 4,
@@ -1902,7 +1924,7 @@
    "why": null
   }
  },
- "integrated": false,
+ "integrated": true,
  "items": [
   {
    "action": "fund",
@@ -1997,7 +2019,7 @@
    "why_not": null
   },
   {
-   "action": "retire",
+   "action": "pause",
    "amount_minor": null,
    "can_decide": false,
    "decision_id": "DEC-260003",
@@ -2006,8 +2028,8 @@
     26
    ],
    "until": "All conditions of Stage 26 are met",
-   "what": "The old loyalty service, when every condition of Stage 26 is met",
-   "why_not": "Stage 26 is not merged yet, so this is a stand-in (SIMULATED ONLY)"
+   "what": "The retirement of the old loyalty service. Stage 26 says: Keep the old service this year. Give its retirement an owner, a date and engineer-weeks in the next capacity plan",
+   "why_not": "The Chief Technology Officer (simulated) has not decided DEC-260003 yet"
   }
  ],
  "roles": "None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
@@ -2041,18 +2063,18 @@
    "why": null
   },
   {
-   "code_revision": "2aa24865261446549fa8b307490bea579be006f1",
+   "code_revision": "127403208318ac396e296a19d7c79df0c4c19319",
    "source": "exports/stage-25",
    "stage": 25,
    "state": "real local export",
    "why": null
   },
   {
-   "code_revision": null,
-   "source": "fixtures/upstream/stage-26",
+   "code_revision": "ff78f3c55bcce69d77b628e84b3104681fb3078c",
+   "source": "exports/stage-26",
    "stage": 26,
-   "state": "simulated input",
-   "why": "Stage 26 is not merged yet, so this is a stand-in (SIMULATED ONLY)"
+   "state": "real local export",
+   "why": null
   },
   {
    "code_revision": "a4ea20f29c9ebb41e320ac6840739e3a14d8944d",
