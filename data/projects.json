@@ -720,19 +720,19 @@
     {
       "stage": 28,
       "name": "Cross-Industry Business Operations",
-      "status": "Next",
+      "status": "Live demo",
       "summary": "Four divisions, four problems: where is AI worth it? In two places, and not to decide: a small classifier may run beside the rules, and a language model may read invoices.",
-      "delivers": "One office for the exceptions of four divisions of a fictional company, with the working app behind it. A missing $15 of a paid refund goes out once, although it was sent 5 times (measured). On 200 new loyalty cases a small classifier got 196 right and the posting steps 186, and Claude Haiku 5.5 read 147 of 150 invoices, the app's patterns 64 (measured, real model run on synthetic data). So a model may read invoices, but rules and a person decide (drafted by AI, pending my review). The payment provider is simulated, and no money moves. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
+      "delivers": "One office for the exceptions of four divisions of a fictional company, with the working app behind it. A missing $15 of a paid refund goes out once, although it was sent 5 times (measured). On 200 new loyalty cases a small classifier got 196 right and the posting steps 186, and Claude Haiku 5.5 read 147 of 150 invoices, the app's patterns 64 (measured, real model run on synthetic data). So a model may read invoices, but rules and a person decide (drafted by AI, pending my review). The payment provider is simulated, and no money moves. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
       "targets": {
         "page": "projects/cross-industry-operations.html",
-        "explorer": "",
+        "explorer": "https://stage28-operations-desk-explorer.streamlit.app/",
         "video": {
           "name": "stage28-operations-desk-demo",
-          "length": "",
+          "length": "2:52",
           "still": "cross-industry-operations-still",
           "alt": "The app's page for one corrected refund: first refund minus $1,490.00, reversal $1,490.00, corrected refund minus $1,505.00, total minus $1,505.00, and the note that the books and the receipts agree"
         },
-        "github": ""
+        "github": "https://github.com/vamsialladev/stage28-operations-desk"
       },
       "links": [
         {
@@ -740,16 +740,16 @@
           "url": "projects/cross-industry-operations.html"
         },
         {
-          "label": "Results Explorer (link after go-live)",
-          "url": "projects/cross-industry-operations.html#go-live"
+          "label": "Results Explorer (live)",
+          "url": "https://stage28-operations-desk-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (link after go-live)",
-          "url": "projects/cross-industry-operations.html#go-live"
+          "label": "Watch the demo (2:52, AI-narrated)",
+          "url": "projects/cross-industry-operations.html#demo"
         },
         {
-          "label": "GitHub (link after go-live)",
-          "url": "projects/cross-industry-operations.html#go-live"
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage28-operations-desk"
         }
       ]
     },
