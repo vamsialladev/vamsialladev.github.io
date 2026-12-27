@@ -1,0 +1,436 @@
+{
+ "run": 4,
+ "title": "The new model, for real",
+ "stages": [
+  23
+ ],
+ "label": "measured (real model run on synthetic data)",
+ "sealed": {
+  "cases": 400,
+  "cases_sha256": "0889984edeba7015ff1498d65e53bf482aeded8a8e3c8da5285a4da4fc64843f",
+  "prompt_and_scoring_sha256": "ebe455398d96be053fb80e0bbe7e6d9450727f839ded6307b69e02d1530b7498"
+ },
+ "prices": {
+  "read_on": "2026-12-26",
+  "usd_per_million_tokens": {
+   "claude-haiku-5-5": {
+    "in": 0.1,
+    "out": 0.5
+   },
+   "claude-sonnet-5-6": {
+    "in": 2.0,
+    "out": 10.0
+   }
+  }
+ },
+ "cap_usd": 5.0,
+ "cost_microusd": 1286606,
+ "effort": "low",
+ "models": {
+  "claude-haiku-5-5": {
+   "complete": true,
+   "answered": 400,
+   "of": 400,
+   "usage": {
+    "cases_sent": 400,
+    "calls": 400,
+    "calls_lost": 0,
+    "refused": 0,
+    "cut_off": 0,
+    "tokens_in": 493280,
+    "tokens_out": 45591,
+    "cost_microusd": 72296,
+    "cost_usd": 0.072296,
+    "usd_per_1000_cases": 0.1807,
+    "p50_ms": 713,
+    "p95_ms": 2528,
+    "calls_at_once": 4
+   },
+   "result": {
+    "passed": 336,
+    "cases": 400,
+    "interval_bp": [
+     8009,
+     8727
+    ],
+    "resolved": 336,
+    "needs_person": 57,
+    "false_match": 7,
+    "false_match_value_minor": 320841,
+    "by_kind": {
+     "ambiguous": {
+      "resolved": 0,
+      "needs_person": 15,
+      "false_match": 0
+     },
+     "decoy": {
+      "resolved": 0,
+      "needs_person": 8,
+      "false_match": 0
+     },
+     "duplicate": {
+      "resolved": 10,
+      "needs_person": 2,
+      "false_match": 0
+     },
+     "exact": {
+      "resolved": 241,
+      "needs_person": 8,
+      "false_match": 0
+     },
+     "fee": {
+      "resolved": 22,
+      "needs_person": 0,
+      "false_match": 0
+     },
+     "lookalike": {
+      "resolved": 0,
+      "needs_person": 3,
+      "false_match": 3
+     },
+     "no_counterpart": {
+      "resolved": 0,
+      "needs_person": 13,
+      "false_match": 0
+     },
+     "partial_noref": {
+      "resolved": 7,
+      "needs_person": 1,
+      "false_match": 0
+     },
+     "partial_ref": {
+      "resolved": 11,
+      "needs_person": 0,
+      "false_match": 0
+     },
+     "reversal_paired": {
+      "resolved": 1,
+      "needs_person": 6,
+      "false_match": 0
+     },
+     "reversal_unpaired": {
+      "resolved": 0,
+      "needs_person": 0,
+      "false_match": 4
+     },
+     "stripped": {
+      "resolved": 44,
+      "needs_person": 1,
+      "false_match": 0
+     }
+    },
+    "false_matches": [
+     "BNK-000046",
+     "BNK-000066",
+     "BNK-000091",
+     "BNK-000093",
+     "BNK-000303",
+     "BNK-000351",
+     "BNK-000363"
+    ],
+    "right_records_were_shown": {
+     "passed": 400,
+     "cases": 400,
+     "interval_bp": [
+      9905,
+      10000
+     ]
+    }
+   },
+   "economics": {
+    "attempt_cost_minor": 0.01807,
+    "assumed_attempt_cost_minor": 65,
+    "today_per_case_minor": 70.0,
+    "new_per_case_minor": 119.982,
+    "difference_per_1000_cases_minor": 49982,
+    "lift_interval_pp": [
+     0.58,
+     11.42
+    ],
+    "label": "synthetic · projected"
+   }
+  },
+  "claude-sonnet-5-6": {
+   "complete": true,
+   "answered": 400,
+   "of": 400,
+   "usage": {
+    "cases_sent": 400,
+    "calls": 400,
+    "calls_lost": 0,
+    "refused": 0,
+    "cut_off": 0,
+    "tokens_in": 503680,
+    "tokens_out": 20695,
+    "cost_microusd": 1214310,
+    "cost_usd": 1.21431,
+    "usd_per_1000_cases": 3.0358,
+    "p50_ms": 764,
+    "p95_ms": 1296,
+    "calls_at_once": 4
+   },
+   "result": {
+    "passed": 354,
+    "cases": 400,
+    "interval_bp": [
+     8500,
+     9127
+    ],
+    "resolved": 354,
+    "needs_person": 42,
+    "false_match": 4,
+    "false_match_value_minor": 233438,
+    "by_kind": {
+     "ambiguous": {
+      "resolved": 0,
+      "needs_person": 15,
+      "false_match": 0
+     },
+     "decoy": {
+      "resolved": 0,
+      "needs_person": 8,
+      "false_match": 0
+     },
+     "duplicate": {
+      "resolved": 12,
+      "needs_person": 0,
+      "false_match": 0
+     },
+     "exact": {
+      "resolved": 249,
+      "needs_person": 0,
+      "false_match": 0
+     },
+     "fee": {
+      "resolved": 22,
+      "needs_person": 0,
+      "false_match": 0
+     },
+     "lookalike": {
+      "resolved": 0,
+      "needs_person": 2,
+      "false_match": 4
+     },
+     "no_counterpart": {
+      "resolved": 0,
+      "needs_person": 13,
+      "false_match": 0
+     },
+     "partial_noref": {
+      "resolved": 8,
+      "needs_person": 0,
+      "false_match": 0
+     },
+     "partial_ref": {
+      "resolved": 11,
+      "needs_person": 0,
+      "false_match": 0
+     },
+     "reversal_paired": {
+      "resolved": 7,
+      "needs_person": 0,
+      "false_match": 0
+     },
+     "reversal_unpaired": {
+      "resolved": 0,
+      "needs_person": 4,
+      "false_match": 0
+     },
+     "stripped": {
+      "resolved": 45,
+      "needs_person": 0,
+      "false_match": 0
+     }
+    },
+    "false_matches": [
+     "BNK-000066",
+     "BNK-000091",
+     "BNK-000351",
+     "BNK-000421"
+    ],
+    "right_records_were_shown": {
+     "passed": 400,
+     "cases": 400,
+     "interval_bp": [
+      9905,
+      10000
+     ]
+    }
+   },
+   "economics": {
+    "attempt_cost_minor": 0.30358,
+    "assumed_attempt_cost_minor": 65,
+    "today_per_case_minor": 70.0,
+    "new_per_case_minor": 142.196,
+    "difference_per_1000_cases_minor": 72196,
+    "lift_interval_pp": [
+     5.38,
+     15.62
+    ],
+    "label": "synthetic · projected"
+   }
+  }
+ },
+ "baselines": {
+  "today's matcher": {
+   "passed": 312,
+   "cases": 400,
+   "interval_bp": [
+    7368,
+    8178
+   ],
+   "resolved": 312,
+   "needs_person": 86,
+   "false_match": 2,
+   "false_match_value_minor": 112278,
+   "by_kind": {
+    "ambiguous": {
+     "resolved": 0,
+     "needs_person": 15,
+     "false_match": 0
+    },
+    "decoy": {
+     "resolved": 0,
+     "needs_person": 8,
+     "false_match": 0
+    },
+    "duplicate": {
+     "resolved": 12,
+     "needs_person": 0,
+     "false_match": 0
+    },
+    "exact": {
+     "resolved": 249,
+     "needs_person": 0,
+     "false_match": 0
+    },
+    "fee": {
+     "resolved": 22,
+     "needs_person": 0,
+     "false_match": 0
+    },
+    "lookalike": {
+     "resolved": 0,
+     "needs_person": 4,
+     "false_match": 2
+    },
+    "no_counterpart": {
+     "resolved": 0,
+     "needs_person": 13,
+     "false_match": 0
+    },
+    "partial_noref": {
+     "resolved": 0,
+     "needs_person": 8,
+     "false_match": 0
+    },
+    "partial_ref": {
+     "resolved": 11,
+     "needs_person": 0,
+     "false_match": 0
+    },
+    "reversal_paired": {
+     "resolved": 7,
+     "needs_person": 0,
+     "false_match": 0
+    },
+    "reversal_unpaired": {
+     "resolved": 0,
+     "needs_person": 4,
+     "false_match": 0
+    },
+    "stripped": {
+     "resolved": 11,
+     "needs_person": 34,
+     "false_match": 0
+    }
+   },
+   "false_matches": [
+    "BNK-000091",
+    "BNK-000351"
+   ]
+  },
+  "simulated new model": {
+   "passed": 346,
+   "cases": 400,
+   "interval_bp": [
+    8280,
+    8950
+   ],
+   "resolved": 346,
+   "needs_person": 52,
+   "false_match": 2,
+   "false_match_value_minor": 112278,
+   "by_kind": {
+    "ambiguous": {
+     "resolved": 0,
+     "needs_person": 15,
+     "false_match": 0
+    },
+    "decoy": {
+     "resolved": 0,
+     "needs_person": 8,
+     "false_match": 0
+    },
+    "duplicate": {
+     "resolved": 12,
+     "needs_person": 0,
+     "false_match": 0
+    },
+    "exact": {
+     "resolved": 249,
+     "needs_person": 0,
+     "false_match": 0
+    },
+    "fee": {
+     "resolved": 22,
+     "needs_person": 0,
+     "false_match": 0
+    },
+    "lookalike": {
+     "resolved": 0,
+     "needs_person": 4,
+     "false_match": 2
+    },
+    "no_counterpart": {
+     "resolved": 0,
+     "needs_person": 13,
+     "false_match": 0
+    },
+    "partial_noref": {
+     "resolved": 0,
+     "needs_person": 8,
+     "false_match": 0
+    },
+    "partial_ref": {
+     "resolved": 11,
+     "needs_person": 0,
+     "false_match": 0
+    },
+    "reversal_paired": {
+     "resolved": 7,
+     "needs_person": 0,
+     "false_match": 0
+    },
+    "reversal_unpaired": {
+     "resolved": 0,
+     "needs_person": 4,
+     "false_match": 0
+    },
+    "stripped": {
+     "resolved": 45,
+     "needs_person": 0,
+     "false_match": 0
+    }
+   },
+   "false_matches": [
+    "BNK-000091",
+    "BNK-000351"
+   ]
+  }
+ },
+ "days": [
+  "2026-12-27"
+ ],
+ "limits": "One author made the cases, the prompt and the answer key, and everything is synthetic. A model that refuses or does not finish an answer gets no credit for it. Speed was measured from one home connection with up to four calls at once."
+}

@@ -241,6 +241,7 @@ caption { text-align: left; caption-side: top; padding-bottom: var(--s1); color:
 th, td { text-align: left; padding: var(--s1) 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
 th { font-weight: 700; }
 td.n, th.n { text-align: right; white-space: nowrap; }
+@media (max-width: 599px) { .fit th, .fit td { padding-inline: 6px; white-space: normal; } }
 
 /* notes */
 .post { max-width: var(--measure); }
