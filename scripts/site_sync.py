@@ -254,7 +254,7 @@ def stage_block(kind: str, s: dict, root: str) -> str:
         if not v["length"]:
             return ""
         return (f'<details class="transcript"><summary>Read the narration</summary>{transcript(v["name"])}</details>'
-                '<p class="small">AI-narrated screen recording (an AI voice) with captions.</p>')
+                '<p class="small">AI-narrated screen recording (a built-in Windows voice) with captions.</p>')
     if kind == "note":
         names = {"explorer": "the Results Explorer", "video": "the video", "github": "the code on GitHub"}
         ready = {k: bool(v["length"] if k == "video" else t[k]) for k in names}
