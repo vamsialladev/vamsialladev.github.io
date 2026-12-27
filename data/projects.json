@@ -512,19 +512,19 @@
     {
       "stage": 21,
       "name": "Transformation and Investment",
-      "status": "Next",
+      "status": "Live demo",
       "summary": "Time saved is not cash. A pilot that frees 440,000 hours returns -44% in the plan and -66.87% with the monthly counts, and a project ranked third loses its money. All 50 proposals are made up.",
-      "delivers": "An investment office for a fictional company, with the working app behind it. The money for change falls from $50,000,000 to $35,000,000, and 30 of 50 made-up proposals keep theirs (projected). Number 3 loses, because the platform it needs is number 35. The rule has a price: the best list by value would be worth $6,414,731 more over five years (projected). A hotel pilot frees 440,000 hours a year and still returns -44% in its first year, because hours are not cash (projected). No saving is verified. The app gives a reason for each loss and moves no money. No AI model is called. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
+      "delivers": "An investment office for a fictional company, with the working app behind it. The money for change falls from $50,000,000 to $35,000,000, and 30 of 50 made-up proposals keep theirs (projected). Number 3 loses, because the platform it needs is number 35. The rule has a price: the best list by value would be worth $6,414,731 more over five years (projected). A hotel pilot frees 440,000 hours a year and still returns -44% in its first year, because hours are not cash (projected). No saving is verified. The app gives a reason for each loss and moves no money. No AI model is called. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
       "targets": {
         "page": "projects/transformation-investment.html",
-        "explorer": "",
+        "explorer": "https://stage21-investment-office-explorer.streamlit.app/",
         "video": {
           "name": "stage21-investment-office-demo",
-          "length": "",
+          "length": "2:31",
           "still": "transformation-investment-still",
           "alt": "The app's page on the cut from $50,000,000 to $35,000,000: seven proposals lose their money. Group forecasting is number 3 on the list and still loses, because it needs a platform that got no money. A table shows 37 funded proposals before and 30 after"
         },
-        "github": ""
+        "github": "https://github.com/vamsialladev/stage21-investment-office"
       },
       "links": [
         {
@@ -532,16 +532,16 @@
           "url": "projects/transformation-investment.html"
         },
         {
-          "label": "Results Explorer (link after go-live)",
-          "url": "projects/transformation-investment.html#go-live"
+          "label": "Results Explorer (live)",
+          "url": "https://stage21-investment-office-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (link after go-live)",
-          "url": "projects/transformation-investment.html#go-live"
+          "label": "Watch the demo (2:31, AI-narrated)",
+          "url": "projects/transformation-investment.html#demo"
         },
         {
-          "label": "GitHub (link after go-live)",
-          "url": "projects/transformation-investment.html#go-live"
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage21-investment-office"
         }
       ]
     },
