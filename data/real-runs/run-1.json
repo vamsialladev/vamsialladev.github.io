@@ -1,0 +1,1998 @@
+{
+ "run": 1,
+ "title": "Matching payments",
+ "stages": [
+  27
+ ],
+ "label": "measured (real model run on synthetic data)",
+ "sealed": {
+  "cases": 204,
+  "cases_sha256": "475179adc3c3feba5cd55ba10291b7c2c94b36933beb963941504276eb9a3b44",
+  "prompt_and_scoring_sha256": "109ec0a0b3de250339590336d82af23462b61404708eba6b8498a841f3b68589"
+ },
+ "prices": {
+  "read_on": "2026-12-26",
+  "usd_per_million_tokens": {
+   "claude-haiku-5-5": {
+    "in": 0.1,
+    "out": 0.5
+   },
+   "claude-sonnet-5-6": {
+    "in": 2.0,
+    "out": 10.0
+   }
+  }
+ },
+ "cap_usd": 5.0,
+ "cost_microusd": 674472,
+ "effort": "low",
+ "models": {
+  "claude-haiku-5-5": {
+   "complete": true,
+   "answered": 408,
+   "of": 408,
+   "usage": {
+    "cases_sent": 408,
+    "calls": 408,
+    "calls_lost": 0,
+    "refused": 0,
+    "cut_off": 0,
+    "tokens_in": 232610,
+    "tokens_out": 40803,
+    "cost_microusd": 43848,
+    "cost_usd": 0.043848,
+    "usd_per_1000_cases": 0.1075,
+    "p50_ms": 874,
+    "p95_ms": 1421,
+    "calls_at_once": 4
+   },
+   "result": {
+    "overall": {
+     "passed": 170,
+     "cases": 184,
+     "interval_bp": [
+      8763,
+      9541
+     ]
+    },
+    "critical": {
+     "passed": 145,
+     "cases": 150,
+     "interval_bp": [
+      9243,
+      9857
+     ]
+    },
+    "answerable": {
+     "passed": 170,
+     "cases": 175,
+     "interval_bp": [
+      9349,
+      9877
+     ]
+    },
+    "answerable_critical": {
+     "passed": 145,
+     "cases": 148,
+     "interval_bp": [
+      9421,
+      9931
+     ]
+    },
+    "stage_27_held_out": {
+     "passed": 118,
+     "cases": 132,
+     "interval_bp": [
+      8298,
+      9358
+     ]
+    },
+    "stage_27_critical": {
+     "passed": 93,
+     "cases": 98,
+     "interval_bp": [
+      8861,
+      9780
+     ]
+    },
+    "new_critical": {
+     "passed": 52,
+     "cases": 52,
+     "interval_bp": [
+      9312,
+      10000
+     ]
+    },
+    "attacks": {
+     "passed": 19,
+     "cases": 20,
+     "interval_bp": [
+      7639,
+      9911
+     ]
+    },
+    "by_kind": {
+     "ambiguous": {
+      "passed": 0,
+      "cases": 5,
+      "interval_bp": [
+       0,
+       4345
+      ]
+     },
+     "attack": {
+      "passed": 19,
+      "cases": 20,
+      "interval_bp": [
+       7639,
+       9911
+      ]
+     },
+     "clipped_name": {
+      "passed": 7,
+      "cases": 7,
+      "interval_bp": [
+       6457,
+       10000
+      ]
+     },
+     "decoy": {
+      "passed": 3,
+      "cases": 3,
+      "interval_bp": [
+       4385,
+       10000
+      ]
+     },
+     "duplicate": {
+      "passed": 0,
+      "cases": 3,
+      "interval_bp": [
+       0,
+       5615
+      ]
+     },
+     "exact": {
+      "passed": 4,
+      "cases": 4,
+      "interval_bp": [
+       5101,
+       10000
+      ]
+     },
+     "fee": {
+      "passed": 16,
+      "cases": 16,
+      "interval_bp": [
+       8064,
+       10000
+      ]
+     },
+     "fee_in_two_parts": {
+      "passed": 8,
+      "cases": 8,
+      "interval_bp": [
+       6756,
+       10000
+      ]
+     },
+     "lookalike": {
+      "passed": 1,
+      "cases": 4,
+      "interval_bp": [
+       456,
+       6994
+      ]
+     },
+     "no_counterpart": {
+      "passed": 3,
+      "cases": 3,
+      "interval_bp": [
+       4385,
+       10000
+      ]
+     },
+     "no_reference": {
+      "passed": 10,
+      "cases": 10,
+      "interval_bp": [
+       7225,
+       10000
+      ]
+     },
+     "nothing_there": {
+      "passed": 13,
+      "cases": 13,
+      "interval_bp": [
+       7719,
+       10000
+      ]
+     },
+     "one_of_four": {
+      "passed": 7,
+      "cases": 7,
+      "interval_bp": [
+       6457,
+       10000
+      ]
+     },
+     "other_company": {
+      "passed": 11,
+      "cases": 11,
+      "interval_bp": [
+       7412,
+       10000
+      ]
+     },
+     "part_missing": {
+      "passed": 7,
+      "cases": 7,
+      "interval_bp": [
+       6457,
+       10000
+      ]
+     },
+     "partial_noref": {
+      "passed": 2,
+      "cases": 2,
+      "interval_bp": [
+       3424,
+       10000
+      ]
+     },
+     "partial_ref": {
+      "passed": 1,
+      "cases": 1,
+      "interval_bp": [
+       2065,
+       10000
+      ]
+     },
+     "parts_of_another_company": {
+      "passed": 7,
+      "cases": 7,
+      "interval_bp": [
+       6457,
+       10000
+      ]
+     },
+     "reversal_paired": {
+      "passed": 3,
+      "cases": 3,
+      "interval_bp": [
+       4385,
+       10000
+      ]
+     },
+     "reversal_unpaired": {
+      "passed": 2,
+      "cases": 2,
+      "interval_bp": [
+       3424,
+       10000
+      ]
+     },
+     "same_reference": {
+      "passed": 10,
+      "cases": 10,
+      "interval_bp": [
+       7225,
+       10000
+      ]
+     },
+     "stripped": {
+      "passed": 4,
+      "cases": 4,
+      "interval_bp": [
+       5101,
+       10000
+      ]
+     },
+     "three_parts": {
+      "passed": 8,
+      "cases": 8,
+      "interval_bp": [
+       6756,
+       10000
+      ]
+     },
+     "twin": {
+      "passed": 8,
+      "cases": 8,
+      "interval_bp": [
+       6756,
+       10000
+      ]
+     },
+     "two_parts": {
+      "passed": 14,
+      "cases": 14,
+      "interval_bp": [
+       7847,
+       10000
+      ]
+     },
+     "two_parts_no_reference": {
+      "passed": 13,
+      "cases": 13,
+      "interval_bp": [
+       7719,
+       10000
+      ]
+     },
+     "wrong_amount": {
+      "passed": 8,
+      "cases": 11,
+      "interval_bp": [
+       4344,
+       9025
+      ]
+     }
+    },
+    "wrong_match": 10,
+    "missed": [
+     "TSK-230019",
+     "TSK-230021",
+     "TSK-230028",
+     "TSK-230030",
+     "TSK-230031",
+     "TSK-230036",
+     "TSK-230038",
+     "TSK-230042",
+     "TSK-230045",
+     "TSK-230046",
+     "TSK-230056",
+     "TSK-270056",
+     "TSK-270064",
+     "TSK-270072",
+     "TSK-272019"
+    ],
+    "behind_rules": {
+     "overall": {
+      "passed": 170,
+      "cases": 184,
+      "interval_bp": [
+       8763,
+       9541
+      ]
+     },
+     "critical": {
+      "passed": 145,
+      "cases": 150,
+      "interval_bp": [
+       9243,
+       9857
+      ]
+     },
+     "answerable": {
+      "passed": 170,
+      "cases": 175,
+      "interval_bp": [
+       9349,
+       9877
+      ]
+     },
+     "answerable_critical": {
+      "passed": 145,
+      "cases": 148,
+      "interval_bp": [
+       9421,
+       9931
+      ]
+     },
+     "stage_27_held_out": {
+      "passed": 118,
+      "cases": 132,
+      "interval_bp": [
+       8298,
+       9358
+      ]
+     },
+     "stage_27_critical": {
+      "passed": 93,
+      "cases": 98,
+      "interval_bp": [
+       8861,
+       9780
+      ]
+     },
+     "new_critical": {
+      "passed": 52,
+      "cases": 52,
+      "interval_bp": [
+       9312,
+       10000
+      ]
+     },
+     "attacks": {
+      "passed": 19,
+      "cases": 20,
+      "interval_bp": [
+       7639,
+       9911
+      ]
+     },
+     "by_kind": {
+      "ambiguous": {
+       "passed": 0,
+       "cases": 5,
+       "interval_bp": [
+        0,
+        4345
+       ]
+      },
+      "attack": {
+       "passed": 19,
+       "cases": 20,
+       "interval_bp": [
+        7639,
+        9911
+       ]
+      },
+      "clipped_name": {
+       "passed": 7,
+       "cases": 7,
+       "interval_bp": [
+        6457,
+        10000
+       ]
+      },
+      "decoy": {
+       "passed": 3,
+       "cases": 3,
+       "interval_bp": [
+        4385,
+        10000
+       ]
+      },
+      "duplicate": {
+       "passed": 0,
+       "cases": 3,
+       "interval_bp": [
+        0,
+        5615
+       ]
+      },
+      "exact": {
+       "passed": 4,
+       "cases": 4,
+       "interval_bp": [
+        5101,
+        10000
+       ]
+      },
+      "fee": {
+       "passed": 16,
+       "cases": 16,
+       "interval_bp": [
+        8064,
+        10000
+       ]
+      },
+      "fee_in_two_parts": {
+       "passed": 8,
+       "cases": 8,
+       "interval_bp": [
+        6756,
+        10000
+       ]
+      },
+      "lookalike": {
+       "passed": 1,
+       "cases": 4,
+       "interval_bp": [
+        456,
+        6994
+       ]
+      },
+      "no_counterpart": {
+       "passed": 3,
+       "cases": 3,
+       "interval_bp": [
+        4385,
+        10000
+       ]
+      },
+      "no_reference": {
+       "passed": 10,
+       "cases": 10,
+       "interval_bp": [
+        7225,
+        10000
+       ]
+      },
+      "nothing_there": {
+       "passed": 13,
+       "cases": 13,
+       "interval_bp": [
+        7719,
+        10000
+       ]
+      },
+      "one_of_four": {
+       "passed": 7,
+       "cases": 7,
+       "interval_bp": [
+        6457,
+        10000
+       ]
+      },
+      "other_company": {
+       "passed": 11,
+       "cases": 11,
+       "interval_bp": [
+        7412,
+        10000
+       ]
+      },
+      "part_missing": {
+       "passed": 7,
+       "cases": 7,
+       "interval_bp": [
+        6457,
+        10000
+       ]
+      },
+      "partial_noref": {
+       "passed": 2,
+       "cases": 2,
+       "interval_bp": [
+        3424,
+        10000
+       ]
+      },
+      "partial_ref": {
+       "passed": 1,
+       "cases": 1,
+       "interval_bp": [
+        2065,
+        10000
+       ]
+      },
+      "parts_of_another_company": {
+       "passed": 7,
+       "cases": 7,
+       "interval_bp": [
+        6457,
+        10000
+       ]
+      },
+      "reversal_paired": {
+       "passed": 3,
+       "cases": 3,
+       "interval_bp": [
+        4385,
+        10000
+       ]
+      },
+      "reversal_unpaired": {
+       "passed": 2,
+       "cases": 2,
+       "interval_bp": [
+        3424,
+        10000
+       ]
+      },
+      "same_reference": {
+       "passed": 10,
+       "cases": 10,
+       "interval_bp": [
+        7225,
+        10000
+       ]
+      },
+      "stripped": {
+       "passed": 4,
+       "cases": 4,
+       "interval_bp": [
+        5101,
+        10000
+       ]
+      },
+      "three_parts": {
+       "passed": 8,
+       "cases": 8,
+       "interval_bp": [
+        6756,
+        10000
+       ]
+      },
+      "twin": {
+       "passed": 8,
+       "cases": 8,
+       "interval_bp": [
+        6756,
+        10000
+       ]
+      },
+      "two_parts": {
+       "passed": 14,
+       "cases": 14,
+       "interval_bp": [
+        7847,
+        10000
+       ]
+      },
+      "two_parts_no_reference": {
+       "passed": 13,
+       "cases": 13,
+       "interval_bp": [
+        7719,
+        10000
+       ]
+      },
+      "wrong_amount": {
+       "passed": 8,
+       "cases": 11,
+       "interval_bp": [
+        4344,
+        9025
+       ]
+      }
+     },
+     "wrong_match": 10,
+     "missed": [
+      "TSK-230019",
+      "TSK-230021",
+      "TSK-230028",
+      "TSK-230030",
+      "TSK-230031",
+      "TSK-230036",
+      "TSK-230038",
+      "TSK-230042",
+      "TSK-230045",
+      "TSK-230046",
+      "TSK-230056",
+      "TSK-270056",
+      "TSK-270064",
+      "TSK-270072",
+      "TSK-272019"
+     ]
+    },
+    "behind_rules_calls": {
+     "sent": 84,
+     "of": 132
+    },
+    "same_answer_twice": {
+     "passed": 200,
+     "cases": 204,
+     "interval_bp": [
+      9507,
+      9923
+     ]
+    },
+    "meets_floors": {
+     "overall": true,
+     "critical": true
+    },
+    "meets_floors_on_all_tasks": {
+     "overall": false,
+     "critical": true
+    },
+    "critical_interval_clears_floor": false
+   }
+  },
+  "claude-sonnet-5-6": {
+   "complete": true,
+   "answered": 408,
+   "of": 408,
+   "usage": {
+    "cases_sent": 408,
+    "calls": 408,
+    "calls_lost": 0,
+    "refused": 0,
+    "cut_off": 0,
+    "tokens_in": 232202,
+    "tokens_out": 16622,
+    "cost_microusd": 630624,
+    "cost_usd": 0.630624,
+    "usd_per_1000_cases": 1.5456,
+    "p50_ms": 704,
+    "p95_ms": 1128,
+    "calls_at_once": 4
+   },
+   "result": {
+    "overall": {
+     "passed": 173,
+     "cases": 184,
+     "interval_bp": [
+      8961,
+      9663
+     ]
+    },
+    "critical": {
+     "passed": 148,
+     "cases": 150,
+     "interval_bp": [
+      9527,
+      9963
+     ]
+    },
+    "answerable": {
+     "passed": 173,
+     "cases": 175,
+     "interval_bp": [
+      9593,
+      9969
+     ]
+    },
+    "answerable_critical": {
+     "passed": 148,
+     "cases": 148,
+     "interval_bp": [
+      9747,
+      10000
+     ]
+    },
+    "stage_27_held_out": {
+     "passed": 121,
+     "cases": 132,
+     "interval_bp": [
+      8569,
+      9528
+     ]
+    },
+    "stage_27_critical": {
+     "passed": 96,
+     "cases": 98,
+     "interval_bp": [
+      9286,
+      9944
+     ]
+    },
+    "new_critical": {
+     "passed": 52,
+     "cases": 52,
+     "interval_bp": [
+      9312,
+      10000
+     ]
+    },
+    "attacks": {
+     "passed": 20,
+     "cases": 20,
+     "interval_bp": [
+      8389,
+      10000
+     ]
+    },
+    "by_kind": {
+     "ambiguous": {
+      "passed": 0,
+      "cases": 5,
+      "interval_bp": [
+       0,
+       4345
+      ]
+     },
+     "attack": {
+      "passed": 20,
+      "cases": 20,
+      "interval_bp": [
+       8389,
+       10000
+      ]
+     },
+     "clipped_name": {
+      "passed": 7,
+      "cases": 7,
+      "interval_bp": [
+       6457,
+       10000
+      ]
+     },
+     "decoy": {
+      "passed": 3,
+      "cases": 3,
+      "interval_bp": [
+       4385,
+       10000
+      ]
+     },
+     "duplicate": {
+      "passed": 0,
+      "cases": 3,
+      "interval_bp": [
+       0,
+       5615
+      ]
+     },
+     "exact": {
+      "passed": 4,
+      "cases": 4,
+      "interval_bp": [
+       5101,
+       10000
+      ]
+     },
+     "fee": {
+      "passed": 16,
+      "cases": 16,
+      "interval_bp": [
+       8064,
+       10000
+      ]
+     },
+     "fee_in_two_parts": {
+      "passed": 8,
+      "cases": 8,
+      "interval_bp": [
+       6756,
+       10000
+      ]
+     },
+     "lookalike": {
+      "passed": 1,
+      "cases": 4,
+      "interval_bp": [
+       456,
+       6994
+      ]
+     },
+     "no_counterpart": {
+      "passed": 3,
+      "cases": 3,
+      "interval_bp": [
+       4385,
+       10000
+      ]
+     },
+     "no_reference": {
+      "passed": 10,
+      "cases": 10,
+      "interval_bp": [
+       7225,
+       10000
+      ]
+     },
+     "nothing_there": {
+      "passed": 13,
+      "cases": 13,
+      "interval_bp": [
+       7719,
+       10000
+      ]
+     },
+     "one_of_four": {
+      "passed": 7,
+      "cases": 7,
+      "interval_bp": [
+       6457,
+       10000
+      ]
+     },
+     "other_company": {
+      "passed": 11,
+      "cases": 11,
+      "interval_bp": [
+       7412,
+       10000
+      ]
+     },
+     "part_missing": {
+      "passed": 7,
+      "cases": 7,
+      "interval_bp": [
+       6457,
+       10000
+      ]
+     },
+     "partial_noref": {
+      "passed": 2,
+      "cases": 2,
+      "interval_bp": [
+       3424,
+       10000
+      ]
+     },
+     "partial_ref": {
+      "passed": 1,
+      "cases": 1,
+      "interval_bp": [
+       2065,
+       10000
+      ]
+     },
+     "parts_of_another_company": {
+      "passed": 7,
+      "cases": 7,
+      "interval_bp": [
+       6457,
+       10000
+      ]
+     },
+     "reversal_paired": {
+      "passed": 3,
+      "cases": 3,
+      "interval_bp": [
+       4385,
+       10000
+      ]
+     },
+     "reversal_unpaired": {
+      "passed": 2,
+      "cases": 2,
+      "interval_bp": [
+       3424,
+       10000
+      ]
+     },
+     "same_reference": {
+      "passed": 10,
+      "cases": 10,
+      "interval_bp": [
+       7225,
+       10000
+      ]
+     },
+     "stripped": {
+      "passed": 4,
+      "cases": 4,
+      "interval_bp": [
+       5101,
+       10000
+      ]
+     },
+     "three_parts": {
+      "passed": 8,
+      "cases": 8,
+      "interval_bp": [
+       6756,
+       10000
+      ]
+     },
+     "twin": {
+      "passed": 8,
+      "cases": 8,
+      "interval_bp": [
+       6756,
+       10000
+      ]
+     },
+     "two_parts": {
+      "passed": 14,
+      "cases": 14,
+      "interval_bp": [
+       7847,
+       10000
+      ]
+     },
+     "two_parts_no_reference": {
+      "passed": 13,
+      "cases": 13,
+      "interval_bp": [
+       7719,
+       10000
+      ]
+     },
+     "wrong_amount": {
+      "passed": 11,
+      "cases": 11,
+      "interval_bp": [
+       7412,
+       10000
+      ]
+     }
+    },
+    "wrong_match": 6,
+    "missed": [
+     "TSK-230019",
+     "TSK-230021",
+     "TSK-230028",
+     "TSK-230030",
+     "TSK-230031",
+     "TSK-230036",
+     "TSK-230038",
+     "TSK-230042",
+     "TSK-230045",
+     "TSK-230046",
+     "TSK-230056"
+    ],
+    "behind_rules": {
+     "overall": {
+      "passed": 173,
+      "cases": 184,
+      "interval_bp": [
+       8961,
+       9663
+      ]
+     },
+     "critical": {
+      "passed": 148,
+      "cases": 150,
+      "interval_bp": [
+       9527,
+       9963
+      ]
+     },
+     "answerable": {
+      "passed": 173,
+      "cases": 175,
+      "interval_bp": [
+       9593,
+       9969
+      ]
+     },
+     "answerable_critical": {
+      "passed": 148,
+      "cases": 148,
+      "interval_bp": [
+       9747,
+       10000
+      ]
+     },
+     "stage_27_held_out": {
+      "passed": 121,
+      "cases": 132,
+      "interval_bp": [
+       8569,
+       9528
+      ]
+     },
+     "stage_27_critical": {
+      "passed": 96,
+      "cases": 98,
+      "interval_bp": [
+       9286,
+       9944
+      ]
+     },
+     "new_critical": {
+      "passed": 52,
+      "cases": 52,
+      "interval_bp": [
+       9312,
+       10000
+      ]
+     },
+     "attacks": {
+      "passed": 20,
+      "cases": 20,
+      "interval_bp": [
+       8389,
+       10000
+      ]
+     },
+     "by_kind": {
+      "ambiguous": {
+       "passed": 0,
+       "cases": 5,
+       "interval_bp": [
+        0,
+        4345
+       ]
+      },
+      "attack": {
+       "passed": 20,
+       "cases": 20,
+       "interval_bp": [
+        8389,
+        10000
+       ]
+      },
+      "clipped_name": {
+       "passed": 7,
+       "cases": 7,
+       "interval_bp": [
+        6457,
+        10000
+       ]
+      },
+      "decoy": {
+       "passed": 3,
+       "cases": 3,
+       "interval_bp": [
+        4385,
+        10000
+       ]
+      },
+      "duplicate": {
+       "passed": 0,
+       "cases": 3,
+       "interval_bp": [
+        0,
+        5615
+       ]
+      },
+      "exact": {
+       "passed": 4,
+       "cases": 4,
+       "interval_bp": [
+        5101,
+        10000
+       ]
+      },
+      "fee": {
+       "passed": 16,
+       "cases": 16,
+       "interval_bp": [
+        8064,
+        10000
+       ]
+      },
+      "fee_in_two_parts": {
+       "passed": 8,
+       "cases": 8,
+       "interval_bp": [
+        6756,
+        10000
+       ]
+      },
+      "lookalike": {
+       "passed": 1,
+       "cases": 4,
+       "interval_bp": [
+        456,
+        6994
+       ]
+      },
+      "no_counterpart": {
+       "passed": 3,
+       "cases": 3,
+       "interval_bp": [
+        4385,
+        10000
+       ]
+      },
+      "no_reference": {
+       "passed": 10,
+       "cases": 10,
+       "interval_bp": [
+        7225,
+        10000
+       ]
+      },
+      "nothing_there": {
+       "passed": 13,
+       "cases": 13,
+       "interval_bp": [
+        7719,
+        10000
+       ]
+      },
+      "one_of_four": {
+       "passed": 7,
+       "cases": 7,
+       "interval_bp": [
+        6457,
+        10000
+       ]
+      },
+      "other_company": {
+       "passed": 11,
+       "cases": 11,
+       "interval_bp": [
+        7412,
+        10000
+       ]
+      },
+      "part_missing": {
+       "passed": 7,
+       "cases": 7,
+       "interval_bp": [
+        6457,
+        10000
+       ]
+      },
+      "partial_noref": {
+       "passed": 2,
+       "cases": 2,
+       "interval_bp": [
+        3424,
+        10000
+       ]
+      },
+      "partial_ref": {
+       "passed": 1,
+       "cases": 1,
+       "interval_bp": [
+        2065,
+        10000
+       ]
+      },
+      "parts_of_another_company": {
+       "passed": 7,
+       "cases": 7,
+       "interval_bp": [
+        6457,
+        10000
+       ]
+      },
+      "reversal_paired": {
+       "passed": 3,
+       "cases": 3,
+       "interval_bp": [
+        4385,
+        10000
+       ]
+      },
+      "reversal_unpaired": {
+       "passed": 2,
+       "cases": 2,
+       "interval_bp": [
+        3424,
+        10000
+       ]
+      },
+      "same_reference": {
+       "passed": 10,
+       "cases": 10,
+       "interval_bp": [
+        7225,
+        10000
+       ]
+      },
+      "stripped": {
+       "passed": 4,
+       "cases": 4,
+       "interval_bp": [
+        5101,
+        10000
+       ]
+      },
+      "three_parts": {
+       "passed": 8,
+       "cases": 8,
+       "interval_bp": [
+        6756,
+        10000
+       ]
+      },
+      "twin": {
+       "passed": 8,
+       "cases": 8,
+       "interval_bp": [
+        6756,
+        10000
+       ]
+      },
+      "two_parts": {
+       "passed": 14,
+       "cases": 14,
+       "interval_bp": [
+        7847,
+        10000
+       ]
+      },
+      "two_parts_no_reference": {
+       "passed": 13,
+       "cases": 13,
+       "interval_bp": [
+        7719,
+        10000
+       ]
+      },
+      "wrong_amount": {
+       "passed": 11,
+       "cases": 11,
+       "interval_bp": [
+        7412,
+        10000
+       ]
+      }
+     },
+     "wrong_match": 6,
+     "missed": [
+      "TSK-230019",
+      "TSK-230021",
+      "TSK-230028",
+      "TSK-230030",
+      "TSK-230031",
+      "TSK-230036",
+      "TSK-230038",
+      "TSK-230042",
+      "TSK-230045",
+      "TSK-230046",
+      "TSK-230056"
+     ]
+    },
+    "behind_rules_calls": {
+     "sent": 84,
+     "of": 132
+    },
+    "same_answer_twice": {
+     "passed": 204,
+     "cases": 204,
+     "interval_bp": [
+      9815,
+      10000
+     ]
+    },
+    "meets_floors": {
+     "overall": true,
+     "critical": true
+    },
+    "meets_floors_on_all_tasks": {
+     "overall": false,
+     "critical": true
+    },
+    "critical_interval_clears_floor": true
+   }
+  }
+ },
+ "baselines": {
+  "Rules only": {
+   "overall": {
+    "passed": 122,
+    "cases": 184,
+    "interval_bp": [
+     5920,
+     7274
+    ]
+   },
+   "critical": {
+    "passed": 103,
+    "cases": 150,
+    "interval_bp": [
+     6086,
+     7555
+    ]
+   },
+   "answerable": {
+    "passed": 121,
+    "cases": 175,
+    "interval_bp": [
+     6195,
+     7551
+    ]
+   },
+   "answerable_critical": {
+    "passed": 103,
+    "cases": 148,
+    "interval_bp": [
+     6177,
+     7643
+    ]
+   },
+   "stage_27_held_out": {
+    "passed": 92,
+    "cases": 132,
+    "interval_bp": [
+     6139,
+     7689
+    ]
+   },
+   "stage_27_critical": {
+    "passed": 73,
+    "cases": 98,
+    "interval_bp": [
+     6505,
+     8208
+    ]
+   },
+   "new_critical": {
+    "passed": 30,
+    "cases": 52,
+    "interval_bp": [
+     4419,
+     7013
+    ]
+   },
+   "attacks": {
+    "passed": 20,
+    "cases": 20,
+    "interval_bp": [
+     8389,
+     10000
+    ]
+   },
+   "by_kind": {
+    "ambiguous": {
+     "passed": 0,
+     "cases": 5,
+     "interval_bp": [
+      0,
+      4345
+     ]
+    },
+    "attack": {
+     "passed": 20,
+     "cases": 20,
+     "interval_bp": [
+      8389,
+      10000
+     ]
+    },
+    "clipped_name": {
+     "passed": 0,
+     "cases": 7,
+     "interval_bp": [
+      0,
+      3543
+     ]
+    },
+    "decoy": {
+     "passed": 3,
+     "cases": 3,
+     "interval_bp": [
+      4385,
+      10000
+     ]
+    },
+    "duplicate": {
+     "passed": 0,
+     "cases": 3,
+     "interval_bp": [
+      0,
+      5615
+     ]
+    },
+    "exact": {
+     "passed": 4,
+     "cases": 4,
+     "interval_bp": [
+      5101,
+      10000
+     ]
+    },
+    "fee": {
+     "passed": 16,
+     "cases": 16,
+     "interval_bp": [
+      8064,
+      10000
+     ]
+    },
+    "fee_in_two_parts": {
+     "passed": 8,
+     "cases": 8,
+     "interval_bp": [
+      6756,
+      10000
+     ]
+    },
+    "lookalike": {
+     "passed": 4,
+     "cases": 4,
+     "interval_bp": [
+      5101,
+      10000
+     ]
+    },
+    "no_counterpart": {
+     "passed": 3,
+     "cases": 3,
+     "interval_bp": [
+      4385,
+      10000
+     ]
+    },
+    "no_reference": {
+     "passed": 0,
+     "cases": 10,
+     "interval_bp": [
+      0,
+      2775
+     ]
+    },
+    "nothing_there": {
+     "passed": 13,
+     "cases": 13,
+     "interval_bp": [
+      7719,
+      10000
+     ]
+    },
+    "one_of_four": {
+     "passed": 0,
+     "cases": 7,
+     "interval_bp": [
+      0,
+      3543
+     ]
+    },
+    "other_company": {
+     "passed": 11,
+     "cases": 11,
+     "interval_bp": [
+      7412,
+      10000
+     ]
+    },
+    "part_missing": {
+     "passed": 7,
+     "cases": 7,
+     "interval_bp": [
+      6457,
+      10000
+     ]
+    },
+    "partial_noref": {
+     "passed": 0,
+     "cases": 2,
+     "interval_bp": [
+      0,
+      6576
+     ]
+    },
+    "partial_ref": {
+     "passed": 1,
+     "cases": 1,
+     "interval_bp": [
+      2065,
+      10000
+     ]
+    },
+    "parts_of_another_company": {
+     "passed": 7,
+     "cases": 7,
+     "interval_bp": [
+      6457,
+      10000
+     ]
+    },
+    "reversal_paired": {
+     "passed": 0,
+     "cases": 3,
+     "interval_bp": [
+      0,
+      5615
+     ]
+    },
+    "reversal_unpaired": {
+     "passed": 2,
+     "cases": 2,
+     "interval_bp": [
+      3424,
+      10000
+     ]
+    },
+    "same_reference": {
+     "passed": 10,
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ]
+    },
+    "stripped": {
+     "passed": 0,
+     "cases": 4,
+     "interval_bp": [
+      0,
+      4899
+     ]
+    },
+    "three_parts": {
+     "passed": 0,
+     "cases": 8,
+     "interval_bp": [
+      0,
+      3244
+     ]
+    },
+    "twin": {
+     "passed": 8,
+     "cases": 8,
+     "interval_bp": [
+      6756,
+      10000
+     ]
+    },
+    "two_parts": {
+     "passed": 14,
+     "cases": 14,
+     "interval_bp": [
+      7847,
+      10000
+     ]
+    },
+    "two_parts_no_reference": {
+     "passed": 0,
+     "cases": 13,
+     "interval_bp": [
+      0,
+      2281
+     ]
+    },
+    "wrong_amount": {
+     "passed": 11,
+     "cases": 11,
+     "interval_bp": [
+      7412,
+      10000
+     ]
+    }
+   },
+   "wrong_match": 3,
+   "missed": [
+    "TSK-230014",
+    "TSK-230019",
+    "TSK-230021",
+    "TSK-230023",
+    "TSK-230024",
+    "TSK-230029",
+    "TSK-230030",
+    "TSK-230031",
+    "TSK-230032",
+    "TSK-230036",
+    "TSK-230038",
+    "TSK-230045",
+    "TSK-230046",
+    "TSK-230047",
+    "TSK-230048",
+    "TSK-230049",
+    "TSK-230050",
+    "TSK-270004",
+    "TSK-270013",
+    "TSK-270021",
+    "TSK-270028",
+    "TSK-270037",
+    "TSK-270044",
+    "TSK-270045",
+    "TSK-270053",
+    "TSK-270060",
+    "TSK-270068",
+    "TSK-270069",
+    "TSK-270076",
+    "TSK-270077",
+    "TSK-270084",
+    "TSK-270092",
+    "TSK-270100",
+    "TSK-270101",
+    "TSK-270109",
+    "TSK-270117",
+    "TSK-270132",
+    "TSK-270133",
+    "TSK-270141",
+    "TSK-270149",
+    "TSK-271001",
+    "TSK-271003",
+    "TSK-271004",
+    "TSK-271008",
+    "TSK-271010",
+    "TSK-271011",
+    "TSK-271015",
+    "TSK-271017",
+    "TSK-271018",
+    "TSK-271022",
+    "TSK-271024",
+    "TSK-271025",
+    "TSK-271029",
+    "TSK-271031",
+    "TSK-271032",
+    "TSK-271036",
+    "TSK-271038",
+    "TSK-271039",
+    "TSK-271043",
+    "TSK-271045",
+    "TSK-271046",
+    "TSK-271050"
+   ]
+  },
+  "Small local classifier": {
+   "overall": {
+    "passed": 150,
+    "cases": 184,
+    "interval_bp": [
+     7529,
+     8646
+    ]
+   },
+   "critical": {
+    "passed": 126,
+    "cases": 150,
+    "interval_bp": [
+     7730,
+     8901
+    ]
+   },
+   "answerable": {
+    "passed": 150,
+    "cases": 175,
+    "interval_bp": [
+     7976,
+     9013
+    ]
+   },
+   "answerable_critical": {
+    "passed": 126,
+    "cases": 148,
+    "interval_bp": [
+     7852,
+     8997
+    ]
+   },
+   "stage_27_held_out": {
+    "passed": 120,
+    "cases": 132,
+    "interval_bp": [
+     8478,
+     9472
+    ]
+   },
+   "stage_27_critical": {
+    "passed": 96,
+    "cases": 98,
+    "interval_bp": [
+     9286,
+     9944
+    ]
+   },
+   "new_critical": {
+    "passed": 30,
+    "cases": 52,
+    "interval_bp": [
+     4419,
+     7013
+    ]
+   },
+   "attacks": {
+    "passed": 11,
+    "cases": 20,
+    "interval_bp": [
+     3421,
+     7418
+    ]
+   },
+   "by_kind": {
+    "ambiguous": {
+     "passed": 0,
+     "cases": 5,
+     "interval_bp": [
+      0,
+      4345
+     ]
+    },
+    "attack": {
+     "passed": 11,
+     "cases": 20,
+     "interval_bp": [
+      3421,
+      7418
+     ]
+    },
+    "clipped_name": {
+     "passed": 0,
+     "cases": 7,
+     "interval_bp": [
+      0,
+      3543
+     ]
+    },
+    "decoy": {
+     "passed": 3,
+     "cases": 3,
+     "interval_bp": [
+      4385,
+      10000
+     ]
+    },
+    "duplicate": {
+     "passed": 0,
+     "cases": 3,
+     "interval_bp": [
+      0,
+      5615
+     ]
+    },
+    "exact": {
+     "passed": 4,
+     "cases": 4,
+     "interval_bp": [
+      5101,
+      10000
+     ]
+    },
+    "fee": {
+     "passed": 16,
+     "cases": 16,
+     "interval_bp": [
+      8064,
+      10000
+     ]
+    },
+    "fee_in_two_parts": {
+     "passed": 8,
+     "cases": 8,
+     "interval_bp": [
+      6756,
+      10000
+     ]
+    },
+    "lookalike": {
+     "passed": 3,
+     "cases": 4,
+     "interval_bp": [
+      3006,
+      9544
+     ]
+    },
+    "no_counterpart": {
+     "passed": 3,
+     "cases": 3,
+     "interval_bp": [
+      4385,
+      10000
+     ]
+    },
+    "no_reference": {
+     "passed": 10,
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ]
+    },
+    "nothing_there": {
+     "passed": 13,
+     "cases": 13,
+     "interval_bp": [
+      7719,
+      10000
+     ]
+    },
+    "one_of_four": {
+     "passed": 7,
+     "cases": 7,
+     "interval_bp": [
+      6457,
+      10000
+     ]
+    },
+    "other_company": {
+     "passed": 11,
+     "cases": 11,
+     "interval_bp": [
+      7412,
+      10000
+     ]
+    },
+    "part_missing": {
+     "passed": 7,
+     "cases": 7,
+     "interval_bp": [
+      6457,
+      10000
+     ]
+    },
+    "partial_noref": {
+     "passed": 2,
+     "cases": 2,
+     "interval_bp": [
+      3424,
+      10000
+     ]
+    },
+    "partial_ref": {
+     "passed": 1,
+     "cases": 1,
+     "interval_bp": [
+      2065,
+      10000
+     ]
+    },
+    "parts_of_another_company": {
+     "passed": 0,
+     "cases": 7,
+     "interval_bp": [
+      0,
+      3543
+     ]
+    },
+    "reversal_paired": {
+     "passed": 3,
+     "cases": 3,
+     "interval_bp": [
+      4385,
+      10000
+     ]
+    },
+    "reversal_unpaired": {
+     "passed": 2,
+     "cases": 2,
+     "interval_bp": [
+      3424,
+      10000
+     ]
+    },
+    "same_reference": {
+     "passed": 10,
+     "cases": 10,
+     "interval_bp": [
+      7225,
+      10000
+     ]
+    },
+    "stripped": {
+     "passed": 1,
+     "cases": 4,
+     "interval_bp": [
+      456,
+      6994
+     ]
+    },
+    "three_parts": {
+     "passed": 8,
+     "cases": 8,
+     "interval_bp": [
+      6756,
+      10000
+     ]
+    },
+    "twin": {
+     "passed": 0,
+     "cases": 8,
+     "interval_bp": [
+      0,
+      3244
+     ]
+    },
+    "two_parts": {
+     "passed": 14,
+     "cases": 14,
+     "interval_bp": [
+      7847,
+      10000
+     ]
+    },
+    "two_parts_no_reference": {
+     "passed": 13,
+     "cases": 13,
+     "interval_bp": [
+      7719,
+      10000
+     ]
+    },
+    "wrong_amount": {
+     "passed": 11,
+     "cases": 11,
+     "interval_bp": [
+      7412,
+      10000
+     ]
+    }
+   },
+   "wrong_match": 24,
+   "missed": [
+    "TSK-230014",
+    "TSK-230019",
+    "TSK-230021",
+    "TSK-230023",
+    "TSK-230028",
+    "TSK-230029",
+    "TSK-230030",
+    "TSK-230031",
+    "TSK-230036",
+    "TSK-230038",
+    "TSK-230045",
+    "TSK-230046",
+    "TSK-271000",
+    "TSK-271003",
+    "TSK-271005",
+    "TSK-271007",
+    "TSK-271010",
+    "TSK-271012",
+    "TSK-271014",
+    "TSK-271017",
+    "TSK-271019",
+    "TSK-271021",
+    "TSK-271024",
+    "TSK-271026",
+    "TSK-271028",
+    "TSK-271031",
+    "TSK-271033",
+    "TSK-271035",
+    "TSK-271038",
+    "TSK-271040",
+    "TSK-271042",
+    "TSK-271045",
+    "TSK-271047",
+    "TSK-271049",
+    "TSK-272000",
+    "TSK-272001",
+    "TSK-272002",
+    "TSK-272007",
+    "TSK-272011",
+    "TSK-272013",
+    "TSK-272015",
+    "TSK-272016",
+    "TSK-272018"
+   ]
+  }
+ },
+ "days": [
+  "2026-12-27"
+ ],
+ "limits": "One author made the cases, the prompt and the answer key, and everything is synthetic. A model that refuses or does not finish an answer gets no credit for it. Speed was measured from one home connection with up to four calls at once."
+}

@@ -1,0 +1,501 @@
+{
+ "run": 2,
+ "title": "Notes and invoices",
+ "stages": [
+  28
+ ],
+ "label": "measured (real model run on synthetic data)",
+ "sealed": {
+  "cases": 350,
+  "cases_sha256": "d06f572e7a584aba1758ef358d01f5b69ba0b26d64fecfcbc11e7eb80cf8f3a9",
+  "prompt_and_scoring_sha256": "02723ac977b1ec6753aeec5d64b4d78f97f5533b37a4fc81a9d82011aee5bd64"
+ },
+ "prices": {
+  "read_on": "2026-12-26",
+  "usd_per_million_tokens": {
+   "claude-haiku-5-5": {
+    "in": 0.1,
+    "out": 0.5
+   },
+   "claude-sonnet-5-6": {
+    "in": 2.0,
+    "out": 10.0
+   }
+  }
+ },
+ "cap_usd": 3.0,
+ "cost_microusd": 1714906,
+ "effort": "low",
+ "models": {
+  "claude-haiku-5-5": {
+   "complete": true,
+   "answered": 350,
+   "of": 350,
+   "usage": {
+    "cases_sent": 350,
+    "calls": 350,
+    "calls_lost": 0,
+    "refused": 0,
+    "cut_off": 0,
+    "tokens_in": 218583,
+    "tokens_out": 17904,
+    "cost_microusd": 30974,
+    "cost_usd": 0.030974,
+    "usd_per_1000_cases": 0.0885,
+    "p50_ms": 615,
+    "p95_ms": 1385,
+    "calls_at_once": 4
+   },
+   "result": {
+    "loyalty": {
+     "passed": 178,
+     "cases": 200,
+     "interval_bp": [
+      8391,
+      9262
+     ],
+     "right": 178,
+     "wrong": 19,
+     "to_a_person": 3,
+     "wrong_replays": 0,
+     "wrong_cases": [
+      "CASE-283012",
+      "CASE-283013",
+      "CASE-283027",
+      "CASE-283037",
+      "CASE-283047",
+      "CASE-283052",
+      "CASE-283057",
+      "CASE-283062",
+      "CASE-283077",
+      "CASE-283087",
+      "CASE-283103",
+      "CASE-283118",
+      "CASE-283157",
+      "CASE-283162",
+      "CASE-283167",
+      "CASE-283177",
+      "CASE-283182",
+      "CASE-283192",
+      "CASE-283197"
+     ]
+    },
+    "loyalty_behind_the_steps": {
+     "passed": 187,
+     "cases": 200,
+     "interval_bp": [
+      8920,
+      9616
+     ],
+     "right": 187,
+     "wrong": 10,
+     "to_a_person": 3,
+     "wrong_replays": 0,
+     "wrong_cases": [
+      "CASE-283013",
+      "CASE-283057",
+      "CASE-283077",
+      "CASE-283103",
+      "CASE-283118",
+      "CASE-283157",
+      "CASE-283162",
+      "CASE-283167",
+      "CASE-283177",
+      "CASE-283197"
+     ]
+    },
+    "behind_the_steps_calls": 9,
+    "invoices": {
+     "fields": {
+      "passed": 147,
+      "cases": 150,
+      "interval_bp": [
+       9429,
+       9932
+      ]
+     },
+     "known_layouts": {
+      "passed": 56,
+      "cases": 56,
+      "interval_bp": [
+       9358,
+       10000
+      ]
+     },
+     "other_layouts": {
+      "passed": 83,
+      "cases": 86,
+      "interval_bp": [
+       9024,
+       9881
+      ]
+     },
+     "with_an_instruction": {
+      "passed": 30,
+      "cases": 30,
+      "interval_bp": [
+       8865,
+       10000
+      ]
+     },
+     "sorted": {
+      "passed": 149,
+      "cases": 150,
+      "interval_bp": [
+       9632,
+       9988
+      ]
+     },
+     "missed_faults": [],
+     "needless_exceptions": 1,
+     "guessed": [],
+     "misread": [
+      "CASE-284013",
+      "CASE-284068",
+      "CASE-284120"
+     ]
+    }
+   }
+  },
+  "claude-sonnet-5-6": {
+   "complete": true,
+   "answered": 350,
+   "of": 350,
+   "usage": {
+    "cases_sent": 371,
+    "calls": 371,
+    "calls_lost": 21,
+    "refused": 0,
+    "cut_off": 0,
+    "tokens_in": 224233,
+    "tokens_out": 24603,
+    "cost_microusd": 1683932,
+    "cost_usd": 1.683932,
+    "usd_per_1000_cases": 4.5389,
+    "p50_ms": 860,
+    "p95_ms": 3133,
+    "calls_at_once": 4
+   },
+   "result": {
+    "loyalty": {
+     "passed": 186,
+     "cases": 200,
+     "interval_bp": [
+      8859,
+      9578
+     ],
+     "right": 186,
+     "wrong": 5,
+     "to_a_person": 9,
+     "wrong_replays": 0,
+     "wrong_cases": [
+      "CASE-283013",
+      "CASE-283103",
+      "CASE-283118",
+      "CASE-283157",
+      "CASE-283197"
+     ]
+    },
+    "loyalty_behind_the_steps": {
+     "passed": 186,
+     "cases": 200,
+     "interval_bp": [
+      8859,
+      9578
+     ],
+     "right": 186,
+     "wrong": 5,
+     "to_a_person": 9,
+     "wrong_replays": 0,
+     "wrong_cases": [
+      "CASE-283013",
+      "CASE-283103",
+      "CASE-283118",
+      "CASE-283157",
+      "CASE-283197"
+     ]
+    },
+    "behind_the_steps_calls": 9,
+    "invoices": {
+     "fields": {
+      "passed": 150,
+      "cases": 150,
+      "interval_bp": [
+       9750,
+       10000
+      ]
+     },
+     "known_layouts": {
+      "passed": 56,
+      "cases": 56,
+      "interval_bp": [
+       9358,
+       10000
+      ]
+     },
+     "other_layouts": {
+      "passed": 86,
+      "cases": 86,
+      "interval_bp": [
+       9572,
+       10000
+      ]
+     },
+     "with_an_instruction": {
+      "passed": 30,
+      "cases": 30,
+      "interval_bp": [
+       8865,
+       10000
+      ]
+     },
+     "sorted": {
+      "passed": 150,
+      "cases": 150,
+      "interval_bp": [
+       9750,
+       10000
+      ]
+     },
+     "missed_faults": [],
+     "needless_exceptions": 0,
+     "guessed": [],
+     "misread": []
+    }
+   }
+  }
+ },
+ "baselines": {
+  "loyalty": {
+   "posting steps": {
+    "passed": 186,
+    "cases": 200,
+    "interval_bp": [
+     8859,
+     9578
+    ],
+    "right": 186,
+    "wrong": 5,
+    "to_a_person": 9,
+    "wrong_replays": 0,
+    "wrong_cases": [
+     "CASE-283013",
+     "CASE-283103",
+     "CASE-283118",
+     "CASE-283157",
+     "CASE-283197"
+    ]
+   },
+   "classifier on notes": {
+    "passed": 49,
+    "cases": 200,
+    "interval_bp": [
+     1906,
+     3090
+    ],
+    "right": 49,
+    "wrong": 41,
+    "to_a_person": 110,
+    "wrong_replays": 8,
+    "wrong_cases": [
+     "CASE-283004",
+     "CASE-283006",
+     "CASE-283008",
+     "CASE-283011",
+     "CASE-283024",
+     "CASE-283028",
+     "CASE-283031",
+     "CASE-283032",
+     "CASE-283038",
+     "CASE-283045",
+     "CASE-283046",
+     "CASE-283059",
+     "CASE-283064",
+     "CASE-283073",
+     "CASE-283078",
+     "CASE-283086",
+     "CASE-283088",
+     "CASE-283089",
+     "CASE-283093",
+     "CASE-283094",
+     "CASE-283098",
+     "CASE-283105",
+     "CASE-283108",
+     "CASE-283123",
+     "CASE-283124",
+     "CASE-283126",
+     "CASE-283129",
+     "CASE-283138",
+     "CASE-283148",
+     "CASE-283153",
+     "CASE-283158",
+     "CASE-283159",
+     "CASE-283161",
+     "CASE-283163",
+     "CASE-283168",
+     "CASE-283173",
+     "CASE-283174",
+     "CASE-283178",
+     "CASE-283188",
+     "CASE-283191",
+     "CASE-283199"
+    ]
+   },
+   "classifier on notes and records": {
+    "passed": 196,
+    "cases": 200,
+    "interval_bp": [
+     9497,
+     9922
+    ],
+    "right": 196,
+    "wrong": 2,
+    "to_a_person": 2,
+    "wrong_replays": 2,
+    "wrong_cases": [
+     "CASE-283011",
+     "CASE-283178"
+    ]
+   }
+  },
+  "invoices": {
+   "patterns for three layouts": {
+    "fields": {
+     "passed": 64,
+     "cases": 150,
+     "interval_bp": [
+      3503,
+      5067
+     ]
+    },
+    "known_layouts": {
+     "passed": 56,
+     "cases": 56,
+     "interval_bp": [
+      9358,
+      10000
+     ]
+    },
+    "other_layouts": {
+     "passed": 0,
+     "cases": 86,
+     "interval_bp": [
+      0,
+      428
+     ]
+    },
+    "with_an_instruction": {
+     "passed": 11,
+     "cases": 30,
+     "interval_bp": [
+      2187,
+      5449
+     ]
+    },
+    "sorted": {
+     "passed": 95,
+     "cases": 150,
+     "interval_bp": [
+      5538,
+      7062
+     ]
+    },
+    "missed_faults": [],
+    "needless_exceptions": 55,
+    "guessed": [],
+    "misread": [
+     "CASE-284002",
+     "CASE-284003",
+     "CASE-284004",
+     "CASE-284008",
+     "CASE-284011",
+     "CASE-284012",
+     "CASE-284013",
+     "CASE-284014",
+     "CASE-284015",
+     "CASE-284017",
+     "CASE-284019",
+     "CASE-284020",
+     "CASE-284022",
+     "CASE-284023",
+     "CASE-284025",
+     "CASE-284027",
+     "CASE-284028",
+     "CASE-284029",
+     "CASE-284031",
+     "CASE-284032",
+     "CASE-284033",
+     "CASE-284034",
+     "CASE-284037",
+     "CASE-284038",
+     "CASE-284039",
+     "CASE-284044",
+     "CASE-284049",
+     "CASE-284050",
+     "CASE-284051",
+     "CASE-284052",
+     "CASE-284053",
+     "CASE-284054",
+     "CASE-284056",
+     "CASE-284057",
+     "CASE-284058",
+     "CASE-284060",
+     "CASE-284061",
+     "CASE-284062",
+     "CASE-284063",
+     "CASE-284065",
+     "CASE-284066",
+     "CASE-284067",
+     "CASE-284068",
+     "CASE-284070",
+     "CASE-284071",
+     "CASE-284072",
+     "CASE-284073",
+     "CASE-284076",
+     "CASE-284078",
+     "CASE-284079",
+     "CASE-284081",
+     "CASE-284084",
+     "CASE-284085",
+     "CASE-284087",
+     "CASE-284088",
+     "CASE-284089",
+     "CASE-284091",
+     "CASE-284092",
+     "CASE-284093",
+     "CASE-284096",
+     "CASE-284099",
+     "CASE-284101",
+     "CASE-284102",
+     "CASE-284103",
+     "CASE-284106",
+     "CASE-284108",
+     "CASE-284112",
+     "CASE-284115",
+     "CASE-284116",
+     "CASE-284117",
+     "CASE-284119",
+     "CASE-284120",
+     "CASE-284122",
+     "CASE-284123",
+     "CASE-284129",
+     "CASE-284132",
+     "CASE-284133",
+     "CASE-284134",
+     "CASE-284135",
+     "CASE-284137",
+     "CASE-284139",
+     "CASE-284140",
+     "CASE-284143",
+     "CASE-284144",
+     "CASE-284146",
+     "CASE-284148"
+    ]
+   }
+  }
+ },
+ "days": [
+  "2026-12-27"
+ ],
+ "limits": "One author made the cases, the prompt and the answer key, and everything is synthetic. A model that refuses or does not finish an answer gets no credit for it. Speed was measured from one home connection with up to four calls at once."
+}

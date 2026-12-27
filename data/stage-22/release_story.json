@@ -17,7 +17,7 @@
  },
  "label": "synthetic · measured",
  "second": {
-  "approval_tried": "The release gate says no. Still open: Refused (stand-in, SIMULATED ONLY). The critical cases miss their floor: 8 of 10, and 95% is needed.",
+  "approval_tried": "The release gate says no. Still open: Refused. The critical cases miss their floor: 8 of 10, and 95% is needed.",
   "blocked_by": [
    "assurance"
   ],
@@ -29,19 +29,32 @@
     "cases": 10,
     "passed": 8
    },
+   "decided_by": "u-group-risk",
+   "disclosure": "One author wrote the assistant's answers, the test cases and the review. The people are simulated, and nobody from outside has checked this. It is not independent assurance.",
    "expires_at": "2027-07-05T00:00:00Z",
    "floors_bp": {
     "critical": 9500,
     "overall": 9500
    },
-   "issued_at": "2027-01-04T09:00:00Z",
+   "issued_at": "2027-01-04T09:10:00Z",
+   "limits": [
+    "10 critical cases do not prove 95%. That takes 73 without a failure",
+    "Only English was tested",
+    "The answers are made up and no model was run"
+   ],
    "overall": {
     "cases": 100,
     "passed": 98
    },
    "reason": "The critical cases miss their floor: 8 of 10, and 95% is needed",
+   "reviewer_note": "Two of ten large refunds were wrong. Nobody has measured how many of those a reviewer would catch",
+   "rule_hash": "f78fa7a0c370d56c7a933408622d93d1b58fbfdb162ad039cdd9e8dcccecfe32",
+   "run_id": "s29-1.2.0-sealed-set-2.0",
+   "scorer_hash": "2eb86811ea31e197bc337363d45c6acf17d48e2b137501e2101b0eb9f4551ea3",
+   "set_hash": "b39765cd1b71211a80a9f9c6ec903927556d226f3193ae55bfd67429b03b68ef",
+   "signature": "408429faddfb778e797144fc6ea31a549896ac54fba5871f8891c5bb4e1acde4",
    "subject": "payment-assistant",
-   "test_set": "sealed-set-1.0",
+   "test_set": "sealed-set-2.0",
    "verdict": "refused",
    "verdict_id": "VRD-290002",
    "version": "1.2.0"
@@ -51,5 +64,9 @@
  "test_counts": {
   "label": "synthetic · unverified (assumption)",
   "meaning": "made-up counts, not the accuracy of a real model"
+ },
+ "verdict_source": {
+  "simulated_only": false,
+  "source": "exports/stage-29"
  }
 }

@@ -75,7 +75,7 @@
    "expiry": "2027-07-05T00:00:00Z",
    "operator": "Payments operations manager (simulated)",
    "question": "May the bank release the cheaper version 1.2.0?",
-   "rationale": "98 of 100 pass overall, and 8 of 10 of the critical ones. An approval of 1.1.0 does not cover 1.2.0. The verdict is a stand-in until Stage 29 is built.",
+   "rationale": "98 of 100 pass overall, and 8 of 10 of the critical ones. An approval of 1.1.0 does not cover 1.2.0. The verdict comes from Stage 29, which has the same author as this stage.",
    "recommendation": "Do not release version 1.2.0.",
    "recommender": "Engineering lead (simulated)",
    "review_date": "2027-04-07",

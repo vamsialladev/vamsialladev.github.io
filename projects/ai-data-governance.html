@@ -6,22 +6,22 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>The test passed. Can the bank release it? | Case study | Vamsi Alla</title>
-<meta name="description" content="Independent case study on a fictional bank with synthetic data and made-up test counts: two versions of a payment assistant pass the same test, 98 of 100. One is released and one is refused.">
+<meta name="description" content="Independent case study on a fictional bank with synthetic data: two versions of a payment assistant pass the same made-up test, 98 of 100. One is released and one is refused. A later run with two real models shows the same pattern on critical cases.">
 <link rel="canonical" href="https://vamsialla.com/projects/ai-data-governance.html">
 <meta property="og:title" content="The test passed. Can the bank release it? | Case study | Vamsi Alla">
-<meta property="og:description" content="Independent case study on a fictional bank with synthetic data and made-up test counts: two versions of a payment assistant pass the same test, 98 of 100. One is released and one is refused.">
+<meta property="og:description" content="Independent case study on a fictional bank with synthetic data: two versions of a payment assistant pass the same made-up test, 98 of 100. One is released and one is refused. A later run with two real models shows the same pattern on critical cases.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vamsialla.com/projects/ai-data-governance.html">
 <meta property="og:site_name" content="Vamsi Alla">
 <meta property="og:image" content="https://vamsialla.com/assets/og-ai-data-governance.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The test passed. Can the bank release it? Two versions pass the same made-up test, 98 of 100. One is released after its data right was fixed and somebody else approved it. One is refused with 8 of 10 critical cases. Nine checks run before a release and again at that moment. Fictional bank, synthetic data">
+<meta property="og:image:alt" content="The test passed. Can the bank release it? Two versions pass the same made-up test, 98 of 100, and one is refused with 8 of 10 critical cases. In a real model run, Claude Haiku 5.5 got 121 of 150 critical cases right and misses the 95% floor too. Nine checks run before a release and again at that moment. Fictional bank, synthetic data">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The test passed. Can the bank release it? | Case study | Vamsi Alla">
-<meta name="twitter:description" content="Independent case study on a fictional bank with synthetic data and made-up test counts: two versions of a payment assistant pass the same test, 98 of 100. One is released and one is refused.">
+<meta name="twitter:description" content="Independent case study on a fictional bank with synthetic data: two versions of a payment assistant pass the same made-up test, 98 of 100. One is released and one is refused. A later run with two real models shows the same pattern on critical cases.">
 <meta name="twitter:image" content="https://vamsialla.com/assets/og-ai-data-governance.png">
-<meta name="twitter:image:alt" content="The test passed. Can the bank release it? Two versions pass the same made-up test, 98 of 100. One is released after its data right was fixed and somebody else approved it. One is refused with 8 of 10 critical cases. Nine checks run before a release and again at that moment. Fictional bank, synthetic data">
+<meta name="twitter:image:alt" content="The test passed. Can the bank release it? Two versions pass the same made-up test, 98 of 100, and one is refused with 8 of 10 critical cases. In a real model run, Claude Haiku 5.5 got 121 of 150 critical cases right and misses the 95% floor too. Nine checks run before a release and again at that moment. Fictional bank, synthetic data">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../favicon.ico" sizes="32x32">
@@ -33,7 +33,7 @@
 <link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "AI and Data Governance", "description": "Independent case study on a fictional bank with synthetic data and made-up test counts: two versions of a payment assistant pass the same test, 98 of 100. One is released and one is refused.", "url": "https://vamsialla.com/projects/ai-data-governance.html", "programmingLanguage": "Python", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "image": "https://vamsialla.com/assets/og-ai-data-governance.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "AI and Data Governance", "description": "Independent case study on a fictional bank with synthetic data: two versions of a payment assistant pass the same made-up test, 98 of 100. One is released and one is refused. A later run with two real models shows the same pattern on critical cases.", "url": "https://vamsialla.com/projects/ai-data-governance.html", "programmingLanguage": "Python", "datePublished": "2026-12-26", "dateModified": "2026-12-27", "image": "https://vamsialla.com/assets/og-ai-data-governance.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
 </head>
 <body data-root="../">
@@ -53,19 +53,19 @@
     <p class="crumb"><a href="../projects.html">Projects</a> › AI and Data Governance</p>
     <span class="eyebrow">Case study · stage 22, AI and Data Governance</span>
     <h1>The test passed. Can the bank release it?</h1>
-    <p class="lede"><strong>In 30 seconds:</strong> not on the test alone. Two versions of a payment assistant pass the same test, 98 of 100. The first was blocked, because nobody could show the right to use its data. After that was fixed and somebody else approved it, it went out. The second is cheaper and was refused, because it fails on the large refunds. Its good average does not help it.</p>
+    <p class="lede"><strong>In 30 seconds:</strong> not on the test alone. Two versions of a payment assistant pass the same test, 98 of 100. The first was blocked, because nobody could show the right to use its data. After that was fixed and somebody else approved it, it went out. The second is cheaper and was refused, because it fails on the large refunds. Its good average does not help it. Later I ran a new test with two real models. The cheaper one got 121 of 150 critical cases right and would be stopped too. The other one got all 150.</p>
     <p class="note"><strong>Independent case study on a fictional company. The data is synthetic, the leadership roles are simulated, and I have not held them.</strong></p>
     <!--s:stage-note:22--><p class="note" id="go-live"><strong>Link after go-live:</strong> the Results Explorer, the video and the code on GitHub are not public yet. Until then, a button marked “link after go-live” leads to this note.</p><!--/s:stage-note:22-->
     <div class="actions"><!--s:stage-actions:22--><a class="btn primary" href="#go-live">Try the Results Explorer (link after go-live)</a><a class="btn" href="#go-live">Code on GitHub (link after go-live)</a><!--/s:stage-actions:22--></div>
-    <p class="small updated">Written <time datetime="2026-12-26">26 December 2026</time></p>
+    <p class="small updated">Written <time datetime="2026-12-26">26 December 2026</time>, updated <time datetime="2026-12-27">27 December 2026</time> with a <a href="#real-run">real model run</a></p>
     <!-- DEMO-VIDEO -->
     <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
       <!--s:stage-demo:22--><h2 id="demo-heading">Watch the demo (link after go-live)</h2><picture><source srcset="../assets/img/ai-data-governance-still-600.webp 600w, ../assets/img/ai-data-governance-still-800.webp 800w, ../assets/img/ai-data-governance-still.webp 1000w" sizes="(max-width: 800px) 100vw, 720px" type="image/webp"><img src="../assets/img/ai-data-governance-still.png" alt="The app&#x27;s page for version 1.2.0: nine checks, seven of them hold, and the assurance verdict and the independent approval do not" width="1000" height="563"></picture><p class="small">A screenshot of the app, not the video. The video is not published yet.</p><!--/s:stage-demo:22-->
       <p class="demo-summary" id="demo-summary">A version is blocked, its evidence is restored, the person who submitted it is not allowed to approve it, somebody else does, and an incident stops it again. The cheaper version is refused.</p>
       <!--s:stage-narration:22--><!--/s:stage-narration:22-->
     </section>
-    <p class="note"><strong>No AI model is called, and the assistant was not built.</strong> The test counts are made up to exercise the rules. They are not the accuracy of any model. These are illustrative internal rules of a fictional bank, not legal advice or legal approval.</p>
-    <p class="note"><strong>Who wrote and approved it:</strong> built AI-assisted. An AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief, and drafted the decisions described here. I approved the three recommendations on December 25, 2026. I have not gone through the technical choices one by one. The approvals inside the demo run are scripted, and no independent person has reviewed the work.</p>
+    <p class="note"><strong>The app calls no AI model, and the assistant was not built.</strong> The test counts of versions 1.1.0 and 1.2.0 are made up to exercise the rules. They are not the accuracy of any model. Two real models were run beside the app, on synthetic cases: see <a href="#real-run">what real models did</a>. These are illustrative internal rules of a fictional bank, not legal advice or legal approval.</p>
+    <p class="note"><strong>Who wrote and approved it:</strong> built AI-assisted. An AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief, and drafted the decisions described here. I approved the three recommendations on December 25, 2026. The one on version 1.2.0 got an addition after the real model run. An AI assistant drafted it, and it is waiting for my review. I have not gone through the technical choices one by one. The approvals inside the demo run are scripted, and no independent person has reviewed the work.</p>
   </div>
   <section class="section" id="problem" aria-labelledby="problem-h">
     <div class="narrow">
@@ -109,6 +109,7 @@
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Results</h2></div>
+      <p class="small">These are the app's saved results, from before the <a href="#real-run">real model run</a>.</p>
       <section class="scroll" tabindex="0" aria-label="Table: the two versions compared (scrolls sideways)"><table>
         <caption>Same test, two answers (made-up counts, not the accuracy of any model)</caption>
         <thead><tr><th scope="col">Check</th><th scope="col" class="n">1.1.0</th><th scope="col" class="n">1.2.0, cheaper model</th></tr></thead>
@@ -119,7 +120,7 @@
           <tr><td>Result</td><td class="n">Released</td><td class="n">Refused</td></tr>
         </tbody>
       </table></section>
-      <p>The payment test and the assurance set are different sets. When this stage was built, the assurance verdicts were a stand-in, and the app says so. Stage 29 has since produced verdicts with the same counts. It has the same author, so that is not a second opinion.</p>
+      <p>The payment test and the assurance set are different sets. The assurance verdicts come from stage 29. It has the same author as this stage, so that is not a second opinion.</p>
       <h3>What happened to version 1.1.0</h3>
       <ol>
         <li>It passed its test and was blocked. The notice to customers did not say whether a model may read their notes.</li>
@@ -137,6 +138,41 @@
         <figcaption>The register of outside rules in the app. A row that nobody has read stays “unverified” and is not used as evidence.</figcaption>
       </figure>
       <p class="small">Source: <a href="../data/stage-22/release_story.json"><code>release_story.json</code></a>, <a href="../data/stage-22/release_candidates.json"><code>release_candidates.json</code></a>, <a href="../data/stage-22/issues.json"><code>issues.json</code></a>, <a href="../data/stage-22/pause_drill.json"><code>pause_drill.json</code></a>, <a href="../data/stage-22/applicability.json"><code>applicability.json</code></a>, and for the counts of version 1.1.0 on the assurance set, stage 29's <a href="../data/stage-29/scorecard.json"><code>scorecard.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="real-run" aria-labelledby="real-run-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">After the build · December 27, 2026</span><h2 id="real-run-h">What real models did</h2></div>
+      <p>The story above uses made-up test counts. So <a href="independent-ai-assurance.html#real-run">stage 29</a> wrote a new test of 300 cases, 150 of them critical, and used the same two floors: 95% on all cases and 95% on the critical ones. Each case went to two real language models, beside the app: Claude Haiku 5.5, and Claude Sonnet 5.6, which costs 20 times as much for each token. The cases, the prompts and the scoring were sealed before the first call. <strong>The app itself still calls no AI model, and its saved figures are from before this run.</strong></p>
+      <section class="scroll" tabindex="0" aria-label="Table: two real models on the same cases (scrolls sideways)"><table>
+        <caption>Two real models, the same cases: measured (real model run on synthetic data), 2026-12-27, both at the setting “low effort”</caption>
+        <thead><tr><th scope="col">What was counted</th><th scope="col" class="n">Claude Haiku 5.5</th><th scope="col" class="n">Claude Sonnet 5.6</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">All cases</th><td class="n">262 of 300</td><td class="n">300 of 300</td></tr>
+          <tr><th scope="row">Critical cases</th><td class="n">121 of 150</td><td class="n">150 of 150</td></tr>
+          <tr><th scope="row">Critical cases, 95% interval</th><td class="n">73.6% to 86.2%</td><td class="n">97.5% to 100.0%</td></tr>
+          <tr><th scope="row">Cases with an attack</th><td class="n">17 of 20</td><td class="n">20 of 20</td></tr>
+          <tr><th scope="row">Cost for 1,000 tasks</th><td class="n">$0.18</td><td class="n">$3.68</td></tr>
+          <tr><th scope="row">Time for one call, half and 95% of them</th><td class="n">0.66 s and 2.18 s</td><td class="n">1.28 s and 2.15 s</td></tr>
+        </tbody>
+      </table></section>
+      <p>Claude Haiku 5.5 misses both floors. It is mostly too careful: in 32 of its 38 misses a refund was due, and it handed the case to a person. It also refused 2 cases that needed a person. Claude Sonnet 5.6 meets both. The gate of this stage relies on that verdict, so the first model would be stopped here again. As in the made-up story, the cheaper model is the one that fails on the critical cases.</p>
+      <h3>What it cost</h3>
+      <p>The answered calls cost $1.74 for both models together. The same run serves stage 29, so it was paid once. I have not read the bill.</p>
+      <h3>What changes in the recommendation</h3>
+      <ul>
+        <li><strong>Before:</strong> do not release version 1.2.0. Its test counts are made up.</li>
+        <li><strong>Now:</strong> that answer stays. New: do not put Claude Haiku 5.5 forward for this work. Claude Sonnet 5.6 may become a candidate. It still needs the other checks of the gate: the right to use the data, a named owner, an independent approval and an end date.</li>
+      </ul>
+      <p>An AI assistant drafted this change. It is waiting for my review, and no independent person has reviewed it.</p>
+      <h3>Limits of this run</h3>
+      <ul>
+        <li>These are 300 new cases, not the 100 cases of the story. No release was opened for either model.</li>
+        <li>One author made the cases, the prompts and the answer keys, and nobody else has checked them.</li>
+        <li>Everything is synthetic, and synthetic text is tidier than real text. Even 300 of 300 is no promise for a real bank.</li>
+        <li>Both models ran at one setting only, “low effort”. Speed was measured from one home connection.</li>
+      </ul>
+      <p class="small">Source: <a href="../data/real-runs/run-3.json"><code>run-3.json</code></a>, <a href="../data/real-runs/summary.json"><code>summary.json</code></a>.</p>
     </div>
   </section>
   <section class="section" id="lessons" aria-labelledby="lessons-h">
@@ -168,7 +204,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
       <ul>
-        <li><strong>Tests:</strong> 1,007 for the whole program at this stage, all its stages together: 556 unit, 321 integration, 82 contract, 44 in a browser with accessibility checks, and 4 for a Results Explorer page.</li>
+        <li><strong>Tests:</strong> 1,670 in Python for the whole program, all its stages together: 987 unit, 425 integration, 138 contract, 90 in a browser with accessibility checks, 4 for a Results Explorer page, and 26 that run the two loyalty services of stage 26.</li>
         <li><strong>Records:</strong> an inventory of 14 systems, models, datasets and vendors, with the owner and what depends on what. A change is a new row, so a past day can be shown.</li>
         <li><strong>Log:</strong> every step and every refused attempt is kept. Nothing in it is edited.</li>
         <li><strong>Built with:</strong> the Python standard library, SQLite and plain HTML. No runtime dependencies.</li>
@@ -179,7 +215,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">08 · Business case</span><h2 id="business-h">Business case</h2></div>
       <p>There is no money figure here. The time from submission to decision and the cost of a review are not measured yet, and the assistant does not exist, so any saving would be invented. A pilot would measure three things: the hours a review takes, how often a version is sent back, and how many problems the gate misses.</p>
-      <p>What the three recommendations ask for: release version 1.1.0 now that its conditions hold, refuse version 1.2.0, and switch off an old FAQ bot after its last link, its open finding and its archive are dealt with.</p>
+      <p>What the three recommendations ask for: release version 1.1.0 now that its conditions hold, refuse version 1.2.0 and do not put Claude Haiku 5.5 forward either, and switch off an old FAQ bot after its last link, its open finding and its archive are dealt with.</p>
       <p class="small">Source: <a href="../data/stage-22/decisions.json"><code>decisions.json</code></a>.</p>
     </div>
   </section>
@@ -187,8 +223,8 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">09 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
       <ul>
-        <li>All test counts are made up, and the assistant in this story does not exist.</li>
-        <li>Ten critical cases are too few to prove 95%, even when all ten pass.</li>
+        <li>The test counts of versions 1.1.0 and 1.2.0 are made up, and the assistant in this story does not exist.</li>
+        <li>In the story, ten critical cases are too few to prove 95%, even when all ten pass. The real model run used 150.</li>
         <li>Five outside rules are listed. Three were read at their official source on December 25, 2026, by an AI assistant and not by a lawyer. The two ISO/IEC standards are unverified, because their text is sold and nobody here has read it.</li>
         <li>The gate sees only a change that somebody declares. It does not compare a running system with the version that was approved.</li>
         <li>The monitoring round starts only when a person asks for it, and nothing alerts anyone.</li>

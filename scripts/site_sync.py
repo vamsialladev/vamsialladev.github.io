@@ -187,7 +187,8 @@ def is_live_link(label: str) -> bool:
 # run this script, and the card, the page and "links" in data/projects.json change together. The explorer also decides
 # the last sentence of "delivers": RUNS_SOON or RUNS_LIVE. The order and the words are those of the Stage 25 card.
 SOON = "link after go-live"
-RUNS_LIVE = "The app itself runs locally; a read-only Results Explorer shows the saved results."
+RUNS_LIVE = "The app itself runs locally; a read-only Results Explorer shows the saved results, " \
+            "with a source for every headline figure."
 RUNS_SOON = "The app itself runs locally; a read-only Results Explorer with the saved results is not public yet."
 
 
