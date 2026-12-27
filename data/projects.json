@@ -792,19 +792,19 @@
     {
       "stage": 30,
       "name": "Executive Office (simulated)",
-      "status": "Next",
+      "status": "Live demo",
       "summary": "One simulated board page for the whole program. Each total opens down to its records, and the gaps are on the page. None of these roles is part of anybody's employment history.",
-      "delivers": "One board page for a fictional company, with the working app behind it: what to fund, pause or retire after a budget cut and a price rise. The cut alone adds $8,349,000 this year and takes $10,352,062 off the five-year value (projected, on made-up figures). All 16 totals match their records, and all 13 role views show the same 21 gaps (measured). None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated. The app moves no money and sends no messages. No AI model is called. Synthetic data. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
+      "delivers": "One board page for a fictional company, with the working app behind it: what to fund, pause or retire after a budget cut and a price rise. The cut alone adds $8,349,000 this year and takes $10,352,062 off the five-year value (projected, on made-up figures). All 16 totals match their records, and all 13 role views show the same 21 gaps (measured). None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated. The app moves no money and sends no messages. No AI model is called. Synthetic data. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
       "targets": {
         "page": "projects/executive-office.html",
-        "explorer": "",
+        "explorer": "https://stage30-executive-office-explorer.streamlit.app/",
         "video": {
           "name": "stage30-executive-office-demo",
-          "length": "",
+          "length": "2:49",
           "still": "executive-office-still",
           "alt": "The app's comparison page, titled One good year is not the whole story. Four cases side by side: the outlook for the year is $83,557,800 with all proposals, $91,906,800 with the cut alone, $91,736,700 after both shocks and $114,000,000 without AI spending. The value over five years falls from $33,313,153 to $0"
         },
-        "github": ""
+        "github": "https://github.com/vamsialladev/stage30-executive-office"
       },
       "links": [
         {
@@ -812,16 +812,16 @@
           "url": "projects/executive-office.html"
         },
         {
-          "label": "Results Explorer (link after go-live)",
-          "url": "projects/executive-office.html#go-live"
+          "label": "Results Explorer (live)",
+          "url": "https://stage30-executive-office-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (link after go-live)",
-          "url": "projects/executive-office.html#go-live"
+          "label": "Watch the demo (2:49, AI-narrated)",
+          "url": "projects/executive-office.html#demo"
         },
         {
-          "label": "GitHub (link after go-live)",
-          "url": "projects/executive-office.html#go-live"
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage30-executive-office"
         }
       ]
     }
