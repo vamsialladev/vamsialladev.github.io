@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "When may a new service take over old loyalty points?", "description": "Independent, simulated migration with synthetic data: all 120 answers matched. Then a planted mistake changed 14 of them, and each service still agreed with its own totals.", "url": "https://vamsialla.com/projects/loyalty-migration.html", "programmingLanguage": ["Java", "Python"], "datePublished": "2026-12-26", "dateModified": "2026-12-26", "image": "https://vamsialla.com/assets/og-loyalty-migration.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "When may a new service take over old loyalty points?", "description": "Independent, simulated migration with synthetic data: all 120 answers matched. Then a planted mistake changed 14 of them, and each service still agreed with its own totals.", "url": "https://vamsialla.com/projects/loyalty-migration.html", "codeRepository": "https://github.com/vamsialladev/stage26-loyalty-migration", "programmingLanguage": ["Java", "Python"], "datePublished": "2026-12-26", "dateModified": "2026-12-26", "image": "https://vamsialla.com/assets/og-loyalty-migration.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -69,8 +69,8 @@
     <p class="meta">Published <time datetime="2026-12-26">December 26, 2026</time> · Last updated <time datetime="2026-12-26">December 26, 2026</time></p>
     <p class="lede"><strong>In 30 seconds:</strong> when both give the same answer for every record. For this simulation, an AI coding assistant wrote an "old" Java 8 service and a new Java 21 service from the same rules, which I had approved. The same 120 records went through both, and all 120 answers matched. Then a rounding mistake was planted on purpose. Each service still agreed with its own totals, but 14 records had two answers. The record-by-record comparison named each one. The recommendation is to move members in two groups, and to approve only the first one, because nobody has shown a yearly saving yet.</p>
     <p class="note">Independent project: a simulated migration with synthetic data. Meridian Global Group, its loyalty program and every member and figure here are fictional. The leadership roles are simulated, not titles I hold. Nothing is deployed. The member directory and the event broker are MOCKS. <strong>The services call no AI model.</strong> Built AI-assisted: an AI coding assistant (Claude Code) wrote both services, the tests and the documents, and worked out the answers to 50 extra records. I approved the plan and the loyalty rules before the build. The 14 design decisions were approved by Vamsi on 2026-12-26. No independent person has reviewed the work.</p>
-    <p class="small">The code is not public yet. Each source line links to a copy of the saved report its numbers come from. In those files, amounts ending in <code>_minor</code> are in cents. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
-    <div class="actions"><a class="btn primary" href="#go-live">Live demo: Results Explorer (link after go-live)</a><a class="btn" href="#demo">Watch the demo</a><a class="btn" href="#go-live">Code on GitHub (link after go-live)</a></div>
+    <p class="small">Each source line links to a copy of the saved report its numbers come from. In those files, amounts ending in <code>_minor</code> are in cents. "Measured" means measured on synthetic data. "Projected" means worked out from assumptions.</p>
+    <div class="actions"><a class="btn primary" href="https://stage26-loyalty-migration-explorer.streamlit.app/" rel="noopener noreferrer">Try the Results Explorer</a><a class="btn" href="#demo">Watch the demo</a><a class="btn" href="https://github.com/vamsialladev/stage26-loyalty-migration" rel="noopener noreferrer">Code on GitHub</a></div>
     <section id="brief" aria-labelledby="brief-h">
       <h2 id="brief-h">Two-minute executive brief</h2>
       <p><strong>Decision asked for:</strong> how should a store chain's loyalty points move from the old service to the new one?</p>
@@ -201,11 +201,10 @@
   </section>
   <section class="section" id="go-live" aria-labelledby="go-live-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">08 · Not public yet</span><h2 id="go-live-h">Link after go-live</h2></div>
-      <p>Two things are made and not published yet. Each button on this page gets its link when they are.</p>
+      <div class="section-head"><span class="eyebrow">08 · Try it</span><h2 id="go-live-h">See the results and the code</h2></div>
       <ul>
-        <li><strong>Live demo, the Results Explorer:</strong> a read-only page with the saved results and a source for every headline figure. It calls no model and needs no key.</li>
-        <li><strong>Code on GitHub:</strong> both services, the release gate, the tests and the saved run.</li>
+        <li><strong><a href="https://stage26-loyalty-migration-explorer.streamlit.app/" rel="noopener noreferrer">Results Explorer</a>:</strong> a read-only page with the saved results and a source for every headline figure. It calls no model and needs no key. Free hosting: if it is asleep, click the wake-up button and give it about 30 seconds.</li>
+        <li><strong><a href="https://github.com/vamsialladev/stage26-loyalty-migration" rel="noopener noreferrer">Code on GitHub</a>:</strong> both services, the release gate, the tests and the saved run.</li>
       </ul>
     </div>
   </section>
