@@ -192,11 +192,10 @@
         <li><strong>One AI model wrote both services</strong> and worked out the 50 extra records, in separate sessions that did not see each other's code. Both writers had the same rules and input files. They also saw the expected totals of the 120 records, but no answer for a single record. The services could still share a mistake.</li>
         <li><strong>170 records and 12 made-up members.</strong> That says nothing about speed or size.</li>
         <li><strong>No claim that AI made this faster.</strong> Nobody did the same work without it, so there is nothing to compare.</li>
-        <li><strong>The libraries of the new service are listed but not scanned</strong> for known flaws yet.</li>
-        <li><strong>One input is a stand-in:</strong> the case of a missing credit comes from a stage that is not finished.</li>
+        <li><strong>The 46 libraries of the new service were scanned once,</strong> on December 26, 2026: no published flaw. The scan did not cover the container images or the Java runtime, and a new flaw can appear any day.</li>
         <li><strong>The old service may not be switched off yet.</strong> The conditions for it are written down, and some are open.</li>
       </ul>
-      <p class="small">Source: <a href="../data/stage-26/remaining_risks.json"><code>remaining_risks.json</code></a>, <a href="../data/stage-26/retirement.json"><code>retirement.json</code></a>.</p>
+      <p class="small">Source: <a href="../data/stage-26/remaining_risks.json"><code>remaining_risks.json</code></a>, <a href="../data/stage-26/retirement.json"><code>retirement.json</code></a>, <a href="../data/stage-26/library_scan.json"><code>library_scan.json</code></a>.</p>
     </div>
   </section>
   <section class="section" id="go-live" aria-labelledby="go-live-h">
@@ -213,8 +212,7 @@
       <div class="section-head"><span class="eyebrow">09 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ol>
         <li>A review by a person who did not build it.</li>
-        <li>A scan of the libraries for known flaws.</li>
-        <li>The real missing-credit case in place of the stand-in.</li>
+        <li>A scan that repeats by itself, and that also covers the container images.</li>
       </ol>
       <p>Earlier in this series: <a href="dispute-agent.html">an agent that works payment disputes</a>. An earlier project with the same idea of comparing old and new answers: <a href="loyalty-safe-ai-caching.html">loyalty-safe AI caching</a>.</p>
     </div>
