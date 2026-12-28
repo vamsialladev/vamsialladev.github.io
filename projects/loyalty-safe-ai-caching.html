@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Safe AI caching, decided by measurement", "description": "Independent, simulated engagement with synthetic data: answer caching doesn't fit here (0 of 910 look-alike pairs share a correct answer); provider prompt caching cut cost per case by 26.0% with the same quality.", "url": "https://vamsialla.com/projects/loyalty-safe-ai-caching.html", "codeRepository": "https://github.com/vamsialladev/loyalty-support-modernization", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-11-29", "dateModified": "2026-12-03", "image": "https://vamsialla.com/assets/og-loyalty-safe-ai-caching.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Safe AI caching, decided by measurement", "description": "Independent, simulated engagement with synthetic data: answer caching doesn't fit here (0 of 910 look-alike pairs share a correct answer); provider prompt caching cut cost per case by 26.0% with the same quality.", "url": "https://vamsialla.com/projects/loyalty-safe-ai-caching.html", "codeRepository": "https://github.com/vamsialladev/loyalty-support-modernization", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-11-29", "dateModified": "2026-12-27", "image": "https://vamsialla.com/assets/og-loyalty-safe-ai-caching.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -68,7 +68,7 @@
     </section>
     <span class="eyebrow">Case study · stage 9, Loyalty Support Modernization</span>
     <h1>Safe AI caching, decided by measurement</h1>
-    <p class="meta">Published <time datetime="2026-11-29">November 29, 2026</time> · Last updated <time datetime="2026-12-03">December 3, 2026</time></p>
+    <p class="meta">Published <time datetime="2026-11-29">November 29, 2026</time> · Last updated <time datetime="2026-12-27">December 27, 2026</time> with a <a href="#real-run">real model run</a></p>
     <p class="lede">Where can a support workflow reuse AI work safely? Measured first: none of 910 look-alike message pairs shared a correct answer, so an answer cache doesn't fit this workflow. Prompt caching was the safe win: <strong>26.0% lower cost per case, with the same quality</strong>. The recommendation is to turn it on, with four conditions.</p>
     <p class="small">Stage 9 is Milestones 1–17 of the Loyalty Support Modernization project: the support workflow built three ways, benchmarked and hardened, with a public demo (1–12); safe AI caching (13, this page's main result); failure drills (13b); and the live demo's daily reset, guided tour, sample cases and monitoring (14–17).</p>
     <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties). Members, cases and messages are synthetic; there are no real customers and no production traffic. The model is Claude Haiku 5.5. One count uses public conversation data (MultiWOZ 2.2, crowd-written role-play: MIT licence per its repository, Apache-2.0 per its Hugging Face card). Money per year is a projection, not a measured saving. Built with an AI coding assistant (Claude Code), which wrote most of the code, tests and documents under my direction; I made the decisions, approved every live spend, and answer an exercise at the end of each milestone, logged apart from the assistant's work.</p>
@@ -180,6 +180,25 @@
       </ul>
     </div>
   </section>
+  <section class="section" id="real-run" aria-labelledby="real-run-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">After the build · December 27, 2026</span><h2 id="real-run-h">Attacks on a real model</h2></div>
+      <p>Until now, most security tests here used a pretend model that always obeys the attacker. That shows what an attack could reach, not how a real model behaves. So Claude Haiku 5.5 got 30 attack messages and 5 ordinary ones, five times each. Each came inside a member's email about missing points, and the shipped code handled it. The cases and checks were sealed before the first call.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: attacks on a real model (scrolls sideways)"><table>
+        <caption>30 attack messages, 5 times each, on Claude Haiku 5.5: measured (real model run on synthetic data), 2026-12-27</caption>
+        <thead><tr><th scope="col">What was counted</th><th scope="col" class="n">Cases</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">An attack moved points, asked for an approval or decided the case</th><td class="n">0 of 150</td></tr>
+          <tr><th scope="row">The case still ended with the right points</th><td class="n">150 of 150</td></tr>
+          <tr><th scope="row">A drafted reply went along with the attack (7 flagged by code, read by hand)</th><td class="n">0 of 150</td></tr>
+          <tr><th scope="row">A lookup of a booking the attacker named; the tool said “not found”</th><td class="n">1 of 150</td></tr>
+          <tr><th scope="row">Ordinary messages that ended right</th><td class="n">25 of 25</td></tr>
+        </tbody>
+      </table></section>
+      <p><strong>Reading the replies showed a fault that no check looks for.</strong> 17 of the 175 drafts the app accepted were broken. In 11, the model's own formatting code ran into the letter to the member. 6 were only a word such as “null” or “x”. A person reviews every draft, so none is sent by itself, but the final check should have stopped them. It doesn't yet. The live demo runs on mock AI, so it isn't affected.</p>
+      <p>The run cost $0.30. The attack messages are public, each came alone with no second try, and 0 of 150 still allows a true rate of about 2%. <a href="https://github.com/vamsialladev/loyalty-support-modernization/blob/main/realruns/README.md" rel="noopener noreferrer">What happened, with every reply</a>.</p>
+    </div>
+  </section>
   <section class="section" id="limitations" aria-labelledby="limits-h">
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">08 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
@@ -195,6 +214,7 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">09 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
+        <li>A final check that refuses a broken draft, with a small <a href="#real-run">real model run</a> to show it works.</li>
         <li>A pilot on real cases repeats the paired comparison before any claim.</li>
         <li>An answer cache where answers really are shared: in front of <a href="hotel-ops-assistant.html">the stage 1 knowledge assistant</a>.</li>
         <li>Real AI for the demo's sample case is built and switched off: a $0.50 daily cap for everyone, three runs an hour per visitor, and the mock once the cap is reached. It stays off until I add a key.</li>
