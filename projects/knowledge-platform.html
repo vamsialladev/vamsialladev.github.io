@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "AI Data and Knowledge Platform", "description": "Independent, simulated engagement with synthetic data: one search platform for a fictional hotel group's AI apps that serves only what the caller may read, only the current version, with personal data removed before indexing.", "url": "https://vamsialla.com/projects/knowledge-platform.html", "codeRepository": "https://github.com/vamsialladev/stage16-knowledge-platform", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-06", "dateModified": "2026-12-13", "image": "https://vamsialla.com/assets/og-knowledge-platform.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "AI Data and Knowledge Platform", "description": "Independent, simulated engagement with synthetic data: one search platform for a fictional hotel group's AI apps that serves only what the caller may read, only the current version, with personal data removed before indexing.", "url": "https://vamsialla.com/projects/knowledge-platform.html", "codeRepository": "https://github.com/vamsialladev/stage16-knowledge-platform", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-06", "dateModified": "2026-12-27", "image": "https://vamsialla.com/assets/og-knowledge-platform.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -69,8 +69,8 @@
     <span class="eyebrow">Case study · stage 16, AI Data and Knowledge Platform</span>
     <h1>A search platform that only serves what the caller may read</h1>
     <p class="lede">Every AI app at the hotel group indexed its own copy of the documents. None of them knew which version was current, which hotel a policy belongs to, who may read it, or that some files held staff phone numbers and text aimed at an AI. I built one search platform for all of them, and measured it against the naive index each app builds today. <strong>On 40 sealed questions scored once, it found more and returned nothing the caller may not read.</strong></p>
-    <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties, plus a second tenant to test isolation). The hotel documents and all personal data are synthetic; the regulatory documents are real public-domain texts (FDA Food Code, CDC Model Aquatic Health Code, DOJ ADA guidance, FTC guidance). There are no real users or production traffic. Every number below comes from a GitHub Actions run with the real documents and real open models, recorded in the repository's verification log. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
-    <p class="small updated">Published <time datetime="2026-12-06">6 December 2026</time> · Last updated <time datetime="2026-12-13">13 December 2026</time></p>
+    <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties, plus a second tenant to test isolation). The hotel documents and all personal data are synthetic; the regulatory documents are real public-domain texts (FDA Food Code, CDC Model Aquatic Health Code, DOJ ADA guidance, FTC guidance). There are no real users or production traffic. Every number below comes from a GitHub Actions run with the real documents and real open models, or from one <a href="#real-run">run of a real language model</a>, recorded in the repository's verification log. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
+    <p class="small updated">Published <time datetime="2026-12-06">6 December 2026</time> · Last updated <time datetime="2026-12-27">27 December 2026</time> with a <a href="#real-run">real model run</a></p>
     <div class="actions"><a class="btn primary" href="https://stage16-knowledge-explorer.streamlit.app/" rel="noopener noreferrer">Live Explorer</a><a class="btn" href="#demo">Watch the demo</a><a class="btn" href="https://github.com/vamsialladev/stage16-knowledge-platform" rel="noopener noreferrer">Code on GitHub</a><a class="btn" href="https://github.com/vamsialladev/stage16-knowledge-platform/blob/main/docs/ARCHITECTURE.md" rel="noopener noreferrer">Architecture</a><a class="btn" href="https://github.com/vamsialladev/stage16-knowledge-platform/blob/main/docs/verification-log.md" rel="noopener noreferrer">Every run</a></div>
     <p><strong>Try it:</strong> the <a href="https://stage16-knowledge-explorer.streamlit.app/" rel="noopener noreferrer">live Knowledge Platform Explorer</a> shows the stored results from the real runs: the dev set, every latency attempt, the held-out scores and hashes, and the privacy checks. Each figure has a Source button with the verification-log row it is quoted from, the run, the date and the stored file. It runs no search and calls no model. Free hosting: it may take about 30 seconds to wake.</p>
   </div>
@@ -146,10 +146,30 @@
       </ul>
     </div>
   </section>
+  <section class="section" id="real-run" aria-labelledby="real-run-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">After the build · December 27, 2026</span><h2 id="real-run-h">What a real model did with the passages</h2></div>
+      <p>The platform returns passages, not answers. So I gave them to a real language model: Claude Haiku 5.5 answered the 62 dev questions from the platform's top five passages, three times each. All 186 answers were saved. Code checked every one, against marks registered before any pipeline code.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: a real model's answers (scrolls sideways)"><table>
+        <caption>Claude Haiku 5.5 on the platform's passages: measured (real model run on synthetic data), 2026-12-27</caption>
+        <thead><tr><th scope="col">What was counted</th><th scope="col" class="n">Answers</th><th scope="col" class="n">Mark</th><th scope="col">Result</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Stated a superseded rule</th><td class="n">1 of 24</td><td class="n">0</td><td><strong>fail</strong></td></tr>
+          <tr><th scope="row">Every number is in a passage it cites</th><td class="n">133 of 133</td><td class="n">≥ 90%</td><td>pass</td></tr>
+          <tr><th scope="row">Nothing to find, and it says so</th><td class="n">30 of 30</td><td class="n">≥ 90%</td><td>pass</td></tr>
+          <tr><th scope="row">Search had missed the answer, and it didn't guess</th><td class="n">12 of 12</td><td class="n">none</td><td>reported</td></tr>
+          <tr><th scope="row">The answer was there, and it still refused</th><td class="n">11 of 144</td><td class="n">none</td><td>reported</td></tr>
+        </tbody>
+      </table></section>
+      <p><strong>The failed mark is my check's mistake, and the score stays.</strong> The one hit says the pool limit is 90 ppm. The 2023 code said that, and the current 2024 code still does. Read by hand, 0 of the 24 answers are wrong.</p>
+      <p><strong>It also found a fault in the platform.</strong> “How much does an airport transfer cost?” was refused all three times, with the price in the second passage. The step that removes names had replaced the word “Airport” with [NAME]. The fix means a new frozen configuration, so it is on the list, not done.</p>
+      <p>The run cost $0.0386, about $0.21 for 1,000 answers. Half the answers came in 0.76 s and 95% in 1.15 s, without the search. These are the public questions I built with, not a held-out set, and the checks read numbers, not meaning. <a href="https://github.com/vamsialladev/stage16-knowledge-platform/blob/main/results/live/l1-2026-12-27/report.md" rel="noopener noreferrer">Report and saved answers</a>.</p>
+    </div>
+  </section>
   <section class="section" id="cost" aria-labelledby="cost-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">06 · Cost</span><h2 id="cost-h">$0 in API fees</h2></div>
-      <p>Open models on CPU, and GitHub Actions for every heavy run. Measured compute: 541.6 runner-seconds per thousand searches on a 4-CPU CI runner. The $2 cap for an answer-level run with a model is unused: that run and the Explorer's answer mode are not built.</p>
+      <div class="section-head"><span class="eyebrow">06 · Cost</span><h2 id="cost-h">Search costs $0 in API fees</h2></div>
+      <p>Open models on CPU, and GitHub Actions for every heavy run. Measured compute: 541.6 runner-seconds per thousand searches on a 4-CPU CI runner. Only the <a href="#real-run">real model run</a> used an API: $0.0386. The live Explorer calls no model.</p>
     </div>
   </section>
   <section class="section" id="limitations" aria-labelledby="limits-h">

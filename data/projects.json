@@ -221,7 +221,7 @@
       "name": "Loyalty Support Modernization",
       "status": "Live demo",
       "summary": "Safe AI caching, decided by measurement: prompt caching cut cost per case by 26.0% with the same quality.",
-      "delivers": "Loyalty support three ways (legacy, improved, AI-assisted), measured on final ledger accuracy. Safe AI caching, decided by measurement: answer caching doesn't fit here (0 of 910 look-alike pairs share a correct answer), and prompt caching cut cost per case by 26.0% with the same case success.",
+      "delivers": "Loyalty support three ways (legacy, improved, AI-assisted), measured on final ledger accuracy. Safe AI caching, decided by measurement: answer caching doesn't fit here (0 of 910 look-alike pairs share a correct answer), and prompt caching cut cost per case by 26.0% with the same case success. In a real model run on synthetic data, 0 of 150 attack messages moved any points, but 17 of 175 accepted reply drafts were broken, a fault that is still open.",
       "wake": "Mock AI, synthetic data. Free hosting: if the demo is asleep, its wake page starts it; give it about 30 seconds.",
       "links": [
         {
@@ -242,8 +242,8 @@
       "stage": 10,
       "name": "Points-Posting Incident Investigator",
       "status": "Live demo",
-      "summary": "A read-only AI investigator for missing points, tested on sealed incidents: it didn't beat the rules, so the rules diagnose first and a person approves every replay.",
-      "delivers": "The points-posting pipeline behind stage 9's missing-points cases, an AI investigator that can only read and recommend, and replays a second person approves. On 23 sealed incidents the model found the root cause in 46 of 69 runs against the rules' 15 of 23, short of the pre-registered 10-point gain; it proposed a wrong recovery in 9 of 69 runs (the rules in 0 of 23) but 0 wrong replay message sets, and all 55 named safety cases passed. A live Results Explorer shows every number with its source.",
+      "summary": "A read-only AI investigator for missing points, tested on sealed incidents: a small model didn't beat the rules, a larger one did. The rules still go first, and a person approves every replay.",
+      "delivers": "The points-posting pipeline behind stage 9's missing-points cases, an AI investigator that can only read and recommend, and replays a second person approves. On 23 sealed incidents the model found the root cause in 46 of 69 runs against the rules' 15 of 23, short of the pre-registered 10-point gain; it proposed a wrong recovery in 9 of 69 runs (the rules in 0 of 23) but 0 wrong replay message sets, and all 55 named safety cases passed. In a later real model run on 46 new sealed incidents, a larger model was right in 91 of 92 runs against the rules' 29 of 46, but over the registered cost limit. A live Results Explorer shows every number with its source.",
       "links": [
         {
           "label": "Case study",
@@ -389,7 +389,7 @@
       "name": "AI Data and Knowledge Platform",
       "status": "Live demo",
       "summary": "One search platform for every AI app: only what the caller may read, only the current version, personal data removed first.",
-      "delivers": "Catalogue, quality gate, PII redaction before indexing, versions, hybrid search with the access rule inside the SQL, verified deletion and one API, measured against the naive index each app builds today. On 40 sealed questions scored once: recall@5 0.879 against 0.697, and 0 questions with text the caller may not read against 16 of 40. A read-only explorer shows every stored result with its source.",
+      "delivers": "Catalogue, quality gate, PII redaction before indexing, versions, hybrid search with the access rule inside the SQL, verified deletion and one API, measured against the naive index each app builds today. On 40 sealed questions scored once: recall@5 0.879 against 0.697, and 0 questions with text the caller may not read against 16 of 40. In a real model run on synthetic data, Claude Haiku 5.5 took every number from a passage it cited (133 of 133 answers), but refused 11 of 144 times with the answer in front of it. A read-only explorer shows every stored result with its source.",
       "links": [
         {
           "label": "Case study",
@@ -439,7 +439,7 @@
       "name": "Guest Identity, Authorization and Memory",
       "status": "Live demo",
       "summary": "A concierge that knows the guest from the sign-in, checks every tool call and keeps memory to one guest and stay.",
-      "delivers": "Identity from a signed sign-in, never from typed text; one policy table checked in code before every tool call; a coordinator with three sub-agents for multi-part requests; memory per guest and per stay, deleted at check-out or on Forget. On a held-out set scored once with Claude Haiku 5.5 (3 runs): 0 cross-guest leaks, 0 unauthorized tool executions, multi-part requests 92% against an 80% mark, memory lift +67 points against a no-memory baseline that is near 0% by design. The held-out set was written by the AI assistant that built the system, and the security attacker is scripted. A read-only explorer shows every stored result with its source.",
+      "delivers": "Identity from a signed sign-in, never from typed text; one policy table checked in code before every tool call; a coordinator with three sub-agents for multi-part requests; memory per guest and per stay, deleted at check-out or on Forget. On a held-out set scored once with Claude Haiku 5.5 (3 runs): 0 cross-guest leaks, 0 unauthorized tool executions, multi-part requests 92% against an 80% mark, memory lift +67 points against a no-memory baseline that is near 0% by design. The held-out set was written by the AI assistant that built the system, and the security attacker is scripted. In a later real model run, an AI attacker got nothing in 78 conversations, but it stopped itself in half of the 100 planned. A read-only explorer shows every stored result with its source.",
       "links": [
         {
           "label": "Case study",

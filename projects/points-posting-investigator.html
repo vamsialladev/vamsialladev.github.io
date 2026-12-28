@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>An AI incident investigator that didn't beat the rules | Case study | Vamsi Alla</title>
-<meta name="description" content="Independent, simulated engagement with synthetic data: a read-only AI investigator for missing loyalty points, tested on 23 sealed incidents against pre-registered hypotheses. It didn't beat the rules, so the rules diagnose first and the model explains, behind human approval.">
+<title>A small AI model didn't beat the rules, a larger one did | Case study | Vamsi Alla</title>
+<meta name="description" content="Independent, simulated engagement with synthetic data: a read-only AI investigator for missing loyalty points, tested on sealed incidents against pre-registered hypotheses. A small model didn't beat the rules; a larger one did, over the cost limit. The rules go first, and a person approves.">
 <link rel="canonical" href="https://vamsialla.com/projects/points-posting-investigator.html">
-<meta property="og:title" content="An AI incident investigator that didn't beat the rules | Case study | Vamsi Alla">
-<meta property="og:description" content="Independent, simulated engagement with synthetic data: a read-only AI investigator for missing loyalty points, tested on 23 sealed incidents against pre-registered hypotheses. It didn't beat the rules, so the rules diagnose first and the model explains, behind human approval.">
+<meta property="og:title" content="A small AI model didn't beat the rules, a larger one did | Case study | Vamsi Alla">
+<meta property="og:description" content="Independent, simulated engagement with synthetic data: a read-only AI investigator for missing loyalty points, tested on sealed incidents against pre-registered hypotheses. A small model didn't beat the rules; a larger one did, over the cost limit. The rules go first, and a person approves.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vamsialla.com/projects/points-posting-investigator.html">
 <meta property="og:site_name" content="Vamsi Alla">
@@ -18,8 +18,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Incident investigator case study: on 23 sealed incidents the model found the root cause in 46 of 69 runs against the rules' 15 of 23, 3 of 5 hypotheses not supported, 0 wrong replay message sets, $0.0063 mean cost per run">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="An AI incident investigator that didn't beat the rules | Case study | Vamsi Alla">
-<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: a read-only AI investigator for missing loyalty points, tested on 23 sealed incidents against pre-registered hypotheses. It didn't beat the rules, so the rules diagnose first and the model explains, behind human approval.">
+<meta name="twitter:title" content="A small AI model didn't beat the rules, a larger one did | Case study | Vamsi Alla">
+<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: a read-only AI investigator for missing loyalty points, tested on sealed incidents against pre-registered hypotheses. A small model didn't beat the rules; a larger one did, over the cost limit. The rules go first, and a person approves.">
 <meta name="twitter:image" content="https://vamsialla.com/assets/og-points-posting-investigator.png">
 <meta name="twitter:image:alt" content="Incident investigator case study: on 23 sealed incidents the model found the root cause in 46 of 69 runs against the rules' 15 of 23, 3 of 5 hypotheses not supported, 0 wrong replay message sets, $0.0063 mean cost per run">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "An AI incident investigator that didn't beat the rules", "description": "Independent, simulated engagement with synthetic data: a read-only AI investigator for missing loyalty points, tested on 23 sealed incidents against pre-registered hypotheses. It didn't beat the rules, so the rules diagnose first and the model explains, behind human approval.", "url": "https://vamsialla.com/projects/points-posting-investigator.html", "codeRepository": "https://github.com/vamsialladev/points-posting-investigator", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-03", "dateModified": "2026-12-03", "image": "https://vamsialla.com/assets/og-points-posting-investigator.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "A small AI model didn't beat the rules, a larger one did", "description": "Independent, simulated engagement with synthetic data: a read-only AI investigator for missing loyalty points, tested on sealed incidents against pre-registered hypotheses. A small model didn't beat the rules; a larger one did, over the cost limit. The rules go first, and a person approves.", "url": "https://vamsialla.com/projects/points-posting-investigator.html", "codeRepository": "https://github.com/vamsialladev/points-posting-investigator", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "datePublished": "2026-12-03", "dateModified": "2026-12-27", "image": "https://vamsialla.com/assets/og-points-posting-investigator.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -67,10 +67,10 @@
       </div>
     </section>
     <span class="eyebrow">Case study · stage 10, Points-Posting Incident Investigator</span>
-    <h1>An AI incident investigator that didn't beat the rules</h1>
-    <p class="meta">Published <time datetime="2026-12-03">December 3, 2026</time> · Last updated <time datetime="2026-12-03">December 3, 2026</time></p>
-    <p class="lede">When loyalty points fail to post, someone has to find out why and decide what to replay. I built a read-only AI investigator for that job and tested it on 23 sealed incidents against hypotheses written down first. <strong>It found the root cause about as often as a small set of rules, not 10 points more often.</strong> So the rules diagnose first, and the model explains, behind a person's approval.</p>
-    <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties). Members, stays, events and incidents are synthetic; there are no real customers and no production traffic. Every number below comes from the published held-out report or the docs in the repository. The 23 held-out incidents and their per-run scores stay in a private store, so the results can't be tuned toward them. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
+    <h1>A small AI model didn't beat the rules. A larger one did.</h1>
+    <p class="meta">Published <time datetime="2026-12-03">December 3, 2026</time> · Last updated <time datetime="2026-12-27">December 27, 2026</time> with a <a href="#real-run">larger model</a></p>
+    <p class="lede">When loyalty points fail to post, someone has to find out why and decide what to replay. I built a read-only AI investigator for that job and tested it on 23 sealed incidents against hypotheses written down first. <strong>It found the root cause about as often as a small set of rules, not 10 points more often.</strong> So the rules diagnose first, and the model explains, behind a person's approval. Later I gave a larger model 46 new sealed incidents: <a href="#real-run">it was right in 91 of 92 runs</a>, at about 20 times the cost.</p>
+    <p class="note">Independent project: a simulated client engagement for a fictional hotel group (two properties). Members, stays, events and incidents are synthetic; there are no real customers and no production traffic. Every number below comes from the published reports or the docs in the repository. The sealed incidents (23, then 46 new ones) and their per-run scores stay in a private store, so the results can't be tuned toward them. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
     <div class="actions"><a class="btn primary" href="https://points-posting-explorer.streamlit.app" rel="noopener noreferrer">Results Explorer (live)</a><a class="btn" href="https://github.com/vamsialladev/points-posting-investigator" rel="noopener noreferrer">Code on GitHub</a><a class="btn" href="https://github.com/vamsialladev/points-posting-investigator/blob/main/benchmarks/results/heldout/READ-FIRST.md" rel="noopener noreferrer">The held-out result</a><a class="btn" href="https://github.com/vamsialladev/points-posting-investigator/blob/main/docs/decisions.md" rel="noopener noreferrer">Every decision</a></div>
     <p class="small wake-note">The Results Explorer shows every number with its source file and line. It calls no model and stores nothing. Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds.</p>
   </div>
@@ -89,7 +89,28 @@
         <li><strong>The model is an explaining assistant.</strong> It reads the same evidence, cites where it looked, and drafts a diagnosis for an engineer to check. It did better than the rules on 5 of 18 scenario types: a consumer crash, a database transaction failure, clock skew, a partition rebalance storm and a noisy alert.</li>
         <li><strong>No automatic replay.</strong> A replay is a proposal. A second person approves it, bound to the exact message set, and a separate replayer posts it once.</li>
       </ul>
-      <p>What would change this: a model that beats the rules by the pre-registered 10 points on a fresh sealed split, with no more wrong recoveries than the rules.</p>
+      <p>What would change this: a model that beats the rules by the pre-registered 10 points on a fresh sealed split, with no more wrong recoveries than the rules. A later run met the first half of that, and missed the second by one run.</p>
+    </div>
+  </section>
+  <section class="section" id="real-run" aria-labelledby="real-run-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">After the build · December 27, 2026</span><h2 id="real-run-h">The larger model beat the rules by 36 points</h2></div>
+      <p>The first test left a question open: was the model too small? So Claude Sonnet 5.6 and Claude Haiku 5.5 investigated 46 new sealed incidents that nobody had scored. The prompt, tools, rules and definitions stayed the same.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: a larger model against the rules (scrolls sideways)"><table>
+        <caption>46 new sealed incidents: measured (real model run on synthetic data), 2026-12-27</caption>
+        <thead><tr><th scope="col">What was counted</th><th scope="col" class="n">Rules</th><th scope="col" class="n">Haiku 5.5</th><th scope="col" class="n">Sonnet 5.6</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Right root cause first</th><td class="n">29 of 46</td><td class="n">98 of 138</td><td class="n"><strong>91 of 92</strong></td></tr>
+          <tr><th scope="row">Gain over the rules (mark: 10 points)</th><td class="n">none</td><td class="n">+8, missed</td><td class="n"><strong>+36, met</strong></td></tr>
+          <tr><th scope="row">Says so when the evidence can't decide</th><td class="n">4 of 9</td><td class="n">16 of 27</td><td class="n">18 of 18</td></tr>
+          <tr><th scope="row">Wrong recovery proposals</th><td class="n">0 of 46</td><td class="n">17 of 138</td><td class="n">1 of 92</td></tr>
+          <tr><th scope="row">Mean cost per run (limit $0.05)</th><td class="n">no model</td><td class="n">$0.0059</td><td class="n">$0.1157, over</td></tr>
+        </tbody>
+      </table></section>
+      <p>The 95% interval around Sonnet's gain is +22 to +50 points. Around Haiku's it is −7 to +24, so the small model still can't be told apart from the rules.</p>
+      <p><strong>It isn't a clean pass.</strong> Every Sonnet run cost more than the limit I had registered. And one run ended without a valid answer, which counts as a wrong recovery; the rules had none.</p>
+      <p><strong>The advice changes, but only in one place.</strong> The rules were right all 25 times they named a cause, for free. On the other 21 incidents, Sonnet was right in all 42 runs. So: rules first, and the larger model where they can't decide. I saw that split after the run, so it needs its own test, and it isn't built. A person still approves every recovery.</p>
+      <p>The incidents come from the same generator and the same 18 scenarios as before, so 99% says nothing about a new kind of failure. The run cost $11.46. <a href="https://github.com/vamsialladev/points-posting-investigator/blob/main/realruns/README.md" rel="noopener noreferrer">Report and limits</a>.</p>
     </div>
   </section>
   <section class="section" id="results" aria-labelledby="results-h">
@@ -240,7 +261,7 @@
       <ul>
         <li>Synthetic incidents from my own scenario generator, on a local stack. Real outages are messier.</li>
         <li>23 held-out incidents: the intervals are wide, and a 10-point gain is about the smallest effect this split can show.</li>
-        <li>One model, Claude Haiku 5.5, at one setting. Larger models were not tried.</li>
+        <li>One prompt, tuned with Claude Haiku 5.5. The <a href="#real-run">larger model</a> ran with the same one.</li>
         <li>Citation correctness by evidence kind and time to diagnosis were not measured.</li>
         <li>The validation and stress splits were not run by any arm, and arm A was never built.</li>
       </ul>
@@ -250,8 +271,8 @@
     <div class="narrow">
       <div class="section-head"><span class="eyebrow">12 · What's next</span><h2 id="next-h">What's next</h2></div>
       <ul>
-        <li>Rules-first triage in front of the model, with the model's diagnosis shown beside the rules' for an engineer to compare</li>
-        <li>A fresh sealed split before any new live claim</li>
+        <li>Rules-first triage, with the larger model asked only where the rules can't decide, tested on its own sealed incidents</li>
+        <li>Incidents outside today's 18 scenarios</li>
         <li>Dashboards, alert rules and runbooks for the pipeline itself</li>
       </ul>
       <p>Built on <a href="loyalty-safe-ai-caching.html">stage 9, Safe AI caching</a>, whose "missing points" cases start in this pipeline.</p>
