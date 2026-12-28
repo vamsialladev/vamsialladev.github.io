@@ -20,7 +20,7 @@
     }
    ],
    "appeal_owner": "AI governance committee (simulated)",
-   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
    "approver": "Model risk officer (simulated)",
    "customer_impact": "Customers with large disputes keep the version that got those cases right.",
    "decision_id": "DEC-290001",
@@ -66,7 +66,7 @@
     }
    ],
    "appeal_owner": "AI governance committee (simulated)",
-   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
    "approver": "Model risk officer (simulated)",
    "customer_impact": "Nothing changes. A person decides every dispute.",
    "decision_id": "DEC-290002",
@@ -109,7 +109,7 @@
     }
    ],
    "appeal_owner": "AI governance committee (simulated)",
-   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
    "approver": "Model risk officer (simulated)",
    "customer_impact": "None. No version was allowed on the first result.",
    "decision_id": "DEC-290003",
