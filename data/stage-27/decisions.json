@@ -35,7 +35,7 @@
     }
    ],
    "appeal_owner": "CTO (simulated)",
-   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
    "approver": "CFO (simulated)",
    "customer_impact": "No change in quality. Critical disputes stay with the version that got them right.",
    "decision_id": "DEC-270001",
@@ -85,7 +85,7 @@
     }
    ],
    "appeal_owner": "CTO (simulated)",
-   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
    "approver": "CFO (simulated)",
    "customer_impact": "None until the move. After it, the same floor holds.",
    "decision_id": "DEC-270002",
@@ -131,7 +131,7 @@
     }
    ],
    "appeal_owner": "CTO (simulated)",
-   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
    "approver": "CFO (simulated)",
    "customer_impact": "Customers with large disputes keep the version that got those cases right.",
    "decision_id": "DEC-270003",
@@ -173,7 +173,7 @@
     }
    ],
    "appeal_owner": "CTO (simulated)",
-   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
    "approver": "CFO (simulated)",
    "customer_impact": "A late answer instead of a lost one. Critical cases get a person.",
    "decision_id": "DEC-270004",

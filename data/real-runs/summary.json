@@ -8,7 +8,7 @@
   "claude-haiku-5-5": "Claude Haiku 5.5",
   "claude-sonnet-5-6": "Claude Sonnet 5.6"
  },
- "status": "The changed recommendations were drafted by an AI assistant and are pending the owner's review. No independent person has reviewed them.",
+ "status": "The changed recommendations were drafted by an AI assistant and approved by Vamsi on 2026-12-27. No independent person has reviewed them.",
  "limits": "One author made the cases, the prompts and the answer keys. Nobody else has checked them. Everything is synthetic, and synthetic text is tidier than real text. Each model was asked at the setting “low effort” only. Speed was measured from one home connection, with up to four calls at once.",
  "money": {
   "booked_microusd": 7056169,
