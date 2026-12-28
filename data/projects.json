@@ -512,19 +512,19 @@
     {
       "stage": 21,
       "name": "Transformation and Investment",
-      "status": "Next",
+      "status": "Live demo",
       "summary": "Time saved is not cash. A pilot that frees 440,000 hours returns -44% in the plan and -66.87% with the monthly counts, and a project ranked third loses its money. All 50 proposals are made up.",
-      "delivers": "An investment office for a fictional company, with the working app behind it. The money for change falls from $50,000,000 to $35,000,000, and 30 of 50 made-up proposals keep theirs (projected). Number 3 loses, because the platform it needs is number 35. The rule has a price: the best list by value would be worth $6,414,731 more over five years (projected). A hotel pilot frees 440,000 hours a year and still returns -44% in its first year, because hours are not cash (projected). No saving is verified. The app gives a reason for each loss and moves no money. No AI model is called. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
+      "delivers": "An investment office for a fictional company, with the working app behind it. The money for change falls from $50,000,000 to $35,000,000, and 30 of 50 made-up proposals keep theirs (projected). Number 3 loses, because the platform it needs is number 35. The rule has a price: the best list by value would be worth $6,414,731 more over five years (projected). A hotel pilot frees 440,000 hours a year and still returns -44% in its first year, because hours are not cash (projected). No saving is verified. The app gives a reason for each loss and moves no money. No AI model is called. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
       "targets": {
         "page": "projects/transformation-investment.html",
-        "explorer": "",
+        "explorer": "https://stage21-investment-office-explorer.streamlit.app/",
         "video": {
           "name": "stage21-investment-office-demo",
-          "length": "",
+          "length": "2:31",
           "still": "transformation-investment-still",
           "alt": "The app's page on the cut from $50,000,000 to $35,000,000: seven proposals lose their money. Group forecasting is number 3 on the list and still loses, because it needs a platform that got no money. A table shows 37 funded proposals before and 30 after"
         },
-        "github": ""
+        "github": "https://github.com/vamsialladev/stage21-investment-office"
       },
       "links": [
         {
@@ -532,35 +532,35 @@
           "url": "projects/transformation-investment.html"
         },
         {
-          "label": "Results Explorer (link after go-live)",
-          "url": "projects/transformation-investment.html#go-live"
+          "label": "Results Explorer (live)",
+          "url": "https://stage21-investment-office-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (link after go-live)",
-          "url": "projects/transformation-investment.html#go-live"
+          "label": "Watch the demo (2:31, AI-narrated)",
+          "url": "projects/transformation-investment.html#demo"
         },
         {
-          "label": "GitHub (link after go-live)",
-          "url": "projects/transformation-investment.html#go-live"
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage21-investment-office"
         }
       ]
     },
     {
       "stage": 22,
       "name": "AI and Data Governance",
-      "status": "Next",
+      "status": "Live demo",
       "summary": "A payment assistant scores 98 of 100 and is still blocked, because nobody can show the right to use its data.",
-      "delivers": "A release gate for a payment assistant of a fictional bank, with the working app behind it. Two versions pass the same made-up test, 98 of 100. One waits until its data right is on record and somebody else approves it. The cheaper one is refused, with 8 of 10 critical cases. On 300 new cases, Claude Haiku 5.5 got 121 of 150 critical ones right and Claude Sonnet 5.6 all 150; 95% is needed (measured, real model run on synthetic data). Neither was released. The rules are illustrative, not legal advice. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
+      "delivers": "A release gate for a payment assistant of a fictional bank, with the working app behind it. Two versions pass the same made-up test, 98 of 100. One waits until its data right is on record and somebody else approves it. The cheaper one is refused, with 8 of 10 critical cases. On 300 new cases, Claude Haiku 5.5 got 121 of 150 critical ones right and Claude Sonnet 5.6 all 150; 95% is needed (measured, real model run on synthetic data). Neither was released. The rules are illustrative, not legal advice. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
       "targets": {
         "page": "projects/ai-data-governance.html",
-        "explorer": "",
+        "explorer": "https://stage22-ai-governance-explorer.streamlit.app/",
         "video": {
           "name": "stage22-ai-governance-demo",
-          "length": "",
+          "length": "2:54",
           "still": "ai-data-governance-still",
           "alt": "The app's page for version 1.2.0: nine checks, seven of them hold, and the assurance verdict and the independent approval do not"
         },
-        "github": ""
+        "github": "https://github.com/vamsialladev/stage22-ai-governance"
       },
       "links": [
         {
@@ -568,16 +568,16 @@
           "url": "projects/ai-data-governance.html"
         },
         {
-          "label": "Results Explorer (link after go-live)",
-          "url": "projects/ai-data-governance.html#go-live"
+          "label": "Results Explorer (live)",
+          "url": "https://stage22-ai-governance-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (link after go-live)",
-          "url": "projects/ai-data-governance.html#go-live"
+          "label": "Watch the demo (2:54, AI-narrated)",
+          "url": "projects/ai-data-governance.html#demo"
         },
         {
-          "label": "GitHub (link after go-live)",
-          "url": "projects/ai-data-governance.html#go-live"
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage22-ai-governance"
         }
       ]
     },
@@ -684,19 +684,19 @@
     {
       "stage": 27,
       "name": "Infrastructure and AI Economics",
-      "status": "Next",
+      "status": "Live demo",
       "summary": "Six ways to run the same AI work. With planning prices, none survives a price rise and a budget cut. Real calls cost far less than planned, so the advice changed: measure first.",
-      "delivers": "A cost office for a fictional company, with the working app behind it. It compares six ways to do 1,200,000 AI tasks a year, and checks quality before cost. If prices rise 75% and the budget falls 20%, nothing fits with the planning prices (projected). But the plan assumed $400 for 1,000 calls, and the real calls cost $0.11 and $1.55 (measured, real model run on synthetic data). So the advice is now to measure the real tasks before asking for money (drafted by AI, pending my review). The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
+      "delivers": "A cost office for a fictional company, with the working app behind it. It compares six ways to do 1,200,000 AI tasks a year, and checks quality before cost. If prices rise 75% and the budget falls 20%, nothing fits with the planning prices (projected). But the plan assumed $400 for 1,000 calls, and the real calls cost $0.11 and $1.55 (measured, real model run on synthetic data). So the advice is now to measure the real tasks before asking for money (drafted by AI, pending my review). The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
       "targets": {
         "page": "projects/ai-serving-economics.html",
-        "explorer": "",
+        "explorer": "https://stage27-serving-economics-explorer.streamlit.app/",
         "video": {
           "name": "stage27-serving-economics-demo",
-          "length": "",
+          "length": "2:52",
           "still": "ai-serving-economics-still",
           "alt": "The app's answer after both changes: not possible with $480,000. A table of six ways shows that the two that fit the budget and the four others each miss the quality floor or the budget"
         },
-        "github": ""
+        "github": "https://github.com/vamsialladev/stage27-serving-economics"
       },
       "links": [
         {
@@ -704,35 +704,35 @@
           "url": "projects/ai-serving-economics.html"
         },
         {
-          "label": "Results Explorer (link after go-live)",
-          "url": "projects/ai-serving-economics.html#go-live"
+          "label": "Results Explorer (live)",
+          "url": "https://stage27-serving-economics-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (link after go-live)",
-          "url": "projects/ai-serving-economics.html#go-live"
+          "label": "Watch the demo (2:52, AI-narrated)",
+          "url": "projects/ai-serving-economics.html#demo"
         },
         {
-          "label": "GitHub (link after go-live)",
-          "url": "projects/ai-serving-economics.html#go-live"
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage27-serving-economics"
         }
       ]
     },
     {
       "stage": 28,
       "name": "Cross-Industry Business Operations",
-      "status": "Next",
+      "status": "Live demo",
       "summary": "Four divisions, four problems: where is AI worth it? In two places, and not to decide: a small classifier may run beside the rules, and a language model may read invoices.",
-      "delivers": "One office for the exceptions of four divisions of a fictional company, with the working app behind it. A missing $15 of a paid refund goes out once, although it was sent 5 times (measured). On 200 new loyalty cases a small classifier got 196 right and the posting steps 186, and Claude Haiku 5.5 read 147 of 150 invoices, the app's patterns 64 (measured, real model run on synthetic data). So a model may read invoices, but rules and a person decide (drafted by AI, pending my review). The payment provider is simulated, and no money moves. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
+      "delivers": "One office for the exceptions of four divisions of a fictional company, with the working app behind it. A missing $15 of a paid refund goes out once, although it was sent 5 times (measured). On 200 new loyalty cases a small classifier got 196 right and the posting steps 186, and Claude Haiku 5.5 read 147 of 150 invoices, the app's patterns 64 (measured, real model run on synthetic data). So a model may read invoices, but rules and a person decide (drafted by AI, pending my review). The payment provider is simulated, and no money moves. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
       "targets": {
         "page": "projects/cross-industry-operations.html",
-        "explorer": "",
+        "explorer": "https://stage28-operations-desk-explorer.streamlit.app/",
         "video": {
           "name": "stage28-operations-desk-demo",
-          "length": "",
+          "length": "2:52",
           "still": "cross-industry-operations-still",
           "alt": "The app's page for one corrected refund: first refund minus $1,490.00, reversal $1,490.00, corrected refund minus $1,505.00, total minus $1,505.00, and the note that the books and the receipts agree"
         },
-        "github": ""
+        "github": "https://github.com/vamsialladev/stage28-operations-desk"
       },
       "links": [
         {
@@ -740,35 +740,35 @@
           "url": "projects/cross-industry-operations.html"
         },
         {
-          "label": "Results Explorer (link after go-live)",
-          "url": "projects/cross-industry-operations.html#go-live"
+          "label": "Results Explorer (live)",
+          "url": "https://stage28-operations-desk-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (link after go-live)",
-          "url": "projects/cross-industry-operations.html#go-live"
+          "label": "Watch the demo (2:52, AI-narrated)",
+          "url": "projects/cross-industry-operations.html#demo"
         },
         {
-          "label": "GitHub (link after go-live)",
-          "url": "projects/cross-industry-operations.html#go-live"
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage28-operations-desk"
         }
       ]
     },
     {
       "stage": 29,
       "name": "Independent AI Assurance",
-      "status": "Next",
+      "status": "Live demo",
       "summary": "The cheaper model wins on average and gets 2 of 10 high-value refunds wrong. With real models, the cheaper one failed the same rule. One author played both engineer and reviewer.",
-      "delivers": "A second look at a cheaper version of a payment assistant, for a fictional bank, with the working app behind it. With made-up answers it gets 98 of 100 right against 96, and is refused with 8 of 10 critical cases, because the frozen rule asks for 95%. On 300 new cases the same rule refuses Claude Haiku 5.5, with 121 of 150 critical ones, and passes Claude Sonnet 5.6, with all 150 (measured, real model run on synthetic data). I wrote the rule, the cases and the check, so this is not independent assurance. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
+      "delivers": "A second look at a cheaper version of a payment assistant, for a fictional bank, with the working app behind it. With made-up answers it gets 98 of 100 right against 96, and is refused with 8 of 10 critical cases, because the frozen rule asks for 95%. On 300 new cases the same rule refuses Claude Haiku 5.5, with 121 of 150 critical ones, and passes Claude Sonnet 5.6, with all 150 (measured, real model run on synthetic data). I wrote the rule, the cases and the check, so this is not independent assurance. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
       "targets": {
         "page": "projects/independent-ai-assurance.html",
-        "explorer": "",
+        "explorer": "https://stage29-ai-assurance-explorer.streamlit.app/",
         "video": {
           "name": "stage29-ai-assurance-demo",
-          "length": "",
+          "length": "2:51",
           "still": "independent-ai-assurance-still",
           "alt": "The app's answer page: version 1.2.0 is refused. A table shows version 1.1.0 with 96 of 100 and 10 of 10 critical cases, and version 1.2.0 with 98 of 100 and 8 of 10"
         },
-        "github": ""
+        "github": "https://github.com/vamsialladev/stage29-ai-assurance"
       },
       "links": [
         {
@@ -776,35 +776,35 @@
           "url": "projects/independent-ai-assurance.html"
         },
         {
-          "label": "Results Explorer (link after go-live)",
-          "url": "projects/independent-ai-assurance.html#go-live"
+          "label": "Results Explorer (live)",
+          "url": "https://stage29-ai-assurance-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (link after go-live)",
-          "url": "projects/independent-ai-assurance.html#go-live"
+          "label": "Watch the demo (2:51, AI-narrated)",
+          "url": "projects/independent-ai-assurance.html#demo"
         },
         {
-          "label": "GitHub (link after go-live)",
-          "url": "projects/independent-ai-assurance.html#go-live"
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage29-ai-assurance"
         }
       ]
     },
     {
       "stage": 30,
       "name": "Executive Office (simulated)",
-      "status": "Next",
+      "status": "Live demo",
       "summary": "One simulated board page for the whole program. Each total opens down to its records, and the gaps are on the page. None of these roles is part of anybody's employment history.",
-      "delivers": "One board page for a fictional company, with the working app behind it: what to fund, pause or retire after a budget cut and a price rise. The cut alone adds $8,349,000 this year and takes $10,352,062 off the five-year value (projected, on made-up figures). All 16 totals match their records, and all 13 role views show the same 21 gaps (measured). None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated. The app moves no money and sends no messages. No AI model is called. Synthetic data. The app itself runs locally; a read-only Results Explorer with the saved results is not public yet.",
+      "delivers": "One board page for a fictional company, with the working app behind it: what to fund, pause or retire after a budget cut and a price rise. The cut alone adds $8,349,000 this year and takes $10,352,062 off the five-year value (projected, on made-up figures). All 16 totals match their records, and all 13 role views show the same 21 gaps (measured). None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated. The app moves no money and sends no messages. No AI model is called. Synthetic data. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
       "targets": {
         "page": "projects/executive-office.html",
-        "explorer": "",
+        "explorer": "https://stage30-executive-office-explorer.streamlit.app/",
         "video": {
           "name": "stage30-executive-office-demo",
-          "length": "",
+          "length": "2:49",
           "still": "executive-office-still",
           "alt": "The app's comparison page, titled One good year is not the whole story. Four cases side by side: the outlook for the year is $83,557,800 with all proposals, $91,906,800 with the cut alone, $91,736,700 after both shocks and $114,000,000 without AI spending. The value over five years falls from $33,313,153 to $0"
         },
-        "github": ""
+        "github": "https://github.com/vamsialladev/stage30-executive-office"
       },
       "links": [
         {
@@ -812,16 +812,16 @@
           "url": "projects/executive-office.html"
         },
         {
-          "label": "Results Explorer (link after go-live)",
-          "url": "projects/executive-office.html#go-live"
+          "label": "Results Explorer (live)",
+          "url": "https://stage30-executive-office-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (link after go-live)",
-          "url": "projects/executive-office.html#go-live"
+          "label": "Watch the demo (2:49, AI-narrated)",
+          "url": "projects/executive-office.html#demo"
         },
         {
-          "label": "GitHub (link after go-live)",
-          "url": "projects/executive-office.html#go-live"
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage30-executive-office"
         }
       ]
     }

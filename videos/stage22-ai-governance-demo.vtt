@@ -1,0 +1,151 @@
+WEBVTT
+
+00:00:00.420 --> 00:00:02.330
+AI-narrated demo.
+
+00:00:02.350 --> 00:00:05.430
+Fictional bank, synthetic data.
+
+00:00:05.450 --> 00:00:08.345
+The app calls no AI model.
+
+00:00:08.940 --> 00:00:12.340
+A bank has a new version of its payment assistant.
+
+00:00:12.360 --> 00:00:17.610
+It suggests the reason for a dispute. A person still decides.
+
+00:00:17.630 --> 00:00:20.935
+The engineering lead submits it for release.
+
+00:00:21.462 --> 00:00:26.692
+The test result is 98 of 100, and 98% is needed.
+
+00:00:26.712 --> 00:00:28.842
+So the test passes.
+
+00:00:28.862 --> 00:00:31.147
+These counts are made up.
+
+00:00:31.704 --> 00:00:34.054
+Then the rest of the checks run.
+
+00:00:34.074 --> 00:00:36.169
+And the version is blocked.
+
+00:00:36.189 --> 00:00:39.854
+Nobody can show the right to use the dispute notes.
+
+00:00:40.760 --> 00:00:44.290
+The privacy lead confirms in writing that it is allowed.
+
+00:00:44.310 --> 00:00:48.725
+The engineer puts that on record, and the checks run again.
+
+00:00:50.108 --> 00:00:52.463
+Now it is ready for a review.
+
+00:00:52.483 --> 00:00:54.048
+But the engineer who submitted it
+
+00:00:54.068 --> 00:00:56.623
+gets no button to approve it.
+
+00:00:56.964 --> 00:00:59.629
+The model risk officer approves it.
+
+00:00:59.649 --> 00:01:01.644
+The approval covers this version,
+
+00:01:01.664 --> 00:01:04.494
+these data rights and this policy.
+
+00:01:05.135 --> 00:01:07.450
+The operations manager releases it,
+
+00:01:07.470 --> 00:01:10.515
+and all nine checks run again at that moment.
+
+00:01:10.535 --> 00:01:14.870
+It is a simulation. Nothing real is released.
+
+00:01:15.361 --> 00:01:18.176
+Then three customers get the wrong letter.
+
+00:01:18.196 --> 00:01:21.816
+The operations manager reports a critical incident.
+
+00:01:21.836 --> 00:01:24.846
+The version is paused in the same step.
+
+00:01:25.431 --> 00:01:28.216
+Can the risk officer just close the incident,
+
+00:01:28.236 --> 00:01:30.586
+because it looks fine again?
+
+00:01:30.606 --> 00:01:34.901
+The server refuses. The finding is still open.
+
+00:01:34.921 --> 00:01:39.211
+It needs a fix, and a test that passed after the fix.
+
+00:01:39.804 --> 00:01:42.759
+We skip the repair, which worked.
+
+00:01:42.779 --> 00:01:46.954
+Next comes a cheaper version, with the same test result.
+
+00:01:46.974 --> 00:01:49.964
+But it got only 8 of 10 critical cases right,
+
+00:01:49.984 --> 00:01:52.839
+and 95% is needed.
+
+00:01:53.429 --> 00:01:55.879
+The officer tries to approve it anyway,
+
+00:01:55.899 --> 00:01:58.434
+because the average is the same.
+
+00:01:58.454 --> 00:02:00.139
+The release gate says no,
+
+00:02:00.159 --> 00:02:03.299
+so the officer refuses this version.
+
+00:02:04.328 --> 00:02:06.463
+So the first version is released,
+
+00:02:06.483 --> 00:02:08.993
+and the cheaper one is refused.
+
+00:02:09.013 --> 00:02:12.078
+All test counts so far are made up.
+
+00:02:12.438 --> 00:02:16.878
+Later we gave two real models a new test of 300 cases.
+
+00:02:16.898 --> 00:02:23.508
+Claude Haiku 5.5 got 121 of 150 critical cases right.
+
+00:02:23.528 --> 00:02:28.173
+Mostly it is too careful. But it misses both floors.
+
+00:02:28.193 --> 00:02:31.818
+Claude Sonnet 5.6 got all of them right.
+
+00:02:31.838 --> 00:02:34.738
+But a passed test is one check of nine.
+
+00:02:34.758 --> 00:02:38.708
+It still needs data rights, an owner and an approval.
+
+00:02:38.884 --> 00:02:42.659
+This last part was measured, on synthetic data.
+
+00:02:42.679 --> 00:02:47.704
+An AI assistant drafted the advice. The owner must review it.
+
+00:02:47.724 --> 00:02:52.129
+These are the rules of a made-up bank, not legal advice.

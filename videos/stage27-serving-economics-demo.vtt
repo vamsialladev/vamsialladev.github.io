@@ -1,0 +1,139 @@
+WEBVTT
+
+00:00:00.420 --> 00:00:02.330
+AI-narrated demo.
+
+00:00:02.350 --> 00:00:05.560
+Fictional company, synthetic data.
+
+00:00:05.580 --> 00:00:08.475
+The app calls no AI model.
+
+00:00:09.240 --> 00:00:11.880
+What does a finished task cost?
+
+00:00:11.900 --> 00:00:16.205
+With hybrid routing, 39 cents for each right answer.
+
+00:00:16.225 --> 00:00:19.325
+Prices and quality are made up here.
+
+00:00:19.930 --> 00:00:23.505
+The quality floor is 95% of all tasks,
+
+00:00:23.525 --> 00:00:26.755
+and 95% of the critical ones.
+
+00:00:26.775 --> 00:00:30.135
+Option D is the cheapest way that reaches both.
+
+00:00:30.155 --> 00:00:37.885
+It costs $454,200 a year, and the budget is $600,000.
+
+00:00:38.293 --> 00:00:42.543
+Option F uses a cheaper model, and is right more often.
+
+00:00:42.563 --> 00:00:45.403
+Can the head of platform recommend it?
+
+00:00:45.423 --> 00:00:47.463
+The server refuses.
+
+00:00:47.483 --> 00:00:51.448
+It gets only 80% of the critical tasks right.
+
+00:00:52.188 --> 00:00:54.508
+So the recommendation is option D,
+
+00:00:54.528 --> 00:00:57.078
+the cheapest one that is good enough.
+
+00:00:57.098 --> 00:00:59.723
+Now it waits for the CFO.
+
+00:01:00.447 --> 00:01:05.087
+The CFO did not recommend it, so the CFO may decide.
+
+00:01:05.107 --> 00:01:07.647
+This approval is simulated.
+
+00:01:08.153 --> 00:01:10.158
+Now a stress test.
+
+00:01:10.178 --> 00:01:14.113
+The vendor raises its prices by 75%.
+
+00:01:14.133 --> 00:01:19.453
+The budget falls by 20%, to $480,000.
+
+00:01:19.473 --> 00:01:21.548
+What still works?
+
+00:01:21.952 --> 00:01:23.617
+Nothing fits.
+
+00:01:23.637 --> 00:01:28.687
+Option D would cost $624,300.
+
+00:01:28.707 --> 00:01:32.917
+The cheaper model fits the budget, but it is still refused.
+
+00:01:32.937 --> 00:01:37.252
+The least that keeps the quality is option E, local serving.
+
+00:01:37.272 --> 00:01:41.557
+It costs $486,000 a year.
+
+00:01:41.946 --> 00:01:45.331
+The head of platform recommends option E for that case,
+
+00:01:45.351 --> 00:01:47.616
+and leaves out the missing money.
+
+00:01:47.636 --> 00:01:49.886
+The server refuses again.
+
+00:01:49.906 --> 00:01:54.521
+So the request asks openly for $6,000 more a year.
+
+00:01:55.192 --> 00:01:58.517
+It also needs $90,000 once.
+
+00:01:58.537 --> 00:02:02.837
+We stop here. Nobody has approved this one.
+
+00:02:03.225 --> 00:02:07.300
+Then we measured real calls, and that changed the advice.
+
+00:02:07.320 --> 00:02:11.460
+The plan assumed $400 for 1,000 calls.
+
+00:02:11.480 --> 00:02:19.695
+Claude Haiku 5.5 cost $0.11, and Claude Sonnet 5.6 cost $1.55.
+
+00:02:19.715 --> 00:02:23.505
+At those prices, the smaller budget would be enough.
+
+00:02:23.525 --> 00:02:26.100
+Even sending every task to the model looks cheaper
+
+00:02:26.120 --> 00:02:27.750
+than option D.
+
+00:02:27.770 --> 00:02:30.970
+So do not ask for the extra money yet.
+
+00:02:30.990 --> 00:02:35.260
+First measure all three products, then choose again.
+
+00:02:35.520 --> 00:02:38.290
+This was a real model run on synthetic data,
+
+00:02:38.310 --> 00:02:42.525
+with short payment tasks, and it counts tokens only.
+
+00:02:42.545 --> 00:02:45.155
+All other costs are still made up.
+
+00:02:45.175 --> 00:02:50.145
+An AI assistant drafted this. The owner must review it.
