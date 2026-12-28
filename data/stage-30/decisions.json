@@ -20,7 +20,7 @@
     }
    ],
    "appeal_owner": "CFO (simulated)",
-   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
    "approver": "Board chair (simulated)",
    "customer_impact": "Nothing that customers use today is switched off. A person still approves every refund.",
    "decision_id": "DEC-300001",
@@ -36,7 +36,7 @@
    "expiry": "2027-07-07T00:00:00Z",
    "operator": "the owner named on each line (simulated)",
    "question": "What should the board fund, pause or retire next year?",
-   "rationale": "Page version 1, dataset DS-4abb1217cf57. Savings with an invoice: $1,150,000. The board challenged one of them. Each line rests on the decision of the stage that owns it.",
+   "rationale": "Page version 1, dataset DS-1b4891b2d268. Savings with an invoice: $1,150,000. The board challenged one of them. Each line rests on the decision of the stage that owns it.",
    "recommendation": "Fund 30 proposals inside $35,000,000 ($34,950,000 for change). Pause, each until its condition is met: 5 proposals that no longer fit: P-13, P-15, P-07, P-31, P-39; P-06 Group forecasting and stock allocation, until P-07 is funded; The hotel assistant stays in its pilot; Version 1.2.0 of the payment assistant. Retire P-08 Legacy call-centre bot upgrade.",
    "recommender": "the AI assistant that drafted it, as Chief AI Officer (simulated)",
    "review_date": "2027-04-07",
@@ -66,7 +66,7 @@
     }
    ],
    "appeal_owner": "CFO (simulated)",
-   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
    "approver": "Board chair (simulated)",
    "customer_impact": "Nothing that customers use today is switched off. A person still approves every refund.",
    "decision_id": "DEC-300001",
@@ -83,7 +83,7 @@
    "expiry": "2027-07-07T00:00:00Z",
    "operator": "the owner named on each line (simulated)",
    "question": "What should the board fund, pause or retire next year?",
-   "rationale": "Page version 2, dataset DS-8efbf1f9667e. Savings with an invoice: $730,000. The CFO withdrew one of $420,000, because its invoice belongs to another year. Not up for approval: 39 seats in Enterprise Technology, from its running budget. The CFO (simulated) has not decided DEC-250001 yet. The retirement of the old loyalty service. Stage 26 says: Keep the old service this year. Give its retirement an owner, a date and engineer-weeks in the next capacity plan. The Chief Technology Officer (simulated) has not decided DEC-260003 yet. Each line rests on the decision of the stage that owns it.",
+   "rationale": "Page version 2, dataset DS-1205f44204a7. Savings with an invoice: $730,000. The CFO withdrew one of $420,000, because its invoice belongs to another year. Not up for approval: 39 seats in Enterprise Technology, from its running budget. The CFO (simulated) has not decided DEC-250001 yet. The retirement of the old loyalty service. Stage 26 says: Keep the old service this year. Give its retirement an owner, a date and engineer-weeks in the next capacity plan. The Chief Technology Officer (simulated) has not decided DEC-260003 yet. Each line rests on the decision of the stage that owns it.",
    "recommendation": "Fund 30 proposals inside $35,000,000 ($34,950,000 for change). Pause, each until its condition is met: 5 proposals that no longer fit: P-13, P-15, P-07, P-31, P-39; P-06 Group forecasting and stock allocation, until P-07 is funded; The hotel assistant stays in its pilot; Version 1.2.0 of the payment assistant. Retire P-08 Legacy call-centre bot upgrade.",
    "recommender": "the AI assistant that drafted it, as Chief AI Officer (simulated)",
    "review_date": "2027-04-07",
@@ -113,7 +113,7 @@
     }
    ],
    "appeal_owner": "CFO (simulated)",
-   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
    "approver": "Board chair (simulated)",
    "customer_impact": "A customer waits for a person, and does not get a wrong refund from a machine.",
    "decision_id": "DEC-300002",
@@ -158,7 +158,7 @@
     }
    ],
    "appeal_owner": "CFO (simulated)",
-   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
    "approver": "Board chair (simulated)",
    "customer_impact": "None before 1 July 2027.",
    "decision_id": "DEC-300003",
@@ -196,7 +196,7 @@
     }
    ],
    "appeal_owner": "CFO (simulated)",
-   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. The wording is pending the owner's review. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
+   "approval_status": "Recommendation drafted by an AI assistant from a plan that the owner of this project approved on 2026-12-25. Approved by Vamsi on 2026-12-27. The simulated approvals inside the demo run are scripted. No independent person has reviewed it.",
    "approver": "Board chair (simulated)",
    "customer_impact": "The customers with a wrong letter come first.",
    "decision_id": "DEC-300004",
