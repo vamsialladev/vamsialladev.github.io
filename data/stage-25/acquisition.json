@@ -1,0 +1,201 @@
+{
+ "ceiling_minor": 950000000,
+ "cost": {
+  "full_year_minor": 1164000000,
+  "this_year_minor": 594000000,
+  "training_included_minor": 24000000
+ },
+ "day_100": "2027-10-08",
+ "day_one": "2027-07-01",
+ "engineers": 60,
+ "fits_current_budget": false,
+ "inputs": "synthetic · unverified (assumption)",
+ "integration": {
+  "high": {
+   "advice_minor": 30000000,
+   "inputs": "synthetic · unverified (assumption)",
+   "retention_minor": 68400000,
+   "retention_pay_pct": 20,
+   "retention_seats": 18,
+   "tool_months": 6,
+   "tools_minor": 135000000,
+   "total_minor": 233400000
+  },
+  "low": {
+   "advice_minor": 7500000,
+   "inputs": "synthetic · unverified (assumption)",
+   "retention_minor": 11400000,
+   "retention_pay_pct": 10,
+   "retention_seats": 6,
+   "tool_months": 1,
+   "tools_minor": 22500000,
+   "total_minor": 41400000
+  },
+  "mid": {
+   "advice_minor": 15000000,
+   "inputs": "synthetic · unverified (assumption)",
+   "retention_minor": 34200000,
+   "retention_pay_pct": 15,
+   "retention_seats": 12,
+   "tool_months": 3,
+   "tools_minor": 67500000,
+   "total_minor": 116700000
+  }
+ },
+ "knowledge_transfer": {
+  "engineer_weeks": 120,
+  "note": "Time, not cash. Not in any total",
+  "worth_minor": 43846154
+ },
+ "label": "synthetic · projected",
+ "milestones": [
+  {
+   "action": "Name an owner and a different backup for each of the 3 acquired services. Change nothing that is live",
+   "by": "Day 1",
+   "date": "2027-07-01",
+   "exit_check": "Both names are on record for 3 of 3 services",
+   "owner": "Integration lead",
+   "workstream": "Continuity"
+  },
+  {
+   "action": "List the services that have no written instructions",
+   "by": "Day 1",
+   "date": "2027-07-01",
+   "exit_check": "The list exists. One service is known to have none",
+   "owner": "Acquired platform lead",
+   "workstream": "Knowledge transfer"
+  },
+  {
+   "action": "Tell every team who it reports to for the first 100 days, and how to raise a concern",
+   "by": "Day 1",
+   "date": "2027-07-01",
+   "exit_check": "Every team has one reporting line and one contact",
+   "owner": "HR partner",
+   "workstream": "Organization"
+  },
+  {
+   "action": "Approve a budget line of its own",
+   "by": "Day 1",
+   "date": "2027-07-01",
+   "exit_check": "The line is approved, or the plan stops here",
+   "owner": "CFO",
+   "workstream": "Cost"
+  },
+  {
+   "action": "Share on-call between both sides",
+   "by": "Day 30",
+   "date": "2027-07-30",
+   "exit_check": "Each acquired service has one person from each side on call",
+   "owner": "Engineering operations lead",
+   "workstream": "Continuity"
+  },
+  {
+   "action": "Write the missing runbook first",
+   "by": "Day 30",
+   "date": "2027-07-30",
+   "exit_check": "Somebody who did not write it has followed it",
+   "owner": "Acquired platform lead",
+   "workstream": "Knowledge transfer"
+  },
+  {
+   "action": "Build a skills matrix by team, with counts only",
+   "by": "Day 30",
+   "date": "2027-07-30",
+   "exit_check": "Every skill has a count, and no person is scored",
+   "owner": "HR partner",
+   "workstream": "Organization"
+  },
+  {
+   "action": "Compare spending with the plan",
+   "by": "Day 30",
+   "date": "2027-07-30",
+   "exit_check": "Each line shows planned, spent and the reason for a gap",
+   "owner": "Finance partner",
+   "workstream": "Cost"
+  },
+  {
+   "action": "The backup runs each service for one day",
+   "by": "Day 60",
+   "date": "2027-08-29",
+   "exit_check": "3 of 3 services ran for a day without the owner",
+   "owner": "Engineering operations lead",
+   "workstream": "Continuity"
+  },
+  {
+   "action": "Swap the runbooks between teams and test them",
+   "by": "Day 60",
+   "date": "2027-08-29",
+   "exit_check": "Every runbook was tested by the other side",
+   "owner": "Acquired platform lead",
+   "workstream": "Knowledge transfer"
+  },
+  {
+   "action": "Choose for each team: its own spoke, or part of the hub",
+   "by": "Day 60",
+   "date": "2027-08-29",
+   "exit_check": "Each choice has a reason, and teams were asked first",
+   "owner": "CTO",
+   "workstream": "Organization"
+  },
+  {
+   "action": "List tools that do the same job and pick one of each",
+   "by": "Day 60",
+   "date": "2027-08-29",
+   "exit_check": "Every pair has a decision and an end date",
+   "owner": "Integration lead",
+   "workstream": "Cost"
+  },
+  {
+   "action": "Run a recovery drill for all 3 services",
+   "by": "Day 100",
+   "date": "2027-10-08",
+   "exit_check": "3 of 3 restored by the backup",
+   "owner": "Engineering operations lead",
+   "workstream": "Continuity"
+  },
+  {
+   "action": "Check that no service depends on one seat",
+   "by": "Day 100",
+   "date": "2027-10-08",
+   "exit_check": "Each service has two seats that are ready",
+   "owner": "Integration lead",
+   "workstream": "Knowledge transfer"
+  },
+  {
+   "action": "Put the new structure in force after appeals are heard",
+   "by": "Day 100",
+   "date": "2027-10-08",
+   "exit_check": "No appeal is open",
+   "owner": "CTO",
+   "workstream": "Organization"
+  },
+  {
+   "action": "Report the actual cost against the low, mid and high plan",
+   "by": "Day 100",
+   "date": "2027-10-08",
+   "exit_check": "The next review date is set",
+   "owner": "Finance partner",
+   "workstream": "Cost"
+  }
+ ],
+ "scenario_id": "SCN-FY27-VB69951F1",
+ "seats_by_skill": {
+  "backend": 20,
+  "data": 10,
+  "ml": 10,
+  "platform": 12,
+  "qa": 8
+ },
+ "services": 3,
+ "services_without_documents": 1,
+ "stage": 25,
+ "with_our_plan": {
+  "full_year_minor": 2100600000,
+  "this_year_minor": 1274100000,
+  "this_year_with_integration_minor": {
+   "high": 1507500000,
+   "low": 1315500000,
+   "mid": 1390800000
+  }
+ }
+}

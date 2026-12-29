@@ -1,0 +1,18 @@
+{
+ "after_three_recalculations_minor": [
+  73000000,
+  73000000,
+  73000000
+ ],
+ "approval_during_the_challenge": "A challenge is waiting for the CFO. Approve after the answer.",
+ "approval_of_the_old_version": "The records behind it changed after it was written. Ask for a new version.",
+ "challenge_id": "CHL-300001",
+ "disclosure": "The group, its figures and its invoices are made up. The page adds up what nine fictional case studies exported. It shows that every total can be traced, and nothing about a real company.",
+ "first": 1,
+ "label": "synthetic · measured",
+ "own_approval": "role caio may not do this; it needs board",
+ "roles": "None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.",
+ "savings_after_minor": 73000000,
+ "savings_before_minor": 115000000,
+ "second": 2
+}

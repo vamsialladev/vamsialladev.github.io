@@ -1,0 +1,199 @@
+WEBVTT
+
+00:00:00.420 --> 00:00:02.410
+AI-narrated demo.
+
+00:00:02.350 --> 00:00:05.640
+Fictional company, synthetic data.
+
+00:00:05.580 --> 00:00:08.245
+No AI model is called.
+
+00:00:09.280 --> 00:00:14.115
+A customer says they already paid this $1,490,
+
+00:00:14.055 --> 00:00:16.235
+and asks for a person.
+
+00:00:16.175 --> 00:00:18.260
+In this fictional payments team,
+
+00:00:18.200 --> 00:00:21.365
+an analyst works that dispute by hand.
+
+00:00:21.305 --> 00:00:22.810
+Could an agent do it,
+
+00:00:22.750 --> 00:00:25.995
+and send the refund after a person approves?
+
+00:00:25.935 --> 00:00:29.170
+The hard part is to pay exactly once.
+
+00:00:31.116 --> 00:00:34.936
+First, the agent needs someone to act for.
+
+00:00:34.876 --> 00:00:37.996
+It has an owner, a list of permitted actions,
+
+00:00:37.936 --> 00:00:39.451
+a monthly allowance,
+
+00:00:39.391 --> 00:00:42.191
+and a daily limit on refunds.
+
+00:00:43.283 --> 00:00:47.843
+As the analyst, I lend it my authority for 48 hours.
+
+00:00:47.783 --> 00:00:50.983
+After that, it can't act for me.
+
+00:00:52.335 --> 00:00:54.555
+Now it works the case.
+
+00:00:54.495 --> 00:00:57.685
+It checks who it acts for, reads the records,
+
+00:00:57.625 --> 00:01:01.860
+finds the policy clause, and proposes a refund.
+
+00:01:01.800 --> 00:01:05.525
+Every step is saved before the next one starts.
+
+00:01:06.585 --> 00:01:09.080
+I try to send it straight away.
+
+00:01:09.020 --> 00:01:12.825
+Refused. It waits for a person.
+
+00:01:12.765 --> 00:01:17.060
+And because I asked for it, that person can't be me.
+
+00:01:18.919 --> 00:01:20.809
+This is the reviewer.
+
+00:01:20.749 --> 00:01:23.754
+The approval covers this exact amount and account,
+
+00:01:23.694 --> 00:01:27.734
+and the records on this page, for 36 hours.
+
+00:01:27.674 --> 00:01:30.439
+The reviewer has to confirm one named check,
+
+00:01:30.379 --> 00:01:32.314
+and give a reason.
+
+00:01:36.450 --> 00:01:38.460
+Back to the analyst.
+
+00:01:38.400 --> 00:01:42.150
+The checks run again, and the refund is sent.
+
+00:01:43.903 --> 00:01:46.938
+What if the same request arrives twice?
+
+00:01:46.878 --> 00:01:51.333
+Nothing is sent. It returns the first receipt.
+
+00:01:52.450 --> 00:01:54.700
+Now, the bad day.
+
+00:01:54.640 --> 00:01:58.230
+I set our worker to crash after the next payment.
+
+00:02:00.020 --> 00:02:02.685
+This refund was approved earlier.
+
+00:02:02.625 --> 00:02:06.850
+The provider pays it, but our side never writes that down.
+
+00:02:06.790 --> 00:02:10.560
+Pay it again, and the customer gets it twice.
+
+00:02:11.479 --> 00:02:14.464
+Then the payment provider goes down.
+
+00:02:16.216 --> 00:02:19.166
+Another approved refund can't go out.
+
+00:02:19.106 --> 00:02:22.981
+So all refunds pause, and this one waits.
+
+00:02:23.977 --> 00:02:27.872
+24 hours later, the provider is back.
+
+00:02:27.812 --> 00:02:30.807
+Recovery asks for receipts first.
+
+00:02:30.747 --> 00:02:33.977
+Only then does it send what is still approved.
+
+00:02:34.939 --> 00:02:38.444
+The crashed refund was recorded from its receipt.
+
+00:02:38.384 --> 00:02:40.699
+It was not paid again.
+
+00:02:42.075 --> 00:02:44.415
+Spending has a limit too.
+
+00:02:44.355 --> 00:02:47.630
+I use up the agent's allowance for the month.
+
+00:02:49.934 --> 00:02:53.334
+The next refund is approved, but it's refused:
+
+00:02:53.274 --> 00:02:55.224
+budget exceeded.
+
+00:02:56.599 --> 00:03:00.509
+This page shows the saved run of 53 disputes.
+
+00:03:00.449 --> 00:03:04.999
+27 repeated requests, and no second refund.
+
+00:03:04.939 --> 00:03:08.289
+But 8 of the 27 proposals were wrong.
+
+00:03:08.229 --> 00:03:11.224
+Those payments had already settled in two parts,
+
+00:03:11.164 --> 00:03:13.564
+and the agent can't see that.
+
+00:03:13.504 --> 00:03:16.019
+My scripted reviewers stopped all 8,
+
+00:03:15.959 --> 00:03:18.474
+because they had the answer key.
+
+00:03:18.414 --> 00:03:21.314
+Real reviewers have not been tested.
+
+00:03:21.639 --> 00:03:25.569
+So my recommendation is to test the reviewers first.
+
+00:03:25.509 --> 00:03:30.234
+If they pass, the agent drafts, and a person sends.
+
+00:03:30.174 --> 00:03:36.204
+That's worth $1,387 a month, time and cash together.
+
+00:03:36.144 --> 00:03:40.039
+In cash alone, it costs more than it saves.
+
+00:03:39.979 --> 00:03:43.624
+Letting it send adds only $210 a month,
+
+00:03:43.564 --> 00:03:46.289
+so that waits for three conditions.
+
+00:03:46.229 --> 00:03:49.744
+And it never refunds alone, at any amount.
+
+00:03:49.684 --> 00:03:52.294
+Paying once held in every test.
+
+00:03:52.234 --> 00:03:55.454
+Paying only what's owed still needs a person.

@@ -1,0 +1,41 @@
+{
+ "api": {
+  "after": {
+   "duplicate_effects": 0,
+   "ledger_equals_receipts": true,
+   "provider_calls": 18,
+   "provider_receipts": 18
+  },
+  "approved_refunds": 18,
+  "concurrent_clients": 20,
+  "read_case": {
+   "answers": {
+    "200": 300
+   },
+   "errors": 0,
+   "n": 300,
+   "p50_ms": 102.83,
+   "p95_ms": 148.75,
+   "requests_per_second": 187
+  },
+  "refund_or_replay": {
+   "answers": {
+    "200": 282,
+    "201": 18
+   },
+   "errors": 0,
+   "n": 300,
+   "p50_ms": 61.7,
+   "p95_ms": 228.87,
+   "requests_per_second": 249
+  }
+ },
+ "command": "python -m meridian bench --stage 24",
+ "label": "synthetic · measured",
+ "limits": "One laptop, one process, SQLite, a simulated provider on the same disk. It says nothing about a hosted service or a real provider. The daily refund limit was raised, because the 18 refunds together pass it.",
+ "machine": {
+  "cpus": 8,
+  "python": "3.12.10",
+  "system": "Windows"
+ }
+}

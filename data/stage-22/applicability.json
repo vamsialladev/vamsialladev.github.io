@@ -1,0 +1,79 @@
+{
+ "rows": [
+  {
+   "check_type": "primary",
+   "checked_on": "2026-12-25",
+   "jurisdiction": "US",
+   "kind": "Voluntary framework",
+   "maps_to": "Inventory (GOVERN 1.6), retirement (GOVERN 1.7), human oversight (MAP 3.5), monitoring (MEASURE 2.4), switching off (MANAGE 2.4), incidents (MANAGE 4.3)",
+   "note": "It is still the final one. A draft of 2.0 came out on 2026-12-09, named Super Intelligence Risk Management Framework, with comments until 2027-02-08. Look again when it is final.",
+   "result": "confirmed",
+   "review_by": "2027-03-25",
+   "reviewer": "AI assistant. The owner approved adding it on 2026-12-25",
+   "source": "NIST AI Risk Management Framework",
+   "source_url": "https://www.nist.gov/itl/si-risk-management-framework/si-ai-rmf-development",
+   "status": "confirmed",
+   "version": "Version 1.0 of 2023-01-26"
+  },
+  {
+   "check_type": null,
+   "checked_on": null,
+   "jurisdiction": "International",
+   "kind": "Standard, sold",
+   "maps_to": null,
+   "note": "The text is sold and nobody here has bought it, so nobody has read it. The shop of its co-publisher IEC lists edition 1.0 of 2023-12-18.",
+   "result": "unverified",
+   "review_by": null,
+   "reviewer": null,
+   "source": "ISO/IEC 42001",
+   "source_url": null,
+   "status": "unverified",
+   "version": null
+  },
+  {
+   "check_type": null,
+   "checked_on": null,
+   "jurisdiction": "International",
+   "kind": "Standard, sold",
+   "maps_to": null,
+   "note": "The text is sold and nobody here has bought it, so nobody has read it. No official page could be opened either.",
+   "result": "unverified",
+   "review_by": null,
+   "reviewer": null,
+   "source": "ISO/IEC 23894",
+   "source_url": null,
+   "status": "unverified",
+   "version": null
+  },
+  {
+   "check_type": "primary",
+   "checked_on": "2026-12-25",
+   "jurisdiction": "EU",
+   "kind": "Law",
+   "maps_to": "For comparison only, because this bank is in the US. Human oversight (Article 14), logs kept at least six months (Article 26)",
+   "note": "The rules for the high-risk uses listed in Annex III now start on 2027-12-02. The European Commission's display of the amended text was read, not the Official Journal.",
+   "result": "changed",
+   "review_by": "2027-03-25",
+   "reviewer": "AI assistant. The owner approved adding it on 2026-12-25",
+   "source": "EU AI Act",
+   "source_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113",
+   "status": "changed",
+   "version": "Regulation (EU) 2024/1689 as amended by (EU) 2026/1744, in force since 2026-07-27"
+  },
+  {
+   "check_type": "primary",
+   "checked_on": "2026-12-25",
+   "jurisdiction": "US",
+   "kind": "Supervisory guidance",
+   "maps_to": "Inventory, validation before first use, challenge by independent experts, monitoring, documentation, vendor models",
+   "note": "It is not enforceable, and it mainly concerns banks above $30 billion in assets. Generative and agentic AI are outside it. The second approver in this project is a rule of our own, not something the guidance asks for.",
+   "result": "changed",
+   "review_by": "2027-03-25",
+   "reviewer": "AI assistant. The owner approved adding it on 2026-12-25",
+   "source": "Banking guidance on model risk",
+   "source_url": "https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm",
+   "status": "changed",
+   "version": "SR 26-2, 2026-04-17. It replaced SR 11-7"
+  }
+ ]
+}

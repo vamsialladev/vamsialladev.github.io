@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:00.420 --> 00:00:02.330
+AI-narrated demo.
+
+00:00:02.350 --> 00:00:05.560
+Fictional company, synthetic data.
+
+00:00:05.580 --> 00:00:08.475
+The app calls no AI model.
+
+00:00:09.150 --> 00:00:13.770
+This customer was refunded $1,490.
+
+00:00:13.790 --> 00:00:18.020
+But our mistake also cost them a bank fee of $15.
+
+00:00:18.040 --> 00:00:21.520
+So they appeal, and ask for the rest.
+
+00:00:22.448 --> 00:00:24.893
+Reviewer B opens the case.
+
+00:00:24.913 --> 00:00:26.953
+They approved the first refund,
+
+00:00:26.973 --> 00:00:29.743
+so they may not judge the appeal.
+
+00:00:30.232 --> 00:00:32.972
+What if reviewer A pays the full amount again,
+
+00:00:32.992 --> 00:00:36.937
+$2,995 in total?
+
+00:00:36.957 --> 00:00:38.997
+The server refuses.
+
+00:00:39.017 --> 00:00:41.922
+That is more than the customer claimed.
+
+00:00:42.600 --> 00:00:46.760
+The right total is $1,505.
+
+00:00:46.780 --> 00:00:49.535
+Saving it pays nothing yet.
+
+00:00:50.279 --> 00:00:53.064
+Somebody else must release the money.
+
+00:00:53.084 --> 00:00:58.009
+The risk officer approves one exact amount: $15.
+
+00:00:58.769 --> 00:01:01.049
+The operator sends it.
+
+00:01:02.603 --> 00:01:05.383
+The first refund stays in the books.
+
+00:01:05.403 --> 00:01:09.903
+A reversal cancels it, and the corrected refund replaces it.
+
+00:01:09.923 --> 00:01:12.773
+Now the books and the receipts agree.
+
+00:01:13.508 --> 00:01:16.538
+The hotels have missing loyalty points.
+
+00:01:16.558 --> 00:01:20.103
+Should a classifier decide which ones to post?
+
+00:01:20.123 --> 00:01:25.598
+On the same 60 cases, plain steps got 57 right and 1 wrong.
+
+00:01:25.618 --> 00:01:29.588
+The best classifier got 53 right and 3 wrong.
+
+00:01:29.608 --> 00:01:34.323
+So the plain steps won, and a manager approves every credit.
+
+00:01:34.806 --> 00:01:37.311
+The third desk checks invoices.
+
+00:01:37.331 --> 00:01:40.726
+This one names an order that is with another supplier.
+
+00:01:40.746 --> 00:01:44.516
+So a person sends it back, with a reason.
+
+00:01:45.019 --> 00:01:47.234
+The fourth is scarce stock.
+
+00:01:47.254 --> 00:01:53.334
+Best margin first would save $8,922 over 26 weeks.
+
+00:01:53.354 --> 00:01:57.884
+But one store would miss 45.6% of its demand.
+
+00:01:57.904 --> 00:02:01.429
+So the advice is to keep fixed shares for now.
+
+00:02:01.804 --> 00:02:03.909
+Later we tested again.
+
+00:02:03.929 --> 00:02:08.019
+On 200 new loyalty cases, the classifier won:
+
+00:02:08.039 --> 00:02:13.559
+196 right, against 186 for the steps.
+
+00:02:13.579 --> 00:02:16.379
+So our first answer did not hold.
+
+00:02:16.399 --> 00:02:19.664
+Those cases come from the same generator as its training,
+
+00:02:19.684 --> 00:02:21.399
+and that favors it.
+
+00:02:21.419 --> 00:02:24.659
+Both of its mistakes asked for a credit that was not due,
+
+00:02:24.679 --> 00:02:26.934
+one of them only too early.
+
+00:02:26.954 --> 00:02:31.334
+So it should only run beside the steps, and not act.
+
+00:02:31.517 --> 00:02:34.587
+Language models did not beat the steps.
+
+00:02:34.607 --> 00:02:39.227
+But Claude Haiku 5.5 may read invoices in new layouts.
+
+00:02:39.247 --> 00:02:42.742
+This part is a real model run on synthetic data.
+
+00:02:42.762 --> 00:02:45.747
+An AI assistant drafted the changes.
+
+00:02:45.767 --> 00:02:47.957
+The owner must review them.
+
+00:02:47.977 --> 00:02:50.627
+One author wrote every case.

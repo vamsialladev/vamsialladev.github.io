@@ -1,0 +1,642 @@
+{
+ "costs": [
+  {
+   "ceiling_minor": 950000000,
+   "change": "As planned",
+   "fits": true,
+   "full_year_minor": 936600000,
+   "seats": 39,
+   "this_year_minor": 680100000
+  },
+  {
+   "ceiling_minor": 950000000,
+   "change": "Waves and replacements one quarter late",
+   "fits": true,
+   "full_year_minor": 936600000,
+   "seats": 39,
+   "this_year_minor": 548250000
+  },
+  {
+   "ceiling_minor": 950000000,
+   "change": "Two quarters late",
+   "fits": true,
+   "full_year_minor": 936600000,
+   "seats": 39,
+   "this_year_minor": 459150000
+  },
+  {
+   "ceiling_minor": 950000000,
+   "change": "All 27 hires on 1 April",
+   "fits": true,
+   "full_year_minor": 936600000,
+   "seats": 39,
+   "this_year_minor": 808350000
+  },
+  {
+   "ceiling_minor": 950000000,
+   "change": "Vendors cost 25% more",
+   "fits": true,
+   "full_year_minor": 942800000,
+   "seats": 37,
+   "this_year_minor": 714800000
+  },
+  {
+   "ceiling_minor": 950000000,
+   "change": "Vendors cost 75% more",
+   "fits": true,
+   "full_year_minor": 935800000,
+   "seats": 32,
+   "this_year_minor": 779050000
+  }
+ ],
+ "inputs": "synthetic · unverified (assumption)",
+ "label": "synthetic · projected",
+ "objectives": [
+  {
+   "change": "As planned",
+   "fewest_seats": 20,
+   "inputs": {},
+   "plans": {
+    "39 seats": {
+     "cover_needed": {},
+     "moved": {}
+    },
+    "Freeze at 12": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave in a freeze": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 2
+      }
+     },
+     "moved": {
+      "OBJ-05": "after FY2027",
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave, replaced": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": 4
+     }
+    }
+   }
+  },
+  {
+   "change": "Waves and replacements one quarter late",
+   "fewest_seats": 19,
+   "inputs": {
+    "wave_delay": 1
+   },
+   "plans": {
+    "39 seats": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": 4,
+      "OBJ-07": 4,
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Freeze at 12": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave in a freeze": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 2
+      }
+     },
+     "moved": {
+      "OBJ-05": "after FY2027",
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave, replaced": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 2
+      }
+     },
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": 4,
+      "OBJ-07": 4,
+      "OBJ-08": "after FY2027"
+     }
+    }
+   }
+  },
+  {
+   "change": "Two quarters late",
+   "fewest_seats": 12,
+   "inputs": {
+    "wave_delay": 2
+   },
+   "plans": {
+    "39 seats": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Freeze at 12": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave in a freeze": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 2
+      }
+     },
+     "moved": {
+      "OBJ-05": "after FY2027",
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave, replaced": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 2
+      }
+     },
+     "moved": {
+      "OBJ-05": 4,
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    }
+   }
+  },
+  {
+   "change": "All 27 hires on 1 April",
+   "fewest_seats": 20,
+   "inputs": {
+    "single_wave": 1
+   },
+   "plans": {
+    "39 seats": {
+     "cover_needed": {},
+     "moved": {}
+    },
+    "Freeze at 12": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave in a freeze": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 2
+      }
+     },
+     "moved": {
+      "OBJ-05": "after FY2027",
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave, replaced": {
+     "cover_needed": {},
+     "moved": {}
+    }
+   }
+  },
+  {
+   "change": "New hires give nothing in their first quarter",
+   "fewest_seats": 29,
+   "inputs": {
+    "first_quarter_x100": 0
+   },
+   "plans": {
+    "39 seats": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": 4
+     }
+    },
+    "Freeze at 12": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave in a freeze": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 2
+      }
+     },
+     "moved": {
+      "OBJ-05": "after FY2027",
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave, replaced": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 2
+      }
+     },
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": 4
+     }
+    }
+   }
+  },
+  {
+   "change": "11 weeks per seat, not 10",
+   "fewest_seats": 19,
+   "inputs": {
+    "first_quarter_x100": 550,
+    "weeks_x100": 1100
+   },
+   "plans": {
+    "39 seats": {
+     "cover_needed": {},
+     "moved": {}
+    },
+    "Freeze at 12": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave in a freeze": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 1
+      }
+     },
+     "moved": {
+      "OBJ-05": "after FY2027",
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave, replaced": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": 4
+     }
+    }
+   }
+  },
+  {
+   "change": "9 weeks per seat",
+   "fewest_seats": 24,
+   "inputs": {
+    "first_quarter_x100": 450,
+    "weeks_x100": 900
+   },
+   "plans": {
+    "39 seats": {
+     "cover_needed": {},
+     "moved": {}
+    },
+    "Freeze at 12": {
+     "cover_needed": {
+      "OBJ-03": {
+       "qa": 2
+      }
+     },
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave in a freeze": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 3,
+       "qa": 2
+      }
+     },
+     "moved": {
+      "OBJ-05": "after FY2027",
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave, replaced": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": 4
+     }
+    }
+   }
+  },
+  {
+   "change": "8 weeks per seat",
+   "fewest_seats": 38,
+   "inputs": {
+    "first_quarter_x100": 400,
+    "weeks_x100": 800
+   },
+   "plans": {
+    "39 seats": {
+     "cover_needed": {
+      "OBJ-01": {
+       "qa": 2
+      }
+     },
+     "moved": {
+      "OBJ-04": 2,
+      "OBJ-05": 3,
+      "OBJ-06": 4
+     }
+    },
+    "Freeze at 12": {
+     "cover_needed": {
+      "OBJ-01": {
+       "qa": 2
+      },
+      "OBJ-03": {
+       "qa": 4
+      }
+     },
+     "moved": {
+      "OBJ-04": "after FY2027",
+      "OBJ-05": "after FY2027",
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave in a freeze": {
+     "cover_needed": {
+      "OBJ-01": {
+       "qa": 2
+      },
+      "OBJ-03": {
+       "backend": 4,
+       "qa": 4
+      }
+     },
+     "moved": {
+      "OBJ-04": "after FY2027",
+      "OBJ-05": "after FY2027",
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave, replaced": {
+     "cover_needed": {
+      "OBJ-01": {
+       "qa": 2
+      }
+     },
+     "moved": {
+      "OBJ-04": 3,
+      "OBJ-05": 3,
+      "OBJ-06": 4
+     }
+    }
+   }
+  },
+  {
+   "change": "Objectives take 20% less work",
+   "fewest_seats": 19,
+   "inputs": {
+    "effort_pct": 80
+   },
+   "plans": {
+    "39 seats": {
+     "cover_needed": {},
+     "moved": {}
+    },
+    "Freeze at 12": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave in a freeze": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 0.8
+      }
+     },
+     "moved": {
+      "OBJ-05": "after FY2027",
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave, replaced": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": 4
+     }
+    }
+   }
+  },
+  {
+   "change": "Objectives take 10% more",
+   "fewest_seats": 24,
+   "inputs": {
+    "effort_pct": 110
+   },
+   "plans": {
+    "39 seats": {
+     "cover_needed": {},
+     "moved": {}
+    },
+    "Freeze at 12": {
+     "cover_needed": {
+      "OBJ-03": {
+       "qa": 1.2
+      }
+     },
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave in a freeze": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 2.6,
+       "qa": 1.2
+      }
+     },
+     "moved": {
+      "OBJ-05": "after FY2027",
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave, replaced": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": 4
+     }
+    }
+   }
+  },
+  {
+   "change": "Objectives take 20% more",
+   "fewest_seats": 37,
+   "inputs": {
+    "effort_pct": 120
+   },
+   "plans": {
+    "39 seats": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-04": 2,
+      "OBJ-05": 3,
+      "OBJ-06": 4
+     }
+    },
+    "Freeze at 12": {
+     "cover_needed": {
+      "OBJ-03": {
+       "qa": 2.4
+      }
+     },
+     "moved": {
+      "OBJ-04": "after FY2027",
+      "OBJ-05": 3,
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave in a freeze": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 3.2,
+       "qa": 2.4
+      }
+     },
+     "moved": {
+      "OBJ-04": "after FY2027",
+      "OBJ-05": "after FY2027",
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave, replaced": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-04": 3,
+      "OBJ-05": 3,
+      "OBJ-06": 4
+     }
+    }
+   }
+  },
+  {
+   "change": "Migration waves planned one quarter later",
+   "fewest_seats": 29,
+   "inputs": {
+    "wave_shift": 1
+   },
+   "plans": {
+    "39 seats": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": 4
+     }
+    },
+    "Freeze at 12": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave in a freeze": {
+     "cover_needed": {
+      "OBJ-03": {
+       "backend": 2
+      }
+     },
+     "moved": {
+      "OBJ-05": "after FY2027",
+      "OBJ-06": "after FY2027",
+      "OBJ-07": "after FY2027",
+      "OBJ-08": "after FY2027"
+     }
+    },
+    "Two leave, replaced": {
+     "cover_needed": {},
+     "moved": {
+      "OBJ-05": 3,
+      "OBJ-06": 4
+     }
+    }
+   }
+  }
+ ],
+ "rows": 12,
+ "rows_where_seat_40_changes_an_objective": 0,
+ "scenario_id": "SCN-FY27-VB69951F1",
+ "stage": 25
+}

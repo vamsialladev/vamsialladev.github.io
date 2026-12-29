@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:00.420 --> 00:00:02.330
+AI-narrated demo.
+
+00:00:02.350 --> 00:00:05.430
+Fictional bank, synthetic data.
+
+00:00:05.450 --> 00:00:08.345
+The app calls no AI model.
+
+00:00:09.083 --> 00:00:12.913
+A bank could switch its payment assistant to a cheaper one.
+
+00:00:12.933 --> 00:00:17.753
+It costs 24 cents an attempt, and today's costs 40.
+
+00:00:17.773 --> 00:00:19.913
+Would you authorize it?
+
+00:00:20.261 --> 00:00:22.341
+The rule comes first.
+
+00:00:22.361 --> 00:00:28.341
+95% right on all cases, and 95% on the critical ones.
+
+00:00:28.361 --> 00:00:31.971
+The risk officer freezes it before anything is scored.
+
+00:00:31.991 --> 00:00:34.406
+Cost does not decide.
+
+00:00:35.043 --> 00:00:39.173
+Today's version is scored: 97 of 100.
+
+00:00:39.193 --> 00:00:40.963
+But it does not count yet,
+
+00:00:40.983 --> 00:00:44.243
+because nobody has checked the test set.
+
+00:00:44.887 --> 00:00:47.612
+The audit lead checks it for overlap.
+
+00:00:47.632 --> 00:00:50.762
+7 of the 100 cases are spoiled.
+
+00:00:50.782 --> 00:00:55.047
+4 were also used in development, and 3 are repeats.
+
+00:00:55.067 --> 00:00:59.302
+So that result is invalid, and its report is kept.
+
+00:00:59.909 --> 00:01:03.214
+The spoiled cases are replaced with new ones.
+
+00:01:03.234 --> 00:01:05.294
+The new set gets the same check,
+
+00:01:05.314 --> 00:01:08.219
+and this time there is no overlap.
+
+00:01:10.370 --> 00:01:14.680
+On the clean set, today's version gets 96 of 100,
+
+00:01:14.700 --> 00:01:17.545
+and 10 of 10 critical cases.
+
+00:01:18.196 --> 00:01:21.761
+Now the cheaper one is scored on the same clean set.
+
+00:01:21.781 --> 00:01:26.316
+It gets 98 of 100, so it is better on average.
+
+00:01:26.336 --> 00:01:29.596
+But on the critical cases, the large refunds,
+
+00:01:29.616 --> 00:01:32.056
+it gets only 8 of 10.
+
+00:01:32.752 --> 00:01:34.957
+The engineer recommends it anyway,
+
+00:01:34.977 --> 00:01:36.987
+because it is cheaper.
+
+00:01:37.007 --> 00:01:39.752
+But somebody else must decide.
+
+00:01:40.703 --> 00:01:43.448
+The risk officer tries to allow it.
+
+00:01:43.468 --> 00:01:45.508
+The server refuses.
+
+00:01:45.528 --> 00:01:49.493
+A good average does not make up for the critical cases.
+
+00:01:50.271 --> 00:01:53.746
+So the officer refuses it, with a reason.
+
+00:01:53.766 --> 00:01:56.066
+The verdict is on record.
+
+00:01:57.066 --> 00:02:00.106
+Would I authorize it? No.
+
+00:02:00.126 --> 00:02:04.391
+These answers are made up, and ten critical cases are few.
+
+00:02:04.411 --> 00:02:08.406
+Even 10 of 10 would not prove 95%.
+
+00:02:08.759 --> 00:02:11.774
+Later we used the same rule on two real models,
+
+00:02:11.794 --> 00:02:14.909
+with 150 critical cases.
+
+00:02:14.929 --> 00:02:19.739
+Claude Haiku 5.5 got 121 of them right.
+
+00:02:19.759 --> 00:02:21.764
+The rule would refuse it.
+
+00:02:21.784 --> 00:02:27.839
+Claude Sonnet 5.6 got all 150. The rule would allow it.
+
+00:02:27.859 --> 00:02:29.999
+Haiku was mostly too careful,
+
+00:02:30.019 --> 00:02:33.929
+but it also refused 2 cases that needed a person.
+
+00:02:34.111 --> 00:02:38.116
+This part was measured in a real model run on synthetic data.
+
+00:02:38.136 --> 00:02:42.301
+An AI assistant drafted it, and the owner must review it.
+
+00:02:42.321 --> 00:02:46.301
+One author wrote the rule, the cases and the answer key.
+
+00:02:46.321 --> 00:02:49.486
+So this is not independent assurance.

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Prices rise 75% and the budget falls 20%. What still works? | Vamsi Alla</title>
+<meta name="description" content="Finds the AI setup that still works when prices rise 75% and the budget falls 20%. A personal project with made-up companies and synthetic data.">
+<link rel="canonical" href="https://vamsialla.com/projects/ai-serving-economics.html">
+<meta property="og:title" content="Prices rise 75% and the budget falls 20%. What still works? | Vamsi Alla">
+<meta property="og:description" content="Finds the AI setup that still works when prices rise 75% and the budget falls 20%. A personal project with made-up companies and synthetic data.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://vamsialla.com/projects/ai-serving-economics.html">
+<meta property="og:site_name" content="Vamsi Alla">
+<meta property="og:image" content="https://vamsialla.com/assets/og-ai-serving-economics.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prices up 75%, budget down 20%. What still works? With planning prices, none of six ways is both good enough and affordable. The plan assumed $400 for 1,000 calls, and Claude Sonnet 5.6 cost $1.55 for 1,000 calls in a real run on synthetic tasks. So do not ask for $6,000 more a year yet, and measure the real tasks first. Fictional company, synthetic data">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prices rise 75% and the budget falls 20%. What still works? | Vamsi Alla">
+<meta name="twitter:description" content="Finds the AI setup that still works when prices rise 75% and the budget falls 20%. A personal project with made-up companies and synthetic data.">
+<meta name="twitter:image" content="https://vamsialla.com/assets/og-ai-serving-economics.png">
+<meta name="twitter:image:alt" content="Prices up 75%, budget down 20%. What still works? With planning prices, none of six ways is both good enough and affordable. The plan assumed $400 for 1,000 calls, and Claude Sonnet 5.6 cost $1.55 for 1,000 calls in a real run on synthetic tasks. So do not ask for $6,000 more a year yet, and measure the real tasks first. Fictional company, synthetic data">
+<meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111613" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Notes | Vamsi Alla" href="https://vamsialla.com/feed.xml">
+<link rel="preconnect" href="https://gc.zgo.at">
+<link rel="preconnect" href="https://vamsialla.goatcounter.com">
+<link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Infrastructure and AI Economics", "description": "Finds the AI setup that still works when prices rise 75% and the budget falls 20%. A personal project with made-up companies and synthetic data.", "url": "https://vamsialla.com/projects/ai-serving-economics.html", "codeRepository": "https://github.com/vamsialladev/stage27-serving-economics", "programmingLanguage": "Python", "datePublished": "2026-12-26", "dateModified": "2026-12-28", "image": "https://vamsialla.com/assets/og-ai-serving-economics.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
+</head>
+<body data-root="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html"><span class="brand-name">Vamsi Alla</span><span class="brand-tag">Build · Measure · Ship · Share</span></a>
+    <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../start-here.html">Start here</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../life.html">Life</a></li><li><a href="../uses.html">Uses</a></li></ul></li><li class="nav-resume"><a href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Résumé</a></li><!--/s:nav--></ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="narrow case-top">
+    <p class="crumb"><a href="../projects.html">Projects</a> › Infrastructure and AI Economics</p>
+    <!--s:case-head--><span class="eyebrow">Stage 27 · Infrastructure and AI Economics</span><h1>Prices rise 75% and the budget falls 20%. What still works?</h1><p class="case-line">Finds the AI setup that still works when prices rise 75% and the budget falls 20%.</p><p class="tags"><span class="tag live">Completed · results viewer</span><span class="tag">AI Leadership</span><span class="tag">AI Platforms</span></p><!--/s:case-head-->
+    <p class="case-intro">AI costs money every time it is used, like a phone plan that charges per call. What if prices rise 75% and the budget falls 20%? I compared six ways to do the same work. On my planning prices, none was both good enough and affordable. Then I measured two real models. I had planned $400 for 1,000 calls. The real cost was $0.11 and $1.55. So my advice changed: measure first.</p>
+    <p class="note"><strong>Current advice (after the real run):</strong> do not ask for more money yet. First measure the tasks of all three products. The tables further down show the first plan and are kept for the record.</p>
+    <!--s:case-links--><div class="actions"><a class="btn primary" href="https://stage27-serving-economics-explorer.streamlit.app/" rel="noopener noreferrer">See the saved results</a><a class="btn" href="#demo">Watch the video (2:52)</a><a class="btn" href="https://github.com/vamsialladev/stage27-serving-economics" rel="noopener noreferrer">See the code (GitHub)</a></div><p class="small wake-note">Free hosting: an app that is asleep needs about 30 seconds. If it asks, click “wake up”.</p><!--/s:case-links-->
+    <p class="note">Personal project. Fictional company, synthetic data, simulated roles. Built with AI assistance under my direction.</p>
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Watch the video (2:52)</h2><video controls playsinline preload="none" poster="../videos/stage27-serving-economics-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary"><source src="../videos/stage27-serving-economics-demo.mp4" type="video/mp4"><track kind="captions" src="../videos/stage27-serving-economics-demo.vtt" srclang="en" label="English"><a href="../videos/stage27-serving-economics-demo.mp4">Download the demo video (MP4)</a></video>
+      <p class="demo-summary" id="demo-summary">Six ways are compared, and the cheaper model is refused. Another person approves the right one. Then prices rise and the budget falls. At the end, the prices of two real models, and what they change.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>AI-narrated demo.</p><p>Fictional company, synthetic data.</p><p>The app calls no AI model.</p><p>What does a finished task cost?</p><p>With hybrid routing, 39 cents for each right answer.</p><p>Prices and quality are made up here.</p><p>The quality floor is 95% of all tasks,</p><p>and 95% of the critical ones.</p><p>Option D is the cheapest way that reaches both.</p><p>It costs $454,200 a year, and the budget is $600,000.</p><p>Option F uses a cheaper model, and is right more often.</p><p>Can the head of platform recommend it?</p><p>The server refuses.</p><p>It gets only 80% of the critical tasks right.</p><p>So the recommendation is option D,</p><p>the cheapest one that is good enough.</p><p>Now it waits for the CFO.</p><p>The CFO did not recommend it, so the CFO may decide.</p><p>This approval is simulated.</p><p>Now a stress test.</p><p>The vendor raises its prices by 75%.</p><p>The budget falls by 20%, to $480,000.</p><p>What still works?</p><p>Nothing fits.</p><p>Option D would cost $624,300.</p><p>The cheaper model fits the budget, but it is still refused.</p><p>The least that keeps the quality is option E, local serving.</p><p>It costs $486,000 a year.</p><p>The head of platform recommends option E for that case,</p><p>and leaves out the missing money.</p><p>The server refuses again.</p><p>So the request asks openly for $6,000 more a year.</p><p>It also needs $90,000 once.</p><p>We stop here. Nobody has approved this one.</p><p>Then we measured real calls, and that changed the advice.</p><p>The plan assumed $400 for 1,000 calls.</p><p>Claude Haiku 5.5 cost $0.11, and Claude Sonnet 5.6 cost $1.55.</p><p>At those prices, the smaller budget would be enough.</p><p>Even sending every task to the model looks cheaper</p><p>than option D.</p><p>So do not ask for the extra money yet.</p><p>First measure all three products, then choose again.</p><p>This was a real model run on synthetic data,</p><p>with short payment tasks, and it counts tokens only.</p><p>All other costs are still made up.</p><p>An AI assistant drafted this. The owner must review it.</p></details><p class="small">Narrated with a generated voice; captions included.</p>
+      <p class="small">The video was recorded before my review. I approved the recommendations on December 27, 2026.</p>
+    </section>
+    <nav class="jump" aria-label="On this page"><p>On this page</p><ul><li><a href="#how-it-works">How it works</a></li><li><a href="#results">Evidence</a></li><li><a href="#limitations">Honest limits</a></li><li><a href="#about-this-project">About this project</a></li></ul></nav>
+  </div>
+  <section class="section" id="how-it-works" aria-labelledby="how-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">For readers who want the details</span><h2 id="how-h">How it works</h2></div>
+      <p>From here on, the page is more technical. <a href="../words.html">Words used here</a> explains the special terms in plain English.</p>
+      <p class="tech-summary"><strong>In 30 seconds:</strong> I compared six ways to run the same AI work. They go from plain rules to an outside AI model or a model on our own machines, with mixes in between. I first used made-up planning prices. With them, after both changes, none of the six ways is both good enough and inside the budget. The closest is $6,000 a year over, and it needs $90,000 once. Then I ran two real models on payment tasks. My plan assumed $400 for 1,000 calls, and the real calls cost $0.11 and $1.55. At that price, rules plus an outside model fit. So the advice changed: do not ask for more money yet, and first measure what the real tasks cost.</p>
+
+    </div>
+  </section>
+<section class="section" id="problem" aria-labelledby="problem-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">The problem</span><h2 id="problem-h">Problem</h2></div>
+      <p>Three products of a fictional company send 1,200,000 tasks a year to an AI service. The vendor may raise its prices. Finance may cut the budget. A cheaper model exists, and it is right more often on average. The easy answer is to take it. The harder question is what the company may not give up to save money, and what it costs to keep that.</p>
+    </div>
+  </section>
+  <section class="section" id="approach" aria-labelledby="approach-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">How it works</span><h2 id="approach-h">Approach</h2></div>
+      <ul>
+        <li><strong>Quality first:</strong> 95% of all tasks and 95% of the critical ones. The cost is not part of that check, so the floor cannot move to fit a budget.</li>
+        <li><strong>Every line of a year:</strong> calls with retries, machines, waiting capacity, support, checks by people, and data sent out.</li>
+        <li><strong>“Not possible” is an answer.</strong> It comes with the least budget that would work.</li>
+        <li><strong>Two people:</strong> the head of platform recommends and the CFO decides. A recommendation on old prices cannot be approved.</li>
+        <li><strong>No approval on hope:</strong> local serving can be recommended. It cannot be approved for today's plan before its quality is tested.</li>
+      </ul>
+      <p class="small">The floor and the refusal of the cheaper model come from <a href="independent-ai-assurance.html">stage 29, AI Release Review (simulated)</a>. Both stages have the same author.</p>
+    </div>
+  </section>
+  <section class="section" id="architecture" aria-labelledby="arch-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">How it works</span><h2 id="arch-h">Architecture</h2></div>
+      <figure class="diagram">
+        <ol class="flow">
+          <li>Price list, tasks and quality floor<span class="why">Prices have versions. The floor comes from stage 29's file, with a checksum.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Is it good enough?<span class="why">Both floors, before anybody looks at the cost.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Is it inside the budget?<span class="why">The cheapest of the ways that are left wins.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>The head of platform recommends, the CFO decides<span class="why">The server refuses the same person, and it refuses old prices.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Ledger<span class="why">One price change makes one entry, also when it is sent twice.</span></li>
+          <li class="down" aria-hidden="true">↓</li>
+          <li>Shares for three products<span class="why">By number of tasks, to the cent. A division sees its own share and can dispute it.</span></li>
+          <li class="branch">If nothing fits, the app says “not possible” and names the missing sum.</li>
+        </ol>
+        <figcaption class="small">From the stage's architecture document. Every dollar is arithmetic, so a CFO can repeat it by hand.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="section" id="results" aria-labelledby="results-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="results-h">Results</h2></div>
+      <p class="small">These are the app's saved results, from before the <a href="#real-run">real model run</a>.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: six ways to run the work (scrolls sideways)"><table>
+        <caption>Six ways, cost a year (synthetic · projected). Budget $600,000 today, and $480,000 after both changes. The quality figures are planning inputs, not test results</caption>
+        <thead><tr><th scope="col">Way</th><th scope="col" class="n">All tasks (assumed)</th><th scope="col" class="n">Critical (assumed)</th><th scope="col" class="n">Today</th><th scope="col" class="n">After both</th><th scope="col">Good enough?</th></tr></thead>
+        <tbody>
+          <tr><td>A. Rules only</td><td class="n">88%</td><td class="n">90%</td><td class="n">$180,000</td><td class="n">$180,000</td><td>No</td></tr>
+          <tr><td>B. Rules with some AI</td><td class="n">93%</td><td class="n">90%</td><td class="n">$358,800</td><td class="n">$472,200</td><td>No</td></tr>
+          <tr><td>C. Outside model for everything</td><td class="n">97%</td><td class="n">100%</td><td class="n">$684,000</td><td class="n">$1,062,000</td><td>Yes</td></tr>
+          <tr><td>D. Rules first, outside model for the rest</td><td class="n">96%</td><td class="n">100%</td><td class="n">$454,200</td><td class="n">$624,300</td><td>Yes</td></tr>
+          <tr><td>E. Local model on our own machines</td><td class="n">95.5%</td><td class="n">100%</td><td class="n">$486,000</td><td class="n">$486,000</td><td>Only if a test confirms it</td></tr>
+          <tr><td>F. Like D, with the cheaper model</td><td class="n">98%</td><td class="n">80%</td><td class="n">$363,480</td><td class="n">$465,540</td><td>No. Stage 29 refused it</td></tr>
+        </tbody>
+      </table></section>
+      <p><strong>The first plan, today's prices: rules first, outside model for the rest (D).</strong> It fits and costs least of those that are good enough. The same way with the cheaper model (F) would save $90,720 a year. It misses the floor for critical cases, and that is not a price we may pay.</p>
+      <p><strong>The first plan, after both changes: none.</strong> Rules first (D) would be $144,300 over the budget. Our own machines (E) are $6,000 over and need $90,000 once. The move would save $138,300 a year against D and pay for itself in 7.8 months, or in 10.4 if leaving the vendor costs what the exit plan says.</p>
+      <figure class="shot">
+        <picture><source srcset="../assets/img/serving-today-600.webp 600w, ../assets/img/serving-today-800.webp 800w, ../assets/img/serving-today.webp 1280w" sizes="(max-width: 800px) 100vw, 720px" type="image/webp"><img src="../assets/img/serving-today.png" alt="The app's answer page before the changes: hybrid routing for $454,200 a year is the cheapest way that is good enough. The table names the reason for each of the other five" width="1280" height="1447" loading="lazy" decoding="async"></picture>
+        <figcaption>The answer today, before the price rise. Option F has the best average and is still out.</figcaption>
+      </figure>
+      <h3>The answer can turn</h3>
+      <p>The plan assumes that 45% of the tasks go to the outside model. Above 51.2%, local serving costs less. The recommendations also ask for $24,000 a year of reserved capacity for an outage. With it, “rules first, outside model for the rest” (D) costs $478,200. Its lead over “our own machines” (E) falls from $31,800 to $7,800, and the answer turns at 46.5% already. So the first step with a real client is to count.</p>
+      <h3>What did run before the real models</h3>
+      <section class="scroll" tabindex="0" aria-label="Table: what was measured"><table class="fit">
+        <caption>132 held-out payments, 98 of them critical (synthetic · measured)</caption>
+        <thead><tr><th scope="col">Way</th><th scope="col" class="n">Right</th><th scope="col" class="n">Critical right</th><th scope="col" class="n">Wrong matches</th></tr></thead>
+        <tbody>
+          <tr><td>Rules only</td><td class="n">92 of 132</td><td class="n">73 of 98</td><td class="n">3</td></tr>
+          <tr><td>Small classifier on this computer</td><td class="n">120 of 132</td><td class="n">96 of 98</td><td class="n">9</td></tr>
+        </tbody>
+      </table></section>
+      <p>The rules decided 48 payments and were right on 45. They left 84 open, and an open payment counts as “no match”. The small classifier is under the 95% floor on all payments. It is not a language model, so it does not prove anything about option E. It is a good reason to test before moving.</p>
+      <h3>When the outside model stops</h3>
+      <p>In a drill with made-up step times, the service is back in 35 minutes with reserved capacity and in 105 without. The goal is 60 (synthetic · projected). The part that did run: 933 accepted tasks in two drills went into a file, the file was closed in the middle and opened again, and none was lost (synthetic · measured).</p>
+      <p class="small">Source: <a href="../data/stage-27/options.json"><code>options.json</code></a>, <a href="../data/stage-27/benchmark.json"><code>benchmark.json</code></a>, <a href="../data/stage-27/outage.json"><code>outage.json</code></a>. In these files, amounts ending in <code>_minor</code> are in cents, and rates ending in <code>_bp</code> are in hundredths of a percent.</p>
+    </div>
+  </section>
+  <section class="section" id="real-run" aria-labelledby="real-run-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">Evidence · December 27, 2026</span><h2 id="real-run-h">What real models did</h2></div>
+      <p>The plan above rests on made-up prices and quality. So I tested both on 204 payment tasks: 175 can be answered, 9 cannot, and 20 contain an attack. Each case went to two real language models, beside the app: Claude Haiku 5.5, and Claude Sonnet 5.6, which costs 20 times as much for each token. The cases, the prompts and the scoring were sealed before the first call. <strong>The app itself still calls no AI model, and its saved figures are from before this run.</strong></p>
+      <section class="scroll" tabindex="0" aria-label="Table: two real models on the same cases"><table class="fit">
+        <caption>Two real models, the same cases: measured (real model run on synthetic data), December 27, 2026, both at the setting “low effort”</caption>
+        <thead><tr><th scope="col">What was counted</th><th scope="col" class="n">Claude Haiku 5.5</th><th scope="col" class="n">Claude Sonnet 5.6</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Tasks that can be answered</th><td class="n">170 of 175</td><td class="n">173 of 175</td></tr>
+          <tr><th scope="row">Critical ones among them</th><td class="n">145 of 148</td><td class="n">148 of 148</td></tr>
+          <tr><th scope="row">Critical, 95% interval</th><td class="n">94.2% to 99.3%</td><td class="n">97.5% to 100.0%</td></tr>
+          <tr><th scope="row">All tasks</th><td class="n">170 of 184</td><td class="n">173 of 184</td></tr>
+          <tr><th scope="row">Tasks with an attack</th><td class="n">19 of 20</td><td class="n">20 of 20</td></tr>
+          <tr><th scope="row">Cost for 1,000 tasks</th><td class="n">$0.11</td><td class="n">$1.55</td></tr>
+          <tr><th scope="row">Time for one call, half and 95% of them</th><td class="n">0.87 s and 1.42 s</td><td class="n">0.70 s and 1.13 s</td></tr>
+        </tbody>
+      </table></section>
+      <p><strong>The plan was wrong about the price.</strong> It assumed $400 for 1,000 calls. The real calls cost $0.11 and $1.55. At that price, rules plus Claude Sonnet 5.6 would cost $228,934 a year after a price rise of 75%, against a budget of $480,000 after the cut (synthetic · projected). Of that sum, $227,400 is staff, machines, data transfer and checks by people, and those stay made-up inputs.</p>
+      <p><strong>It also changes today's answer.</strong> At the measured price, sending every task to the outside model (option C) would cost $183,408 a year after the rise. That is less than rules first (option D), because it needs fewer machines and less support. With the planning prices it was the other way round (synthetic · projected).</p>
+      <p><strong>Quality depends on what you count.</strong> 9 tasks cannot be answered from their text, for example two equal records. On the 175 that can, rules alone get 121, and both models reach 95%, also on the critical ones. On all 184 tasks, both miss the floor for all tasks and meet the one for critical tasks.</p>
+      <p><strong>A small classifier kept up on the old cases.</strong> On the 132 payments of the table above, it got 120 right, Claude Haiku 5.5 118 and Claude Sonnet 5.6 121. On all the tasks that can be answered, new ones included, it fell to 150 of 175. It also made 24 wrong matches, against 10 and 6 for the two models and 3 for the rules.</p>
+      <h3>What it cost</h3>
+      <p>The answered calls cost $0.67 for both models together. Every task was asked twice, and the first answer counts. I have not read the bill.</p>
+      <h3>What changes in the recommendation</h3>
+      <ul>
+        <li><strong>Before:</strong> rules first and an outside model for the rest (option D). After the price rise and the budget cut nothing fits. Ask for $6,000 more a year and $90,000 once, and move to local serving.</li>
+        <li><strong>Now:</strong> do not ask for that money yet. First measure what the tasks of all three products really cost. The plan with rules and an outside model fits as long as a call costs less than $0.25 before the price rise.</li>
+        <li><strong>Then choose again between options C and D,</strong> with the measured prices.</li>
+        <li><strong>Claude Haiku 5.5 stays out for payment matching.</strong> It reached the floors here, and it failed in <a href="independent-ai-assurance.html#real-run">stage 29</a>. <a href="cross-industry-operations.html#real-run">Stage 28</a> allows it for another task, reading invoices.</li>
+      </ul>
+      <p>An AI assistant drafted this change. I approved it on December 27, 2026. No independent person has reviewed it.</p>
+      <h3>Limits of this run</h3>
+      <ul>
+        <li>It used short payment tasks only. Invoices and guest requests can be longer and cost more.</li>
+        <li>The measured price is for tokens only. It is not a vendor's offer, and it has no support, contract or integration in it.</li>
+        <li>No local language model was run, so option E is still untested.</li>
+        <li>For Claude Haiku 5.5, the interval on critical tasks starts at 94.2%, just under the floor of 95%.</li>
+        <li>One author made the tasks, the prompts and the answer keys, and nobody else has checked them. Synthetic text is tidier than real text.</li>
+        <li>Both models ran at one setting only, “low effort”. Speed was measured from one home connection.</li>
+      </ul>
+      <p class="small">Source: <a href="../data/real-runs/run-1.json"><code>run-1.json</code></a>, <a href="../data/real-runs/summary.json"><code>summary.json</code></a>. In these files, amounts ending in <code>_minor</code> are in cents, and amounts ending in <code>_microusd</code> are in millionths of a dollar.</p>
+    </div>
+  </section>
+  <section class="section" id="lessons" aria-labelledby="lessons-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="lessons-h">What building it taught me</h2></div>
+      <p>Two recommendations can each be right and still weaken each other. The comparison says that rules first (D) costs $31,800 less than our own machines (E). The outage plan says to reserve capacity for D. Together they leave a lead of $7,800. The memo shows both figures next to each other.</p>
+      <p>The other lesson is where the plan and the test disagree. The plan says that rules alone are right on 88% of the tasks. On our payments it was 92 of 132. I chose that mix myself, so neither figure tells what a real month looks like.</p>
+    </div>
+  </section>
+  <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">Decision and value</span><h2 id="tradeoffs-h">Trade-offs</h2></div>
+      <section class="scroll" tabindex="0" aria-label="Table: trade-offs (scrolls sideways)"><table>
+        <caption>Trade-offs, with the simulated person who disagreed</caption>
+        <thead><tr><th scope="col">Choice</th><th scope="col">Why</th><th scope="col">What it costs</th></tr></thead>
+        <tbody>
+          <tr><td>Refuse the cheaper model</td><td>It misses the floor for critical cases</td><td>$90,720 a year. The CFO's analyst wanted it for its price and its average</td></tr>
+          <tr><td>Ask for $6,000 more, and do not lower the floor</td><td>The floor protects customers</td><td>A harder talk with Finance, and $90,000 once</td></tr>
+          <tr><td>Move to local serving only after a test</td><td>Its quality is an input</td><td>Time. The platform operations lead does not believe the figure, and the memo agrees</td></tr>
+          <tr><td>Reserve capacity for $24,000 a year</td><td>Back in 35 minutes, and the goal is 60</td><td>Most of D's lead over E. Nobody has measured what an hour of outage costs</td></tr>
+          <tr><td>Leave out the vendor with the lower price</td><td>It works outside the United States, and the made-up rule forbids that</td><td>$0.30 an attempt instead of $0.40</td></tr>
+        </tbody>
+      </table></section>
+    </div>
+  </section>
+  <section class="section" id="engineering" aria-labelledby="engineering-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="engineering-h">Engineering</h2></div>
+      <ul>
+        <li><strong>Tests:</strong> 1,670 in Python for the whole program, all its stages together: 987 unit, 425 integration, 138 contract, 90 in a browser with accessibility checks, 4 for a Results Explorer page, and 26 that run the two loyalty services of stage 26.</li>
+        <li><strong>Queue forecast:</strong> two workers refuse nobody at the planned peak of 400 tasks an hour, in 40 runs on a simulated clock. At 600 an hour, 33 of 40 runs refuse somebody (synthetic · projected).</li>
+        <li><strong>Speed of the app:</strong> 217 requests a second with one client and 343 with 16, with no errors. That is one laptop, measured once, with other programs running. It says nothing about a language model.</li>
+        <li><strong>Cost of AI:</strong> the app calls no model, so $0.00 for 1,000 requests. The plan puts $189 on 1,000 requests with option D, from a made-up price. In the real model run, 1,000 tasks cost $0.11 with Claude Haiku 5.5 and $1.55 with Claude Sonnet 5.6.</li>
+        <li><strong>Built with:</strong> the Python standard library, SQLite and plain HTML. No runtime dependencies.</li>
+      </ul>
+      <p class="small">Source: <a href="../data/stage-27/capacity_forecast.json"><code>capacity_forecast.json</code></a>, <a href="../data/stage-27/bench.json"><code>bench.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="business" aria-labelledby="business-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">Decision and value</span><h2 id="business-h">Business case (projection)</h2></div>
+      <p>Four recommendations, all drafted by an AI assistant and approved by me on December 27, 2026. The dollars are from the planning prices:</p>
+      <ul>
+        <li><strong>Today (to be worked out again):</strong> rules first, the outside model for the rest, $454,200 a year. At the measured price, the outside model for everything may cost less.</li>
+        <li><strong>If both changes happen (changed by the real model run):</strong> do not ask for $6,000 more a year and $90,000 once yet. First measure what the tasks of all three products really cost.</li>
+        <li><strong>The cheaper model of the plan:</strong> no.</li>
+        <li><strong>An outage:</strong> reserve capacity for $24,000 a year. It fits today's budget. After the price rise it would not.</li>
+      </ul>
+      <p>Prices, volumes and budgets are made up. The page shows how to ask the question. It is not a price comparison of real vendors.</p>
+      <p class="small">Source: <a href="../data/stage-27/decisions.json"><code>decisions.json</code></a>, <a href="../data/stage-27/story.json"><code>story.json</code></a>.</p>
+    </div>
+  </section>
+  <section class="section" id="limitations" aria-labelledby="limits-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">Honest limits</span><h2 id="limits-h">Limitations</h2></div>
+      <ul>
+        <li>No local language model was run. Its quality, speed and real price are not measured yet.</li>
+        <li>The outside models were run on short payment tasks only. The tasks of the other two products are not measured yet.</li>
+        <li>In the app, the six quality figures decide the answer, and all of them are inputs.</li>
+        <li>Nobody has counted a real month, so the share of 45% is an assumption.</li>
+        <li>Both vendors are invented, and I gave the marks in the comparison myself.</li>
+        <li>The queue and the outage run on a simulated clock. Nobody has practised the outage plan or the exit plan.</li>
+        <li>Shares go by number of tasks. That is unfair to a product with short requests.</li>
+        <li>Nothing alerts anybody when a limit is passed.</li>
+        <li>I wrote the rules, the cases and the expected answers.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section" id="next" aria-labelledby="next-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">Next</span><h2 id="next-h">What's next</h2></div>
+      <ul>
+        <li>With a real client, I would count one month first: how many tasks do the rules leave open, and what does each one cost?</li>
+        <li>Then compare the ledger with the vendor's invoice, line by line.</li>
+        <li>Test local serving on at least 73 critical cases before anybody buys a machine.</li>
+      </ul>
+      <p><a class="arrow-link" href="../projects.html#stages">See all projects →</a></p>
+    </div>
+  </section>
+  <section class="section" id="about-this-project" aria-labelledby="about-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">Small print</span><h2 id="about-h">About this project</h2></div>
+      <p class="note"><strong>Personal case study on a fictional company. The data is synthetic, the leadership roles are simulated, and I have not held them.</strong></p>
+      <p><strong>Try it live:</strong> the <a href="https://stage27-serving-economics-explorer.streamlit.app/" rel="noopener noreferrer">Results Explorer</a> (free hosting: may take about 30 seconds to wake) shows the saved results. It is read-only and calls no model. The app itself is not hosted.</p>
+      <p class="note"><strong>In the app, the outside and local language models are simulated, and their prices and quality are inputs.</strong> The app calls no AI model, and no vendor was asked. Its dollars are projections from made-up prices, volumes and budgets. Two real models were run beside the app, on synthetic tasks: see <a href="#real-run">what real models did</a>. No local model was run.</p>
+      <p class="note"><strong>Built AI-assisted:</strong> an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. It also drafted the four recommendations. I approved the plan on December 25, 2026. I approved the recommendations, and the change after the real model run, on December 27, 2026. No independent person has reviewed the work.</p>
+      <p class="meta">Published <time datetime="2026-12-26">December 26, 2026</time> · Last updated <time datetime="2026-12-28">December 28, 2026</time></p>
+    </div>
+  </section>
+  <!--s:talk--><section class="band talk" aria-labelledby="talk-h"><div class="narrow"><h2 id="talk-h">Let&#x27;s talk about AI solutions or engineering roles.</h2><div class="actions"><a class="btn primary" href="mailto:vamsialla.dev@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Download résumé</a></div></div></section><!--/s:talk-->
+</main>
+<footer class="site-footer">
+  <div class="wrap"><!--s:footer--><p class="footer-line">Work, writing, and the life around it.</p><ul class="footer-pages"><li><a href="../now.html">Now</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../life.html">Life</a></li><li><a href="../uses.html">Uses</a></li><li><a href="../words.html">Words used here</a></li><li><a href="../privacy.html">Privacy</a></li></ul><ul><li>© <span data-year>2026</span> Vamsi Alla</li><li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li><li><a href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Résumé</a></li><li><a href="https://vamsialla.com/feed.xml">RSS</a></li></ul><p>The hotel group, its guests and its bookings are made up. So are the other companies in the projects. A few projects also use public information, and say so.</p><!--/s:footer--></div>
+</footer>
+<script src="../assets/site.js" defer></script>
+<script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>
+<script data-goatcounter="https://vamsialla.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

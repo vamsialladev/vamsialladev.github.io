@@ -1,136 +1,125 @@
 WEBVTT
 
-1
-00:00:03.000 --> 00:00:06.541
-This is a board briefing on a hotel group's AI programme.
+00:00:03.000 --> 00:00:07.540
+This is a board briefing on
+a hotel group's AI programme.
 
-2
-00:00:07.391 --> 00:00:10.079
-The group is simulated, and the data's made up.
+00:00:08.090 --> 00:00:11.840
+The hotel group is simulated
+and the data is made up.
 
-3
-00:00:10.929 --> 00:00:13.105
-Every number is checked against its source.
+00:00:12.240 --> 00:00:15.750
+Every number you will hear is
+checked against its source.
 
-4
-00:00:13.718 --> 00:00:14.657
-The decision:
+00:00:16.570 --> 00:00:18.900
+Here's the decision I am asking for.
 
-5
-00:00:15.507 --> 00:00:18.024
-one year, a team growing from three to six,
+00:00:19.970 --> 00:00:23.480
+One year, a team that grows
+from three people to six.
 
-6
-00:00:18.874 --> 00:00:23.290
-three staff assistants taken from simulated cases to real ones,
+00:00:24.150 --> 00:00:28.890
+Three staff assistants moved from
+simulated cases to real ones.
 
-7
-00:00:24.140 --> 00:00:26.423
-and one platform for every model call.
+00:00:29.480 --> 00:00:32.090
+On one platform for every model call.
 
-8
-00:00:27.031 --> 00:00:29.036
-It rests on three measured results.
+00:00:32.910 --> 00:00:36.090
+The decision rests on
+three measured results.
 
-9
-00:00:29.886 --> 00:00:34.089
-First, on eighty held-out cases: forty-one right with the old tool,
+00:00:37.090 --> 00:00:40.210
+First, I ran 80 held-out cases.
 
-10
-00:00:34.939 --> 00:00:37.584
-seventy-one with better tools and no AI,
+00:00:40.900 --> 00:00:43.600
+The old tool got 41 right.
 
-11
-00:00:38.434 --> 00:00:40.034
-seventy-eight with AI.
+00:00:44.390 --> 00:00:48.450
+Better tools with no AI got 71.
 
-12
-00:00:40.884 --> 00:00:42.740
-Most of the gain came from the tools.
+00:00:49.220 --> 00:00:52.380
+Better tools with AI got 78.
 
-13
-00:00:43.343 --> 00:00:47.268
-Second, our gate rejected a model at about an eighth of the cost.
+00:00:53.690 --> 00:00:57.060
+So most of the gain came from the tools.
 
-14
-00:00:48.118 --> 00:00:49.505
-Accuracy was level,
+00:00:57.880 --> 00:01:04.450
+Second, my model gate rejected a model
+that cost about one-eighth as much.
 
-15
-00:00:50.355 --> 00:00:55.795
-but it scored eighty-seven of ninety on injection, and eighty-three of
-eighty-four on safety,
+00:01:05.200 --> 00:01:12.800
+Its accuracy was level, but on prompt
+injection, it scored 87 out of 90.
 
-16
-00:00:56.645 --> 00:00:58.373
-against hundred percent marks.
+00:01:14.140 --> 00:01:22.370
+And on safety, 83 out of 84,
+the mark for both is 100%.
 
-17
-00:00:59.223 --> 00:01:01.015
-Today's model misses them too,
+00:01:22.420 --> 00:01:26.280
+The current model misses those marks too,
 
-18
-00:01:01.865 --> 00:01:04.361
-so we add guardrails, not a lower mark.
+00:01:26.370 --> 00:01:28.530
+so I add guardrails.
 
-19
-00:01:04.968 --> 00:01:09.875
-Third, self-hosting drafted seventeen of twenty, against a ninety
-percent rule.
+00:01:29.360 --> 00:01:30.780
+I don't lower the mark.
 
-20
-00:01:10.725 --> 00:01:11.813
-So we stop it.
+00:01:31.470 --> 00:01:36.490
+Third, self-hosting drafted 17 out of 20.
 
-21
-00:01:12.437 --> 00:01:14.826
+00:01:38.120 --> 00:01:41.680
+The rule is 90%, so I stop it.
+
+00:01:41.730 --> 00:01:44.210
 The operating model is hub and spoke.
 
-22
-00:01:15.676 --> 00:01:20.370
-A platform team owns the gateway, the evaluation harness and the model
-gate.
+00:01:45.300 --> 00:01:51.640
+A platform team owns the gateway, the
+evaluation harness, and the model gate.
 
-23
-00:01:21.220 --> 00:01:25.593
-Engineers embedded in loyalty and guest services own the use cases.
+00:01:52.900 --> 00:01:57.370
+Engineers sit inside loyalty and guest
+services, and they own the use cases.
 
-24
-00:01:26.203 --> 00:01:27.611
-The first ninety days:
+00:01:58.190 --> 00:02:02.930
+The first 90 days:
+stop what evidence rules out,
 
-25
-00:01:28.461 --> 00:01:30.402
-stop what the evidence rules out,
+00:02:04.000 --> 00:02:06.920
+put the controls in,
+and measure a baseline,
 
-26
-00:01:31.252 --> 00:01:33.684
-put the controls in and measure a baseline,
+00:02:07.830 --> 00:02:12.570
+then run one real pilot
+with an honest scorecard.
 
-27
-00:01:34.534 --> 00:01:37.372
-then one real pilot, and an honest scorecard.
+00:02:13.140 --> 00:02:14.750
+Year one is a projection.
 
-28
-00:01:37.984 --> 00:01:42.059
-Year one is a projection: about a million dollars at two properties,
+00:02:15.120 --> 00:02:18.730
+It's about a million dollars
+across two properties.
 
-29
-00:01:42.909 --> 00:01:45.362
-and the models are ninety-eight dollars of it.
+00:02:19.590 --> 00:02:22.650
+The models are $98 of that.
 
-30
-00:01:46.212 --> 00:01:47.705
+00:02:23.550 --> 00:02:24.820
 The team is the budget.
 
-31
-00:01:48.312 --> 00:01:51.597
-Every result here came from synthetic cases I wrote,
+00:02:25.560 --> 00:02:30.290
+Every result here came from
+synthetic cases I wrote,
 
-32
-00:01:52.447 --> 00:01:54.943
-so the first real number comes from the pilot.
+00:02:30.430 --> 00:02:34.990
+so the first real number
+will come from the pilot.
 
-33
-00:01:55.793 --> 00:01:58.033
-The documents and checks are on GitHub.
+00:02:35.600 --> 00:02:39.060
+The documents and the
+checks are on GitHub.
+
+00:02:40.340 --> 00:02:41.340
+Thank you.
+

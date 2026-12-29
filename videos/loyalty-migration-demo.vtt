@@ -1,0 +1,172 @@
+WEBVTT
+
+00:00:00.420 --> 00:00:02.410
+AI-narrated demo.
+
+00:00:02.350 --> 00:00:05.810
+Fictional company, synthetic data.
+
+00:00:06.836 --> 00:00:09.256
+A chain of stores keeps its loyalty points
+
+00:00:09.196 --> 00:00:11.811
+in an old Java 8 program.
+
+00:00:11.751 --> 00:00:15.121
+A new Java 21 service should take over.
+
+00:00:15.061 --> 00:00:18.366
+Will everybody still get the right points?
+
+00:00:18.599 --> 00:00:20.049
+The recommendation:
+
+00:00:19.989 --> 00:00:22.019
+move members in two groups,
+
+00:00:21.959 --> 00:00:24.619
+and approve only the first one.
+
+00:00:26.206 --> 00:00:28.311
+A release gate sends the same records
+
+00:00:28.251 --> 00:00:29.861
+through both services,
+
+00:00:29.801 --> 00:00:32.101
+and compares every answer.
+
+00:00:32.041 --> 00:00:34.241
+It looked at eight versions.
+
+00:00:34.181 --> 00:00:37.736
+Six were made to be wrong, on purpose.
+
+00:00:39.345 --> 00:00:42.065
+This one rounds half a point up.
+
+00:00:42.005 --> 00:00:45.035
+The old service rounds to the even number.
+
+00:00:44.975 --> 00:00:47.440
+Each service agrees with its own totals,
+
+00:00:47.380 --> 00:00:50.170
+so the usual check would pass.
+
+00:00:50.393 --> 00:00:54.728
+But 14 of the 120 records have two answers.
+
+00:00:54.668 --> 00:00:56.348
+The gate names each one,
+
+00:00:56.288 --> 00:00:58.958
+with the member and both answers.
+
+00:01:00.101 --> 00:01:02.321
+I play a made-up CTO here,
+
+00:01:02.261 --> 00:01:04.636
+and there is no approve button.
+
+00:01:04.576 --> 00:01:07.276
+Nobody can release this version.
+
+00:01:08.248 --> 00:01:10.353
+This version is clean.
+
+00:01:10.293 --> 00:01:12.648
+The Head of Platform recommended it,
+
+00:01:12.588 --> 00:01:15.858
+so the Head of Platform can't approve it.
+
+00:01:17.399 --> 00:01:21.159
+The CTO can, and has to give a reason.
+
+00:01:22.671 --> 00:01:26.871
+It's a simulated approval. Nothing is deployed.
+
+00:01:26.811 --> 00:01:28.476
+But the history keeps it,
+
+00:01:28.416 --> 00:01:31.241
+and the app refuses to change it.
+
+00:01:32.766 --> 00:01:35.631
+The loyalty owner can still object.
+
+00:01:35.571 --> 00:01:38.366
+Then it needs a new recommendation.
+
+00:01:42.829 --> 00:01:45.194
+The way back was tried too.
+
+00:01:45.134 --> 00:01:48.439
+Two of twelve members moved to the new service.
+
+00:01:48.379 --> 00:01:50.449
+It crashed in the middle of a batch,
+
+00:01:50.389 --> 00:01:52.279
+and they moved back.
+
+00:01:52.219 --> 00:01:54.109
+The old service ended up exactly
+
+00:01:54.049 --> 00:01:56.469
+as if they had never left.
+
+00:01:59.093 --> 00:02:02.163
+If hiring stops, members move later,
+
+00:02:02.103 --> 00:02:04.488
+and fewer may move this year.
+
+00:02:04.428 --> 00:02:07.823
+The tests keep their quarter in every plan.
+
+00:02:08.146 --> 00:02:11.606
+Now the money. It's a projection.
+
+00:02:11.546 --> 00:02:14.671
+We assume 90 weeks of engineer time.
+
+00:02:14.611 --> 00:02:16.561
+To pay back in three years,
+
+00:02:16.501 --> 00:02:21.921
+the move must save $109,615 a year.
+
+00:02:21.861 --> 00:02:24.196
+Nobody has shown that yet.
+
+00:02:24.136 --> 00:02:27.376
+So only the first group should be approved.
+
+00:02:30.002 --> 00:02:32.157
+What does this not show?
+
+00:02:32.097 --> 00:02:34.607
+An AI model wrote both services,
+
+00:02:34.547 --> 00:02:36.887
+so they could share a mistake.
+
+00:02:36.827 --> 00:02:40.942
+It's 170 made-up records on one computer.
+
+00:02:40.882 --> 00:02:41.852
+And nobody measured
+
+00:02:41.792 --> 00:02:44.697
+whether AI made the work faster.
+
+00:02:47.185 --> 00:02:49.695
+So: prove the answers first,
+
+00:02:49.635 --> 00:02:51.170
+move a small group,
+
+00:02:51.110 --> 00:02:53.295
+and keep the way back.

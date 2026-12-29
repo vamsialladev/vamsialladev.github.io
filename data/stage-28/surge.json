@@ -1,0 +1,640 @@
+{
+ "label": "synthetic · projected",
+ "t-como": {
+  "capacity": 240,
+  "clears": true,
+  "days_to_clear": 18,
+  "division": "Commerce & Operations",
+  "high_impact_per_day": 120.0,
+  "high_impact_protected": true,
+  "high_impact_waiting": 0.0,
+  "peak_backlog": 1800,
+  "per_day": 200,
+  "table": [
+   {
+    "arrived": 600.0,
+    "day": 1,
+    "high_impact": 120.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 360.0
+   },
+   {
+    "arrived": 600.0,
+    "day": 2,
+    "high_impact": 120.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 720.0
+   },
+   {
+    "arrived": 600.0,
+    "day": 3,
+    "high_impact": 120.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 1080.0
+   },
+   {
+    "arrived": 600.0,
+    "day": 4,
+    "high_impact": 120.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 1440.0
+   },
+   {
+    "arrived": 600.0,
+    "day": 5,
+    "high_impact": 120.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 1800.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 6,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 1700.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 7,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 1600.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 8,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 1500.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 9,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 1400.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 10,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 1300.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 11,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 1200.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 12,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 1100.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 13,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 1000.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 14,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 900.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 15,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 800.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 16,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 700.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 17,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 600.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 18,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 500.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 19,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 400.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 20,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 300.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 21,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 200.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 22,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 100.0
+   },
+   {
+    "arrived": 200.0,
+    "day": 23,
+    "high_impact": 40.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 0.0
+   }
+  ],
+  "unit": "stock orders"
+ },
+ "t-etec": {
+  "capacity": 80,
+  "clears": true,
+  "days_to_clear": 13,
+  "division": "Enterprise Technology",
+  "high_impact_per_day": 36.0,
+  "high_impact_protected": true,
+  "high_impact_waiting": 0.0,
+  "peak_backlog": 500,
+  "per_day": 60,
+  "table": [
+   {
+    "arrived": 180.0,
+    "day": 1,
+    "high_impact": 36.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 100.0
+   },
+   {
+    "arrived": 180.0,
+    "day": 2,
+    "high_impact": 36.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 200.0
+   },
+   {
+    "arrived": 180.0,
+    "day": 3,
+    "high_impact": 36.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 300.0
+   },
+   {
+    "arrived": 180.0,
+    "day": 4,
+    "high_impact": 36.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 400.0
+   },
+   {
+    "arrived": 180.0,
+    "day": 5,
+    "high_impact": 36.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 500.0
+   },
+   {
+    "arrived": 60.0,
+    "day": 6,
+    "high_impact": 12.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 460.0
+   },
+   {
+    "arrived": 60.0,
+    "day": 7,
+    "high_impact": 12.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 420.0
+   },
+   {
+    "arrived": 60.0,
+    "day": 8,
+    "high_impact": 12.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 380.0
+   },
+   {
+    "arrived": 60.0,
+    "day": 9,
+    "high_impact": 12.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 340.0
+   },
+   {
+    "arrived": 60.0,
+    "day": 10,
+    "high_impact": 12.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 300.0
+   },
+   {
+    "arrived": 60.0,
+    "day": 11,
+    "high_impact": 12.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 260.0
+   },
+   {
+    "arrived": 60.0,
+    "day": 12,
+    "high_impact": 12.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 220.0
+   },
+   {
+    "arrived": 60.0,
+    "day": 13,
+    "high_impact": 12.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 180.0
+   },
+   {
+    "arrived": 60.0,
+    "day": 14,
+    "high_impact": 12.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 140.0
+   },
+   {
+    "arrived": 60.0,
+    "day": 15,
+    "high_impact": 12.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 100.0
+   },
+   {
+    "arrived": 60.0,
+    "day": 16,
+    "high_impact": 12.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 60.0
+   },
+   {
+    "arrived": 60.0,
+    "day": 17,
+    "high_impact": 12.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 20.0
+   },
+   {
+    "arrived": 60.0,
+    "day": 18,
+    "high_impact": 12.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 0.0
+   }
+  ],
+  "unit": "invoices"
+ },
+ "t-fins": {
+  "capacity": 150,
+  "clears": true,
+  "days_to_clear": 16,
+  "division": "Financial Services",
+  "high_impact_per_day": 72.0,
+  "high_impact_protected": true,
+  "high_impact_waiting": 0.0,
+  "peak_backlog": 1050,
+  "per_day": 120,
+  "table": [
+   {
+    "arrived": 360.0,
+    "day": 1,
+    "high_impact": 72.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 210.0
+   },
+   {
+    "arrived": 360.0,
+    "day": 2,
+    "high_impact": 72.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 420.0
+   },
+   {
+    "arrived": 360.0,
+    "day": 3,
+    "high_impact": 72.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 630.0
+   },
+   {
+    "arrived": 360.0,
+    "day": 4,
+    "high_impact": 72.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 840.0
+   },
+   {
+    "arrived": 360.0,
+    "day": 5,
+    "high_impact": 72.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 1050.0
+   },
+   {
+    "arrived": 120.0,
+    "day": 6,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 982.5
+   },
+   {
+    "arrived": 120.0,
+    "day": 7,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 915.0
+   },
+   {
+    "arrived": 120.0,
+    "day": 8,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 847.5
+   },
+   {
+    "arrived": 120.0,
+    "day": 9,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 780.0
+   },
+   {
+    "arrived": 120.0,
+    "day": 10,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 712.5
+   },
+   {
+    "arrived": 120.0,
+    "day": 11,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 645.0
+   },
+   {
+    "arrived": 120.0,
+    "day": 12,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 577.5
+   },
+   {
+    "arrived": 120.0,
+    "day": 13,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 510.0
+   },
+   {
+    "arrived": 120.0,
+    "day": 14,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 442.5
+   },
+   {
+    "arrived": 120.0,
+    "day": 15,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 375.0
+   },
+   {
+    "arrived": 120.0,
+    "day": 16,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 307.5
+   },
+   {
+    "arrived": 120.0,
+    "day": 17,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 240.0
+   },
+   {
+    "arrived": 120.0,
+    "day": 18,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 172.5
+   },
+   {
+    "arrived": 120.0,
+    "day": 19,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 105.0
+   },
+   {
+    "arrived": 120.0,
+    "day": 20,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 37.5
+   },
+   {
+    "arrived": 120.0,
+    "day": 21,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 0.0
+   }
+  ],
+  "unit": "disputed payments"
+ },
+ "t-hosp": {
+  "capacity": 50,
+  "clears": true,
+  "days_to_clear": 16,
+  "division": "Hospitality",
+  "high_impact_per_day": 24.0,
+  "high_impact_protected": true,
+  "high_impact_waiting": 0.0,
+  "peak_backlog": 350,
+  "per_day": 40,
+  "table": [
+   {
+    "arrived": 120.0,
+    "day": 1,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 70.0
+   },
+   {
+    "arrived": 120.0,
+    "day": 2,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 140.0
+   },
+   {
+    "arrived": 120.0,
+    "day": 3,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 210.0
+   },
+   {
+    "arrived": 120.0,
+    "day": 4,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 280.0
+   },
+   {
+    "arrived": 120.0,
+    "day": 5,
+    "high_impact": 24.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 350.0
+   },
+   {
+    "arrived": 40.0,
+    "day": 6,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 327.5
+   },
+   {
+    "arrived": 40.0,
+    "day": 7,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 305.0
+   },
+   {
+    "arrived": 40.0,
+    "day": 8,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 282.5
+   },
+   {
+    "arrived": 40.0,
+    "day": 9,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 260.0
+   },
+   {
+    "arrived": 40.0,
+    "day": 10,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 237.5
+   },
+   {
+    "arrived": 40.0,
+    "day": 11,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 215.0
+   },
+   {
+    "arrived": 40.0,
+    "day": 12,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 192.5
+   },
+   {
+    "arrived": 40.0,
+    "day": 13,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 170.0
+   },
+   {
+    "arrived": 40.0,
+    "day": 14,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 147.5
+   },
+   {
+    "arrived": 40.0,
+    "day": 15,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 125.0
+   },
+   {
+    "arrived": 40.0,
+    "day": 16,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 102.5
+   },
+   {
+    "arrived": 40.0,
+    "day": 17,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 80.0
+   },
+   {
+    "arrived": 40.0,
+    "day": 18,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 57.5
+   },
+   {
+    "arrived": 40.0,
+    "day": 19,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 35.0
+   },
+   {
+    "arrived": 40.0,
+    "day": 20,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 12.5
+   },
+   {
+    "arrived": 40.0,
+    "day": 21,
+    "high_impact": 8.0,
+    "high_impact_waiting": 0.0,
+    "waiting": 0.0
+   }
+  ],
+  "unit": "missing credits"
+ }
+}

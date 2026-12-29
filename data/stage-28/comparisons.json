@@ -1,0 +1,592 @@
+{
+ "demand": {
+  "held_up": true,
+  "label": "synthetic · measured",
+  "measure": "units wrong, over and under added up",
+  "options": [
+   {
+    "by_product": {
+     "Beach towel": 446,
+     "Hand warmers": 1228,
+     "Rain jacket": 617,
+     "Sunscreen": 708,
+     "Thermal flask": 882,
+     "Trail snacks": 1042
+    },
+    "final_error": 4923,
+    "name": "same week last year",
+    "selection_error": 4864
+   },
+   {
+    "by_product": {
+     "Beach towel": 344,
+     "Hand warmers": 889,
+     "Rain jacket": 627,
+     "Sunscreen": 776,
+     "Thermal flask": 788,
+     "Trail snacks": 861
+    },
+    "final_error": 4285,
+    "name": "last year with trend",
+    "selection_error": 4320
+   }
+  ],
+  "question": "How much will each product sell?",
+  "simplest_wins": false,
+  "units_sold": 53801,
+  "why": "4,320 units wrong in the weeks used to choose, 4,285 in the final weeks, of 53,801 sold.",
+  "winner": "last year with trend"
+ },
+ "invoices": {
+  "label": "synthetic · measured",
+  "measure": "invoices sorted right or wrong",
+  "options": [
+   {
+    "cases": 40,
+    "missed_faults": 0,
+    "name": "exact match",
+    "needless_exceptions": 24,
+    "right": 16,
+    "to_a_person": 40,
+    "wrong": 24
+   },
+   {
+    "cases": 40,
+    "missed_faults": 0,
+    "name": "2% tolerance",
+    "needless_exceptions": 0,
+    "right": 40,
+    "to_a_person": 16,
+    "wrong": 0
+   }
+  ],
+  "question": "Which invoices need a person?",
+  "simplest_wins": false,
+  "why": "0 wrong and 40 right of 40.",
+  "winner": "2% tolerance"
+ },
+ "loyalty": {
+  "development_cases": 60,
+  "label": "synthetic · measured",
+  "measure": "actions right, wrong or given to a person",
+  "options": [
+   {
+    "cases": 60,
+    "name": "posting steps",
+    "right": 57,
+    "to_a_person": 2,
+    "wrong": 1,
+    "wrong_cases": [
+     "CASE-280079"
+    ],
+    "wrong_replays": 0
+   },
+   {
+    "cases": 60,
+    "name": "classifier on notes",
+    "right": 35,
+    "to_a_person": 7,
+    "wrong": 18,
+    "wrong_cases": [
+     "CASE-280002",
+     "CASE-280007",
+     "CASE-280022",
+     "CASE-280025",
+     "CASE-280029",
+     "CASE-280036",
+     "CASE-280039",
+     "CASE-280041",
+     "CASE-280049",
+     "CASE-280052",
+     "CASE-280057",
+     "CASE-280059",
+     "CASE-280072",
+     "CASE-280086",
+     "CASE-280089",
+     "CASE-280097",
+     "CASE-280099",
+     "CASE-280101"
+    ],
+    "wrong_replays": 9
+   },
+   {
+    "cases": 60,
+    "name": "classifier on notes and records",
+    "right": 53,
+    "to_a_person": 4,
+    "wrong": 3,
+    "wrong_cases": [
+     "CASE-280025",
+     "CASE-280041",
+     "CASE-280097"
+    ],
+    "wrong_replays": 2
+   }
+  ],
+  "question": "Which action does a missing credit need?",
+  "simplest_wins": true,
+  "why": "1 wrong and 57 right of 60.",
+  "winner": "posting steps"
+ },
+ "stock": {
+  "label": "synthetic · projected",
+  "last_week": [
+   {
+    "allocated": {
+     "Harbor": 170,
+     "Hillside": 91,
+     "Station": 65
+    },
+    "forecast": {
+     "Harbor": 180,
+     "Hillside": 83,
+     "Station": 100
+    },
+    "left_over": {
+     "Harbor": 32,
+     "Hillside": 22,
+     "Station": 0
+    },
+    "left_units": 54,
+    "method": "fixed shares",
+    "product": "Sunscreen",
+    "short": {
+     "Harbor": 0,
+     "Hillside": 0,
+     "Station": 20
+    },
+    "short_units": 20,
+    "sold": {
+     "Harbor": 138,
+     "Hillside": 69,
+     "Station": 85
+    },
+    "supply": 326,
+    "week": 155
+   },
+   {
+    "allocated": {
+     "Harbor": 180,
+     "Hillside": 83,
+     "Station": 63
+    },
+    "forecast": {
+     "Harbor": 180,
+     "Hillside": 83,
+     "Station": 100
+    },
+    "left_over": {
+     "Harbor": 42,
+     "Hillside": 14,
+     "Station": 0
+    },
+    "left_units": 56,
+    "method": "margin first",
+    "product": "Sunscreen",
+    "short": {
+     "Harbor": 0,
+     "Hillside": 0,
+     "Station": 22
+    },
+    "short_units": 22,
+    "sold": {
+     "Harbor": 138,
+     "Hillside": 69,
+     "Station": 85
+    },
+    "supply": 326,
+    "week": 155
+   },
+   {
+    "allocated": {
+     "Harbor": 98,
+     "Hillside": 53,
+     "Station": 38
+    },
+    "forecast": {
+     "Harbor": 123,
+     "Hillside": 41,
+     "Station": 47
+    },
+    "left_over": {
+     "Harbor": 0,
+     "Hillside": 13,
+     "Station": 0
+    },
+    "left_units": 13,
+    "method": "fixed shares",
+    "product": "Rain jacket",
+    "short": {
+     "Harbor": 27,
+     "Hillside": 0,
+     "Station": 10
+    },
+    "short_units": 37,
+    "sold": {
+     "Harbor": 125,
+     "Hillside": 40,
+     "Station": 48
+    },
+    "supply": 189,
+    "week": 155
+   },
+   {
+    "allocated": {
+     "Harbor": 123,
+     "Hillside": 41,
+     "Station": 25
+    },
+    "forecast": {
+     "Harbor": 123,
+     "Hillside": 41,
+     "Station": 47
+    },
+    "left_over": {
+     "Harbor": 0,
+     "Hillside": 1,
+     "Station": 0
+    },
+    "left_units": 1,
+    "method": "margin first",
+    "product": "Rain jacket",
+    "short": {
+     "Harbor": 2,
+     "Hillside": 0,
+     "Station": 23
+    },
+    "short_units": 25,
+    "sold": {
+     "Harbor": 125,
+     "Hillside": 40,
+     "Station": 48
+    },
+    "supply": 189,
+    "week": 155
+   },
+   {
+    "allocated": {
+     "Harbor": 177,
+     "Hillside": 96,
+     "Station": 68
+    },
+    "forecast": {
+     "Harbor": 208,
+     "Hillside": 110,
+     "Station": 61
+    },
+    "left_over": {
+     "Harbor": 0,
+     "Hillside": 2,
+     "Station": 3
+    },
+    "left_units": 5,
+    "method": "fixed shares",
+    "product": "Trail snacks",
+    "short": {
+     "Harbor": 44,
+     "Hillside": 0,
+     "Station": 0
+    },
+    "short_units": 44,
+    "sold": {
+     "Harbor": 221,
+     "Hillside": 94,
+     "Station": 65
+    },
+    "supply": 341,
+    "week": 155
+   },
+   {
+    "allocated": {
+     "Harbor": 201,
+     "Hillside": 110,
+     "Station": 30
+    },
+    "forecast": {
+     "Harbor": 208,
+     "Hillside": 110,
+     "Station": 61
+    },
+    "left_over": {
+     "Harbor": 0,
+     "Hillside": 16,
+     "Station": 0
+    },
+    "left_units": 16,
+    "method": "margin first",
+    "product": "Trail snacks",
+    "short": {
+     "Harbor": 20,
+     "Hillside": 0,
+     "Station": 35
+    },
+    "short_units": 55,
+    "sold": {
+     "Harbor": 221,
+     "Hillside": 94,
+     "Station": 65
+    },
+    "supply": 341,
+    "week": 155
+   },
+   {
+    "allocated": {
+     "Harbor": 225,
+     "Hillside": 121,
+     "Station": 86
+    },
+    "forecast": {
+     "Harbor": 248,
+     "Hillside": 134,
+     "Station": 98
+    },
+    "left_over": {
+     "Harbor": 0,
+     "Hillside": 0,
+     "Station": 0
+    },
+    "left_units": 0,
+    "method": "fixed shares",
+    "product": "Thermal flask",
+    "short": {
+     "Harbor": 25,
+     "Hillside": 15,
+     "Station": 2
+    },
+    "short_units": 42,
+    "sold": {
+     "Harbor": 250,
+     "Hillside": 136,
+     "Station": 88
+    },
+    "supply": 432,
+    "week": 155
+   },
+   {
+    "allocated": {
+     "Harbor": 248,
+     "Hillside": 134,
+     "Station": 50
+    },
+    "forecast": {
+     "Harbor": 248,
+     "Hillside": 134,
+     "Station": 98
+    },
+    "left_over": {
+     "Harbor": 0,
+     "Hillside": 0,
+     "Station": 0
+    },
+    "left_units": 0,
+    "method": "margin first",
+    "product": "Thermal flask",
+    "short": {
+     "Harbor": 2,
+     "Hillside": 2,
+     "Station": 38
+    },
+    "short_units": 42,
+    "sold": {
+     "Harbor": 250,
+     "Hillside": 136,
+     "Station": 88
+    },
+    "supply": 432,
+    "week": 155
+   },
+   {
+    "allocated": {
+     "Harbor": 98,
+     "Hillside": 53,
+     "Station": 38
+    },
+    "forecast": {
+     "Harbor": 122,
+     "Hillside": 55,
+     "Station": 34
+    },
+    "left_over": {
+     "Harbor": 0,
+     "Hillside": 0,
+     "Station": 2
+    },
+    "left_units": 2,
+    "method": "fixed shares",
+    "product": "Beach towel",
+    "short": {
+     "Harbor": 5,
+     "Hillside": 9,
+     "Station": 0
+    },
+    "short_units": 14,
+    "sold": {
+     "Harbor": 103,
+     "Hillside": 62,
+     "Station": 36
+    },
+    "supply": 189,
+    "week": 155
+   },
+   {
+    "allocated": {
+     "Harbor": 117,
+     "Hillside": 55,
+     "Station": 17
+    },
+    "forecast": {
+     "Harbor": 122,
+     "Hillside": 55,
+     "Station": 34
+    },
+    "left_over": {
+     "Harbor": 14,
+     "Hillside": 0,
+     "Station": 0
+    },
+    "left_units": 14,
+    "method": "margin first",
+    "product": "Beach towel",
+    "short": {
+     "Harbor": 0,
+     "Hillside": 7,
+     "Station": 19
+    },
+    "short_units": 26,
+    "sold": {
+     "Harbor": 103,
+     "Hillside": 62,
+     "Station": 36
+    },
+    "supply": 189,
+    "week": 155
+   },
+   {
+    "allocated": {
+     "Harbor": 173,
+     "Hillside": 93,
+     "Station": 67
+    },
+    "forecast": {
+     "Harbor": 189,
+     "Hillside": 110,
+     "Station": 72
+    },
+    "left_over": {
+     "Harbor": 0,
+     "Hillside": 0,
+     "Station": 0
+    },
+    "left_units": 0,
+    "method": "fixed shares",
+    "product": "Hand warmers",
+    "short": {
+     "Harbor": 43,
+     "Hillside": 17,
+     "Station": 1
+    },
+    "short_units": 61,
+    "sold": {
+     "Harbor": 216,
+     "Hillside": 110,
+     "Station": 68
+    },
+    "supply": 333,
+    "week": 155
+   },
+   {
+    "allocated": {
+     "Harbor": 187,
+     "Hillside": 110,
+     "Station": 36
+    },
+    "forecast": {
+     "Harbor": 189,
+     "Hillside": 110,
+     "Station": 72
+    },
+    "left_over": {
+     "Harbor": 0,
+     "Hillside": 0,
+     "Station": 0
+    },
+    "left_units": 0,
+    "method": "margin first",
+    "product": "Hand warmers",
+    "short": {
+     "Harbor": 29,
+     "Hillside": 0,
+     "Station": 32
+    },
+    "short_units": 61,
+    "sold": {
+     "Harbor": 216,
+     "Hillside": 110,
+     "Station": 68
+    },
+    "supply": 333,
+    "week": 155
+   }
+  ],
+  "measure": "margin lost on units short plus cost of units left over",
+  "options": [
+   {
+    "cost_minor": 8506350,
+    "holding_minor": 271050,
+    "left_units": 1807,
+    "lost_margin_minor": 8235300,
+    "name": "fixed shares",
+    "short_bp_by_store": {
+     "Harbor": 1295,
+     "Hillside": 1077,
+     "Station": 1509
+    },
+    "short_by_store": {
+     "Harbor": 3703,
+     "Hillside": 1539,
+     "Station": 1648
+    },
+    "short_units": 6890
+   },
+   {
+    "cost_minor": 7614150,
+    "holding_minor": 308850,
+    "left_units": 2059,
+    "lost_margin_minor": 7305300,
+    "name": "margin first",
+    "short_bp_by_store": {
+     "Harbor": 490,
+     "Hillside": 533,
+     "Station": 4558
+    },
+    "short_by_store": {
+     "Harbor": 1401,
+     "Hillside": 762,
+     "Station": 4979
+    },
+    "short_units": 7142
+   }
+  ],
+  "question": "Who gets the stock when there is not enough?",
+  "simplest_wins": false,
+  "units_wanted": {
+   "Harbor": 28584,
+   "Hillside": 14293,
+   "Station": 10924
+  },
+  "why": "7,142 units short and 2,059 left over.",
+  "winner": "margin first"
+ },
+ "summary": {
+  "nothing_good_enough": [],
+  "simplest_lost": [
+   "demand",
+   "stock",
+   "invoices"
+  ],
+  "simplest_won": [
+   "loyalty"
+  ],
+  "text": "The simplest option won in 1 of 4 comparisons: loyalty. It lost in demand, stock, invoices."
+ }
+}

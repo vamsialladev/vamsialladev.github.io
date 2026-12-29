@@ -1,0 +1,104 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:06.648
+Every app at this hotel group calls models through one gateway.
+
+2
+00:00:07.498 --> 00:00:10.271
+I wrote the targets down before measuring anything.
+
+3
+00:00:11.121 --> 00:00:15.537
+The hotel group is simulated; these are stored results from real runs.
+
+4
+00:00:16.156 --> 00:00:19.463
+The load test ran on a GitHub runner with a mock model.
+
+5
+00:00:20.313 --> 00:00:25.731
+At the check-in peak, p95 was two point oh six seconds, against two
+and a half.
+
+6
+00:00:26.581 --> 00:00:27.968
+Every target was met.
+
+7
+00:00:28.578 --> 00:00:34.679
+At three times the peak, the strict error rate was two point oh three
+percent, against zero point one.
+
+8
+00:00:35.529 --> 00:00:36.276
+Missed.
+
+9
+00:00:37.126 --> 00:00:41.094
+Those requests waited the full queue time, then were told to retry.
+
+10
+00:00:43.219 --> 00:00:46.867
+Every figure has a Source button that quotes its file word for word.
+
+11
+00:00:48.269 --> 00:00:53.560
+Twenty-eight point nine percent were refused at once with a retry
+time, as I predicted.
+
+12
+00:00:54.410 --> 00:00:56.074
+Nothing was dropped silently.
+
+13
+00:00:56.675 --> 00:00:59.470
+Two laptop runs were thrown out as not valid.
+
+14
+00:01:00.320 --> 00:01:02.880
+On the runner, other load stayed at one percent.
+
+15
+00:01:03.487 --> 00:01:09.396
+For cost, prompt caching came in at twenty-six point seven and
+twenty-five point eight percent lower,
+
+16
+00:01:10.246 --> 00:01:12.209
+against the thirty I registered.
+
+17
+00:01:13.059 --> 00:01:13.806
+Missed.
+
+18
+00:01:14.656 --> 00:01:19.285
+In the second session it was one answer short of the quality rule, so
+it stays off.
+
+19
+00:01:19.894 --> 00:01:24.523
+The only setting past thirty percent was an output cap, at thirty
+point five,
+
+20
+00:01:25.373 --> 00:01:26.675
+and it broke answers.
+
+21
+00:01:27.269 --> 00:01:31.066
+The hand check of the injection answers is still pending my review.
+
+22
+00:01:31.690 --> 00:01:37.173
+For review replies, the keyword rules caught one of three held-out
+reviews that need a manager.
+
+23
+00:01:38.023 --> 00:01:40.241
+So every draft still goes to a person.
+
+24
+00:01:41.647 --> 00:01:44.847
+Every figure, its source, and the code are linked below.

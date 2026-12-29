@@ -1,0 +1,119 @@
+{
+ "at_30_percent": {
+  "active": 3000,
+  "adoption_bp": 3000,
+  "break_even_cash_bp_x100": 714286,
+  "break_even_reachable": true,
+  "cash_bp": 2000,
+  "cost_minor": 550000000,
+  "first_year_minor": -396000000,
+  "hours": 220000,
+  "label": "synthetic · projected",
+  "modelled_cash_minor": 154000000,
+  "people": 10000,
+  "roi_bp": -7200,
+  "time_value_is": "time, not cash",
+  "time_value_minor": 770000000,
+  "verified": "not verified yet",
+  "verified_cash_minor": null
+ },
+ "departments": [
+  {
+   "active": 1800,
+   "bottleneck": "Slow answers at check-in time",
+   "eligible": 2400,
+   "left": 190,
+   "name": "Front desk",
+   "rework_bp": 600,
+   "tickets": 310,
+   "trained": 2100
+  },
+  {
+   "active": 1040,
+   "bottleneck": "Few shared devices on each floor",
+   "eligible": 2600,
+   "left": 420,
+   "name": "Housekeeping",
+   "rework_bp": 1400,
+   "tickets": 520,
+   "trained": 1500
+  },
+  {
+   "active": 750,
+   "bottleneck": "No quiet time for training",
+   "eligible": 1500,
+   "left": 260,
+   "name": "Food and drink",
+   "rework_bp": 1100,
+   "tickets": 240,
+   "trained": 980
+  },
+  {
+   "active": 765,
+   "bottleneck": "Answers miss local rate rules",
+   "eligible": 900,
+   "left": 60,
+   "name": "Reservations",
+   "rework_bp": 400,
+   "tickets": 95,
+   "trained": 870
+  },
+  {
+   "active": 455,
+   "bottleneck": "Quotes still need a second system",
+   "eligible": 700,
+   "left": 55,
+   "name": "Events",
+   "rework_bp": 700,
+   "tickets": 80,
+   "trained": 560
+  },
+  {
+   "active": 360,
+   "bottleneck": "Parts list is out of date",
+   "eligible": 800,
+   "left": 70,
+   "name": "Maintenance",
+   "rework_bp": 900,
+   "tickets": 130,
+   "trained": 520
+  },
+  {
+   "active": 480,
+   "bottleneck": "Drafts need a warmer tone",
+   "eligible": 600,
+   "left": 45,
+   "name": "Guest relations",
+   "rework_bp": 500,
+   "tickets": 60,
+   "trained": 570
+  },
+  {
+   "active": 350,
+   "bottleneck": "Month end leaves no time",
+   "eligible": 500,
+   "left": 25,
+   "name": "Hotel offices",
+   "rework_bp": 500,
+   "tickets": 45,
+   "trained": 460
+  }
+ ],
+ "disclosure": "The 50 proposals, their scores and every dollar are made up. The author chose eight of the proposals so that the cut has something to show. It proves that the rule works, and nothing about a real portfolio.",
+ "eligible": 10000,
+ "label": "synthetic · unverified (assumption)",
+ "months_active": [
+  600,
+  1150,
+  1700,
+  2300,
+  2900,
+  3450,
+  4000,
+  4500,
+  4950,
+  5350,
+  5700,
+  6000
+ ]
+}

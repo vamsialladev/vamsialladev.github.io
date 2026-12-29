@@ -1,0 +1,176 @@
+{
+ "record_type": "decisions",
+ "records": [
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Keep the first entry, add a reversal and a corrected entry, and pay only the difference",
+     "reason": "Anybody can follow the money from the first refund to the balance."
+    },
+    {
+     "chosen": false,
+     "name": "Change the first entry",
+     "reason": "The books would no longer show what was paid that day."
+    },
+    {
+     "chosen": false,
+     "name": "Pay the full corrected amount again",
+     "reason": "The customer would receive $2,995.00 in total."
+    }
+   ],
+   "appeal_owner": "Customer resolution lead (simulated)",
+   "approval_status": "Recommendation approved by the owner of this project on 2026-12-25. The simulated approver has not decided yet, and no independent person has reviewed it.",
+   "approver": "Head of Payments Operations (simulated)",
+   "customer_impact": "The customer gets the missing amount and a written reason.",
+   "decision_id": "DEC-280001",
+   "dissent": "The payments operator found two separate people too slow for a small amount. The answer: the person who decides what is right must not also release the money, whatever the amount.",
+   "evidence_ids": [
+    "EV-280001",
+    "EV-280011"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Payments operator (simulated)",
+   "question": "How do we correct a refund that was already paid?",
+   "rationale": "The first refund was $1,490.00. The right amount was $1,505.00, so $15.00 was paid. The same request was sent 5 times and the provider holds 1 receipt for it.",
+   "recommendation": "Correct with a reversal and a new entry, and approve the difference separately.",
+   "recommender": "Payments analyst (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "Any second receipt for one correction, or a balance that does not match the receipts: stop corrections and check by hand.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 28,
+   "supersedes": null,
+   "tenant": "t-fins",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Posting steps, and a manager approves each credit",
+     "reason": "57 of 60 right, 1 wrong, 2 to a person."
+    },
+    {
+     "chosen": false,
+     "name": "A classifier suggests, and a manager approves each credit",
+     "reason": "With notes and records: 53 right, 3 wrong, 2 of them credits nobody should get."
+    },
+    {
+     "chosen": false,
+     "name": "The classifier posts credits alone",
+     "reason": "A credit changes a guest's balance, so a person approves it whatever the score."
+    }
+   ],
+   "appeal_owner": "Customer resolution lead (simulated)",
+   "approval_status": "Recommendation approved by the owner of this project on 2026-12-25. The simulated approver has not decided yet, and no independent person has reviewed it.",
+   "approver": "Loyalty Operations Lead (simulated)",
+   "customer_impact": "A member gets a reason that names the step that failed.",
+   "decision_id": "DEC-280002",
+   "dissent": "The loyalty lead wanted the classifier to post clear cases alone, to shorten the queue. The answer: a manager still approves every credit.",
+   "evidence_ids": [
+    "EV-280002",
+    "EV-280003",
+    "EV-280004",
+    "EV-280012"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Loyalty desk (simulated)",
+   "question": "Should a classifier decide which missing credits to post?",
+   "rationale": "On the same 60 held-out cases. 1 wrong and 57 right of 60.",
+   "recommendation": "Use the posting steps. Do not use the classifier.",
+   "recommender": "Loyalty analyst (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "More than 5 wrong actions in 100 checked cases, or one credit posted without approval.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 28,
+   "supersedes": null,
+   "tenant": "t-hosp",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Keep fixed shares, with the better forecast",
+     "reason": "Station goes short on 15.1% of its demand, and not on 45.6%."
+    },
+    {
+     "chosen": false,
+     "name": "Margin first, with a minimum for every store",
+     "reason": "Cheaper by $8,922 over 26 weeks, but Station loses 45.6% of its demand."
+    }
+   ],
+   "appeal_owner": "Customer resolution lead (simulated)",
+   "approval_status": "Recommendation approved by the owner of this project on 2026-12-25. The simulated approver has not decided yet, and no independent person has reviewed it.",
+   "approver": "Supply Planning Lead (simulated)",
+   "customer_impact": "Shoppers in every store find some stock. Shortages are shown per store and never netted against leftovers.",
+   "decision_id": "DEC-280003",
+   "dissent": "The store replenishment desk wanted margin first at once, because it costs less. The answer: the comparison leaves out customers who stop coming to a store that is often empty.",
+   "evidence_ids": [
+    "EV-280007",
+    "EV-280008",
+    "EV-280009",
+    "EV-280010",
+    "EV-280013"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Store replenishment desk (simulated)",
+   "question": "Who gets the stock when there is not enough?",
+   "rationale": "Margin first won the comparison on cost: $8,922 over 26 weeks (synthetic · projected). We advise against it, because that is $343 a week for a store that would miss 45.6% of its demand. For the forecast: 4,320 units wrong in the weeks used to choose, 4,285 in the final weeks, of 53,801 sold.",
+   "recommendation": "Use the forecast “last year with trend”. Keep fixed shares for now.",
+   "recommender": "Demand analyst (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "The forecast is worse than last year's sales for 8 weeks in a row: go back to last year's.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 28,
+   "supersedes": null,
+   "tenant": "t-como",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Pass within 2% of the order, everything else to a person",
+     "reason": "16 of 40 need a person, 0 faults missed."
+    },
+    {
+     "chosen": false,
+     "name": "Pass only an exact match",
+     "reason": "24 invoices would wait for a person for no reason."
+    },
+    {
+     "chosen": false,
+     "name": "Pay matched invoices with nobody releasing the payment",
+     "reason": "Money leaves only when a person releases it."
+    }
+   ],
+   "appeal_owner": "Customer resolution lead (simulated)",
+   "approval_status": "Recommendation approved by the owner of this project on 2026-12-25. The simulated approver has not decided yet, and no independent person has reviewed it.",
+   "approver": "Shared Services Lead (simulated)",
+   "customer_impact": "A supplier hears which field is wrong, and not only that the invoice was refused.",
+   "decision_id": "DEC-280004",
+   "dissent": "The accounts payable desk wanted a missing goods receipt to pass below a small amount. The answer: a missing receipt is how a false invoice looks.",
+   "evidence_ids": [
+    "EV-280005",
+    "EV-280006",
+    "EV-280014"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Accounts payable desk (simulated)",
+   "question": "Which invoices need a person?",
+   "rationale": "0 wrong and 40 right of 40. The sample is made of three layouts that the reader knows, so a perfect score here says little about real invoices.",
+   "recommendation": "Use the 2% tolerance, and let a person release every payment run.",
+   "recommender": "Accounts payable analyst (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "One paid invoice with a wrong supplier or order: every invoice goes to a person again.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 28,
+   "supersedes": null,
+   "tenant": "t-etec",
+   "version": 1
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 28
+}

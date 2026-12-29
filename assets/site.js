@@ -1,4 +1,4 @@
-// Menu, More menu, theme toggle, footer year, email copy button, notes filter and the engagement stages (data/projects.json).
+// Menu, More menu, theme toggle, footer year, email copy button and the skill filter on the Projects page.
 // Loaded with defer. The theme is applied before first paint by a tiny inline script allowed by hash in the CSP.
 (function () {
   "use strict";
@@ -98,71 +98,54 @@
     });
   }
 
-  // Notes: category filter chips (shown only with JavaScript; every note is listed without it)
-  var chips = document.querySelector(".chips");
-  var noteList = document.querySelector("[data-notes]");
-  if (chips && noteList) {
-    chips.hidden = false;
-    var noteStatus = document.querySelector(".notes-empty");
-    chips.addEventListener("click", function (e) {
-      var chip = e.target.closest(".chip");
-      if (!chip) return;
-      var filter = chip.getAttribute("data-filter");
-      chips.querySelectorAll(".chip").forEach(function (c) { c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
-      var shown = 0;
-      noteList.querySelectorAll("li").forEach(function (li) {
-        var match = !filter || li.getAttribute("data-category") === filter;
-        li.hidden = !match;
-        if (match) shown += 1;
+  // Projects: show one skill at a time. Without JavaScript the chips are plain links to the group headings.
+  var filter = document.querySelector(".skill-filter");
+  if (filter) {
+    var chips = Array.prototype.slice.call(filter.querySelectorAll("[data-skill]"));
+    var groups = document.querySelectorAll(".skill-group");
+    var status = document.querySelector(".filter-status");
+    var show = function (skill) {
+      var total = 0;
+      var chosen = null;
+      chips.forEach(function (c) {
+        if (c.getAttribute("data-skill") === skill) { c.setAttribute("aria-current", "true"); chosen = c; }
+        else c.removeAttribute("aria-current");
       });
-      if (noteStatus) noteStatus.textContent = shown + (shown === 1 ? " note" : " notes") + (filter ? " in " + filter : "");
-    });
-  }
-
-  // Engagement stages, one data file for every page
-  var lists = document.querySelectorAll("[data-stages]");
-  if (!lists.length || !window.fetch) return;
-  var base = document.body.getAttribute("data-root") || "";
-  function el(tag, cls, text) {
-    var n = document.createElement(tag);
-    if (cls) n.className = cls;
-    if (text) n.textContent = text;
-    return n;
-  }
-  function href(url) {
-    return /^https?:/.test(url) ? url : base + url;
-  }
-  fetch(base + "data/projects.json")
-    .then(function (r) { return r.json(); })
-    .then(function (data) {
-      lists.forEach(function (list) {
-        var compact = list.classList.contains("compact");
-        list.textContent = "";
-        data.stages.forEach(function (s) {
-          var li = el("li", "stage");
-          li.dataset.status = s.status;
-          var top = el("div", "stage-top");
-          top.appendChild(el("span", "stage-num", String(s.stage)));
-          top.appendChild(el("span", "tag" + (s.status === "Live" ? " live" : ""), s.status));
-          li.appendChild(top);
-          li.appendChild(el("h3", null, s.name));
-          li.appendChild(el("p", null, compact ? s.summary : s.delivers));
-          if (!compact && s.links && s.links.length) {
-            var links = el("div", "links");
-            s.links.forEach(function (l) {
-              var a = el("a", null, l.label + " →");
-              a.href = href(l.url);
-              if (/^https?:/.test(l.url)) a.rel = "noopener noreferrer";
-              links.appendChild(a);
-            });
-            li.appendChild(links);
-            if (s.links.some(function (l) { return /\(live\)$/.test(l.label) || l.label === "Live app" || l.label === "Dashboard"; })) {
-              li.appendChild(el("p", "small wake-note", s.wake || "Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds."));
-            }
-          }
-          list.appendChild(li);
+      groups.forEach(function (g) {
+        var shown = 0;
+        g.querySelectorAll("[data-skills]").forEach(function (card) {
+          var match = !skill || card.getAttribute("data-skills").split(" ").indexOf(skill) !== -1;
+          card.hidden = !match;
+          if (match) shown += 1;
         });
+        g.hidden = !shown;
+        total += shown;
       });
-    })
-    .catch(function () { /* the static fallback list stays */ });
+      if (status) status.textContent = skill ? "Showing " + total + " projects: " + chosen.textContent.replace(/ \(\d+\)$/, "") + "." : "";
+    };
+    var fromHash = function () {
+      var id = location.hash.slice(1);
+      return chips.some(function (c) { return id && c.getAttribute("data-skill") === id; }) ? id : "";
+    };
+    filter.addEventListener("click", function (e) {
+      var chip = e.target.closest("[data-skill]");
+      if (!chip) return;
+      e.preventDefault();
+      var skill = chip.getAttribute("data-skill");
+      show(skill);
+      history.replaceState(null, "", "#" + (skill || "stages"));
+    });
+    // A link such as projects.html#ai-platforms opens the list already filtered.
+    var open = function () {
+      var skill = fromHash();
+      show(skill);
+      if (skill) document.getElementById("stages").scrollIntoView();
+    };
+    window.addEventListener("hashchange", open);
+    if (fromHash()) {
+      open();
+      // While loading, the browser itself jumps to the group's heading. Go back to the top of the list after that.
+      window.addEventListener("load", function () { requestAnimationFrame(open); });
+    }
+  }
 })();

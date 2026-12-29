@@ -1,0 +1,26 @@
+{
+ "choice": {
+  "booked": 5,
+  "case_id": "CASE-270001",
+  "cheaper_model": "Option F is not good enough. Critical tasks 80%, and 95% is needed. Stage 29 refused version 1.2.0.",
+  "own_approval": "role platform_lead may not do this; it needs cfo"
+ },
+ "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+ "dispute": {
+  "answer": "Tasks are the only count we have for all three products. We will add the size of a request when it is measured.",
+  "by": "u-hosp-2",
+  "event_id": "EVT-270004",
+  "product": "P-05",
+  "text": "We send few long requests. Why do we pay by the number of tasks?",
+  "ts": "2027-01-05T09:04:00Z"
+ },
+ "label": "synthetic · measured",
+ "stress_test": {
+  "case_id": "CASE-270002",
+  "change_minor": 17010000,
+  "entry_id": "FIN-270006",
+  "ledger_changes": 1,
+  "scenario_id": "SCN-FY27-VCB97C9A5",
+  "without_the_money": "Option E costs $486,000.00 and the budget is $480,000.00. Ask for exactly $6,000.00."
+ }
+}

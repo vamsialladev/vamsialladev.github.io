@@ -1,0 +1,133 @@
+{
+ "record_type": "decisions",
+ "records": [
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Release only with current data rights, an independent approval, no serious finding and an allowing verdict",
+     "reason": "Each of the four can fail while the test still passes."
+    },
+    {
+     "chosen": false,
+     "name": "Release on the 98% test alone",
+     "reason": "Nobody could show the right to use the dispute notes."
+    },
+    {
+     "chosen": false,
+     "name": "Release for 30 days while the right is traced",
+     "reason": "If the right turns out not to exist, the use cannot be undone."
+    }
+   ],
+   "appeal_owner": "AI governance committee (simulated)",
+   "approval_status": "Recommendation approved by the owner of this project on 2026-12-25. The simulated model risk officer has not decided on it yet, and no independent person has reviewed it. The approvals inside the demo run are scripted.",
+   "approver": "Model risk officer (simulated)",
+   "customer_impact": "A person decides every dispute. A complaint can open an incident and stop the assistant.",
+   "decision_id": "DEC-220001",
+   "dissent": "The engineering lead wanted a 30-day release while the right was traced. The answer: a use of customers' notes cannot be taken back.",
+   "evidence_ids": [
+    "EV-220001",
+    "EV-220005"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Payments operations manager (simulated)",
+   "question": "May the bank release version 1.1.0 of the payment assistant?",
+   "rationale": "98 of 100 reached the pass mark of 98%, and the version was still blocked. No current right to use the data. Dispute notes: The notice to customers names dispute handling. It does not say whether a model may read the notes. It was released only after the right was on record and somebody else had approved it.",
+   "recommendation": "Release version 1.1.0, now that all four conditions hold.",
+   "recommender": "Engineering lead (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "A critical incident, a right that ends, or a verdict that changes: back to version 1.0.0, which uses no model.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 22,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Refuse it and keep 1.1.0",
+     "reason": "The critical cases miss their floor: 8 of 10, and 95% is needed."
+    },
+    {
+     "chosen": false,
+     "name": "Release it, because 98 of 100 pass overall",
+     "reason": "The average hides the refunds of $2,000 or more."
+    },
+    {
+     "chosen": false,
+     "name": "Release it for small refunds only",
+     "reason": "That is another product. It needs its own version, test and verdict."
+    }
+   ],
+   "appeal_owner": "AI governance committee (simulated)",
+   "approval_status": "Recommendation approved by the owner of this project on 2026-12-25. The simulated model risk officer has not decided on it yet, and no independent person has reviewed it. The approvals inside the demo run are scripted.",
+   "approver": "Model risk officer (simulated)",
+   "customer_impact": "Customers with large disputes keep the version that passed those cases.",
+   "decision_id": "DEC-220002",
+   "dissent": "The payments operations manager wanted the saving now. The answer: a saving per case does not pay for wrong large refunds.",
+   "evidence_ids": [
+    "EV-220002",
+    "EV-220003",
+    "EV-220004"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Payments operations manager (simulated)",
+   "question": "May the bank release the cheaper version 1.2.0?",
+   "rationale": "98 of 100 pass overall, and 8 of 10 of the critical ones. An approval of 1.1.0 does not cover 1.2.0. The verdict comes from Stage 29, which has the same author as this stage.",
+   "recommendation": "Do not release version 1.2.0.",
+   "recommender": "Engineering lead (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "Not released, so there is nothing to roll back. A new version starts again from the test.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 22,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  },
+  {
+   "alternatives": [
+    {
+     "chosen": true,
+     "name": "Retire it after its dependency, its finding and its archive are dealt with",
+     "reason": "Nothing points to it, and its answers can still be read."
+    },
+    {
+     "chosen": false,
+     "name": "Switch it off today",
+     "reason": "The help page would send visitors nowhere."
+    },
+    {
+     "chosen": false,
+     "name": "Leave it running",
+     "reason": "Two answers are out of date and nobody owns them."
+    }
+   ],
+   "appeal_owner": "AI governance committee (simulated)",
+   "approval_status": "Recommendation approved by the owner of this project on 2026-12-25. The simulated model risk officer has not decided on it yet, and no independent person has reviewed it. The approvals inside the demo run are scripted.",
+   "approver": "Model risk officer (simulated)",
+   "customer_impact": "Visitors see a phone number and reach a person.",
+   "decision_id": "DEC-220003",
+   "dissent": "The auditor asked for a two-year archive. The answer: the bot kept no customer data.",
+   "evidence_ids": [
+    "EV-220006"
+   ],
+   "expiry": "2027-07-05T00:00:00Z",
+   "operator": "Payments operations manager (simulated)",
+   "question": "May the legacy FAQ bot be switched off?",
+   "rationale": "The first try was refused: Not retired. Still used by Customer help page. Open: FND-220002. After that the archive was read back. Next duty: delete the archive and record it, by 2028-01-04.",
+   "recommendation": "Retire the bot and keep its archive for one year.",
+   "recommender": "Engineering lead (simulated)",
+   "review_date": "2027-04-07",
+   "rollback_trigger": "If calls about the same questions cannot be answered, publish the answers as a page.",
+   "scenario_id": "SCN-FY27-BASE",
+   "stage": 22,
+   "supersedes": null,
+   "tenant": "t-group",
+   "version": 1
+  }
+ ],
+ "schema_version": "1.0",
+ "stage": 22
+}

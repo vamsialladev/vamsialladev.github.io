@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-26",
+ "command": "python -m meridian.stages.s26_scan",
+ "label": "measured",
+ "tools": {
+  "list": "org.cyclonedx:cyclonedx-maven-plugin:2.9.3:makeBom",
+  "scan": "ghcr.io/google/osv-scanner:v2.8.1@sha256:d643fe87a1690564aad3675d994a2b602b03ac8284f54ee832b2222d0c0c2612",
+  "layout": "com.diffplug.spotless:spotless-maven-plugin:3.12.0"
+ },
+ "database": {
+  "file": "all.zip",
+  "sha256": "0080c510e80a17d663dc990a553f9de436f150209f856df776015c986c93bbb0"
+ },
+ "libraries_scanned": 46,
+ "libraries_with_known_flaws": 0,
+ "findings": [],
+ "control_flaws_found": {
+  "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1": 8,
+  "pkg:maven/org.apache.tomcat.embed/tomcat-embed-core@11.0.0": 37
+ },
+ "layout": {
+  "java_files": 77,
+  "laid_out_differently": 67
+ },
+ "not_covered": [
+  "the container images and the Java runtime",
+  "libraries used only by the tests",
+  "Maven and its plugins",
+  "flaws that nobody has published yet"
+ ]
+}

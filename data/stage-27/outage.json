@@ -1,0 +1,58 @@
+{
+ "by_hand": {
+  "critical_an_hour": 20,
+  "minutes_each": 6,
+  "people": 3,
+  "role": "Platform operations lead (simulated)",
+  "steps": [
+   "Open the list of critical tasks",
+   "Work each one from the written rule, about 6 minutes",
+   "Record the answer and your name",
+   "A second person checks one in ten",
+   "Hand the list back when the model answers again"
+  ]
+ },
+ "disclosure": "Prices, volumes, budgets and quality figures are made up. No AI model was called and no vendor was asked. Every dollar is a projection from those inputs.",
+ "drills": [
+  {
+   "accepted": 233,
+   "by_hand": 12,
+   "caught_up_after_minutes": 49,
+   "finished": 233,
+   "goal": {
+    "accepted_tasks_lost": 0,
+    "back_within_minutes": 60
+   },
+   "label": "synthetic · projected",
+   "lost": 0,
+   "lost_label": "synthetic · measured",
+   "meaning": "the count of lost tasks comes from a real file. The clock and the step times are made up",
+   "met": true,
+   "minutes_away": 35,
+   "reserved_capacity": true,
+   "restarted_in_the_middle": true
+  },
+  {
+   "accepted": 700,
+   "by_hand": 35,
+   "caught_up_after_minutes": 149,
+   "finished": 700,
+   "goal": {
+    "accepted_tasks_lost": 0,
+    "back_within_minutes": 60
+   },
+   "label": "synthetic · projected",
+   "lost": 0,
+   "lost_label": "synthetic · measured",
+   "meaning": "the count of lost tasks comes from a real file. The clock and the step times are made up",
+   "met": false,
+   "minutes_away": 105,
+   "reserved_capacity": false,
+   "restarted_in_the_middle": true
+  }
+ ],
+ "goal": {
+  "accepted_tasks_lost": 0,
+  "back_within_minutes": 60
+ }
+}

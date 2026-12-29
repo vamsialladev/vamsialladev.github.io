@@ -1,0 +1,75 @@
+{
+ "checks": [
+  {
+   "check": "manifests",
+   "details": [],
+   "label": "synthetic · measured",
+   "result": "ok",
+   "what": "Every file matches its checksum, with the same period and currency. Stage 25 plans under its own variant of the scenario"
+  },
+  {
+   "check": "lineage",
+   "details": [],
+   "label": "synthetic · measured",
+   "result": "ok",
+   "what": "Every stage used the files that its neighbours publish today"
+  },
+  {
+   "check": "decisions",
+   "details": [],
+   "label": "synthetic · measured",
+   "result": "ok",
+   "what": "Every decision has two roles, evidence that counts, a dissent and a way back"
+  },
+  {
+   "check": "price rise",
+   "details": [],
+   "label": "synthetic · measured",
+   "result": "ok",
+   "what": "The price rise is in the ledger once"
+  },
+  {
+   "check": "scenarios",
+   "details": [],
+   "label": "synthetic · measured",
+   "of": 30,
+   "result": "ok",
+   "seen": 30,
+   "what": "30 scenarios, three for each stage, each with an expected and an observed result"
+  },
+  {
+   "check": "private data",
+   "details": [],
+   "files": 172,
+   "label": "synthetic · measured",
+   "result": "ok",
+   "what": "No private file name, credential, personal address or invented experience in any export or report"
+  },
+  {
+   "check": "headlines",
+   "details": [],
+   "label": "synthetic · measured",
+   "result": "ok",
+   "what": "Every headline is the sum of its records"
+  }
+ ],
+ "command": "python -m meridian audit",
+ "complete": true,
+ "count": {
+  "failed": 0,
+  "gap": 0,
+  "ok": 7
+ },
+ "note": "A self-review by the author's own code. Nobody from outside has checked it.",
+ "stages_with_real_exports": [
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ]
+}
