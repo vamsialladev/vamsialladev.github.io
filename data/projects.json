@@ -26,16 +26,28 @@
     {
       "stage": 0,
       "name": "Discovery & Scoping",
-      "status": "Published",
+      "status": "Live demo",
       "summary": "Stakeholder sessions, use cases scored with a four-check test, SOW, pricing, security answers.",
-      "delivers": "The discovery, problem selection, statement of work, pricing model and security questionnaire that came before any code.",
+      "delivers": "The discovery, problem selection, statement of work, pricing model and security questionnaire that came before any code. A read-only Discovery Explorer shows the saved scores, simulated interviews and prices, with a source for every headline figure. Only two model costs in it are measured; the rest is judgement or projection.",
       "links": [
         {
           "label": "Case study",
           "url": "projects/hotel-ai-discovery.html"
         },
         {
+          "label": "Discovery Explorer (live)",
+          "url": "https://stage0-discovery-explorer.streamlit.app/"
+        },
+        {
+          "label": "Watch the demo (1:20, AI-narrated)",
+          "url": "projects/hotel-ai-discovery.html#demo"
+        },
+        {
           "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage0-discovery"
+        },
+        {
+          "label": "Discovery documents",
           "url": "https://github.com/vamsialladev/hotel-ai-discovery"
         }
       ]
@@ -106,50 +118,58 @@
     {
       "stage": 4,
       "name": "Production Deployment",
-      "status": "Published",
+      "status": "Live demo",
       "summary": "Eval-found gaps fixed, redacted persistent logs, budgets in CI, monitoring.",
-      "delivers": "Both live apps hardened: four gaps the evals found fixed and measured, personal data redacted before storage, a staff role, latency and cost budgets gated in CI, a kill switch and an Operations page.",
+      "delivers": "Both live apps hardened: four gaps the evals found fixed and measured, personal data redacted before storage, a staff role, latency and cost budgets gated in CI, a kill switch and an Operations page. A read-only Results Explorer shows the saved test runs before and after the fixes, also the two results that got worse, with a source for every headline figure.",
       "links": [
         {
           "label": "Case study",
           "url": "projects/production-and-handoff.html"
         },
         {
-          "label": "Assistant (live)",
-          "url": "https://hotel-ops-assistant.streamlit.app"
+          "label": "Results Explorer (live)",
+          "url": "https://stage4-production-deployment-explorer.streamlit.app/"
         },
         {
-          "label": "Agent (live)",
-          "url": "https://guest-request-agent.streamlit.app"
+          "label": "Watch the demo (1:04, AI-narrated)",
+          "url": "projects/production-and-handoff.html#demo"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage4-production-deployment"
         }
       ]
     },
     {
       "stage": 5,
       "name": "Client Handoff",
-      "status": "Published",
+      "status": "Live demo",
       "summary": "Runbooks, SLOs and guides the team can own.",
-      "delivers": "A handoff package for the hotel group's IT and operations teams: architecture, decision index, eight runbooks, SLOs and budgets, staff and admin guides, a readiness checklist, a 30/60/90-day plan and a daily health check.",
+      "delivers": "A handoff package for the hotel group's IT and operations teams: architecture, decision index, eight runbooks, SLOs and budgets, staff and admin guides, a readiness checklist, a 30/60/90-day plan and a daily health check. A read-only Results Explorer shows 77 saved health checks, the readiness list with its three open items, and the runbooks, with a source for every headline figure.",
       "links": [
         {
           "label": "Case study",
           "url": "projects/production-and-handoff.html"
         },
         {
-          "label": "Assistant (live)",
-          "url": "https://hotel-ops-assistant.streamlit.app"
+          "label": "Results Explorer (live)",
+          "url": "https://stage5-client-handoff-explorer.streamlit.app/"
         },
         {
-          "label": "Agent (live)",
-          "url": "https://guest-request-agent.streamlit.app"
-        },
-        {
-          "label": "Daily health check (live)",
-          "url": "https://github.com/vamsialladev/hotel-ai-handoff/actions/workflows/health-check.yml"
+          "label": "Watch the demo (1:04, AI-narrated)",
+          "url": "projects/production-and-handoff.html#demo"
         },
         {
           "label": "GitHub",
+          "url": "https://github.com/vamsialladev/stage5-client-handoff"
+        },
+        {
+          "label": "Handoff documents",
           "url": "https://github.com/vamsialladev/hotel-ai-handoff"
+        },
+        {
+          "label": "Daily health check",
+          "url": "https://github.com/vamsialladev/hotel-ai-handoff/actions/workflows/health-check.yml"
         }
       ]
     },
