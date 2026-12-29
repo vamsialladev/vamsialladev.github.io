@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Fund, pause or retire: one simulated board page with every number traceable | Case study | Vamsi Alla</title>
-<meta name="description" content="Independent case study on a fictional company with synthetic data: one page adds up what the other stages published, and each total opens down to its records. The executives, the board and their approvals are simulated. None of these roles is part of anybody&#x27;s employment history.">
+<title>One page for the board, with every number explained | Vamsi Alla</title>
+<meta name="description" content="One page for a board, where every total opens down to the records behind it. A personal project with made-up companies and synthetic data.">
 <link rel="canonical" href="https://vamsialla.com/projects/executive-office.html">
-<meta property="og:title" content="Fund, pause or retire: one simulated board page with every number traceable | Case study | Vamsi Alla">
-<meta property="og:description" content="Independent case study on a fictional company with synthetic data: one page adds up what the other stages published, and each total opens down to its records. The executives, the board and their approvals are simulated. None of these roles is part of anybody&#x27;s employment history.">
+<meta property="og:title" content="One page for the board, with every number explained | Vamsi Alla">
+<meta property="og:description" content="One page for a board, where every total opens down to the records behind it. A personal project with made-up companies and synthetic data.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vamsialla.com/projects/executive-office.html">
 <meta property="og:site_name" content="Vamsi Alla">
@@ -18,8 +18,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Fund, pause or retire: one simulated board page, every number traceable. On made-up figures, the cut alone adds $8.35M this year and takes $10.35M off the five-year value. The page shows 21 gaps, the same for all 13 role views. The executives, the board and their approvals are simulated, and nobody has held these roles. Fictional company, synthetic data">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Fund, pause or retire: one simulated board page with every number traceable | Case study | Vamsi Alla">
-<meta name="twitter:description" content="Independent case study on a fictional company with synthetic data: one page adds up what the other stages published, and each total opens down to its records. The executives, the board and their approvals are simulated. None of these roles is part of anybody&#x27;s employment history.">
+<meta name="twitter:title" content="One page for the board, with every number explained | Vamsi Alla">
+<meta name="twitter:description" content="One page for a board, where every total opens down to the records behind it. A personal project with made-up companies and synthetic data.">
 <meta name="twitter:image" content="https://vamsialla.com/assets/og-executive-office.png">
 <meta name="twitter:image:alt" content="Fund, pause or retire: one simulated board page, every number traceable. On made-up figures, the cut alone adds $8.35M this year and takes $10.35M off the five-year value. The page shows 21 gaps, the same for all 13 role views. The executives, the board and their approvals are simulated, and nobody has held these roles. Fictional company, synthetic data">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
@@ -33,7 +33,7 @@
 <link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Executive Office (simulated)", "description": "Independent case study on a fictional company with synthetic data: one page adds up what the other stages published, and each total opens down to its records. The executives, the board and their approvals are simulated. None of these roles is part of anybody's employment history.", "url": "https://vamsialla.com/projects/executive-office.html", "codeRepository": "https://github.com/vamsialladev/stage30-executive-office", "programmingLanguage": "Python", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "image": "https://vamsialla.com/assets/og-executive-office.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Executive Office (simulated)", "description": "One page for a board, where every total opens down to the records behind it. A personal project with made-up companies and synthetic data.", "url": "https://vamsialla.com/projects/executive-office.html", "codeRepository": "https://github.com/vamsialladev/stage30-executive-office", "programmingLanguage": "Python", "datePublished": "2026-12-26", "dateModified": "2026-12-28", "image": "https://vamsialla.com/assets/og-executive-office.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
 </head>
 <body data-root="../">
@@ -44,40 +44,43 @@
     <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
-      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><span class="more-title" aria-hidden="true">More</span><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li></ul></li><!--/s:nav--></ul>
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../start-here.html">Start here</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../life.html">Life</a></li><li><a href="../uses.html">Uses</a></li></ul></li><li class="nav-resume"><a href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Résumé</a></li><!--/s:nav--></ul>
     </nav>
   </div>
 </header>
 <main id="main">
-  <div class="narrow">
+  <div class="narrow case-top">
     <p class="crumb"><a href="../projects.html">Projects</a> › Executive Office (simulated)</p>
-    <span class="eyebrow">Case study · stage 30, Executive Office (simulated)</span>
-    <h1>Fund, pause or retire: one simulated board page with every number traceable</h1>
-    <p class="lede"><strong>In 30 seconds:</strong> a fictional company cuts its money for AI, and its vendor raises prices. One page says what to fund, pause and retire. The cut alone makes this year $8,349,000 better and takes $10,352,062 off the five-year value. Stopping all AI spending would give the best single year, so the page always shows both figures. Each total opens down to its records. When one invoice turns out to be wrong, the total falls and the old page stops counting.</p>
-    <p class="note"><strong>Independent case study on a fictional company. The data is synthetic, the leadership roles are simulated, and I have not held them.</strong></p>
-    <p class="note"><strong>None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated.</strong> The app has buttons for a Chief AI Officer, a CFO and a board chair. They are characters in a story, and a script presses the buttons in the demo.</p>
-    <!--s:stage-note:30--><p><strong>Try it live:</strong> the <a href="https://stage30-executive-office-explorer.streamlit.app/" rel="noopener noreferrer">Results Explorer</a> (free hosting: may take about 30 seconds to wake) shows the saved results. It is read-only and calls no model. The app itself is not hosted.</p><!--/s:stage-note:30-->
-    <div class="actions"><!--s:stage-actions:30--><a class="btn primary" href="https://stage30-executive-office-explorer.streamlit.app/" rel="noopener noreferrer">Try the Results Explorer</a><a class="btn" href="https://github.com/vamsialladev/stage30-executive-office" rel="noopener noreferrer">Code on GitHub</a><!--/s:stage-actions:30--></div>
-    <p class="small updated">Written <time datetime="2026-12-26">26 December 2026</time></p>
-    <!-- DEMO-VIDEO -->
+    <!--s:case-head--><span class="eyebrow">Stage 30 · Executive Office (simulated)</span><h1>One page for the board, with every number explained</h1><p class="case-line">One page for a board, where every total opens down to the records behind it.</p><p class="tags"><span class="tag live">Completed · results viewer</span><span class="tag">AI Leadership</span><span class="tag">AI Platforms</span></p><!--/s:case-head-->
+    <p class="case-intro">A board sees one clean number. Where does it come from, and how sure is it? I built one page that adds up nine of my other projects. Every total opens down to its records, like a receipt that lists every item. Then one $420,000 invoice turns out to belong to another year. The savings fall from $1,150,000 to $730,000, and the old page can no longer be approved. All figures are made up.</p>
+    <p class="note">This page uses the plan from before the real model run of December 27, 2026. <a href="ai-serving-economics.html#real-run">Stage 27</a> has since changed its advice.</p>
+    <!--s:case-links--><div class="actions"><a class="btn primary" href="https://stage30-executive-office-explorer.streamlit.app/" rel="noopener noreferrer">See the saved results</a><a class="btn" href="#demo">Watch the video (2:49)</a><a class="btn" href="https://github.com/vamsialladev/stage30-executive-office" rel="noopener noreferrer">See the code (GitHub)</a></div><p class="small wake-note">Free hosting: an app that is asleep needs about 30 seconds. If it asks, click “wake up”.</p><!--/s:case-links-->
+    <p class="note">Personal project. Fictional company, synthetic data, simulated roles. Built with AI assistance under my direction.</p>
     <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
-      <!--s:stage-demo:30--><h2 id="demo-heading">Watch the demo (AI-narrated, 2:49)</h2><video controls playsinline preload="none" poster="../videos/stage30-executive-office-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary"><source src="../videos/stage30-executive-office-demo.mp4" type="video/mp4"><track kind="captions" src="../videos/stage30-executive-office-demo.vtt" srclang="en" label="English"><a href="../videos/stage30-executive-office-demo.mp4">Download the demo video (MP4)</a></video><!--/s:stage-demo:30-->
-      <p class="demo-summary" id="demo-summary">A total is opened down to its records, one invoice is challenged and withdrawn, the old page is refused, and a new version takes its place.</p>
-      <!--s:stage-narration:30--><details class="transcript"><summary>Read the narration</summary><p>AI-narrated demo.</p><p>Fictional group, synthetic data.</p><p>No AI model is called.</p><p>The money for change is cut,</p><p>and an outside AI model costs more.</p><p>What should the board know?</p><p>The cut lifts this year by $8,349,000.</p><p>But it takes $10,352,062 off the value over five years.</p><p>After both shocks, the outlook for the year is $91,736,700.</p><p>Stopping all AI spending would look better: $114,000,000.</p><p>But it brings nothing over five years,</p><p>and two mandatory controls would get no money.</p><p>The price rise is one entry in one ledger, and counts once.</p><p>Counted twice, the outlook would be $91,566,600.</p><p>That is wrong.</p><p>Every headline opens.</p><p>Five records add up to the outlook,</p><p>and each one names its file.</p><p>The Chief AI Officer recommends the page to the board.</p><p>All these roles are simulated. They are nobody&#x27;s real job.</p><p>Thirteen roles can read the same data.</p><p>A role sees fewer headlines, but it cannot hide a gap.</p><p>The board chair opens the savings: $1,150,000.</p><p>Three invoices stand behind them. They are made up too.</p><p>One is for last year,</p><p>so the chair challenges it.</p><p>Can the board approve the page in the meantime?</p><p>The server refuses.</p><p>The CFO has to answer first.</p><p>Can the CFO say that the saving stands?</p><p>The server refuses that too.</p><p>The invoice is for 2026.</p><p>So the CFO withdraws it, and writes down why.</p><p>The total falls to $730,000.</p><p>The invoice stays on record, and does not count.</p><p>The board tries to approve the first version again.</p><p>The server refuses. The records behind it have changed.</p><p>The officer writes a second version. We skip that step.</p><p>The board approves it. That is simulated too.</p><p>An AI assistant drafted the recommendation.</p><p>The owner of this project still has to review it.</p><p>And the main limit: the group and all its figures are made up.</p><p>This shows that a total can be traced,</p><p>and nothing about a real company.</p></details><p class="small">Narrated with a generated voice; captions included.</p><!--/s:stage-narration:30-->
+      <h2 id="demo-heading">Watch the video (2:49)</h2><video controls playsinline preload="none" poster="../videos/stage30-executive-office-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary"><source src="../videos/stage30-executive-office-demo.mp4" type="video/mp4"><track kind="captions" src="../videos/stage30-executive-office-demo.vtt" srclang="en" label="English"><a href="../videos/stage30-executive-office-demo.mp4">Download the demo video (MP4)</a></video>
+      <p class="demo-summary" id="demo-summary">A total is opened down to its records. One invoice is challenged and withdrawn. The old page is refused, and a new version takes its place.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>AI-narrated demo.</p><p>Fictional group, synthetic data.</p><p>No AI model is called.</p><p>The money for change is cut,</p><p>and an outside AI model costs more.</p><p>What should the board know?</p><p>The cut lifts this year by $8,349,000.</p><p>But it takes $10,352,062 off the value over five years.</p><p>After both shocks, the outlook for the year is $91,736,700.</p><p>Stopping all AI spending would look better: $114,000,000.</p><p>But it brings nothing over five years,</p><p>and two mandatory controls would get no money.</p><p>The price rise is one entry in one ledger, and counts once.</p><p>Counted twice, the outlook would be $91,566,600.</p><p>That is wrong.</p><p>Every headline opens.</p><p>Five records add up to the outlook,</p><p>and each one names its file.</p><p>The Chief AI Officer recommends the page to the board.</p><p>All these roles are simulated. They are nobody&#x27;s real job.</p><p>Thirteen roles can read the same data.</p><p>A role sees fewer headlines, but it cannot hide a gap.</p><p>The board chair opens the savings: $1,150,000.</p><p>Three invoices stand behind them. They are made up too.</p><p>One is for last year,</p><p>so the chair challenges it.</p><p>Can the board approve the page in the meantime?</p><p>The server refuses.</p><p>The CFO has to answer first.</p><p>Can the CFO say that the saving stands?</p><p>The server refuses that too.</p><p>The invoice is for 2026.</p><p>So the CFO withdraws it, and writes down why.</p><p>The total falls to $730,000.</p><p>The invoice stays on record, and does not count.</p><p>The board tries to approve the first version again.</p><p>The server refuses. The records behind it have changed.</p><p>The officer writes a second version. We skip that step.</p><p>The board approves it. That is simulated too.</p><p>An AI assistant drafted the recommendation.</p><p>The owner of this project still has to review it.</p><p>And the main limit: the group and all its figures are made up.</p><p>This shows that a total can be traced,</p><p>and nothing about a real company.</p></details><p class="small">Narrated with a generated voice; captions included.</p>
       <p class="small">The video was recorded before my review. I approved the recommendations on December 27, 2026.</p>
     </section>
-    <p class="note"><strong>The division figures, the invoices and the company to buy are made up.</strong> The page shows that totals can be traced. It says nothing about a real company, and no money moved.</p>
-    <p class="note"><strong>No AI model is called. Built AI-assisted:</strong> an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. It also drafted the four recommendations. As the owner of this project, I approved its plan on December 25, 2026. I approved the recommendations on December 27, 2026. No independent person has reviewed the work.</p>
+    <nav class="jump" aria-label="On this page"><p>On this page</p><ul><li><a href="#how-it-works">How it works</a></li><li><a href="#results">Evidence</a></li><li><a href="#limitations">Honest limits</a></li><li><a href="#about-this-project">About this project</a></li></ul></nav>
   </div>
-  <section class="section" id="problem" aria-labelledby="problem-h">
+  <section class="section" id="how-it-works" aria-labelledby="how-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">01 · Problem</span><h2 id="problem-h">Problem</h2></div>
+      <div class="section-head"><span class="eyebrow">For readers who want the details</span><h2 id="how-h">How it works</h2></div>
+      <p>From here on, the page is more technical. <a href="../words.html">Words used here</a> explains the special terms in plain English.</p>
+      <p class="tech-summary"><strong>In 30 seconds:</strong> a fictional company cuts its money for AI, and its vendor raises prices. One page says what to fund, pause and retire. The cut alone improves this year's outlook by $8,349,000, because less is spent. It also takes $10,352,062 off the value over five years. The outlook is a projection of the year's result, on made-up inputs. Stopping all AI spending would give the best single year, so the page always shows both figures. Each total opens down to its records. When one invoice turns out to be wrong, the total falls and the old page stops counting.</p>
+
+    </div>
+  </section>
+<section class="section" id="problem" aria-labelledby="problem-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">The problem</span><h2 id="problem-h">Problem</h2></div>
       <p>Nine case studies about one fictional company each report their own figures. Added up by hand, the same price rise gets counted twice, an old invoice still looks like a saving, and a missing file turns into a zero. The people who decide see one clean number and none of the doubt behind it. What would a page look like that shows both?</p>
     </div>
   </section>
   <section class="section" id="approach" aria-labelledby="approach-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">02 · Approach</span><h2 id="approach-h">Approach</h2></div>
+      <div class="section-head"><span class="eyebrow">How it works</span><h2 id="approach-h">Approach</h2></div>
       <ul>
         <li><strong>Read, and do not recalculate:</strong> the page reads the published files of the other stages, with checksums. It never works out another stage's figure again.</li>
         <li><strong>A total equals its records, or it is not shown.</strong> A missing file says “unavailable” and never zero.</li>
@@ -90,7 +93,7 @@
   </section>
   <section class="section" id="architecture" aria-labelledby="arch-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">03 · Architecture</span><h2 id="arch-h">Architecture</h2></div>
+      <div class="section-head"><span class="eyebrow">How it works</span><h2 id="arch-h">Architecture</h2></div>
       <figure class="diagram">
         <ol class="flow">
           <li>Published files of nine stages<span class="why">With checksums. A line that its own stage has not decided yet is not up for approval.</span></li>
@@ -112,7 +115,7 @@
   </section>
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Results</h2></div>
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="results-h">Results</h2></div>
       <h3>One good year is not the whole story</h3>
       <section class="scroll" tabindex="0" aria-label="Table: four cases (scrolls sideways)"><table>
         <caption>Four cases. One year (synthetic · unverified, because the division figures are made up) and five years at 10% (synthetic · projected)</caption>
@@ -124,6 +127,7 @@
           <tr><td>Stop all spending on AI</td><td class="n">$114,000,000</td><td class="n">$0</td></tr>
         </tbody>
       </table></section>
+      <p>“This year” is the outlook: the divisions' result, minus the money for change, plus the yearly benefit. The pilot's cost and the price rise are taken off, and the pilot's cash is added.</p>
       <p><strong>The cut alone</strong> adds $8,349,000 this year, because less is spent. It takes $10,352,062 off the five-year value. <strong>The price rise</strong> takes $170,100 this year and $644,813 over five years. It is one entry in one ledger, and it is counted once. Counted twice, the outlook would say $91,566,600.</p>
       <p><strong>Stopping all AI spending gives the best single year:</strong> $114,000,000 against $91,736,700. It would give up the five-year value and leave two mandatory controls without money. What it costs to stop is not known. The simulated CFO says so on the page, right below the recommendation.</p>
       <figure class="shot">
@@ -133,28 +137,28 @@
       <h3>A saving that did not count</h3>
       <p>Three made-up invoices gave $1,150,000 of savings. The simulated board chair challenged one of $420,000, because it was for another year. The simulated CFO withdrew it, and the total fell to $730,000. The invoice stays on record. Three approvals had to be refused on the way, and all three were: by the author of the page, during the challenge, and of the old version (synthetic · measured).</p>
       <h3>The same gaps for everybody</h3>
-      <p>13 role views show the same dataset and the same 21 gaps. Among them: 8 of 27 refund proposals of an agent were wrong, no dollar of a hotel pilot is verified, and three decisions of another stage are still open. All 16 headlines equal their records, and all of them are integrated. One comes from the loyalty migration in stage 26: 0 of 170 records differ between the old and the new service, without the mistakes that were planted there (synthetic · measured).</p>
-      <h3>The crisis comes before the purchase</h3>
-      <p>In the story, the payment assistant gives a wrong reason for a large refund. On the same day, a team wants to start the integration of a made-up company with 60 engineers. The app says no while the crisis is open. It says no afterwards too, because three questions have no answer: who owns the software, what the company costs, and who stays.</p>
+      <p>13 role views show the same dataset and the same 21 gaps. Among them: 8 of 27 refund proposals of an agent were wrong, no dollar of a hotel pilot is verified, and three decisions of another stage are still open. All 16 totals equal the sum of their records (the page calls this integrated). That does not mean the records are true. One total comes from the loyalty migration in stage 26: 0 of 170 records differ between the old and the new service, without the mistakes that were planted there (synthetic · measured).</p>
+      <h3>Two events on one day: a crisis and a company purchase</h3>
+      <p>I also tested what the page does when two big events collide. In the story, the payment assistant gives a wrong reason for a large refund. On the same day, a team wants to start the integration of a made-up company with 60 engineers. The app says no while the crisis is open. It says no afterwards too, because three questions have no answer: who owns the software, what the company costs, and who stays.</p>
       <p class="small">Source: <a href="../data/stage-30/combined_shock.json"><code>combined_shock.json</code></a>, <a href="../data/stage-30/board.json"><code>board.json</code></a>, <a href="../data/stage-30/story.json"><code>story.json</code></a>, <a href="../data/stage-30/crisis_and_purchase.json"><code>crisis_and_purchase.json</code></a>. In these files, amounts ending in <code>_minor</code> are in cents.</p>
     </div>
   </section>
   <section class="section" id="lessons" aria-labelledby="lessons-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">05 · What building it taught me</span><h2 id="lessons-h">What building it taught me</h2></div>
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="lessons-h">What building it taught me</h2></div>
       <p>“Integrated” and “true” are different words. A total can match all its records, and the records can still be made up. So the page shows two things next to each figure: whether it adds up, and what it rests on.</p>
       <p>The second lesson is about the one-year view. The most drastic choice looks best for twelve months. If the page showed only that column, it would be an argument for stopping everything.</p>
     </div>
   </section>
   <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">06 · Trade-offs</span><h2 id="tradeoffs-h">Trade-offs</h2></div>
+      <div class="section-head"><span class="eyebrow">Decision and value</span><h2 id="tradeoffs-h">Trade-offs</h2></div>
       <section class="scroll" tabindex="0" aria-label="Table: trade-offs (scrolls sideways)"><table>
         <caption>Trade-offs, with the simulated person who disagreed</caption>
         <thead><tr><th scope="col">Choice</th><th scope="col">Why</th><th scope="col">What it costs</th></tr></thead>
         <tbody>
           <tr><td>Fund 30 proposals after the cut</td><td>They fit the lower ceiling and keep the mandatory controls</td><td>The CFO says that the next five years look worse, and that is true</td></tr>
-          <tr><td>A person stays on every refund</td><td>8 of 27 proposals of the agent were wrong, and a person stopped them</td><td>Time. A division head says so, and that is true</td></tr>
+          <tr><td>A person stays on every refund</td><td>8 of 27 proposals of the agent were wrong. Scripted reviewers with the answer key stopped them. Real reviewers are not tested yet</td><td>Time. A division head says so, and that is true</td></tr>
           <tr><td>Prepare to buy the company, and sign nothing yet</td><td>Three questions are open, and the price is not known</td><td>The CTO says that a year of talks loses the best people</td></tr>
           <tr><td>First the crisis, then the integration</td><td>The same people run both</td><td>Days. The integration lead points to a fixed date in July</td></tr>
           <tr><td>One withdrawn saving ends the whole version</td><td>An approved page stays true</td><td>One more round, although the recommendation is the same</td></tr>
@@ -164,11 +168,11 @@
   </section>
   <section class="section" id="engineering" aria-labelledby="engineering-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="engineering-h">Engineering</h2></div>
       <ul>
         <li><strong>Tests:</strong> 1,670 in Python for the whole program, all its stages together: 987 unit, 425 integration, 138 contract, 90 in a browser with accessibility checks, 4 for a Results Explorer page, and 26 that run the two loyalty services of stage 26.</li>
-        <li><strong>The audit command is a self-review.</strong> My own code checks my own files: 7 checks, 7 fine, 0 with gaps, 0 failed. All 30 scenarios of the ten stages are in it. Nobody from outside has checked it.</li>
-        <li><strong>Changed files:</strong> one changed character in an input makes its headlines unavailable, and the audit fails.</li>
+        <li><strong>The self-check command (named <code>audit</code>)</strong> runs my own code on my own files: 7 checks, 7 fine, 0 with gaps, 0 failed. All 30 scenarios of the ten stages are in it. Nobody from outside has checked it.</li>
+        <li><strong>Changed files:</strong> one changed character in an input makes its headlines unavailable, and the self-check fails.</li>
         <li><strong>Internal charges:</strong> the made-up divisions charge each other $29,000,000. The page leaves it out, so the group does not look bigger than it is.</li>
         <li><strong>Built with:</strong> the Python standard library, SQLite and plain HTML. No runtime dependencies.</li>
       </ul>
@@ -177,7 +181,7 @@
   </section>
   <section class="section" id="business" aria-labelledby="business-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">08 · Business case (projection)</span><h2 id="business-h">Business case (projection)</h2></div>
+      <div class="section-head"><span class="eyebrow">Decision and value</span><h2 id="business-h">Business case (projection)</h2></div>
       <p>Four recommendations, all drafted by an AI assistant and approved by me on December 27, 2026:</p>
       <ul>
         <li><strong>Fund</strong> 30 proposals for $34,950,000. <strong>Pause</strong> six proposals, the hotel pilot's expansion and one version of an assistant. <strong>Retire</strong> the upgrade of an old bot. The retirement of the old loyalty service is paused too: stage 26 recommends to keep it this year. That line is not up for approval.</li>
@@ -191,7 +195,7 @@
   </section>
   <section class="section" id="limitations" aria-labelledby="limits-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">09 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
+      <div class="section-head"><span class="eyebrow">Honest limits</span><h2 id="limits-h">Limitations</h2></div>
       <ul>
         <li>No real executive or board has seen or used the page. Whether it would help one is not measured yet.</li>
         <li>The page cannot be better than its inputs, and most of them are made up.</li>
@@ -208,30 +212,28 @@
   </section>
   <section class="section" id="next" aria-labelledby="next-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <div class="section-head"><span class="eyebrow">Next</span><h2 id="next-h">What's next</h2></div>
       <ul>
         <li>Read the decisions that other stages still have open, and make a new version of the page when they are taken.</li>
         <li>With a real client, I would take one figure from their last report and try to open it down to its records.</li>
         <li>Show the page to somebody who reads such reports for a living, and ask what is missing.</li>
       </ul>
-      <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
+      <p><a class="arrow-link" href="../projects.html#stages">See all projects →</a></p>
     </div>
   </section>
+  <section class="section" id="about-this-project" aria-labelledby="about-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">Small print</span><h2 id="about-h">About this project</h2></div>
+      <p class="note"><strong>Personal case study on a fictional company, with synthetic data.</strong> The roles (Chief AI Officer, CFO, board chair) are simulated. I have not held them. Their approvals are simulated too: the app has buttons for these roles, and a script presses them in the demo. The division figures, the invoices and the company to buy are made up. The page shows that totals can be traced. It says nothing about a real company, and no money moved.</p>
+      <p><strong>Try it live:</strong> the <a href="https://stage30-executive-office-explorer.streamlit.app/" rel="noopener noreferrer">Results Explorer</a> (free hosting: may take about 30 seconds to wake) shows the saved results. It is read-only and calls no model. The app itself is not hosted.</p>
+      <p class="note"><strong>No AI model is called. Built AI-assisted:</strong> an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. It also drafted the four recommendations. As the owner of this project, I approved its plan on December 25, 2026. I approved the recommendations on December 27, 2026. No independent person has reviewed the work.</p>
+      <p class="meta">Published <time datetime="2026-12-26">December 26, 2026</time> · Last updated <time datetime="2026-12-28">December 28, 2026</time></p>
+    </div>
+  </section>
+  <!--s:talk--><section class="band talk" aria-labelledby="talk-h"><div class="narrow"><h2 id="talk-h">Let&#x27;s talk about AI solutions or engineering roles.</h2><div class="actions"><a class="btn primary" href="mailto:vamsialla.dev@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Download résumé</a></div></div></section><!--/s:talk-->
 </main>
 <footer class="site-footer">
-  <div class="wrap">
-    <p class="footer-line">Work, writing, and the life around it.</p>
-    <ul class="footer-pages"><!--s:footer-pages--><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li><!--/s:footer-pages--></ul>
-    <ul>
-      <li>© <span data-year>2026</span> Vamsi Alla</li>
-      <li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li>
-      <li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li>
-      <li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li>
-      <li><a href="https://vamsialla.com/feed.xml">RSS</a></li>
-      <li><a href="../privacy.html">Privacy</a></li>
-    </ul>
-    <p>Projects use fictional companies and synthetic data.</p>
-  </div>
+  <div class="wrap"><!--s:footer--><p class="footer-line">Work, writing, and the life around it.</p><ul class="footer-pages"><li><a href="../now.html">Now</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../life.html">Life</a></li><li><a href="../uses.html">Uses</a></li><li><a href="../words.html">Words used here</a></li><li><a href="../privacy.html">Privacy</a></li></ul><ul><li>© <span data-year>2026</span> Vamsi Alla</li><li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li><li><a href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Résumé</a></li><li><a href="https://vamsialla.com/feed.xml">RSS</a></li></ul><p>The hotel group, its guests and its bookings are made up. So are the other companies in the projects. A few projects also use public information, and say so.</p><!--/s:footer--></div>
 </footer>
 <script src="../assets/site.js" defer></script>
 <script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>

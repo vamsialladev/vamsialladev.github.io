@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>How do you protect delivery when hiring freezes or two senior engineers leave? | Case study | Vamsi Alla</title>
-<meta name="description" content="Independent case study on a fictional company, with synthetic data. 39 seats fit a $9.5M full-year ceiling: $9.366M in a full year, $6.801M this year. But the listed work needs 20.">
+<title>What if hiring stops, or two experts leave? | Vamsi Alla</title>
+<meta name="description" content="Plans what a team can still deliver when hiring stops or key people leave. A personal project with made-up companies and synthetic data.">
 <link rel="canonical" href="https://vamsialla.com/projects/organization-workforce.html">
-<meta property="og:title" content="How do you protect delivery when hiring freezes or two senior engineers leave? | Case study | Vamsi Alla">
-<meta property="og:description" content="Independent case study on a fictional company, with synthetic data. 39 seats fit a $9.5M full-year ceiling: $9.366M in a full year, $6.801M this year. But the listed work needs 20.">
+<meta property="og:title" content="What if hiring stops, or two experts leave? | Vamsi Alla">
+<meta property="og:description" content="Plans what a team can still deliver when hiring stops or key people leave. A personal project with made-up companies and synthetic data.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vamsialla.com/projects/organization-workforce.html">
 <meta property="og:site_name" content="Vamsi Alla">
@@ -18,8 +18,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Workforce planning case study: 39 seats fit the budget and 40 do not; the listed work needs 20; 3 of 3 critical tests stay on time in a freeze; $0 spent">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How do you protect delivery when hiring freezes or two senior engineers leave? | Case study | Vamsi Alla">
-<meta name="twitter:description" content="Independent case study on a fictional company, with synthetic data. 39 seats fit a $9.5M full-year ceiling: $9.366M in a full year, $6.801M this year. But the listed work needs 20.">
+<meta name="twitter:title" content="What if hiring stops, or two experts leave? | Vamsi Alla">
+<meta name="twitter:description" content="Plans what a team can still deliver when hiring stops or key people leave. A personal project with made-up companies and synthetic data.">
 <meta name="twitter:image" content="https://vamsialla.com/assets/og-organization-workforce.png">
 <meta name="twitter:image:alt" content="Workforce planning case study: 39 seats fit the budget and 40 do not; the listed work needs 20; 3 of 3 critical tests stay on time in a freeze; $0 spent">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
@@ -34,7 +34,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "How do you protect delivery when hiring freezes or two senior engineers leave?", "description": "Independent case study on a fictional company, with synthetic data. 39 seats fit a $9.5M full-year ceiling: $9.366M in a full year, $6.801M this year. But the listed work needs 20.", "url": "https://vamsialla.com/projects/organization-workforce.html", "codeRepository": "https://github.com/vamsialladev/stage25-workforce-planner", "programmingLanguage": "Python", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "image": "https://vamsialla.com/assets/og-organization-workforce.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Organization and Workforce Planning", "description": "Plans what a team can still deliver when hiring stops or key people leave. A personal project with made-up companies and synthetic data.", "url": "https://vamsialla.com/projects/organization-workforce.html", "codeRepository": "https://github.com/vamsialladev/stage25-workforce-planner", "programmingLanguage": "Python", "datePublished": "2026-12-26", "dateModified": "2026-12-28", "image": "https://vamsialla.com/assets/og-organization-workforce.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -44,23 +44,41 @@
     <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
-      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><span class="more-title" aria-hidden="true">More</span><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li></ul></li><!--/s:nav--></ul>
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../start-here.html">Start here</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../life.html">Life</a></li><li><a href="../uses.html">Uses</a></li></ul></li><li class="nav-resume"><a href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Résumé</a></li><!--/s:nav--></ul>
     </nav>
   </div>
 </header>
 <main id="main">
-  <div class="narrow">
+  <div class="narrow case-top">
     <p class="crumb"><a href="../projects.html">Projects</a> › Organization and Workforce Planning</p>
-    <span class="eyebrow">Case study · stage 25</span>
-    <h1>How do you protect delivery when hiring freezes or two senior engineers leave?</h1>
-    <p class="meta">Published <time datetime="2026-12-26">December 26, 2026</time> · Last updated <time datetime="2026-12-26">December 26, 2026</time></p>
-    <p class="lede"><strong>In 30 seconds:</strong> fund up to 39 seats, not 40, and release the later ones only for named work. In a freeze, keep every critical test, delay other work in a fixed order, and arrange QA help before you need it. Name a second person for every critical service now. The surprise: 39 seats fit the budget, but the listed work needs only 20.</p>
-    <p class="note">Independent case study on a fictional company. Meridian Global Group and every seat, price, date and objective here are made up. The leadership roles are simulated, not titles I hold, and this is not evidence that I have managed an organization. No AI model is called. The app never recommends who to hire, move, promote or let go. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. I approved the first plan and its assumptions before the app was written. No independent person has reviewed the result.</p>
-    <p><strong>Try it live:</strong> the <a href="https://stage25-workforce-planner-explorer.streamlit.app/" rel="noopener noreferrer">Results Explorer</a> (free hosting: may take about 30 seconds to wake) shows the saved results, with a Source button on every headline figure. It is read-only and calls no model. The planner itself is not hosted, because it has no real sign-in.</p>
-    <div class="actions"><a class="btn primary" href="https://stage25-workforce-planner-explorer.streamlit.app/" rel="noopener noreferrer">Try the Results Explorer</a><a class="btn" href="https://github.com/vamsialladev/stage25-workforce-planner" rel="noopener noreferrer">Code on GitHub</a></div>
-    <p class="small">Each source line links to the saved report its numbers come from. In those files, amounts ending in <code>_minor</code> are in cents. "Projected" means worked out from assumptions. "Unverified (assumption)" marks an input that somebody chose.</p>
-    <section id="brief" aria-labelledby="brief-h">
-      <h2 id="brief-h">Two-minute executive brief</h2>
+    <!--s:case-head--><span class="eyebrow">Stage 25 · Organization and Workforce Planning</span><h1>What if hiring stops, or two experts leave?</h1><p class="case-line">Plans what a team can still deliver when hiring stops or key people leave.</p><p class="tags"><span class="tag live">Completed · results viewer</span><span class="tag">AI Leadership</span></p><!--/s:case-head-->
+    <p class="case-intro">A team of 12 engineers wants to grow to 40. What will that cost next year? What stops if hiring stops? Who takes over if the only expert leaves? I built a planning tool that answers these questions. The budget allows 39 seats, but the listed work needs only 20. So later hires wait until there is named work for them. The company is made up.</p>
+    <!--s:case-links--><div class="actions"><a class="btn primary" href="https://stage25-workforce-planner-explorer.streamlit.app/" rel="noopener noreferrer">See the saved results</a><a class="btn" href="#demo">Watch the video (2:56)</a><a class="btn" href="https://github.com/vamsialladev/stage25-workforce-planner" rel="noopener noreferrer">See the code (GitHub)</a></div><p class="small wake-note">Free hosting: an app that is asleep needs about 30 seconds. If it asks, click “wake up”.</p><!--/s:case-links-->
+    <p class="note">Personal project. Fictional company, synthetic data, simulated roles. Built with AI assistance under my direction.</p>
+    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Watch the video (2:56)</h2>
+      <video controls playsinline preload="none" poster="../videos/workforce-planner-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
+        <source src="../videos/workforce-planner-demo.mp4" type="video/mp4">
+        <track kind="captions" src="../videos/workforce-planner-demo.vtt" srclang="en" label="English">
+        <a href="../videos/workforce-planner-demo.mp4">Download the demo video (MP4)</a>
+      </video>
+      <p class="demo-summary" id="demo-summary">The working app on one computer. You see the 39-seat plan and a hiring freeze as a what-if. Two senior engineers leave. Somebody else approves a decision. Then a price rise stops every approval. The company is fictional, the data is synthetic, and no AI model is called.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>AI-narrated demo. Fictional company, synthetic data. No AI model is called.</p><p>What happens to the plan if hiring freezes, or two senior engineers leave? This app answers that for a made-up team of 12 that wants to be 40. It plans seats, not people: no names, no ratings, no rankings.</p><p>The answer comes first. Fund up to 39 seats. They cost $9,366,000 in a full year, and $6,801,000 this year. The full-year ceiling is $9,500,000. A 40th seat would go over it by $60,000.</p><p>But 39 is a limit, not a target. The listed work needs only 20 seats. So each later wave of hiring waits for named work.</p><p>Now, what if hiring freezes on the first of April? I try it as a what-if. The adopted plan doesn't change.</p><p>The team stays at 12. The cost is $4,128,000, in a full year and this year.</p><p>The three critical tests keep their dates. Four other objectives move, and each one says what it was short of. But testing has no slack. If work takes 20% longer, one critical test is short of QA help. So the app asks for that help in advance.</p><p>What if two senior engineers leave instead? That day, two services have no owner: the model gateway, and the service that controls guest data. The app refuses to adopt that plan until every service has an owner and a different backup.</p><p>Back to the freeze. I'm the Director, so I can adopt it. First I confirm that the outside help is agreed. The app records my word. It can't check it.</p><p>But I proposed this, so I can't approve it. The CTO decides, and gives a reason.</p><p>Then the price of cloud and vendors goes up. The CFO records the new figure.</p><p>Now every decision needs review. Nobody can approve on old evidence.</p><p>So my recommendation is to fund up to 39 seats, and release each hiring wave only for named work. Name a backup for every critical service now, before anybody leaves. One warning: the 20 seats rest on eight made-up objectives. Real work would give a different number. And no independent person has reviewed this yet.</p></details>
+      <p class="small">AI-narrated screen recording (a built-in Windows voice) with captions. It shows the app, which runs on one computer and is not hosted. The narration says "if work takes 20% longer". That 20% margin is unverified (assumption). The label was added to the app after the recording.</p>
+    </section>
+    <nav class="jump" aria-label="On this page"><p>On this page</p><ul><li><a href="#how-it-works">How it works</a></li><li><a href="#results">Evidence</a></li><li><a href="#brief">For business leaders</a></li><li><a href="#limitations">Honest limits</a></li><li><a href="#about-this-project">About this project</a></li></ul></nav>
+  </div>
+  <section class="section" id="how-it-works" aria-labelledby="how-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">For readers who want the details</span><h2 id="how-h">How it works</h2></div>
+      <p>From here on, the page is more technical. <a href="../words.html">Words used here</a> explains the special terms in plain English.</p>
+      <p class="tech-summary"><strong>In 30 seconds:</strong> a made-up team of 12 wants to be 40. My answer: fund up to 39 seats, not 40, and release the later ones only for named work. In a hiring freeze, keep every critical test and delay other work in a fixed order. Arrange QA help before you need it. QA means the people who test software before release. Name a second person for every critical service now. The surprise: 39 seats fit the budget, but the listed work needs only 20.</p>
+
+    </div>
+  </section>
+  <section class="section" id="brief" aria-labelledby="brief-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">For business leaders</span><h2 id="brief-h">Two-minute executive brief</h2></div>
       <p><strong>Decision asked for:</strong> fund up to 39 positions in three waves, approve the freeze response, name owners and backups for five services, and give an acquired team of 60 its own budget line.</p>
       <section class="scroll" tabindex="0" aria-label="Table: cost of each plan against the ceiling (scrolls sideways)"><table>
         <caption>Two costs, one ceiling (synthetic · projected)</caption>
@@ -73,30 +91,18 @@
         </tbody>
       </table></section>
       <ul>
-        <li><strong>Main risk:</strong> QA. In a freeze, the critical tests need 12 QA weeks in the second quarter and exactly 12 are free. If work takes 20% longer, they are 2.4 weeks short. That 20% margin is unverified (assumption).</li>
-        <li><strong>Needed from finance:</strong> agreement that the ceiling limits the full-year cost. Forty seats would fit this year's money and break next year's.</li>
-        <li><strong>Needed from HR:</strong> a fair way to offer training. The person may say no, and the plan still works.</li>
-        <li><strong>Next review:</strong> April 1, 2027 on the project's simulated calendar.</li>
+      <li><strong>Main risk:</strong> too few people for QA. In a freeze, the critical tests need 12 QA weeks in the second quarter and exactly 12 are free. If work takes 20% longer, they are 2.4 weeks short. That 20% margin is unverified (assumption).</li>
+      <li><strong>The three critical tests:</strong> release tests for every model change, a recovery drill for five critical services, and a loyalty comparison on at least 100 transactions.</li>
+      <li><strong>Needed from finance:</strong> agreement that the ceiling limits the full-year cost. Forty seats would fit this year's money and break next year's.</li>
+      <li><strong>Needed from HR:</strong> a fair way to offer training. The person may say no, and the plan still works.</li>
+      <li><strong>Next review:</strong> April 1, 2027 on the project's simulated calendar.</li>
       </ul>
       <p class="small">Source: <a href="https://github.com/vamsialladev/stage25-workforce-planner/blob/main/reports/stage-25/budget.json" rel="noopener noreferrer"><code>budget.json</code></a>, <a href="https://github.com/vamsialladev/stage25-workforce-planner/blob/main/reports/stage-25/sensitivity.json" rel="noopener noreferrer"><code>sensitivity.json</code></a>, <a href="https://github.com/vamsialladev/stage25-workforce-planner/blob/main/reports/stage-25/quarterly_plan.json" rel="noopener noreferrer"><code>quarterly_plan.json</code></a>.</p>
-    </section>
-    <!-- DEMO-VIDEO -->
-    <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
-      <h2 id="demo-heading">Watch the demo (AI-narrated, 2:56)</h2>
-      <video controls playsinline preload="none" poster="../videos/workforce-planner-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
-        <source src="../videos/workforce-planner-demo.mp4" type="video/mp4">
-        <track kind="captions" src="../videos/workforce-planner-demo.vtt" srclang="en" label="English">
-        <a href="../videos/workforce-planner-demo.mp4">Download the demo video (MP4)</a>
-      </video>
-      <p class="demo-summary" id="demo-summary">The working app on one computer: the 39-seat plan, a hiring freeze as a what-if, two senior engineers leaving, an approval by somebody else, and a price rise that stops every approval. The company is fictional, the data is synthetic, and no AI model is called.</p>
-      <details class="transcript"><summary>Read the narration</summary><p>AI-narrated demo. Fictional company, synthetic data. No AI model is called.</p><p>What happens to the plan if hiring freezes, or two senior engineers leave? This app answers that for a made-up team of 12 that wants to be 40. It plans seats, not people: no names, no ratings, no rankings.</p><p>The answer comes first. Fund up to 39 seats. They cost $9,366,000 in a full year, and $6,801,000 this year. The full-year ceiling is $9,500,000. A 40th seat would go over it by $60,000.</p><p>But 39 is a limit, not a target. The listed work needs only 20 seats. So each later wave of hiring waits for named work.</p><p>Now, what if hiring freezes on the first of April? I try it as a what-if. The adopted plan doesn't change.</p><p>The team stays at 12. The cost is $4,128,000, in a full year and this year.</p><p>The three critical tests keep their dates. Four other objectives move, and each one says what it was short of. But testing has no slack. If work takes 20% longer, one critical test is short of QA help. So the app asks for that help in advance.</p><p>What if two senior engineers leave instead? That day, two services have no owner: the model gateway, and the service that controls guest data. The app refuses to adopt that plan until every service has an owner and a different backup.</p><p>Back to the freeze. I'm the Director, so I can adopt it. First I confirm that the outside help is agreed. The app records my word. It can't check it.</p><p>But I proposed this, so I can't approve it. The CTO decides, and gives a reason.</p><p>Then the price of cloud and vendors goes up. The CFO records the new figure.</p><p>Now every decision needs review. Nobody can approve on old evidence.</p><p>So my recommendation is to fund up to 39 seats, and release each hiring wave only for named work. Name a backup for every critical service now, before anybody leaves. One warning: the 20 seats rest on eight made-up objectives. Real work would give a different number. And no independent person has reviewed this yet.</p></details>
-      <div class="actions"><a class="btn primary" href="https://stage25-workforce-planner-explorer.streamlit.app/" rel="noopener noreferrer">Try the live Explorer</a></div>
-      <p class="small">AI-narrated screen recording (a built-in Windows voice) with captions. It shows the app, which runs on one computer and is not hosted. The narration says "if work takes 20% longer". That 20% margin is unverified (assumption). The label was added to the app after the recording.</p>
-    </section>
-  </div>
-  <section class="section" id="problem" aria-labelledby="problem-h">
+    </div>
+  </section>
+<section class="section" id="problem" aria-labelledby="problem-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">01 · Problem</span><h2 id="problem-h">Problem</h2></div>
+      <div class="section-head"><span class="eyebrow">The problem</span><h2 id="problem-h">Problem</h2></div>
       <p>A team of 12 wants to be 40. It keeps five critical services running for a hotel group and has eight objectives for the year. Three people need an answer:</p>
       <ul>
         <li><strong>The CFO</strong> has a fixed limit after a 5% reserve, and wants to know what 40 people cost next year as well as this year.</li>
@@ -108,7 +114,7 @@
   </section>
   <section class="section" id="approach" aria-labelledby="approach-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">02 · Approach</span><h2 id="approach-h">Approach</h2></div>
+      <div class="section-head"><span class="eyebrow">How it works</span><h2 id="approach-h">Approach</h2></div>
       <ul>
         <li><strong>Plan positions, not people.</strong> A seat has an ID, a skill and a level. There are no names, ratings or rankings anywhere.</li>
         <li><strong>Show two costs.</strong> A full year, and this year with part-year hires. The ceiling never appears without both.</li>
@@ -121,10 +127,10 @@
   </section>
   <section class="section" id="architecture" aria-labelledby="architecture-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">03 · Architecture</span><h2 id="architecture-h">Architecture</h2></div>
+      <div class="section-head"><span class="eyebrow">How it works</span><h2 id="architecture-h">Architecture</h2></div>
       <figure class="diagram">
         <ol class="flow">
-          <li>A funding limit, a vendor cost and the planning inputs arrive<span class="why">The two outside figures come from stages that are not built yet, so labelled stand-ins are used.</span></li>
+          <li>A funding limit, a vendor cost and the planning inputs arrive<span class="why">In this stage's own code, the funding limit and the vendor cost are labelled stand-ins. Stages 21 and 27 were built later. A later copy, used in stages 26 and 30, reads the real export of stage 21.</span></li>
           <li class="down" aria-hidden="true">↓</li>
           <li>Plain rules work out cost, capacity and cover<span class="why">Exact arithmetic. The same inputs always give the same plan.</span></li>
           <li class="down" aria-hidden="true">↓</li>
@@ -140,7 +146,7 @@
   </section>
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Results</h2></div>
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="results-h">Results</h2></div>
       <h3>39 fits, but the work needs 20</h3>
       <p>The most seats that fit under $9,500,000 is 39, at $9,366,000 in a full year and $6,801,000 this year. That was the expected answer. The finished capacity table showed something the first plan had missed: in the fourth quarter, 259 of 345 engineer-weeks had no work assigned. The eight objectives finish on the same dates with 20 seats. So the plan now treats 39 as a limit, and later waves wait for named work.</p>
       <section class="scroll" tabindex="0" aria-label="Table: fewest seats that do as well as 39 (scrolls sideways)"><table>
@@ -176,8 +182,8 @@
   </section>
   <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">05 · The decision and who disagreed</span><h2 id="tradeoffs-h">The decision and who disagreed</h2></div>
-      <p>Everyone in this story is simulated. In the demo, one of the four decisions is approved, and three still wait for their approver.</p>
+      <div class="section-head"><span class="eyebrow">Decision and value</span><h2 id="tradeoffs-h">The decision and who disagreed</h2></div>
+      <p>Everyone in this story is simulated. The demo script stops with one of four simulated decisions approved and three open.</p>
       <ul>
         <li><strong>The CTO wanted all 40.</strong> The overrun is only $60,000. But the reserve is not a hiring fund, and the 40th seat changed no date in any of the 12 cases tried.</li>
         <li><strong>The HR partner did not want anybody retrained without a choice.</strong> The proposal is to offer training, with slower dates ready if the answer is no.</li>
@@ -199,21 +205,21 @@
   </section>
   <section class="section" id="engineering" aria-labelledby="engineering-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">06 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="engineering-h">Engineering</h2></div>
       <ul>
         <li><strong>One local app.</strong> Python's standard library and one SQLite file, shared with the <a href="reconciliation-product.html">product</a> and <a href="dispute-agent.html">dispute agent</a> stages. Money is whole cents.</li>
         <li><strong>The results rebuild.</strong> A check rebuilds the saved results from the seed and fails if one byte differs.</li>
         <li><strong>Old evidence cannot support a new decision.</strong> If a price or a backup changes, every decision says "needs review", and approval and export stop.</li>
         <li><strong>No gap between check and save.</strong> In a test, a second database connection tries to change the vendor price between the two. The database blocks it until the save is done.</li>
         <li><strong>Rights have dates.</strong> Tests rebuild who could approve on a chosen day, before and after a handover.</li>
-        <li><strong>Ready for the next stage.</strong> The migration stage will read the plan from checked files. A small stand-in reader confirms that a freeze moves its migration waves and leaves its safety tests alone.</li>
+        <li><strong>Used by the next stage.</strong> The <a href="loyalty-migration.html">migration stage</a> uses this plan. In this stage, a small stand-in reader confirms that a freeze moves its migration waves and leaves its safety tests alone.</li>
         <li><strong>What testing caught.</strong> A second AI session, given the code but not my conclusions, found ways around the rules. A 40-seat plan could pass the ceiling behind a hiring freeze. A proposer could approve their own plan after two handovers. Email addresses were removed from decisions but kept in the event log. All are fixed, and each has a test. That review was not independent.</li>
       </ul>
     </div>
   </section>
   <section class="section" id="screens" aria-labelledby="screens-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">07 · Screens</span><h2 id="screens-h">The local app</h2></div>
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="screens-h">The local app</h2></div>
       <p>The app runs on one computer. There is no hosted version.</p>
       <figure class="shot"><picture><source srcset="../assets/img/wp-summary-600.webp 600w, ../assets/img/wp-summary-800.webp 800w, ../assets/img/wp-summary.webp 1280w" sizes="(max-width: 800px) 100vw, 780px" type="image/webp"><img src="../assets/img/wp-summary.png" alt="The summary page: fund up to 39 seats and release later waves only for named work, with $9,366,000 in a full year, $6,801,000 this year, the $9,500,000 full-year ceiling and 8 of 8 objectives on time" width="1280" height="900" loading="lazy" decoding="async"></picture><figcaption>The summary page. Both costs always stand beside the ceiling.</figcaption></figure>
       <figure class="shot"><picture><source srcset="../assets/img/wp-freeze-600.webp 600w, ../assets/img/wp-freeze-800.webp 800w, ../assets/img/wp-freeze.webp 1280w" sizes="(max-width: 800px) 100vw, 780px" type="image/webp"><img src="../assets/img/wp-freeze.png" alt="Objectives in a hiring freeze: the three critical tests and knowledge search stay in their quarter, migration wave 1 moves from Q2 to Q3, and three objectives move after the year, each with the missing engineer-weeks" width="1280" height="900" loading="lazy" decoding="async"></picture><figcaption>A freeze, tried as a what-if. Each objective that moves has a reason. Those that leave the year also say when they can restart.</figcaption></figure>
@@ -222,7 +228,7 @@
   </section>
   <section class="section" id="limitations" aria-labelledby="limitations-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">08 · Limitations</span><h2 id="limitations-h">Limitations</h2></div>
+      <div class="section-head"><span class="eyebrow">Honest limits</span><h2 id="limitations-h">Limitations</h2></div>
       <ul>
         <li>Every seat, price, date and objective is made up. The "20 seats" result depends on eight made-up objectives.</li>
         <li>The order in which skills are hired is fixed. A different order could change the fewest-seats figures.</li>
@@ -238,41 +244,41 @@
   </section>
   <section class="section" id="roles" aria-labelledby="roles-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">09 · Roles</span><h2 id="roles-h">Roles this work relates to</h2></div>
+      <div class="section-head"><span class="eyebrow">Decision and value</span><h2 id="roles-h">Where to start</h2></div>
       <ul>
         <li><strong>Technical leadership:</strong> start with <a href="#results">the results</a>, where a plan that fits the budget still has more seats than work.</li>
         <li><strong>Applied engineering:</strong> start with <a href="#engineering">the engineering</a>: dated rights, stale evidence and the check that sits next to the save.</li>
         <li><strong>Specialist functions:</strong> start with <a href="#tradeoffs">the decision and who disagreed</a>, for finance, HR and engineering operations.</li>
       </ul>
-      <p class="small">Search terms for finding relevant work, not claims of a job title or qualification.</p>
     </div>
   </section>
   <section class="section" id="next" aria-labelledby="next-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <div class="section-head"><span class="eyebrow">Next</span><h2 id="next-h">What's next</h2></div>
       <ul>
-        <li>The loyalty migration, stage 26, will use this plan. Together they must show that a freeze changes scope and keeps the critical tests.</li>
-        <li>Real funding and vendor figures from stages 21 and 27, in place of the stand-ins.</li>
+        <li>The funding and vendor figures of stages 21 and 27 in this stage's own code, in place of the stand-ins.</li>
         <li>An independent human review.</li>
       </ul>
-      <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
+      <h3>Done since publishing</h3>
+      <ul>
+        <li>The loyalty migration, <a href="loyalty-migration.html">stage 26</a>, now uses this plan. There, a freeze moves members later, and the tests stay the same.</li>
+      </ul>
+      <p><a class="arrow-link" href="../projects.html#stages">See all projects →</a></p>
     </div>
   </section>
+  <section class="section" id="about-this-project" aria-labelledby="about-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">Small print</span><h2 id="about-h">About this project</h2></div>
+      <p class="note">Personal case study on a fictional company. Meridian Global Group and every seat, price, date and objective here are made up. The roles are simulated. I have not held them. No AI model is called. The app never recommends who to hire, move, promote or let go. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief. I approved the first plan and its assumptions before the app was written. No independent person has reviewed the result.</p>
+      <p><strong>Try it live:</strong> the <a href="https://stage25-workforce-planner-explorer.streamlit.app/" rel="noopener noreferrer">Results Explorer</a> (free hosting: may take about 30 seconds to wake) shows the saved results, with a Source button on every headline figure. It is read-only and calls no model. The planner itself is not hosted, because it has no real sign-in.</p>
+      <p class="small">Each source line links to the saved report its numbers come from. In those files, amounts ending in <code>_minor</code> are in cents. "Projected" means worked out from assumptions. "Unverified (assumption)" marks an input that somebody chose.</p>
+      <p class="meta">Published <time datetime="2026-12-26">December 26, 2026</time> · Last updated <time datetime="2026-12-28">December 28, 2026</time></p>
+    </div>
+  </section>
+  <!--s:talk--><section class="band talk" aria-labelledby="talk-h"><div class="narrow"><h2 id="talk-h">Let&#x27;s talk about AI solutions or engineering roles.</h2><div class="actions"><a class="btn primary" href="mailto:vamsialla.dev@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Download résumé</a></div></div></section><!--/s:talk-->
 </main>
 <footer class="site-footer">
-  <div class="wrap">
-    <p class="footer-line">Work, writing, and the life around it.</p>
-    <ul class="footer-pages"><!--s:footer-pages--><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li><!--/s:footer-pages--></ul>
-    <ul>
-      <li>© <span data-year>2026</span> Vamsi Alla</li>
-      <li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li>
-      <li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li>
-      <li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li>
-      <li><a href="https://vamsialla.com/feed.xml">RSS</a></li>
-      <li><a href="../privacy.html">Privacy</a></li>
-    </ul>
-    <p>Projects use fictional companies and synthetic data.</p>
-  </div>
+  <div class="wrap"><!--s:footer--><p class="footer-line">Work, writing, and the life around it.</p><ul class="footer-pages"><li><a href="../now.html">Now</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../life.html">Life</a></li><li><a href="../uses.html">Uses</a></li><li><a href="../words.html">Words used here</a></li><li><a href="../privacy.html">Privacy</a></li></ul><ul><li>© <span data-year>2026</span> Vamsi Alla</li><li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li><li><a href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Résumé</a></li><li><a href="https://vamsialla.com/feed.xml">RSS</a></li></ul><p>The hotel group, its guests and its bookings are made up. So are the other companies in the projects. A few projects also use public information, and say so.</p><!--/s:footer--></div>
 </footer>
 <script src="../assets/site.js" defer></script>
 <script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>

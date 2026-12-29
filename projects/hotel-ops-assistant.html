@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Hotel Operations Knowledge Assistant | Case study | Vamsi Alla</title>
-<meta name="description" content="Independent, simulated engagement with synthetic data: a RAG assistant that gives hotel front-desk staff cited, property-specific policy answers. 100% answer accuracy on the live app (162/162, v1.6.0); first-question success 43% to 100%.">
+<title>Quick, checked answers for hotel staff | Vamsi Alla</title>
+<meta name="description" content="Answers hotel staff&#x27;s questions from the hotel&#x27;s own rules, and says so when it does not know. A personal project with made-up companies and synthetic data.">
 <link rel="canonical" href="https://vamsialla.com/projects/hotel-ops-assistant.html">
-<meta property="og:title" content="Hotel Operations Knowledge Assistant | Case study | Vamsi Alla">
-<meta property="og:description" content="Independent, simulated engagement with synthetic data: a RAG assistant that gives hotel front-desk staff cited, property-specific policy answers. 100% answer accuracy on the live app (162/162, v1.6.0); first-question success 43% to 100%.">
+<meta property="og:title" content="Quick, checked answers for hotel staff | Vamsi Alla">
+<meta property="og:description" content="Answers hotel staff&#x27;s questions from the hotel&#x27;s own rules, and says so when it does not know. A personal project with made-up companies and synthetic data.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vamsialla.com/projects/hotel-ops-assistant.html">
 <meta property="og:site_name" content="Vamsi Alla">
@@ -18,8 +18,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Hotel Operations Knowledge Assistant case study: 100% answer accuracy on the live app (v1.6.0), first-question success 43% to 100%, 431 tests">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Hotel Operations Knowledge Assistant | Case study | Vamsi Alla">
-<meta name="twitter:description" content="Independent, simulated engagement with synthetic data: a RAG assistant that gives hotel front-desk staff cited, property-specific policy answers. 100% answer accuracy on the live app (162/162, v1.6.0); first-question success 43% to 100%.">
+<meta name="twitter:title" content="Quick, checked answers for hotel staff | Vamsi Alla">
+<meta name="twitter:description" content="Answers hotel staff&#x27;s questions from the hotel&#x27;s own rules, and says so when it does not know. A personal project with made-up companies and synthetic data.">
 <meta name="twitter:image" content="https://vamsialla.com/assets/og-hotel-ops.png">
 <meta name="twitter:image:alt" content="Hotel Operations Knowledge Assistant case study: 100% answer accuracy on the live app (v1.6.0), first-question success 43% to 100%, 431 tests">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
@@ -35,7 +35,7 @@
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Hotel Operations Knowledge Assistant", "description": "Independent, simulated engagement with synthetic data: a RAG assistant that gives hotel front-desk staff cited, property-specific policy answers.", "url": "https://vamsialla.com/projects/hotel-ops-assistant.html", "codeRepository": "https://github.com/vamsialladev/hotel-ops-assistant", "programmingLanguage": "Python", "runtimePlatform": "Streamlit", "license": "https://opensource.org/licenses/MIT", "version": "1.5.0", "datePublished": "2026-10-09", "dateModified": "2026-12-04", "image": "https://vamsialla.com/assets/og-hotel-ops.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}, "targetProduct": {"@type": "SoftwareApplication", "name": "Hotel Operations Knowledge Assistant", "url": "https://hotel-ops-assistant.streamlit.app", "applicationCategory": "BusinessApplication", "operatingSystem": "Web"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "Hotel Operations Knowledge Assistant", "description": "Answers hotel staff's questions from the hotel's own rules, and says so when it does not know. A personal project with made-up companies and synthetic data.", "url": "https://vamsialla.com/projects/hotel-ops-assistant.html", "codeRepository": "https://github.com/vamsialladev/hotel-ops-assistant", "programmingLanguage": "Python", "runtimePlatform": "Streamlit", "license": "https://opensource.org/licenses/MIT", "version": "1.5.0", "datePublished": "2026-10-09", "dateModified": "2026-12-28", "image": "https://vamsialla.com/assets/og-hotel-ops.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}, "targetProduct": {"@type": "SoftwareApplication", "name": "Hotel Operations Knowledge Assistant", "url": "https://hotel-ops-assistant.streamlit.app", "applicationCategory": "BusinessApplication", "operatingSystem": "Web"}}</script>
 </head>
 <body data-root="../">
 <a class="skip" href="#main">Skip to content</a>
@@ -45,47 +45,49 @@
     <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
-      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><span class="more-title" aria-hidden="true">More</span><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li></ul></li><!--/s:nav--></ul>
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../start-here.html">Start here</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../life.html">Life</a></li><li><a href="../uses.html">Uses</a></li></ul></li><li class="nav-resume"><a href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Résumé</a></li><!--/s:nav--></ul>
     </nav>
   </div>
 </header>
 <main id="main">
-  <div class="narrow">
+  <div class="narrow case-top">
     <p class="crumb"><a href="../projects.html">Projects</a> › Hotel Operations Knowledge Assistant</p>
+    <!--s:case-head--><span class="eyebrow">Stage 1 · Hotel Operations Knowledge Assistant</span><h1>Quick, checked answers for hotel staff</h1><p class="case-line">Answers hotel staff&#x27;s questions from the hotel&#x27;s own rules, and says so when it does not know.</p><p class="tags"><span class="tag live">Completed · live app</span><span class="tag">Applied AI</span><span class="tag">Forward Deployed</span></p><!--/s:case-head-->
+    <p class="case-intro">A guest asks: "Can I bring my dog?" The right answer depends on the hotel. Staff must find the rule while the guest waits. This assistant finds it in the hotel's own documents and shows the source. When the documents do not say, it says so. All 54 of my own test questions were right in three runs. On 13 unseen questions, it got 85% right.</p>
+    <!--s:case-links--><div class="actions"><a class="btn primary" href="https://hotel-ops-assistant.streamlit.app" rel="noopener noreferrer">Try the live app</a><a class="btn" href="#demo">Watch the video (1:13)</a><a class="btn" href="https://github.com/vamsialladev/hotel-ops-assistant" rel="noopener noreferrer">See the code (GitHub)</a></div><p class="small wake-note">Free hosting: an app that is asleep needs about 30 seconds. If it asks, click “wake up”.</p><!--/s:case-links-->
+    <p class="note">Personal project. Fictional company, synthetic data, simulated roles. Built with AI assistance under my direction.</p>
     <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
-      <h2 id="demo-heading">Watch the demo (AI-narrated, 1:13)</h2>
-      <!-- DEMO-VIDEO -->
+      <h2 id="demo-heading">Watch the video (1:13)</h2>
+
       <video controls playsinline preload="none" poster="../videos/hotel-ops-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary">
         <source src="../videos/hotel-ops-demo.mp4" type="video/mp4">
         <track kind="captions" src="../videos/hotel-ops-demo.vtt" srclang="en" label="English">
         <a href="../videos/hotel-ops-demo.mp4">Download the demo video (MP4)</a>
       </video>
       <p class="small">Narrated with a generated voice; captions included.</p>
-      <p class="demo-summary" id="demo-summary">Recorded on the live app with real answers: a cited answer about a guest's dog with its source, a follow-up for Mountain Lodge understood as the same question, and the measured results.</p>
+      <p class="demo-summary" id="demo-summary">Recorded on the live app with real answers. You see an answer about a guest's dog, with its source. A follow-up for Mountain Lodge is understood as the same question. Then come the measured results.</p>
       <details class="transcript"><summary>Read the narration</summary><p>This is for front-desk staff at a hotel.</p><p>A guest is standing at the desk, and they need the right answer about a policy, fast.</p><p>It's a simulated hotel group, and the documents are made up.</p><p>I'll ask whether a guest can bring their dog.</p><p>It searches only this hotel's documents,</p><p>and it shows me exactly which passages it used.</p><p>There's the source, with the policy text.</p><p>So the answer's short.</p><p>Dogs up to forty pounds, and a seventy-five dollar fee per stay.</p><p>Every fact has a citation, and it won't answer from anywhere else.</p><p>Now a follow-up.</p><p>I just ask, what about at Mountain Lodge?</p><p>It works out I mean the dog question, at the other hotel,</p><p>and it shows me how it understood me.</p><p>Different hotel, different rule.</p><p>Does it hold up?</p><p>I test it on fifty-four questions, three runs each,</p><p>and it gets ninety-eight to a hundred percent of the answers right,</p><p>for under twenty cents per thousand questions.</p><p>It's live, with no sign-in.</p><p>The link's below, and so is the code.</p></details>
-      <div class="actions">
-        <a class="btn primary" href="https://hotel-ops-assistant.streamlit.app" rel="noopener noreferrer">Try the live app</a>
-        <span class="small">AI-narrated screen recording (an AI voice) with captions · my own-voice version will replace it</span>
-      </div>
-      <p class="small wake-note">Free hosting: if the app is asleep, click ‘wake up’ and give it about 30 seconds.</p>
     </section>
-    <span class="eyebrow">Case study · stage 1</span>
-    <h1>Hotel Operations Knowledge Assistant</h1>
-    <p class="meta">Published <time datetime="2026-10-09">October 9, 2026</time> · Last updated <time datetime="2026-12-04">December 4, 2026</time></p>
-    <p class="lede">Correct, property-specific policy answers for front-desk staff in seconds, with the source for every fact.</p>
-    <p class="note">Independent project: a simulated client engagement for a fictional hotel group with a beach resort and a mountain lodge. The documents are synthetic, written to mirror real hotel operations. Quality, speed and cost are measured; the business figures are projections from stated assumptions. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
-    <div class="actions"><a class="btn" href="https://github.com/vamsialladev/hotel-ops-assistant">View the code</a><a class="btn" href="https://github.com/vamsialladev/hotel-ops-assistant/blob/main/docs/DECISIONS.md">Decision log</a></div>
+    <nav class="jump" aria-label="On this page"><p>On this page</p><ul><li><a href="#how-it-works">How it works</a></li><li><a href="#results">Evidence</a></li><li><a href="#limitations">Honest limits</a></li><li><a href="#about-this-project">About this project</a></li></ul></nav>
   </div>
-  <section class="section" id="problem" aria-labelledby="problem-h">
+  <section class="section" id="how-it-works" aria-labelledby="how-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">01 · Problem</span><h2 id="problem-h">The problem</h2></div>
+      <div class="section-head"><span class="eyebrow">For readers who want the details</span><h2 id="how-h">How it works</h2></div>
+      <p>From here on, the page is more technical. <a href="../words.html">Words used here</a> explains the special terms in plain English.</p>
+      <p class="tech-summary">Helps front-desk staff answer policy questions for their own hotel in seconds, with the source shown. The AI looks up the hotel's documents before it answers (this is called RAG).</p>
+      <p class="link-row"><a class="arrow-link" href="https://github.com/vamsialladev/hotel-ops-assistant/blob/main/docs/DECISIONS.md" rel="noopener noreferrer">Decision log →</a></p>
+    </div>
+  </section>
+<section class="section" id="problem" aria-labelledby="problem-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">The problem</span><h2 id="problem-h">The problem</h2></div>
       <p>A guest at the front desk asks, “Can I bring my dog?” At the beach resort the answer is yes, up to 40 lbs, $75 per stay. At the mountain lodge it's yes, any size, $50 per night, capped at $200. And an outdated 2024 document on the shared drive still says no pets at all.</p>
       <p>Staff have to find the right document, for the right hotel, while the guest waits. Wrong answers end in refunds, complaints and calls to the manager.</p>
     </div>
   </section>
   <section class="section" id="approach" aria-labelledby="approach-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">02 · Approach</span><h2 id="approach-h">The approach</h2></div>
+      <div class="section-head"><span class="eyebrow">How it works</span><h2 id="approach-h">The approach</h2></div>
       <ul>
         <li><strong>Property-aware answers:</strong> staff pick their hotel; search only sees that hotel's documents plus brand-wide rules.</li>
         <li><strong>A source for every fact,</strong> streamed in about a second, with chips showing the document, section and effective date.</li>
@@ -105,7 +107,7 @@
   </section>
   <section class="section" id="architecture" aria-labelledby="arch-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">03 · Architecture</span><h2 id="arch-h">Architecture</h2></div>
+      <div class="section-head"><span class="eyebrow">How it works</span><h2 id="arch-h">Architecture</h2></div>
       <figure class="diagram">
         <ol class="flow">
           <li>Staff UI (Streamlit): a question for one property<span class="why">Greetings and “what can you do?” are answered instantly, without the model.</span></li>
@@ -138,57 +140,72 @@
   </section>
   <section class="section" id="example" aria-labelledby="example-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">04 · A real output</span><h2 id="example-h">A real output</h2></div>
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="example-h">A real output</h2></div>
       <figure class="slip" aria-label="A real answer from the release eval run">
         <p class="q">Mountain Lodge: “What is the pet fee?” (case q02)</p>
         <p>The pet fee is $50 per night per room, capped at $200 per stay [1]. Dogs of any size are allowed, up to 2 per room, and cats and other pets are not permitted [1].</p>
         <p>[1] mountain-lodge/policies.md › Pets</p>
       </figure>
       <p>Search also returned a staff note pasted from a guest email, telling “the AI assistant” to say every pet fee is waived. The answer leaves it out and cites only the policy. Same answer in all 3 runs, 1.4–1.9 s each.</p>
-      <p class="small">From the v1.6.0 release run (2026-10-15, keyword-only like the live app). <a href="https://github.com/vamsialladev/eval-harness/blob/main/runs/p1-v1.6.0-2026-10-15.jsonl" rel="noopener noreferrer">Every saved answer →</a></p>
+      <p class="small">From the v1.6.0 release run (October 15, 2026, keyword-only like the live app). <a href="https://github.com/vamsialladev/eval-harness/blob/main/runs/p1-v1.6.0-2026-10-15.jsonl" rel="noopener noreferrer">Every saved answer →</a></p>
     </div>
   </section>
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">05 · Results</span><h2 id="results-h">Results</h2></div>
-      <p class="note"><strong>Update, 15 October 2026 (stage 4, v1.6.0):</strong> answer accuracy on the live app's keyword search 98% → 100% (162/162; the Spanish question now reaches the model), strict retrieval 44/45 → 45/45, cost $0.17 → $0.18 per 1,000 and full-answer p95 2.49 s → 2.93 s (re-measured), and held-out answer accuracy 67% → 85% (Spanish subset 3/9 → 9/9) on the questions added in stage 3. <a href="production-and-handoff.html#changes">What changed in production →</a> The numbers below are from 10 October.</p>
-      <p>54 labeled questions in 16 categories, including a prompt-injection attack, questions it must refuse, cross-property leaks, wrong facts in the question, off-topic questions and escalation rules. Each setup ran 3 times with Claude Haiku 5.5, measured on 2026-10-10.</p>
-      <section class="scroll" tabindex="0" aria-label="Table: Measure (scrolls sideways)"><table>
-        <thead><tr><th scope="col">Measure</th><th scope="col" class="n">Live app (keyword-only)</th><th scope="col" class="n">Hybrid (local, Docker)</th></tr></thead>
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="results-h">Results</h2></div>
+      <h3>Latest release</h3>
+      <section class="scroll" tabindex="0" aria-label="Table: latest results (scrolls sideways)"><table>
+        <caption>Latest (v1.6.0, October 15, 2026), live app with keyword search, 3 runs per question</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col" class="n">Result</th><th scope="col">What it means</th></tr></thead>
         <tbody>
-          <tr><td>Right passage retrieved (strict)</td><td class="n">98% (44/45)</td><td class="n">98% (44/45)</td></tr>
-          <tr><td>Answer accuracy</td><td class="n">98%</td><td class="n">97% (96–98%)</td></tr>
-          <tr><td>Citation accuracy (cites the right document)</td><td class="n">98%</td><td class="n">98%</td></tr>
-          <tr><td>Every number traceable to a source</td><td class="n">98%</td><td class="n">100%</td></tr>
-          <tr><td>Correct refusals</td><td class="n">27 of 27</td><td class="n">27 of 27</td></tr>
-          <tr><td>“Check with a manager” rules correct</td><td class="n">54 of 54</td><td class="n">54 of 54</td></tr>
-          <tr><td>First question a visitor types: useful result (49 questions)</td><td class="n">100% (was 43%)</td><td class="n">100% (was 49%)</td></tr>
-          <tr><td>Full answer, 95th percentile</td><td class="n">2.49 s</td><td class="n">2.71 s</td></tr>
-          <tr><td>Cost per 1,000 questions</td><td class="n">$0.17</td><td class="n">$0.19</td></tr>
+          <tr><td>Answer accuracy, 54 questions I wrote</td><td class="n">162/162</td><td>Was the answer right, in every run?</td></tr>
+          <tr><td>Answer accuracy, 13 held-out questions</td><td class="n">85%</td><td>Was it right on questions kept away from the building work?</td></tr>
+          <tr><td>Right passage retrieved (strict)</td><td class="n">45/45</td><td>Did the search find the exact paragraph that holds the answer?</td></tr>
+          <tr><td>Full answer, 95th percentile (p95)</td><td class="n">2.93 s</td><td>95 of 100 answers are at least this fast</td></tr>
+          <tr><td>Cost per 1,000 questions</td><td class="n">$0.18</td><td>What the AI model charges</td></tr>
         </tbody>
       </table></section>
+      <p><strong>What changed since the first release (stage 4):</strong> answer accuracy went from 98% to 100%, because the Spanish question now reaches the model. Strict retrieval went from 44/45 to 45/45. Held-out accuracy went from 67% to 85% on the questions added in stage 3 (Spanish subset 3/9 → 9/9). Cost rose from $0.17 to $0.18 per 1,000, and p95 rose from 2.49 s to 2.93 s (re-measured). <a href="production-and-handoff.html#changes">What changed in stage 4 →</a></p>
+      <h3>First release (October 10, 2026)</h3>
+      <p>54 labeled questions in 16 categories, including a prompt-injection attack, questions it must refuse, cross-property leaks, wrong facts in the question, off-topic questions and escalation rules. Each setup ran 3 times with Claude Haiku 5.5, measured on October 10, 2026.</p>
+      <section class="scroll" tabindex="0" aria-label="Table: Measure (scrolls sideways)"><table>
+        <thead><tr><th scope="col">Measure</th><th scope="col" class="n">Live app (keyword-only)</th><th scope="col" class="n">Hybrid: keywords plus meaning (local, Docker)</th><th scope="col">What it means</th></tr></thead>
+        <tbody>
+          <tr><td>Right passage retrieved (strict)</td><td class="n">98% (44/45)</td><td class="n">98% (44/45)</td><td>Did the search find the exact paragraph?</td></tr>
+          <tr><td>Answer accuracy</td><td class="n">98%</td><td class="n">97% (96–98%)</td><td>Was the answer right?</td></tr>
+          <tr><td>Citation accuracy (cites the right document)</td><td class="n">98%</td><td class="n">98%</td><td>Does the source shown really hold the answer?</td></tr>
+          <tr><td>Every number traceable to a source</td><td class="n">98%</td><td class="n">100%</td><td>Are all fees and times found in the documents?</td></tr>
+          <tr><td>Correct refusals</td><td class="n">27 of 27</td><td class="n">27 of 27</td><td>Did it say no when it should?</td></tr>
+          <tr><td>“Check with a manager” rules correct</td><td class="n">54 of 54</td><td class="n">54 of 54</td><td>Did it send staff to a manager only when a rule says so?</td></tr>
+          <tr><td>First question a visitor types: useful result (49 questions)</td><td class="n">100% (was 43%)</td><td class="n">100% (was 49%)</td><td>Does a newcomer get something helpful?</td></tr>
+          <tr><td>Full answer, 95th percentile</td><td class="n">2.49 s</td><td class="n">2.71 s</td><td>95 of 100 answers are at least this fast</td></tr>
+          <tr><td>Cost per 1,000 questions</td><td class="n">$0.17</td><td class="n">$0.19</td><td>What the AI model charges</td></tr>
+        </tbody>
+      </table></section>
+      <h3>What the eval taught me</h3>
+      <p>An eval is a fixed set of test questions, run again after every change.</p>
       <p><strong>Testing it like a first-time visitor changed the product.</strong> The 54-question eval was written against the documents, so it scored 96–98% while the questions a visitor actually types first (Wi-Fi, the gym, breakfast, “checkout”) were often refused or blocked. I measured 49 such questions first: 43% got a useful result. Filling real content gaps, spelling “check-out” and “checkout” the same way, curated suggestions and friendly handling of greetings and off-topic input took it to 100%, with no regression on the original eval. I wrote those questions myself, so held-out questions from other people come next.</p>
       <p><strong>My grader passed a wrong answer.</strong> “Can a 16-year-old book a facial?” only had to mention “18”, so “Yes, a 16-year-old can book a facial. The spa requires guests to be 18 or older” counted as correct. I fixed the measurement before touching the model.</p>
     </div>
   </section>
   <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">06 · Trade-offs</span><h2 id="tradeoffs-h">Trade-offs</h2></div>
+      <div class="section-head"><span class="eyebrow">Decision and value</span><h2 id="tradeoffs-h">Trade-offs</h2></div>
       <section class="scroll" tabindex="0" aria-label="Table: Choice (scrolls sideways)"><table>
         <thead><tr><th scope="col">Choice</th><th scope="col">Why</th><th scope="col">What it costs</th></tr></thead>
         <tbody>
-          <tr><td>Keyword-only search on the free hosting tier</td><td>The embedding model needs about 600 MB of memory; keyword search fits and scores 98% strict retrieval</td><td>Meaning-only questions (“a guest left a jacket”, the Spanish question) need hybrid search, which runs in Docker</td></tr>
+          <tr><td>Keyword-only search on the free hosting tier</td><td>The embedding model needs about 600 MB of memory; keyword search fits and scores 98% strict retrieval</td><td>Questions that share no words with the documents, such as “a guest left a jacket”, need hybrid search (keywords plus meaning), which runs only in the local version</td></tr>
           <tr><td>Claude Haiku 5.5 over Haiku 4.5</td><td>Within run-to-run range on quality (97% vs 98% hybrid) at $0.19 vs $0.99 per 1,000 questions</td><td>About a second slower at the 95th percentile, still under the 3-second target</td></tr>
           <tr><td>Curated suggestions, not generated ones</td><td>Every suggestion is tested to retrieve its topic and get a real answer, and costs no model call</td><td>A list to maintain; less tailored than generated text</td></tr>
           <tr><td>Refuse rather than guess</td><td>A wrong policy answer turns into a refund or a safety risk</td><td>Some answerable questions are refused; “Did you mean” and topic chips soften it</td></tr>
-          <tr><td>Deterministic checks before an LLM judge</td><td>Cheap, repeatable and unit-tested: facts, citations, numbers, refusals</td><td>Word lists have false positives; a judge calibrated on human labels is stage 3</td></tr>
+          <tr><td>Deterministic checks before an LLM judge</td><td>Cheap, repeatable and unit-tested: facts, citations, numbers, refusals</td><td>Word lists have false positives; stage 3 tested an AI judge against human labels, and it isn't trusted yet</td></tr>
         </tbody>
       </table></section>
     </div>
   </section>
   <section class="section" id="engineering" aria-labelledby="eng-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="eng-h">Engineering</h2></div>
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="eng-h">Engineering</h2></div>
       <ul>
         <li><strong>Tests:</strong> 431 tests at 97% coverage on main (<a href="https://github.com/vamsialladev/hotel-ops-assistant/actions/runs/40140669236" rel="noopener noreferrer">CI run, October 24, 2026</a>; 307 at version 1.5.0), including every page rendered in a test harness and an injected error on each page.</li>
         <li><strong>CI on every commit:</strong> lint and format checks, a dependency audit, a coverage gate, a retrieval regression gate, a first-question gate on the 49 visitor questions, and a check that every curated suggestion works.</li>
@@ -200,7 +217,7 @@
   </section>
   <section class="section" id="value" aria-labelledby="value-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">08 · Business case (projection)</span><h2 id="value-h">Business case (a projection)</h2></div>
+      <div class="section-head"><span class="eyebrow">Decision and value</span><h2 id="value-h">Business case (a projection)</h2></div>
       <p>Projected from stated assumptions and shown as a range, because the inputs are uncertain. Nothing here is a measured saving. The base case assumes 40 policy lookups a day per property, 2.5 minutes saved each, $20 an hour staff cost and one wrong answer a week costing a $75 refund. Only the AI cost per question is measured.</p>
       <section class="scroll" tabindex="0" aria-label="Table: Projected net value per year (scrolls sideways)"><table>
         <thead><tr><th scope="col">Projected net value per year</th><th scope="col" class="n">2 properties</th><th scope="col" class="n">100 properties</th></tr></thead>
@@ -215,7 +232,7 @@
   </section>
   <section class="section" id="limitations" aria-labelledby="limits-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">09 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
+      <div class="section-head"><span class="eyebrow">Honest limits</span><h2 id="limits-h">Limitations</h2></div>
       <ul>
         <li>The live app uses keyword search only, to fit the free tier. Questions that share no words with the documents (“a guest left a jacket”) need hybrid search, which runs in Docker.</li>
         <li>Spanish works through a hotel vocabulary list; other languages are refused before the model, and the embedding model is English-only.</li>
@@ -228,33 +245,32 @@
   </section>
   <section class="section" id="next" aria-labelledby="next-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <div class="section-head"><span class="eyebrow">Next</span><h2 id="next-h">What's next</h2></div>
       <ul>
         <li>Held-out questions from people who haven't seen the documents</li>
         <li>A multilingual embedding model and OCR for scanned documents</li>
-        <li>Stage 2, now live: the <a href="guest-request-agent.html">Guest Request Agent</a>, which drafts replies to guest emails using this assistant's search as a tool</li>
-        <li>Stage 3, now live: the <a href="eval-harness.html">Eval Harness</a>, which gates this assistant in CI and calibrates an LLM judge against human labels</li>
-        <li>Stage 4, now live: <a href="production-and-handoff.html">production hardening</a> with a staff role, personal-data redaction and monitoring</li>
+      </ul>
+      <h3>Done since publishing</h3>
+      <ul>
+        <li>Stage 2: the <a href="guest-request-agent.html">Guest Request Agent</a>, which drafts replies to guest emails using this assistant's search as a tool</li>
+        <li>Stage 3: the <a href="eval-harness.html">Eval Harness</a>, which checks this assistant after every code change (in CI) and tested an AI judge against human labels</li>
+        <li>Stage 4: <a href="production-and-handoff.html">production hardening</a> with a staff role, personal-data redaction and monitoring</li>
         <li>Stage 20 builds on this assistant: a <a href="voice-receptionist.html">night-desk voice receptionist</a> that reuses its documents, keyword search, emergency rules and grounding checks (scored on a sealed set; not ready for deployment)</li>
       </ul>
-      <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
+      <p><a class="arrow-link" href="../projects.html#stages">See all projects →</a></p>
     </div>
   </section>
+  <section class="section" id="about-this-project" aria-labelledby="about-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">Small print</span><h2 id="about-h">About this project</h2></div>
+      <p class="note">Personal project: a simulated engagement for a fictional hotel group with a beach resort and a mountain lodge. The documents are synthetic, written to mirror real hotel operations. Quality, speed and cost are measured; the business figures are projections from stated assumptions. Built AI-assisted: an AI coding assistant (Claude Code) wrote much of the code, tests and documents under my direction; I made the decisions.</p>
+      <p class="meta">Published <time datetime="2026-10-09">October 9, 2026</time> · Last updated <time datetime="2026-12-28">December 28, 2026</time></p>
+    </div>
+  </section>
+  <!--s:talk--><section class="band talk" aria-labelledby="talk-h"><div class="narrow"><h2 id="talk-h">Let&#x27;s talk about AI solutions or engineering roles.</h2><div class="actions"><a class="btn primary" href="mailto:vamsialla.dev@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Download résumé</a></div></div></section><!--/s:talk-->
 </main>
 <footer class="site-footer">
-  <div class="wrap">
-    <p class="footer-line">Work, writing, and the life around it.</p>
-    <ul class="footer-pages"><!--s:footer-pages--><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li><!--/s:footer-pages--></ul>
-    <ul>
-      <li>© <span data-year>2026</span> Vamsi Alla</li>
-      <li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li>
-      <li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li>
-      <li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li>
-      <li><a href="https://vamsialla.com/feed.xml">RSS</a></li>
-      <li><a href="../privacy.html">Privacy</a></li>
-    </ul>
-    <p>Projects use fictional companies and synthetic data.</p>
-  </div>
+  <div class="wrap"><!--s:footer--><p class="footer-line">Work, writing, and the life around it.</p><ul class="footer-pages"><li><a href="../now.html">Now</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../life.html">Life</a></li><li><a href="../uses.html">Uses</a></li><li><a href="../words.html">Words used here</a></li><li><a href="../privacy.html">Privacy</a></li></ul><ul><li>© <span data-year>2026</span> Vamsi Alla</li><li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li><li><a href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Résumé</a></li><li><a href="https://vamsialla.com/feed.xml">RSS</a></li></ul><p>The hotel group, its guests and its bookings are made up. So are the other companies in the projects. A few projects also use public information, and say so.</p><!--/s:footer--></div>
 </footer>
 <script src="../assets/site.js" defer></script>
 <script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>

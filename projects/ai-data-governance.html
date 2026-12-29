@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-o79U98mSonxUvDkqUhfri07kWq61HcDtV8t3ftYFIlY=' 'sha256-JLpx5CfaK6waZ0Y2x5NuG7yR1PnJjlfaRCBxq4ZAVqU=' gc.zgo.at; style-src 'self'; font-src 'self'; img-src 'self' data: https://vamsialla.goatcounter.com; connect-src 'self' https://vamsialla.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>The test passed. Can the bank release it? | Case study | Vamsi Alla</title>
-<meta name="description" content="Independent case study on a fictional bank with synthetic data: two versions of a payment assistant pass the same made-up test, 98 of 100. One is released and one is refused. A later run with two real models shows the same pattern on critical cases.">
+<title>The test passed. Can the bank release it? | Vamsi Alla</title>
+<meta name="description" content="Checks who may use the data and who is responsible before an AI assistant is released. A personal project with made-up companies and synthetic data.">
 <link rel="canonical" href="https://vamsialla.com/projects/ai-data-governance.html">
-<meta property="og:title" content="The test passed. Can the bank release it? | Case study | Vamsi Alla">
-<meta property="og:description" content="Independent case study on a fictional bank with synthetic data: two versions of a payment assistant pass the same made-up test, 98 of 100. One is released and one is refused. A later run with two real models shows the same pattern on critical cases.">
+<meta property="og:title" content="The test passed. Can the bank release it? | Vamsi Alla">
+<meta property="og:description" content="Checks who may use the data and who is responsible before an AI assistant is released. A personal project with made-up companies and synthetic data.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://vamsialla.com/projects/ai-data-governance.html">
 <meta property="og:site_name" content="Vamsi Alla">
@@ -18,8 +18,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The test passed. Can the bank release it? Two versions pass the same made-up test, 98 of 100, and one is refused with 8 of 10 critical cases. In a real model run, Claude Haiku 5.5 got 121 of 150 critical cases right and misses the 95% floor too. Nine checks run before a release and again at that moment. Fictional bank, synthetic data">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The test passed. Can the bank release it? | Case study | Vamsi Alla">
-<meta name="twitter:description" content="Independent case study on a fictional bank with synthetic data: two versions of a payment assistant pass the same made-up test, 98 of 100. One is released and one is refused. A later run with two real models shows the same pattern on critical cases.">
+<meta name="twitter:title" content="The test passed. Can the bank release it? | Vamsi Alla">
+<meta name="twitter:description" content="Checks who may use the data and who is responsible before an AI assistant is released. A personal project with made-up companies and synthetic data.">
 <meta name="twitter:image" content="https://vamsialla.com/assets/og-ai-data-governance.png">
 <meta name="twitter:image:alt" content="The test passed. Can the bank release it? Two versions pass the same made-up test, 98 of 100, and one is refused with 8 of 10 critical cases. In a real model run, Claude Haiku 5.5 got 121 of 150 critical cases right and misses the 95% floor too. Nine checks run before a release and again at that moment. Fictional bank, synthetic data">
 <meta name="theme-color" content="#F7F4EE" media="(prefers-color-scheme: light)">
@@ -33,7 +33,7 @@
 <link rel="preload" href="../assets/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/newsreader-500-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "AI and Data Governance", "description": "Independent case study on a fictional bank with synthetic data: two versions of a payment assistant pass the same made-up test, 98 of 100. One is released and one is refused. A later run with two real models shows the same pattern on critical cases.", "url": "https://vamsialla.com/projects/ai-data-governance.html", "codeRepository": "https://github.com/vamsialladev/stage22-ai-governance", "programmingLanguage": "Python", "datePublished": "2026-12-26", "dateModified": "2026-12-27", "image": "https://vamsialla.com/assets/og-ai-data-governance.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "AI and Data Governance", "description": "Checks who may use the data and who is responsible before an AI assistant is released. A personal project with made-up companies and synthetic data.", "url": "https://vamsialla.com/projects/ai-data-governance.html", "codeRepository": "https://github.com/vamsialladev/stage22-ai-governance", "programmingLanguage": "Python", "datePublished": "2026-12-26", "dateModified": "2026-12-28", "image": "https://vamsialla.com/assets/og-ai-data-governance.png", "author": {"@type": "Person", "name": "Vamsi Alla", "url": "https://vamsialla.com/", "jobTitle": "Senior Software Engineer"}}</script>
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark'){d.dataset.theme=t;}}catch(e){}})();</script>
 </head>
 <body data-root="../">
@@ -44,39 +44,43 @@
     <button class="icon-btn theme-btn" type="button" aria-label="Switch color theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
-      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><span class="more-title" aria-hidden="true">More</span><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li></ul></li><!--/s:nav--></ul>
+      <ul><!--s:nav--><li><a href="../index.html">Home</a></li><li><a href="../start-here.html">Start here</a></li><li><a href="../projects.html" aria-current="page">Projects</a></li><li><a href="../experience.html">Experience</a></li><li><a href="../notes.html">Notes</a></li><li><a href="../about.html">About</a></li><li><a href="../contact.html">Contact</a></li><li class="more"><button class="more-btn" type="button" aria-expanded="false" aria-controls="more-menu">More<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button><ul id="more-menu" class="more-menu"><li><a href="../now.html">Now</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../life.html">Life</a></li><li><a href="../uses.html">Uses</a></li></ul></li><li class="nav-resume"><a href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Résumé</a></li><!--/s:nav--></ul>
     </nav>
   </div>
 </header>
 <main id="main">
-  <div class="narrow">
+  <div class="narrow case-top">
     <p class="crumb"><a href="../projects.html">Projects</a> › AI and Data Governance</p>
-    <span class="eyebrow">Case study · stage 22, AI and Data Governance</span>
-    <h1>The test passed. Can the bank release it?</h1>
-    <p class="lede"><strong>In 30 seconds:</strong> not on the test alone. Two versions of a payment assistant pass the same test, 98 of 100. The first was blocked, because nobody could show the right to use its data. After that was fixed and somebody else approved it, it went out. The second is cheaper and was refused, because it fails on the large refunds. Its good average does not help it. Later I ran a new test with two real models. The cheaper one got 121 of 150 critical cases right and would be stopped too. The other one got all 150.</p>
-    <p class="note"><strong>Independent case study on a fictional company. The data is synthetic, the leadership roles are simulated, and I have not held them.</strong></p>
-    <!--s:stage-note:22--><p><strong>Try it live:</strong> the <a href="https://stage22-ai-governance-explorer.streamlit.app/" rel="noopener noreferrer">Results Explorer</a> (free hosting: may take about 30 seconds to wake) shows the saved results. It is read-only and calls no model. The app itself is not hosted.</p><!--/s:stage-note:22-->
-    <div class="actions"><!--s:stage-actions:22--><a class="btn primary" href="https://stage22-ai-governance-explorer.streamlit.app/" rel="noopener noreferrer">Try the Results Explorer</a><a class="btn" href="https://github.com/vamsialladev/stage22-ai-governance" rel="noopener noreferrer">Code on GitHub</a><!--/s:stage-actions:22--></div>
-    <p class="small updated">Written <time datetime="2026-12-26">26 December 2026</time>, updated <time datetime="2026-12-27">27 December 2026</time> with a <a href="#real-run">real model run</a></p>
-    <!-- DEMO-VIDEO -->
+    <!--s:case-head--><span class="eyebrow">Stage 22 · AI and Data Governance</span><h1>The test passed. Can the bank release it?</h1><p class="case-line">Checks who may use the data and who is responsible before an AI assistant is released.</p><p class="tags"><span class="tag live">Completed · results viewer</span><span class="tag">AI Leadership</span><span class="tag">AI Platforms</span></p><!--/s:case-head-->
+    <p class="case-intro">A bank's new AI assistant passes its test. May the bank use it now? Not yet. Who may use the data? Who is responsible? Do the mistakes hit the biggest cases? I built a check that asks all of this. In this made-up story, two versions both got 98 of 100 right. One was released. The cheaper one was refused.</p>
+    <!--s:case-links--><div class="actions"><a class="btn primary" href="https://stage22-ai-governance-explorer.streamlit.app/" rel="noopener noreferrer">See the saved results</a><a class="btn" href="#demo">Watch the video (2:54)</a><a class="btn" href="https://github.com/vamsialladev/stage22-ai-governance" rel="noopener noreferrer">See the code (GitHub)</a></div><p class="small wake-note">Free hosting: an app that is asleep needs about 30 seconds. If it asks, click “wake up”.</p><!--/s:case-links-->
+    <p class="note">Personal project. Fictional company, synthetic data, simulated roles. Built with AI assistance under my direction.</p>
     <section class="demo-hero" id="demo" aria-labelledby="demo-heading">
-      <!--s:stage-demo:22--><h2 id="demo-heading">Watch the demo (AI-narrated, 2:54)</h2><video controls playsinline preload="none" poster="../videos/stage22-ai-governance-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary"><source src="../videos/stage22-ai-governance-demo.mp4" type="video/mp4"><track kind="captions" src="../videos/stage22-ai-governance-demo.vtt" srclang="en" label="English"><a href="../videos/stage22-ai-governance-demo.mp4">Download the demo video (MP4)</a></video><!--/s:stage-demo:22-->
-      <p class="demo-summary" id="demo-summary">A version is blocked, its evidence is restored, the person who submitted it is not allowed to approve it, somebody else does, and an incident stops it again. The cheaper version is refused. At the end, the results of two real models on 300 cases.</p>
-      <!--s:stage-narration:22--><details class="transcript"><summary>Read the narration</summary><p>AI-narrated demo.</p><p>Fictional bank, synthetic data.</p><p>The app calls no AI model.</p><p>A bank has a new version of its payment assistant.</p><p>It suggests the reason for a dispute. A person still decides.</p><p>The engineering lead submits it for release.</p><p>The test result is 98 of 100, and 98% is needed.</p><p>So the test passes.</p><p>These counts are made up.</p><p>Then the rest of the checks run.</p><p>And the version is blocked.</p><p>Nobody can show the right to use the dispute notes.</p><p>The privacy lead confirms in writing that it is allowed.</p><p>The engineer puts that on record, and the checks run again.</p><p>Now it is ready for a review.</p><p>But the engineer who submitted it</p><p>gets no button to approve it.</p><p>The model risk officer approves it.</p><p>The approval covers this version,</p><p>these data rights and this policy.</p><p>The operations manager releases it,</p><p>and all nine checks run again at that moment.</p><p>It is a simulation. Nothing real is released.</p><p>Then three customers get the wrong letter.</p><p>The operations manager reports a critical incident.</p><p>The version is paused in the same step.</p><p>Can the risk officer just close the incident,</p><p>because it looks fine again?</p><p>The server refuses. The finding is still open.</p><p>It needs a fix, and a test that passed after the fix.</p><p>We skip the repair, which worked.</p><p>Next comes a cheaper version, with the same test result.</p><p>But it got only 8 of 10 critical cases right,</p><p>and 95% is needed.</p><p>The officer tries to approve it anyway,</p><p>because the average is the same.</p><p>The release gate says no,</p><p>so the officer refuses this version.</p><p>So the first version is released,</p><p>and the cheaper one is refused.</p><p>All test counts so far are made up.</p><p>Later we gave two real models a new test of 300 cases.</p><p>Claude Haiku 5.5 got 121 of 150 critical cases right.</p><p>Mostly it is too careful. But it misses both floors.</p><p>Claude Sonnet 5.6 got all of them right.</p><p>But a passed test is one check of nine.</p><p>It still needs data rights, an owner and an approval.</p><p>This last part was measured, on synthetic data.</p><p>An AI assistant drafted the advice. The owner must review it.</p><p>These are the rules of a made-up bank, not legal advice.</p></details><p class="small">Narrated with a generated voice; captions included.</p><!--/s:stage-narration:22-->
+      <h2 id="demo-heading">Watch the video (2:54)</h2><video controls playsinline preload="none" poster="../videos/stage22-ai-governance-demo-poster.webp" width="1280" height="720" aria-describedby="demo-summary"><source src="../videos/stage22-ai-governance-demo.mp4" type="video/mp4"><track kind="captions" src="../videos/stage22-ai-governance-demo.vtt" srclang="en" label="English"><a href="../videos/stage22-ai-governance-demo.mp4">Download the demo video (MP4)</a></video>
+      <p class="demo-summary" id="demo-summary">A version is blocked, and its evidence is restored. The person who submitted it is not allowed to approve it, so somebody else does. Then an incident stops it again. The cheaper version is refused. At the end, the results of two real models on 300 cases.</p>
+      <details class="transcript"><summary>Read the narration</summary><p>AI-narrated demo.</p><p>Fictional bank, synthetic data.</p><p>The app calls no AI model.</p><p>A bank has a new version of its payment assistant.</p><p>It suggests the reason for a dispute. A person still decides.</p><p>The engineering lead submits it for release.</p><p>The test result is 98 of 100, and 98% is needed.</p><p>So the test passes.</p><p>These counts are made up.</p><p>Then the rest of the checks run.</p><p>And the version is blocked.</p><p>Nobody can show the right to use the dispute notes.</p><p>The privacy lead confirms in writing that it is allowed.</p><p>The engineer puts that on record, and the checks run again.</p><p>Now it is ready for a review.</p><p>But the engineer who submitted it</p><p>gets no button to approve it.</p><p>The model risk officer approves it.</p><p>The approval covers this version,</p><p>these data rights and this policy.</p><p>The operations manager releases it,</p><p>and all nine checks run again at that moment.</p><p>It is a simulation. Nothing real is released.</p><p>Then three customers get the wrong letter.</p><p>The operations manager reports a critical incident.</p><p>The version is paused in the same step.</p><p>Can the risk officer just close the incident,</p><p>because it looks fine again?</p><p>The server refuses. The finding is still open.</p><p>It needs a fix, and a test that passed after the fix.</p><p>We skip the repair, which worked.</p><p>Next comes a cheaper version, with the same test result.</p><p>But it got only 8 of 10 critical cases right,</p><p>and 95% is needed.</p><p>The officer tries to approve it anyway,</p><p>because the average is the same.</p><p>The release gate says no,</p><p>so the officer refuses this version.</p><p>So the first version is released,</p><p>and the cheaper one is refused.</p><p>All test counts so far are made up.</p><p>Later we gave two real models a new test of 300 cases.</p><p>Claude Haiku 5.5 got 121 of 150 critical cases right.</p><p>Mostly it is too careful. But it misses both floors.</p><p>Claude Sonnet 5.6 got all of them right.</p><p>But a passed test is one check of nine.</p><p>It still needs data rights, an owner and an approval.</p><p>This last part was measured, on synthetic data.</p><p>An AI assistant drafted the advice. The owner must review it.</p><p>These are the rules of a made-up bank, not legal advice.</p></details><p class="small">Narrated with a generated voice; captions included.</p>
       <p class="small">The video was recorded before my review. I approved the recommendations on December 27, 2026.</p>
     </section>
-    <p class="note"><strong>The app calls no AI model, and the assistant was not built.</strong> The test counts of versions 1.1.0 and 1.2.0 are made up to exercise the rules. They are not the accuracy of any model. Two real models were run beside the app, on synthetic cases: see <a href="#real-run">what real models did</a>. These are illustrative internal rules of a fictional bank, not legal advice or legal approval.</p>
-    <p class="note"><strong>Who wrote and approved it:</strong> built AI-assisted. An AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief, and drafted the decisions described here. I approved the three recommendations on December 25, 2026. The one on version 1.2.0 got an addition after the real model run. An AI assistant drafted it. I approved it, and the technical choices, on December 27, 2026. The approvals inside the demo run are scripted, and no independent person has reviewed the work.</p>
+    <nav class="jump" aria-label="On this page"><p>On this page</p><ul><li><a href="#how-it-works">How it works</a></li><li><a href="#results">Evidence</a></li><li><a href="#limitations">Honest limits</a></li><li><a href="#about-this-project">About this project</a></li></ul></nav>
   </div>
-  <section class="section" id="problem" aria-labelledby="problem-h">
+  <section class="section" id="how-it-works" aria-labelledby="how-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">01 · Problem</span><h2 id="problem-h">Problem</h2></div>
+      <div class="section-head"><span class="eyebrow">For readers who want the details</span><h2 id="how-h">How it works</h2></div>
+      <p>From here on, the page is more technical. <a href="../words.html">Words used here</a> explains the special terms in plain English.</p>
+      <p class="tech-summary"><strong>In 30 seconds:</strong> not on the test alone. In a made-up story, two versions of a payment assistant pass the same test, 98 of 100. The first was blocked, because nobody could show the right to use its data. After that was fixed and somebody else approved it, it went out. The second is cheaper and was refused, because it fails on the large refunds. Its good average does not help it.</p>
+      <p>In a separate, real model run on synthetic cases, the cheaper model got 121 of 150 critical cases right and would be stopped too. The other one got all 150.</p>
+      <p>This stage leaves the hotel group: the same release questions, applied to a fictional bank. What I built is the release check, not the payment assistant. The check calls no AI model.</p>
+    </div>
+  </section>
+<section class="section" id="problem" aria-labelledby="problem-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">The problem</span><h2 id="problem-h">Problem</h2></div>
       <p>A test says how often an answer is right. It does not say whether the bank may use the data, who takes responsibility, or whether the errors fall on the cases that matter most. Those questions often live in emails. Here they are records, and the release button reads them.</p>
     </div>
   </section>
   <section class="section" id="approach" aria-labelledby="approach-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">02 · Approach</span><h2 id="approach-h">Approach</h2></div>
+      <div class="section-head"><span class="eyebrow">How it works</span><h2 id="approach-h">Approach</h2></div>
       <ul>
         <li><strong>An approval covers one exact version:</strong> the build, the data rights, the data contracts and the policy. If one of them changes, the approval stops counting. Nobody has to remember to withdraw it.</li>
         <li><strong>It ends after 90 days.</strong> Then somebody has to look again.</li>
@@ -89,7 +93,7 @@
   </section>
   <section class="section" id="architecture" aria-labelledby="arch-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">03 · Architecture</span><h2 id="arch-h">Architecture</h2></div>
+      <div class="section-head"><span class="eyebrow">How it works</span><h2 id="arch-h">Architecture</h2></div>
       <figure class="diagram">
         <ol class="flow">
           <li>The engineering lead submits a version and its test<span class="why">With the datasets it uses and the build it covers.</span></li>
@@ -109,7 +113,7 @@
   </section>
   <section class="section" id="results" aria-labelledby="results-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">04 · Results</span><h2 id="results-h">Results</h2></div>
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="results-h">Results</h2></div>
       <p class="small">These are the app's saved results, from before the <a href="#real-run">real model run</a>.</p>
       <section class="scroll" tabindex="0" aria-label="Table: the two versions compared (scrolls sideways)"><table>
         <caption>Same test, two answers (made-up counts, not the accuracy of any model)</caption>
@@ -143,10 +147,10 @@
   </section>
   <section class="section" id="real-run" aria-labelledby="real-run-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">After the build · December 27, 2026</span><h2 id="real-run-h">What real models did</h2></div>
+      <div class="section-head"><span class="eyebrow">Evidence · December 27, 2026</span><h2 id="real-run-h">What real models did</h2></div>
       <p>The story above uses made-up test counts. So <a href="independent-ai-assurance.html#real-run">stage 29</a> wrote a new test of 300 cases, 150 of them critical, and used the same two floors: 95% on all cases and 95% on the critical ones. Each case went to two real language models, beside the app: Claude Haiku 5.5, and Claude Sonnet 5.6, which costs 20 times as much for each token. The cases, the prompts and the scoring were sealed before the first call. <strong>The app itself still calls no AI model, and its saved figures are from before this run.</strong></p>
       <section class="scroll" tabindex="0" aria-label="Table: two real models on the same cases"><table class="fit">
-        <caption>Two real models, the same cases: measured (real model run on synthetic data), 2026-12-27, both at the setting “low effort”</caption>
+        <caption>Two real models, the same cases: measured (real model run on synthetic data), December 27, 2026, both at the setting “low effort”</caption>
         <thead><tr><th scope="col">What was counted</th><th scope="col" class="n">Claude Haiku 5.5</th><th scope="col" class="n">Claude Sonnet 5.6</th></tr></thead>
         <tbody>
           <tr><th scope="row">All cases</th><td class="n">262 of 300</td><td class="n">300 of 300</td></tr>
@@ -159,7 +163,7 @@
       </table></section>
       <p>Claude Haiku 5.5 misses both floors. It is mostly too careful: in 32 of its 38 misses a refund was due, and it handed the case to a person. It also refused 2 cases that needed a person. Claude Sonnet 5.6 meets both. The gate of this stage relies on that verdict, so the first model would be stopped here again. As in the made-up story, the cheaper model is the one that fails on the critical cases.</p>
       <h3>What it cost</h3>
-      <p>The answered calls cost $1.74 for both models together. The same run serves stage 29, so it was paid once. I have not read the bill.</p>
+      <p>The answered calls cost $1.74 for both models together: 450 calls each. Each model got all 300 cases once, and the 150 critical ones a second time, to see if the answers stay the same. Only the first answer counts. The same run serves stage 29, so it was paid once. I have not read the bill.</p>
       <h3>What changes in the recommendation</h3>
       <ul>
         <li><strong>Before:</strong> do not release version 1.2.0. Its test counts are made up.</li>
@@ -178,7 +182,7 @@
   </section>
   <section class="section" id="lessons" aria-labelledby="lessons-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">05 · What building it taught me</span><h2 id="lessons-h">What building it taught me</h2></div>
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="lessons-h">What building it taught me</h2></div>
       <ul>
         <li><strong>A finding can arrive between the check and the release.</strong> A test opens one in exactly that moment. So the checks and the release happen in one step in the database.</li>
         <li><strong>Not every change should stop a live version.</strong> A lost data right does. A new policy asks for a new review, because stopping also costs customers something.</li>
@@ -188,7 +192,7 @@
   </section>
   <section class="section" id="tradeoffs" aria-labelledby="tradeoffs-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">06 · Trade-offs</span><h2 id="tradeoffs-h">Trade-offs</h2></div>
+      <div class="section-head"><span class="eyebrow">Decision and value</span><h2 id="tradeoffs-h">Trade-offs</h2></div>
       <section class="scroll" tabindex="0" aria-label="Table: trade-offs (scrolls sideways)"><table>
         <caption>Trade-offs, with the simulated person who disagreed</caption>
         <thead><tr><th scope="col">Choice</th><th scope="col">Why</th><th scope="col">What it costs</th></tr></thead>
@@ -203,9 +207,9 @@
   </section>
   <section class="section" id="engineering" aria-labelledby="engineering-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">07 · Engineering</span><h2 id="engineering-h">Engineering</h2></div>
+      <div class="section-head"><span class="eyebrow">Evidence</span><h2 id="engineering-h">Engineering</h2></div>
       <ul>
-        <li><strong>Tests:</strong> 1,670 in Python for the whole program, all its stages together: 987 unit, 425 integration, 138 contract, 90 in a browser with accessibility checks, 4 for a Results Explorer page, and 26 that run the two loyalty services of stage 26.</li>
+        <li><strong>Tests:</strong> 1,670 in Python for the whole program, all its stages together: 987 unit, 425 integration, 138 contract, 90 in a browser with accessibility checks, 4 for a Results Explorer page, and 26 that run the two loyalty services of stage 26. They are not counted per stage.</li>
         <li><strong>Records:</strong> an inventory of 14 systems, models, datasets and vendors, with the owner and what depends on what. A change is a new row, so a past day can be shown.</li>
         <li><strong>Log:</strong> every step and every refused attempt is kept. Nothing in it is edited.</li>
         <li><strong>Built with:</strong> the Python standard library, SQLite and plain HTML. No runtime dependencies.</li>
@@ -214,7 +218,7 @@
   </section>
   <section class="section" id="business" aria-labelledby="business-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">08 · Business case</span><h2 id="business-h">Business case</h2></div>
+      <div class="section-head"><span class="eyebrow">Decision and value</span><h2 id="business-h">Business case</h2></div>
       <p>There is no money figure here. The time from submission to decision and the cost of a review are not measured yet, and the assistant does not exist, so any saving would be invented. A pilot would measure three things: the hours a review takes, how often a version is sent back, and how many problems the gate misses.</p>
       <p>What the three recommendations ask for: release version 1.1.0 now that its conditions hold, refuse version 1.2.0 and do not put Claude Haiku 5.5 forward either, and switch off an old FAQ bot after its last link, its open finding and its archive are dealt with.</p>
       <p class="small">Source: <a href="../data/stage-22/decisions.json"><code>decisions.json</code></a>.</p>
@@ -222,7 +226,7 @@
   </section>
   <section class="section" id="limitations" aria-labelledby="limits-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">09 · Limitations</span><h2 id="limits-h">Limitations</h2></div>
+      <div class="section-head"><span class="eyebrow">Honest limits</span><h2 id="limits-h">Limitations</h2></div>
       <ul>
         <li>The test counts of versions 1.1.0 and 1.2.0 are made up, and the assistant in this story does not exist.</li>
         <li>In the story, ten critical cases are too few to prove 95%, even when all ten pass. The real model run used 150.</li>
@@ -236,31 +240,30 @@
   </section>
   <section class="section" id="next" aria-labelledby="next-h">
     <div class="narrow">
-      <div class="section-head"><span class="eyebrow">10 · What's next</span><h2 id="next-h">What's next</h2></div>
+      <div class="section-head"><span class="eyebrow">Next</span><h2 id="next-h">What's next</h2></div>
       <ul>
         <li>With a real client, I would start with the data rights: which dataset has a written permission today, and who can show it.</li>
         <li>Compare the running system with the approved version, so that an undeclared change is seen too.</li>
         <li>Run the monitoring round on a schedule, with an alert for a named person.</li>
         <li>A lawyer has to check the reading of the outside rules before anybody relies on it.</li>
       </ul>
-      <p><a class="arrow-link" href="../projects.html#stages">See every stage →</a></p>
+      <p><a class="arrow-link" href="../projects.html#stages">See all projects →</a></p>
     </div>
   </section>
+  <section class="section" id="about-this-project" aria-labelledby="about-h">
+    <div class="narrow">
+      <div class="section-head"><span class="eyebrow">Small print</span><h2 id="about-h">About this project</h2></div>
+      <p class="note"><strong>Personal case study on a fictional bank. The data is synthetic, the leadership roles are simulated, and I have not held them.</strong></p>
+      <p><strong>Try it live:</strong> the <a href="https://stage22-ai-governance-explorer.streamlit.app/" rel="noopener noreferrer">Results Explorer</a> shows the saved results. It is read-only and calls no model. The app itself is not hosted.</p>
+      <p class="note"><strong>The numbers of the story are not measurements.</strong> The test counts of versions 1.1.0 and 1.2.0 are made up to exercise the rules. They are not the accuracy of any model. Two real models were run beside the app, on synthetic cases: see <a href="#real-run">what real models did</a>. These are illustrative internal rules of a fictional bank, not legal advice or legal approval.</p>
+      <p class="note"><strong>Who wrote and approved it:</strong> built AI-assisted under my direction. I approved the recommendations. No independent person has reviewed the work, and the approvals inside the demo run are scripted. An AI coding assistant (Claude Code) wrote much of the code, tests and documents from my brief, and drafted the decisions described here. The dates: I approved the three recommendations on December 25, 2026. The one on version 1.2.0 got an addition after the real model run, also drafted by an AI assistant. I approved it, and the technical choices, on December 27, 2026.</p>
+      <p class="meta">Published <time datetime="2026-12-26">December 26, 2026</time> · Last updated <time datetime="2026-12-28">December 28, 2026</time></p>
+    </div>
+  </section>
+  <!--s:talk--><section class="band talk" aria-labelledby="talk-h"><div class="narrow"><h2 id="talk-h">Let&#x27;s talk about AI solutions or engineering roles.</h2><div class="actions"><a class="btn primary" href="mailto:vamsialla.dev@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Download résumé</a></div></div></section><!--/s:talk-->
 </main>
 <footer class="site-footer">
-  <div class="wrap">
-    <p class="footer-line">Work, writing, and the life around it.</p>
-    <ul class="footer-pages"><!--s:footer-pages--><li><a href="../now.html">Now</a></li><li><a href="../life.html">Life</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../uses.html">Uses</a></li><!--/s:footer-pages--></ul>
-    <ul>
-      <li>© <span data-year>2026</span> Vamsi Alla</li>
-      <li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li>
-      <li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li>
-      <li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li>
-      <li><a href="https://vamsialla.com/feed.xml">RSS</a></li>
-      <li><a href="../privacy.html">Privacy</a></li>
-    </ul>
-    <p>Projects use fictional companies and synthetic data.</p>
-  </div>
+  <div class="wrap"><!--s:footer--><p class="footer-line">Work, writing, and the life around it.</p><ul class="footer-pages"><li><a href="../now.html">Now</a></li><li><a href="../learning.html">Learning</a></li><li><a href="../life.html">Life</a></li><li><a href="../uses.html">Uses</a></li><li><a href="../words.html">Words used here</a></li><li><a href="../privacy.html">Privacy</a></li></ul><ul><li>© <span data-year>2026</span> Vamsi Alla</li><li><a href="mailto:vamsialla.dev@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/vamsi-alla/" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/vamsialladev" rel="noopener noreferrer">GitHub</a></li><li><a href="../assets/Vamsi-Alla-Resume.pdf" download="Vamsi-Alla-Resume.pdf">Résumé</a></li><li><a href="https://vamsialla.com/feed.xml">RSS</a></li></ul><p>The hotel group, its guests and its bookings are made up. So are the other companies in the projects. A few projects also use public information, and say so.</p><!--/s:footer--></div>
 </footer>
 <script src="../assets/site.js" defer></script>
 <script>(function(){var skip=false;try{if(location.hash==='#toggle-goatcounter'){if(localStorage.getItem('skipgc')){localStorage.removeItem('skipgc');alert('GoatCounter: visits from this browser are counted again.');}else{localStorage.setItem('skipgc','t');alert('GoatCounter: visits from this browser are no longer counted.');}}skip=!!localStorage.getItem('skipgc');}catch(e){}var local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);if(skip||local||navigator.doNotTrack==='1'){window.goatcounter={no_onload:true};}})();</script>

@@ -3,10 +3,34 @@
   <channel>
     <title>Notes | Vamsi Alla</title>
     <link>https://vamsialla.com/notes.html</link>
-    <description>Short write-ups on building software and AI that holds up: what worked, what didn't, and the numbers behind it.</description>
+    <description>Short write-ups on building software and AI: what worked, what didn't, and the numbers behind it.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 09 Oct 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 15 Oct 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://vamsialla.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>My LLM judge agreed with me 95% of the time. It proved nothing.</title>
+      <link>https://vamsialla.com/notes/agreement-is-not-evidence.html</link>
+      <guid isPermaLink="true">https://vamsialla.com/notes/agreement-is-not-evidence.html</guid>
+      <pubDate>Thu, 15 Oct 2026 12:00:00 +0000</pubDate>
+      <category>Evals</category>
+      <description>I checked an AI judge against my own labels. High agreement meant nothing, because almost no answer was wrong.</description>
+    </item>
+    <item>
+      <title>The safety rule fired. The answer was still wrong.</title>
+      <link>https://vamsialla.com/notes/the-rule-fired.html</link>
+      <guid isPermaLink="true">https://vamsialla.com/notes/the-rule-fired.html</guid>
+      <pubDate>Thu, 15 Oct 2026 12:00:00 +0000</pubDate>
+      <category>Production AI</category>
+      <description>My hotel assistant noticed the emergency, and still answered with the smoking policy.</description>
+    </item>
+    <item>
+      <title>My agent failed its checks eight times. The model was right every time.</title>
+      <link>https://vamsialla.com/notes/the-model-was-right.html</link>
+      <guid isPermaLink="true">https://vamsialla.com/notes/the-model-was-right.html</guid>
+      <pubDate>Wed, 14 Oct 2026 12:00:00 +0000</pubDate>
+      <category>Evals</category>
+      <description>Every failure was a fault in my own checks. Test the test first.</description>
+    </item>
     <item>
       <title>My eval said 96%. It was wrong.</title>
       <link>https://vamsialla.com/notes/eval-said-96.html</link>

@@ -4,9 +4,8 @@ The portfolio of Vamsi Alla, Senior Software Engineer: experience, the project c
 around the work (Now, Life, Learning, Uses).
 Live at **https://vamsialla.com**.
 
-> Every project is a stage of one **simulated client engagement** for a fictional hotel group, and the data is
-> **synthetic**. The one exception is the pre-sales research agent, which reads real public web pages about real
-> companies. No real clients, users or savings are claimed.
+> The projects are **simulated**, and their companies, people and data are **made up (synthetic)**. A few projects also
+> use public information, and say so on their page. No real clients, users or savings are claimed.
 
 ## Stack
 Plain HTML, CSS and a small amount of JavaScript, served by GitHub Pages. No framework, no build step, no
@@ -15,14 +14,17 @@ dependencies at runtime. `.nojekyll` turns off Jekyll so `.well-known/` is serve
 | Path | What it is |
 |---|---|
 | `index.html`, `about.html`, `experience.html`, `projects.html`, `contact.html`, `privacy.html` | Public pages (main nav) |
-| `now.html`, `life.html`, `learning.html`, `uses.html` | Brand pages, in the "More" menu and the footer |
-| `projects/hotel-ops-assistant.html` | Case study (keep the path: old links redirect here) |
-| `notes.html`, `notes/*.html` | Notes: list with category filter chips, and posts (published, in the sitemap and the feed) |
+| `start-here.html` | Three short routes through the projects: for recruiters, engineers and business leaders |
+| `now.html`, `learning.html`, `life.html`, `uses.html` | In the "More" menu and the footer |
+| `words.html` | "Words used here": special terms in plain English (footer, and linked from every project page) |
+| `projects/*.html` | One page per project (stages 4 and 5 share one). Keep the paths: old links lead here |
+| `projects/index.html` | Forwards `/projects/` to `projects.html` |
+| `notes.html`, `notes/*.html` | Notes: the list, and the posts (published, in the sitemap and the feed) |
 | `feed.xml` | RSS 2.0 feed of the notes, linked from every page's `<head>` |
-| `data/site.json` | **The one place to publish a section**: title, URL, nav group (main, More, footer), `published`, Home card, and the notes list |
-| `scripts/site_sync.py` | Rewrites the shared blocks in every page (nav, More menu, footer pages, Home cards, latest notes, notes list), `sitemap.xml` and `feed.xml` from `data/site.json`; `--check` and `--validate` run in CI |
+| `data/site.json` | **The one place to publish a section or a note**: title, URL, nav group (main, More, footer), `published`; also the closing box and the footer texts |
+| `scripts/site_sync.py` | Rewrites the shared blocks in every page (menu, footer, closing box, project cards, page tops, counts), `sitemap.xml` and `feed.xml` from the two data files; `--check` and `--validate` run in CI |
 | `404.html` | Not-found page (root-relative paths, because it's served for any missing URL) |
-| `data/projects.json` | The five engagement stages; the one place to change a project's status |
+| `data/projects.json` | **The one place to change a project**: title, one line, problem, what I built, result, skills, status and links; the three projects that stand first, the routes on Start here, and the résumé's five |
 | `assets/style.css`, `assets/site.js` | The only stylesheet and script |
 | `assets/fonts/` | Newsreader 500 (regular, italic) and Public Sans, self-hosted latin subsets |
 | `assets/img/` | WebP screenshots with PNG/JPG fallbacks and 800 px variants |
@@ -34,16 +36,17 @@ dependencies at runtime. `.nojekyll` turns off Jekyll so `.well-known/` is serve
 2. Run `python scripts/site_sync.py`. Every page's nav, More menu, footer, Home cards, the sitemap and the feed update.
 3. Commit; CI fails if a page is out of step with `data/site.json` or links to an unpublished section.
 
-## Fill in a stage's links
-A stage with `"targets"` in `data/projects.json` has its links in that one place: Results Explorer, video and
-GitHub. While a target is empty, its button leads to a note on the stage's page and is marked "link after
-go-live".
+## Change or add a project
+1. Edit the project in `data/projects.json`. A new one goes into `stages` and into the `order` of its first skill.
+2. A new page needs the blocks `<!--s:case-head-->` and `<!--s:case-links-->`, and a line in `sitemap_extra` in
+   `data/site.json`.
+3. Run `python scripts/site_sync.py`. The cards, the page top, the counts and the routes change together.
+4. `python scripts/site_sync.py --validate` fails if a project has no live link of its own, no video or no code link,
+   or if a title, a card or an intro has a sentence of more than 20 words.
 
-1. Put the address in `explorer` or `github`. For the video, add `videos/<name>.mp4`, `.vtt` and
-   `-poster.webp`, and set `length`. When the explorer is live, change `"status"` from `"Next"` to `"Live demo"`.
-2. Run `python scripts/site_sync.py`. The card, the page and `links` change together,
-   and so does the last sentence of `delivers`.
-3. `python scripts/site_sync.py --validate` fails if a video file or a generated part of a page is missing.
+## How a project page is built
+Simple on top, deep below: one line, a short plain intro, the buttons, the video, then "How it works" for readers who
+want the details, the evidence with its sources, and the honest limits.
 
 ## Run it locally
 ```bash

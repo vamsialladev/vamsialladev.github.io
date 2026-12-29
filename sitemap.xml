@@ -1,16 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://vamsialla.com/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://vamsialla.com/experience.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://vamsialla.com/projects.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://vamsialla.com/notes.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://vamsialla.com/start-here.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://vamsialla.com/projects.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://vamsialla.com/experience.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://vamsialla.com/notes.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://vamsialla.com/about.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://vamsialla.com/contact.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://vamsialla.com/now.html</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://vamsialla.com/life.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://vamsialla.com/learning.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://vamsialla.com/life.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://vamsialla.com/uses.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://vamsialla.com/words.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://vamsialla.com/privacy.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://vamsialla.com/projects/hotel-ops-assistant.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://vamsialla.com/projects/guest-request-agent.html</loc><lastmod>2026-12-28</lastmod></url>
@@ -44,5 +45,8 @@
   <url><loc>https://vamsialla.com/projects/cross-industry-operations.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://vamsialla.com/projects/executive-office.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://vamsialla.com/projects/independent-ai-assurance.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://vamsialla.com/notes/agreement-is-not-evidence.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://vamsialla.com/notes/the-rule-fired.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://vamsialla.com/notes/the-model-was-right.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://vamsialla.com/notes/eval-said-96.html</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>
