@@ -128,7 +128,7 @@
         },
         {
           "label": "Results Explorer (live)",
-          "url": "https://stage4-production-deployment-explorer.streamlit.app/"
+          "url": "https://stage4-deployment-explorer.streamlit.app/"
         },
         {
           "label": "Watch the demo (1:04, AI-narrated)",
