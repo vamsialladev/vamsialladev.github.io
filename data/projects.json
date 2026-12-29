@@ -1,24 +1,208 @@
 {
-  "_comment": "The one place to change project status. An optional \"wake\" replaces the standard free-hosting note under a live link (for a demo that wakes differently). status: Live (the card has at least one verified live link, labelled \"<name> (live)\") | Published (a case study, and its code where there is some; no app) | Next | Planned. Rendered by assets/site.js on Home and Projects (site_sync.py writes the no-JavaScript copy). Stage numbers follow CLAUDE.md section 18.",
-  "engagement": "One independent, simulated engagement for a fictional hotel group with two properties and synthetic data.",
+  "_comment": "The one place for a project's card, its page title and its links. kind: app (a working app), results (saved results in a small website) or server (a tool server). links: exactly one 'live', then video, code and more. skills: the main one first; the filter on Projects finds a project under each. Order on Projects: skills[].order, best first. After editing, run: python scripts/site_sync.py",
+  "skills": [
+    {
+      "id": "applied-ai",
+      "name": "Applied AI",
+      "line": "Apps that use AI to do a real job for a person.",
+      "order": [
+        8,
+        1,
+        2,
+        6,
+        9,
+        10,
+        18,
+        14,
+        20,
+        15,
+        19
+      ]
+    },
+    {
+      "id": "ai-platforms",
+      "name": "AI Platforms",
+      "line": "The shared parts that keep many AI apps safe, fast and affordable.",
+      "order": [
+        3,
+        12,
+        16,
+        17,
+        7,
+        11
+      ]
+    },
+    {
+      "id": "forward-deployed",
+      "name": "Forward Deployed",
+      "line": "Find out what people need, build it with them, and hand it over. The customers here are simulated.",
+      "order": [
+        24,
+        28,
+        26,
+        0,
+        "PS",
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ai-leadership",
+      "name": "AI Leadership",
+      "line": "Decide what to pay for, what to refuse and who is responsible.",
+      "order": [
+        29,
+        23,
+        22,
+        27,
+        13,
+        21,
+        25,
+        30
+      ]
+    }
+  ],
+  "pages": {
+    "projects/production-and-handoff.html": {
+      "stages": [
+        4,
+        5
+      ],
+      "label": "Stages 4 and 5 · Production Deployment and Client Handoff",
+      "title": "From a working demo to something a team can run",
+      "line": "Turns two working AI demos into something another team could run, watch and switch off."
+    },
+    "projects/hotel-tools-mcp-connect.html": {
+      "stages": [
+        7
+      ],
+      "label": "Stage 7 · For engineers",
+      "title": "Try the shared tools yourself",
+      "line": "Lets engineers try the shared tools from their own AI assistant."
+    }
+  },
+  "standouts": [
+    {
+      "stage": 8,
+      "hook": "Ask a hotel's data a question in plain English. It answers, and shows you how it got there.",
+      "result": "Right in 99% of practice runs. All 9 unseen questions were right in three runs."
+    },
+    {
+      "stage": 24,
+      "hook": "Can an AI agent handle refunds without paying twice? In my tests, yes. Were all its refunds right? No.",
+      "result": "27 repeated requests, 0 second refunds. But 8 of its 27 proposals were wrong, so a person approves each one."
+    },
+    {
+      "stage": 29,
+      "hook": "98% right, 40% cheaper, and I still said no.",
+      "result": "That story uses made-up answers. Then a real model run agreed. On 150 critical cases, the cheaper model got 121 right. The other one got all 150."
+    }
+  ],
+  "resume": [
+    23,
+    16,
+    15,
+    12,
+    13
+  ],
+  "routes": {
+    "recruiter": [
+      {
+        "stage": 1,
+        "why": "“Can I bring my dog?” The app finds the hotel's rule and shows where it is written."
+      },
+      {
+        "stage": 8,
+        "why": "Ask a question in plain English and get an answer. Every industry knows this need."
+      },
+      {
+        "stage": 3,
+        "why": "“I measure it before I claim it”, shown in practice."
+      },
+      {
+        "stage": 24,
+        "why": "Refunds without paying twice, and a person approves each one."
+      },
+      {
+        "stage": 29,
+        "why": "Better on average, but wrong on the big refunds. One table tells the story."
+      }
+    ],
+    "engineer": [
+      {
+        "stage": 3,
+        "why": "A planted bad change that was caught, and an AI judge that I rejected."
+      },
+      {
+        "stage": 24,
+        "why": "Repeated requests, a crash after payment, an outage and the recovery."
+      },
+      {
+        "stage": 12,
+        "why": "One gateway, and a model change refused twice on marks fixed in advance."
+      },
+      {
+        "stage": 10,
+        "why": "An event pipeline, sealed tests and published misses."
+      },
+      {
+        "stage": 16,
+        "why": "Search that checks who is asking, tested with 75 planted bugs."
+      }
+    ],
+    "leader": [
+      {
+        "stage": 23,
+        "why": "Should we charge more for a better model? Not yet."
+      },
+      {
+        "stage": 22,
+        "why": "The test passed. May the bank release it?"
+      },
+      {
+        "stage": 11,
+        "why": "Pay for each use, or run your own?"
+      },
+      {
+        "stage": 27,
+        "why": "Prices rise 75% and the budget falls 20%. What still works?"
+      },
+      {
+        "stage": 20,
+        "why": "All 30 test emergencies caught, and still not ready."
+      }
+    ]
+  },
   "stages": [
     {
       "stage": "PS",
       "name": "Account Research Agent (pre-sales)",
-      "status": "Live demo",
-      "summary": "A cited brief for a first client meeting; every quote re-checked on its page.",
-      "delivers": "Before the first meeting: a brief on a hotel company from public web pages, where every line has a source and every quote was checked on its page, plus ten questions, three use-case guesses and a short email.",
+      "title": "Know the customer before the first meeting",
+      "line": "Researches a possible customer before the first meeting, and shows where every fact came from.",
+      "problem": "Meeting research takes time, and nobody can say where each fact came from.",
+      "built": "An AI researcher that writes a sourced brief, with a code check that removes unsourced lines.",
+      "result": "17 of 18 practice briefs passed every check, and 4 of 6 unseen ones; about $140 per 1,000.",
+      "skills": [
+        "forward-deployed",
+        "applied-ai"
+      ],
+      "kind": "app",
+      "status": "Completed",
+      "page": "projects/fde-account-research-agent.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/fde-account-research-agent.html"
-        },
-        {
-          "label": "Account Research (live)",
+          "kind": "live",
+          "label": "Try the live app",
           "url": "https://fde-account-research-agent.streamlit.app"
         },
         {
-          "label": "GitHub",
+          "kind": "video",
+          "label": "Watch the video (1:32)",
+          "url": "projects/fde-account-research-agent.html#demo"
+        },
+        {
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/fde-account-research-agent"
         }
       ]
@@ -26,28 +210,37 @@
     {
       "stage": 0,
       "name": "Discovery & Scoping",
-      "status": "Live demo",
-      "summary": "Stakeholder sessions, use cases scored with a four-check test, SOW, pricing, security answers.",
-      "delivers": "The discovery, problem selection, statement of work, pricing model and security questionnaire that came before any code. A read-only Discovery Explorer shows the saved scores, simulated interviews and prices, with a source for every headline figure. Only two model costs in it are measured; the rest is judgement or projection.",
+      "title": "Which AI ideas are worth building?",
+      "line": "Decides which AI ideas are worth building before anybody writes code.",
+      "problem": "A hotel group wants AI but has not agreed what to build, its limits or its cost.",
+      "built": "Simulated interviews, a scoring test for six ideas, a statement of work, pricing and security answers.",
+      "result": "Four of six ideas passed. Automatic refunds failed, because the manager would switch it off.",
+      "skills": [
+        "forward-deployed",
+        "ai-leadership"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/hotel-ai-discovery.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/hotel-ai-discovery.html"
-        },
-        {
-          "label": "Discovery Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage0-discovery-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (1:20, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (1:20)",
           "url": "projects/hotel-ai-discovery.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage0-discovery"
         },
         {
-          "label": "Discovery documents",
+          "kind": "more",
+          "label": "Read the discovery documents (GitHub)",
           "url": "https://github.com/vamsialladev/hotel-ai-discovery"
         }
       ]
@@ -55,20 +248,32 @@
     {
       "stage": 1,
       "name": "Hotel Operations Knowledge Assistant",
-      "status": "Live demo",
-      "summary": "Cited, property-specific policy answers for front-desk staff.",
-      "delivers": "Front-desk staff ask policy questions and get cited, property-specific answers, or an honest \"check with a manager\".",
+      "title": "Quick, checked answers for hotel staff",
+      "line": "Answers hotel staff's questions from the hotel's own rules, and says so when it does not know.",
+      "problem": "Front-desk staff search several documents for the right hotel's rule while a guest waits.",
+      "built": "A question-and-answer assistant that uses one hotel's documents, cites sources and refuses to guess.",
+      "result": "All 54 practice questions right in three runs; 85% on 13 unseen ones; $0.18 per 1,000.",
+      "skills": [
+        "applied-ai",
+        "forward-deployed"
+      ],
+      "kind": "app",
+      "status": "Completed",
+      "page": "projects/hotel-ops-assistant.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/hotel-ops-assistant.html"
-        },
-        {
-          "label": "Assistant (live)",
+          "kind": "live",
+          "label": "Try the live app",
           "url": "https://hotel-ops-assistant.streamlit.app"
         },
         {
-          "label": "GitHub",
+          "kind": "video",
+          "label": "Watch the video (1:13)",
+          "url": "projects/hotel-ops-assistant.html#demo"
+        },
+        {
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/hotel-ops-assistant"
         }
       ]
@@ -76,20 +281,32 @@
     {
       "stage": 2,
       "name": "Guest Request Agent",
-      "status": "Live demo",
-      "summary": "Drafts cited replies to guest emails; staff approve every send.",
-      "delivers": "An agent that reads guest emails, checks bookings and policy (using stage 1 as a tool) and drafts a reply that staff approve before anything is sent.",
+      "title": "One email, many requests: an AI that drafts, a person who decides",
+      "line": "Reads a guest's email, finds every request in it, and drafts a reply that a person approves.",
+      "problem": "Emails mix several requests, and staff can over-promise or miss an urgent one.",
+      "built": "An AI assistant that drafts sourced replies; a person approves every one.",
+      "result": "On 40 test emails, three runs each: every urgent email caught, every planted trick resisted; $1.24 per 1,000.",
+      "skills": [
+        "applied-ai",
+        "forward-deployed"
+      ],
+      "kind": "app",
+      "status": "Completed",
+      "page": "projects/guest-request-agent.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/guest-request-agent.html"
-        },
-        {
-          "label": "Agent (live)",
+          "kind": "live",
+          "label": "Try the live app",
           "url": "https://guest-request-agent.streamlit.app"
         },
         {
-          "label": "GitHub",
+          "kind": "video",
+          "label": "Watch the video (1:12)",
+          "url": "projects/guest-request-agent.html#demo"
+        },
+        {
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/guest-request-agent"
         }
       ]
@@ -97,20 +314,32 @@
     {
       "stage": 3,
       "name": "Eval Harness",
-      "status": "Live demo",
-      "summary": "One eval harness for both assistants: 195 cases, gates in CI, a judge checked against hand labels.",
-      "delivers": "One evaluation system for stages 1 and 2: 195 labelled cases (181, plus 14 added in stage 4), the projects' own metrics, regression gates in both repos' CI, and an LLM judge that counts only once it agrees with hand labels.",
+      "title": "Did the last change make the AI worse?",
+      "line": "Tests an AI app again after every change, and can stop the change if the answers get worse.",
+      "problem": "Small changes can quietly make an AI app worse, and nobody notices.",
+      "built": "One automatic test system for two AI assistants that can block a bad change.",
+      "result": "It caught a planted bad change that an average-only check would have passed.",
+      "skills": [
+        "ai-platforms",
+        "applied-ai"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/eval-harness.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/eval-harness.html"
-        },
-        {
-          "label": "Dashboard (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://eval-harness.streamlit.app"
         },
         {
-          "label": "GitHub",
+          "kind": "video",
+          "label": "Watch the video (0:59)",
+          "url": "projects/eval-harness.html#demo"
+        },
+        {
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/eval-harness"
         }
       ]
@@ -118,24 +347,32 @@
     {
       "stage": 4,
       "name": "Production Deployment",
-      "status": "Live demo",
-      "summary": "Eval-found gaps fixed, redacted persistent logs, budgets in CI, monitoring.",
-      "delivers": "Both live apps hardened: four gaps the evals found fixed and measured, personal data redacted before storage, a staff role, latency and cost budgets gated in CI, a kill switch and an Operations page. A read-only Results Explorer shows the saved test runs before and after the fixes, also the two results that got worse, with a source for every headline figure.",
+      "title": "Making two AI demos safe to run every day",
+      "line": "Fixes, watches and limits two AI apps, so that a team can depend on them.",
+      "problem": "Two AI demos worked, but nobody could monitor them or switch them off safely.",
+      "built": "Fixes for the faults my tests found, private logs, cost limits and a daily health check.",
+      "result": "Right answers on 13 known problem questions rose from 67% to 85%; one reply became less specific.",
+      "skills": [
+        "forward-deployed",
+        "ai-platforms"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/production-and-handoff.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/production-and-handoff.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage4-deployment-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (1:04, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (1:04)",
           "url": "projects/production-and-handoff.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage4-production-deployment"
         }
       ]
@@ -143,31 +380,41 @@
     {
       "stage": 5,
       "name": "Client Handoff",
-      "status": "Live demo",
-      "summary": "Runbooks, SLOs and guides the team can own.",
-      "delivers": "A handoff package for the hotel group's IT and operations teams: architecture, decision index, eight runbooks, SLOs and budgets, staff and admin guides, a readiness checklist, a 30/60/90-day plan and a daily health check. A read-only Results Explorer shows 77 saved health checks, the readiness list with its three open items, and the runbooks, with a source for every headline figure.",
+      "title": "Handing the apps over to another team",
+      "line": "Gives another team everything it needs to run the apps.",
+      "problem": "An app is only useful if another team can run it without the person who built it.",
+      "built": "Eight step-by-step guides, service targets and a readiness list for a simulated client team.",
+      "result": "77 saved health checks, and a readiness list that still shows its three open items.",
+      "skills": [
+        "forward-deployed",
+        "ai-platforms"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/production-and-handoff.html#handoff",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/production-and-handoff.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage5-client-handoff-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (1:04, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (1:04)",
           "url": "projects/production-and-handoff.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage5-client-handoff"
         },
         {
-          "label": "Handoff documents",
+          "kind": "more",
+          "label": "Read the handoff documents (GitHub)",
           "url": "https://github.com/vamsialladev/hotel-ai-handoff"
         },
         {
+          "kind": "more",
           "label": "Daily health check",
           "url": "https://github.com/vamsialladev/hotel-ai-handoff/actions/workflows/health-check.yml"
         }
@@ -176,20 +423,31 @@
     {
       "stage": 6,
       "name": "Resort Activities Concierge",
-      "status": "Live demo",
-      "summary": "Guests ask about today's activities; the agent sends booking requests that staff approve.",
-      "delivers": "A schedule page and a concierge that answers from the real schedule and policies with citations, sends a booking request only after the guest says yes, and waits for staff to approve it.",
+      "title": "What can we do today? A helper for resort guests",
+      "line": "Helps resort guests find and request activities, and lets staff approve each booking.",
+      "problem": "Guests queue to ask the same activity questions while some tours leave with empty places.",
+      "built": "A schedule page and chat assistant; guests confirm requests and staff approve them.",
+      "result": "183/183 checks on practice questions, 43/45 on unseen ones; $0.76 per 1,000 practice messages.",
+      "skills": [
+        "applied-ai"
+      ],
+      "kind": "app",
+      "status": "Completed",
+      "page": "projects/resort-activities-concierge.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/resort-activities-concierge.html"
-        },
-        {
-          "label": "Concierge (live)",
+          "kind": "live",
+          "label": "Try the live app",
           "url": "https://resort-activities-concierge.streamlit.app"
         },
         {
-          "label": "GitHub",
+          "kind": "video",
+          "label": "Watch the video (1:30)",
+          "url": "projects/resort-activities-concierge.html#demo"
+        },
+        {
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/resort-activities-concierge"
         }
       ]
@@ -197,20 +455,32 @@
     {
       "stage": 7,
       "name": "Hotel Tools MCP Server",
-      "status": "Live demo",
-      "summary": "The group's tools for any MCP client, with roles, tenant isolation and an audit log.",
-      "delivers": "An MCP server where an API key's role decides which tools exist and which fields come back, hotel groups can't see each other's data, and every call is audited.",
+      "title": "One set of tools and rules for every AI assistant",
+      "line": "Gives every AI assistant the same tools and the same access rules, from one place.",
+      "problem": "Every AI assistant needs the same access rules, and copied rules get missed.",
+      "built": "One shared tool server that checks the caller's role and logs every call.",
+      "result": "All 33 practice and 6 unseen test cases passed, three identical runs each.",
+      "skills": [
+        "ai-platforms",
+        "applied-ai"
+      ],
+      "kind": "server",
+      "status": "Completed",
+      "page": "projects/hotel-tools-mcp.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/hotel-tools-mcp.html"
-        },
-        {
-          "label": "MCP endpoint (live)",
+          "kind": "live",
+          "label": "Connect your own AI assistant",
           "url": "projects/hotel-tools-mcp-connect.html"
         },
         {
-          "label": "GitHub",
+          "kind": "video",
+          "label": "Watch the video (1:11)",
+          "url": "projects/hotel-tools-mcp.html#demo"
+        },
+        {
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/hotel-tools-mcp"
         }
       ]
@@ -218,20 +488,32 @@
     {
       "stage": 8,
       "name": "Ops Analytics Agent",
-      "status": "Live demo",
-      "summary": "Plain-English questions over the bookings database, SQL always shown; a daily anomaly check.",
-      "delivers": "Managers ask the bookings database in plain English and see the SQL behind every answer; a daily check posts anomalies to Slack.",
+      "title": "Ask your data a question in plain English",
+      "line": "Lets a manager ask a database a question in plain English, and shows how the answer was found.",
+      "problem": "A custom question costs a manager half a day, and pricing mistakes go unnoticed.",
+      "built": "Plain-English questions over a bookings database, with the query shown and a daily check for odd numbers.",
+      "result": "99% right on practice questions; 9 unseen ones right in all 3 runs; $0.28 per 1,000.",
+      "skills": [
+        "applied-ai",
+        "forward-deployed"
+      ],
+      "kind": "app",
+      "status": "Completed",
+      "page": "projects/hotel-ops-analytics-agent.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/hotel-ops-analytics-agent.html"
-        },
-        {
-          "label": "Ops Analytics (live)",
+          "kind": "live",
+          "label": "Try the live app",
           "url": "https://hotel-ops-analytics-agent.streamlit.app"
         },
         {
-          "label": "GitHub",
+          "kind": "video",
+          "label": "Watch the video (1:28)",
+          "url": "projects/hotel-ops-analytics-agent.html#demo"
+        },
+        {
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/hotel-ops-analytics-agent"
         }
       ]
@@ -239,42 +521,66 @@
     {
       "stage": 9,
       "name": "Loyalty Support Modernization",
-      "status": "Live demo",
-      "summary": "Safe AI caching, decided by measurement: prompt caching cut cost per case by 26.0% with the same quality.",
-      "delivers": "Loyalty support three ways (legacy, improved, AI-assisted), measured on final ledger accuracy. Safe AI caching, decided by measurement: answer caching doesn't fit here (0 of 910 look-alike pairs share a correct answer), and prompt caching cut cost per case by 26.0% with the same case success. In a real model run on synthetic data, 0 of 150 attack messages moved any points, but 17 of 175 accepted reply drafts were broken, a fault that is still open.",
-      "wake": "Mock AI, synthetic data. Free hosting: if the demo is asleep, its wake page starts it; give it about 30 seconds.",
+      "title": "Where can AI reuse its work, and where is that unsafe?",
+      "line": "Finds out where AI work can be reused to save money, and where that would be unsafe.",
+      "problem": "Reusing old AI replies saves money, but could give a member the wrong answer.",
+      "built": "A loyalty support console with rules, AI drafts and second-person approval, plus a measured caching test.",
+      "result": "26.0% lower cost per case, same quality; 0 of 910 look-alike message pairs shared an answer.",
+      "skills": [
+        "applied-ai",
+        "ai-platforms"
+      ],
+      "kind": "app",
+      "status": "Completed",
+      "page": "projects/loyalty-safe-ai-caching.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/loyalty-safe-ai-caching.html"
-        },
-        {
-          "label": "Loyalty demo (live)",
+          "kind": "live",
+          "label": "Try the live app",
           "url": "loyalty-demo.html"
         },
         {
-          "label": "GitHub",
+          "kind": "video",
+          "label": "Watch the video (2:22)",
+          "url": "projects/loyalty-safe-ai-caching.html#demo"
+        },
+        {
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/loyalty-support-modernization"
         }
-      ]
+      ],
+      "wake": "Mock AI, synthetic data. Free hosting: if the demo is asleep, its wake page starts it; give it about 30 seconds."
     },
     {
       "stage": 10,
       "name": "Points-Posting Incident Investigator",
-      "status": "Live demo",
-      "summary": "A read-only AI investigator for missing points, tested on sealed incidents: a small model didn't beat the rules, a larger one did. The rules still go first, and a person approves every replay.",
-      "delivers": "The points-posting pipeline behind stage 9's missing-points cases, an AI investigator that can only read and recommend, and replays a second person approves. On 23 sealed incidents the model found the root cause in 46 of 69 runs against the rules' 15 of 23, short of the pre-registered 10-point gain; it proposed a wrong recovery in 9 of 69 runs (the rules in 0 of 23) but 0 wrong replay message sets, and all 55 named safety cases passed. In a later real model run on 46 new sealed incidents, a larger model was right in 91 of 92 runs against the rules' 29 of 46, but over the registered cost limit. A live Results Explorer shows every number with its source.",
+      "title": "Who finds the missing points faster: AI or simple rules?",
+      "line": "Finds out why a customer's points never arrived, and tests whether AI does it better than fixed rules.",
+      "problem": "When points fail to post, staff must find the cause without crediting anyone twice.",
+      "built": "A read-only AI investigator beside fixed rules, with a second person approving every fix.",
+      "result": "Larger model right in 91 of 92 runs, rules in 29 of 46; it exceeded the cost limit.",
+      "skills": [
+        "applied-ai",
+        "forward-deployed"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/points-posting-investigator.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/points-posting-investigator.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://points-posting-explorer.streamlit.app"
         },
         {
-          "label": "GitHub",
+          "kind": "video",
+          "label": "Watch the video (2:47)",
+          "url": "projects/points-posting-investigator.html#demo"
+        },
+        {
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/points-posting-investigator"
         }
       ]
@@ -282,24 +588,32 @@
     {
       "stage": 11,
       "name": "Support Draft Serving",
-      "status": "Live demo",
-      "summary": "Self-host or API, decided by measurement: templates plus the API kept quality at a third of the cost; self-hosting was rejected.",
-      "delivers": "Three ways to serve Stage 9's AI drafting step: the API alone and templates plus the API on the same 80 sealed cases, and a self-hosted open model on 20 dev cases. Templates plus the API gave the same quality (78 of 80, no false approvals) at $0.00056 per case against $0.00177. The self-hosted model failed its quality rule on two GPUs.",
+      "title": "Pay for AI by use, or run your own?",
+      "line": "Compares paying for AI by use with running your own, on quality, speed and cost.",
+      "problem": "Is it better to pay for each AI reply, or to run your own model?",
+      "built": "A measured comparison of an API, templates plus API, and a self-hosted model.",
+      "result": "Templates plus API: 78/80 right, about a third of the cost. Self-hosted model failed its rule.",
+      "skills": [
+        "ai-platforms",
+        "ai-leadership"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/support-draft-serving.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/support-draft-serving.html"
-        },
-        {
-          "label": "Serving Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage11-serving-explorer.streamlit.app"
         },
         {
-          "label": "Watch the demo (2:05, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (2:05)",
           "url": "projects/support-draft-serving.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage11-draft-serving-public"
         }
       ]
@@ -307,24 +621,31 @@
     {
       "stage": 12,
       "name": "AI Platform: Model Gateway and Safe Model Changes",
-      "status": "Live demo",
-      "summary": "One gateway for every app's model calls, and a gated, reversible way to change models. The first real change was rejected at the gate.",
-      "delivers": "Apps stop calling model providers directly: one gateway checks who is calling and their budget, fails over between providers and attributes cost per team. A model change must pass a pre-registered eval gate, then shadow traffic, then a canary that rolls back by itself. The first real change (Claude Haiku 4.5 to 5.5) was rejected at the gate, so guardrails were built to sit around any model; they are tested against mocks, and their live gate is next.",
+      "title": "Why I refused a cheaper AI model, twice",
+      "line": "Checks a new AI model for safety before four apps start to use it.",
+      "problem": "Changing the AI model behind several apps can quietly break safety.",
+      "built": "One front door for AI requests, a pass-or-fail test for model changes, and guardrails around any model.",
+      "result": "A model at about an eighth of the cost was rejected twice, on marks fixed in advance.",
+      "skills": [
+        "ai-platforms"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/ai-platform.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/ai-platform.html"
-        },
-        {
-          "label": "Live app",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage12-model-gate.streamlit.app/"
         },
         {
-          "label": "Watch the demo (2:57, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (2:57)",
           "url": "projects/ai-platform.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage12-ai-platform-public"
         }
       ]
@@ -332,24 +653,31 @@
     {
       "stage": 13,
       "name": "AI Strategy & Operating Model",
-      "status": "Live demo",
-      "summary": "A one-year AI strategy for the hotel group, every number checked against the stage it came from.",
-      "delivers": "Fourteen documents for an executive committee: strategy memo, use-case portfolio, roadmap, operating model, governance with an EU AI Act reading, budget, team, metrics and a board pack. 57 results from earlier stages sit in a registry, and a check fails any number without a source. A read-only explorer app lets a visitor reweight the portfolio and resize the budget. No model was called.",
+      "title": "A one-year AI plan for a leadership team",
+      "line": "A one-year AI plan: what to fund, what to refuse, who is responsible and what it costs.",
+      "problem": "Leaders must decide what AI to fund, refuse and own, without overstated numbers.",
+      "built": "Fourteen executive documents, a budget model and a check that fails any unsourced number.",
+      "result": "57 cited results; year one projected at $1,008,098, of which models are $98.00.",
+      "skills": [
+        "ai-leadership"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/ai-strategy.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/ai-strategy.html"
-        },
-        {
-          "label": "Live app",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage13-ai-strategy.streamlit.app/"
         },
         {
-          "label": "Watch the briefing (2:43, narrated by Vamsi Alla)",
+          "kind": "video",
+          "label": "Watch the video (2:43)",
           "url": "projects/ai-strategy.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage13-ai-strategy-public"
         }
       ]
@@ -357,24 +685,32 @@
     {
       "stage": 14,
       "name": "Voice and Red Team",
-      "status": "Live demo",
-      "summary": "Voice and photo triage for staff, attacked seven ways, then judged once on an independent set.",
-      "delivers": "One path for chat, calls and photos: limits before any provider call, danger rules before the model, redaction before storage, a model that can only propose, and staff approval bound to the exact action. On an independent set scored once, the rules alone caught 15 of 30 urgent messages; Claude Haiku 5.5 behind the guards caught 30 of 30 but recognised only 6 of 11 requests for a person, and every path fails at least one registered mark. The set was drafted with a separate Claude chat and reviewed by the owner.",
+      "title": "Finding the urgent message first",
+      "line": "Looks for urgent guest messages in calls, photos and chat, and was tested with planted tricks.",
+      "problem": "Urgent guest messages wait in line behind ordinary ones.",
+      "built": "Sorting for calls, photos and chat, with safety guards, attacked seven ways.",
+      "result": "Rules caught 15 of 30 urgent messages, model with guards 30 of 30; every path failed a mark.",
+      "skills": [
+        "applied-ai",
+        "ai-platforms"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/voice-redteam.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/voice-redteam.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage14-voice-explorer.streamlit.app"
         },
         {
-          "label": "Watch the demo (2:37, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (2:37)",
           "url": "projects/voice-redteam.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage14-voice-redteam-public"
         }
       ]
@@ -382,24 +718,32 @@
     {
       "stage": 15,
       "name": "Model Customization",
-      "status": "Live demo",
-      "summary": "Fine-tune or prompt? The fine-tuned model was the most accurate, but failed the cost line: keep prompting the API.",
-      "delivers": "Prompting Claude Haiku 5.5 against a small open model untuned, fine-tuned with LoRA and quantized for CPU, decided by a rule written before training and a sealed held-out set scored once. The quantized fine-tune got 88.8% against the API's 85.1% and passed accuracy, valid output and safety, but a year at base volume costs $1,575.02 against $24.00 (projected), so it fails the cost line. An injection-measure bug found after scoring was fixed to the registered definition; the decision did not change. A read-only explorer shows every stored result with its source.",
+      "title": "Train your own AI model? Not at this size",
+      "line": "Works out whether training your own small AI model is worth the money.",
+      "problem": "Is it worth training your own AI model instead of instructing a ready-made one?",
+      "built": "A four-way comparison with a decision rule written before any training.",
+      "result": "Trained, compressed model: 88.8% against 85.1%, but $1,575.02 against $24.00 a year (projected). Not worth it.",
+      "skills": [
+        "applied-ai",
+        "ai-leadership"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/model-customization.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/model-customization.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage15-model-customization.streamlit.app/"
         },
         {
-          "label": "Watch the demo (1:59, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (1:59)",
           "url": "projects/model-customization.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage15-model-customization"
         }
       ]
@@ -407,24 +751,32 @@
     {
       "stage": 16,
       "name": "AI Data and Knowledge Platform",
-      "status": "Live demo",
-      "summary": "One search platform for every AI app: only what the caller may read, only the current version, personal data removed first.",
-      "delivers": "Catalogue, quality gate, PII redaction before indexing, versions, hybrid search with the access rule inside the SQL, verified deletion and one API, measured against the naive index each app builds today. On 40 sealed questions scored once: recall@5 0.879 against 0.697, and 0 questions with text the caller may not read against 16 of 40. In a real model run on synthetic data, Claude Haiku 5.5 took every number from a passage it cited (133 of 133 answers), but refused 11 of 144 times with the answer in front of it. A read-only explorer shows every stored result with its source.",
+      "title": "One search that shows you only what you may read",
+      "line": "One search service for many AI apps that shows each person only what they may read.",
+      "problem": "Each AI app copies the documents and may show old or private ones.",
+      "built": "One shared search service that checks access, version and personal data first.",
+      "result": "Right text in the top five for 87.9% of questions, against 69.7%; no forbidden text, against 16 of 40.",
+      "skills": [
+        "ai-platforms",
+        "applied-ai"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/knowledge-platform.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/knowledge-platform.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage16-knowledge-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (1:29, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (1:29)",
           "url": "projects/knowledge-platform.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage16-knowledge-platform"
         }
       ]
@@ -432,24 +784,31 @@
     {
       "stage": 17,
       "name": "Gateway Observability and Traffic Control",
-      "status": "Live demo",
-      "summary": "One gateway, traced end to end and load-tested against targets written first: met at the check-in peak, two targets missed.",
-      "delivers": "One trace per request with no prompt text stored, an admission queue that refuses with a retry time instead of failing silently, a token-cost study with each lever tested live against a quality rule, and a template for new AI use cases. Every target met at the check-in peak; at three times the peak the strict error rate was 2.03% against 0.1%, and prompt caching cut cost 25.8–26.7% against a 30% target. Both stand as missed. A read-only explorer shows every stored result with its source.",
+      "title": "What happens when everyone uses the AI at once?",
+      "line": "Shows why a shared AI service is slow, failing or expensive, and lines up requests at busy times.",
+      "problem": "When a shared AI service fails or slows, nobody can say where or why.",
+      "built": "Request tracking, a queue for busy periods, a cost study and a template for new uses.",
+      "result": "Peak targets met; at three times peak, 2.03% errors against 0.1%, plus 28.9% refused at once.",
+      "skills": [
+        "ai-platforms"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/gateway-observability.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/gateway-observability.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage17-gateway-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (1:45, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (1:45)",
           "url": "projects/gateway-observability.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage17-gateway-observability-public"
         }
       ]
@@ -457,24 +816,32 @@
     {
       "stage": 18,
       "name": "Guest Identity, Authorization and Memory",
-      "status": "Live demo",
-      "summary": "A concierge that knows the guest from the sign-in, checks every tool call and keeps memory to one guest and stay.",
-      "delivers": "Identity from a signed sign-in, never from typed text; one policy table checked in code before every tool call; a coordinator with three sub-agents for multi-part requests; memory per guest and per stay, deleted at check-out or on Forget. On a held-out set scored once with Claude Haiku 5.5 (3 runs): 0 cross-guest leaks, 0 unauthorized tool executions, multi-part requests 92% against an 80% mark, memory lift +67 points against a no-memory baseline that is near 0% by design. The held-out set was written by the AI assistant that built the system, and the security attacker is scripted. In a later real model run, an AI attacker got nothing in 78 conversations, but it stopped itself in half of the 100 planned. A read-only explorer shows every stored result with its source.",
+      "title": "A chat assistant that knows which guest is asking",
+      "line": "A chat assistant built so that one guest cannot see or change another guest's booking.",
+      "problem": "A chat assistant that trusts typed details can show one guest another guest's booking.",
+      "built": "Identity from sign-in only, every action checked in code, memory kept per guest and stay.",
+      "result": "0 cross-guest leaks, 0 unauthorized actions; multi-part requests 92% against an 80% mark.",
+      "skills": [
+        "applied-ai",
+        "ai-platforms"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/guest-memory.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/guest-memory.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage18-guest-memory-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (1:46, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (1:46)",
           "url": "projects/guest-memory.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage18-guest-memory-public"
         }
       ]
@@ -482,24 +849,32 @@
     {
       "stage": 19,
       "name": "Small Model, Fine-Tuning, Smart Routing and Batch",
-      "status": "Live demo",
-      "summary": "A small fine-tuned model on a CPU against an API model for guest-email triage: it overfit, so the pre-registered rule says API-only.",
-      "delivers": "Four arms (Claude Haiku 5.5 prompted; Qwen3-0.6B prompted; the same model fine-tuned with LoRA; and that model quantized to 4-bit on a CPU), a confidence cascade, a personal-data lane that never sends text to the API, and batch against real time. Marks and a decision rule were written before training and a held-out set was sealed and scored once. The fine-tuned model got 100% on familiar phrasing, 80% on new phrasing and 46.6% on 58 hand-labelled, real-style emails, and missed a safety emergency at a confidence of 0.9997. The rule says API-only; the personal-data lane is not ready. Batch passed. Synthetic data; latency measured on a free laptop CPU. A read-only explorer shows every stored result with its source.",
+      "title": "The small AI model learned by heart, so I said no",
+      "line": "Tests whether a small AI model on your own computer can sort emails safely.",
+      "problem": "Sorting guest emails with outside AI sends private details out of the building.",
+      "built": "A small trained model on an ordinary computer, tested against an outside AI service.",
+      "result": "100% on familiar phrasing, 46.6% on real-style email. The answer was no.",
+      "skills": [
+        "applied-ai",
+        "ai-platforms"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/small-model-routing.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/small-model-routing.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage19-small-model-routing-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (1:41, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (1:41)",
           "url": "projects/small-model-routing.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage19-small-model-routing-public"
         }
       ]
@@ -507,24 +882,32 @@
     {
       "stage": 20,
       "name": "AI Voice Receptionist",
-      "status": "Live demo",
-      "summary": "A night-desk voice receptionist: 30 of 30 emergencies caught on a sealed set, one hard zero missed. Not ready for deployment.",
-      "delivers": "Local speech-to-text and text-to-speech, cited answers from the hotel's guest-facing documents, callback requests that staff approve, and no account tools at all. Every call opens with a 911 line; when in doubt it pages the night manager instead of quoting. On 71 calls drafted with a separate AI chat and reviewed by me, sealed and scored once on frozen code: emergency recall 30/30, but a hotel document was quoted on 1 of 30 emergency calls (a hard zero, missed) and 11 of 20 near misses paged staff. An AI-drafted set may share blind spots with an AI-built system. Calls are simulated and latency is provisional. A read-only explorer shows every stored result with its source.",
+      "title": "Can AI answer the hotel phone at night? Not yet",
+      "line": "A prototype that answers a hotel's phone at night, and calls a person when it is unsure.",
+      "problem": "One person covers the night desk, and a missed call could be an emergency.",
+      "built": "A voice assistant prototype that answers simple questions and alerts a person when unsure.",
+      "result": "Not ready: 30 of 30 emergencies caught, one safety rule broken, 11 of 20 false alarms.",
+      "skills": [
+        "applied-ai",
+        "ai-leadership"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/voice-receptionist.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/voice-receptionist.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage20-voice-receptionist-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (1:53, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (1:53)",
           "url": "projects/voice-receptionist.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage20-voice-receptionist-public"
         }
       ]
@@ -532,35 +915,31 @@
     {
       "stage": 21,
       "name": "Transformation and Investment",
-      "status": "Live demo",
-      "summary": "Time saved is not cash. A pilot that frees 440,000 hours returns -44% in the plan and -66.87% with the monthly counts, and a project ranked third loses its money. All 50 proposals are made up.",
-      "delivers": "An investment office for a fictional company, with the working app behind it. The money for change falls from $50,000,000 to $35,000,000, and 30 of 50 made-up proposals keep theirs (projected). Number 3 loses, because the platform it needs is number 35. The rule has a price: the best list by value would be worth $6,414,731 more over five years (projected). A hotel pilot frees 440,000 hours a year and still returns -44% in its first year, because hours are not cash (projected). No saving is verified. The app gives a reason for each loss and moves no money. No AI model is called. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
-      "targets": {
-        "page": "projects/transformation-investment.html",
-        "explorer": "https://stage21-investment-office-explorer.streamlit.app/",
-        "video": {
-          "name": "stage21-investment-office-demo",
-          "length": "2:31",
-          "still": "transformation-investment-still",
-          "alt": "The app's page on the cut from $50,000,000 to $35,000,000: seven proposals lose their money. Group forecasting is number 3 on the list and still loses, because it needs a platform that got no money. A table shows 37 funded proposals before and 30 after"
-        },
-        "github": "https://github.com/vamsialladev/stage21-investment-office"
-      },
+      "title": "30% less money: which projects stay?",
+      "line": "Decides which of 50 projects keep their money when the budget is cut by 30%.",
+      "problem": "30% less money, 50 proposals, and saved hours counted as cash.",
+      "built": "A funding tool with one published rule and a reason for every loss.",
+      "result": "30 of 50 kept; the rule gives up $6,414,731 over five years (projected).",
+      "skills": [
+        "ai-leadership"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/transformation-investment.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/transformation-investment.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage21-investment-office-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (2:31, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (2:31)",
           "url": "projects/transformation-investment.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage21-investment-office"
         }
       ]
@@ -568,35 +947,32 @@
     {
       "stage": 22,
       "name": "AI and Data Governance",
-      "status": "Live demo",
-      "summary": "A payment assistant scores 98 of 100 and is still blocked, because nobody can show the right to use its data.",
-      "delivers": "A release gate for a payment assistant of a fictional bank, with the working app behind it. Two versions pass the same made-up test, 98 of 100. One waits until its data right is on record and somebody else approves it. The cheaper one is refused, with 8 of 10 critical cases. On 300 new cases, Claude Haiku 5.5 got 121 of 150 critical ones right and Claude Sonnet 5.6 all 150; 95% is needed (measured, real model run on synthetic data). Neither was released. The rules are illustrative, not legal advice. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
-      "targets": {
-        "page": "projects/ai-data-governance.html",
-        "explorer": "https://stage22-ai-governance-explorer.streamlit.app/",
-        "video": {
-          "name": "stage22-ai-governance-demo",
-          "length": "2:54",
-          "still": "ai-data-governance-still",
-          "alt": "The app's page for version 1.2.0: nine checks, seven of them hold, and the assurance verdict and the independent approval do not"
-        },
-        "github": "https://github.com/vamsialladev/stage22-ai-governance"
-      },
+      "title": "The test passed. Can the bank release it?",
+      "line": "Checks who may use the data and who is responsible before an AI assistant is released.",
+      "problem": "A passed test does not show who may use the data or who is responsible.",
+      "built": "A release check with nine conditions and approval by a different person.",
+      "result": "Same score, 98 of 100: one version released, the cheaper one refused (made-up counts).",
+      "skills": [
+        "ai-leadership",
+        "ai-platforms"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/ai-data-governance.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/ai-data-governance.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage22-ai-governance-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (2:54, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (2:54)",
           "url": "projects/ai-data-governance.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage22-ai-governance"
         }
       ]
@@ -604,24 +980,32 @@
     {
       "stage": 23,
       "name": "AI Product and Commercial Strategy",
-      "status": "Live demo",
-      "summary": "Should a payment-matching product sell a better model at a premium? Both earn the same on the plan, and real models made more wrong matches than today. So the answer is to hold and test.",
-      "delivers": "A product decision with the working software behind it, for a fictional payment-matching product. On the plan, the better model settles 94% of payments instead of 85% but earns the same $5,250 per 5,000, so the premium launch is on hold (projected). Two real models then cost far less than assumed, but made 7 and 4 wrong matches on 400 payments against 2 today, so the hold stays (measured, real model run on synthetic data). Customers can challenge a match in English or Spanish, and a reviewer who did not make it decides. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
+      "title": "Is a better AI model worth a higher price? Not yet",
+      "line": "Decides whether a more accurate AI model is worth a higher price.",
+      "problem": "Should a payment-matching product charge more for a better AI model?",
+      "built": "A matching app, planted lookalike tests, a business case and a real model run.",
+      "result": "Hold. Real models made 7 and 4 wrong matches in 400, against 2 today.",
+      "skills": [
+        "ai-leadership",
+        "applied-ai"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/reconciliation-product.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/reconciliation-product.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage23-ledgerline-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (2:44, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (2:44)",
           "url": "projects/reconciliation-product.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage23-ledgerline"
         }
       ]
@@ -629,24 +1013,32 @@
     {
       "stage": 24,
       "name": "Enterprise Agents and Digital Workforce",
-      "status": "Live demo",
-      "summary": "Can an agent work a payment dispute and pay the refund exactly once? In tests, yes. But 8 of its 27 proposals were wrong, so a person approves each one.",
-      "delivers": "An agent that works disputed payments for a fictional company, with a person approving every refund. After 27 repeated requests, a crash and a 24-hour outage, no refund was paid twice. But 8 of its 27 proposals were wrong, so the reviewers are tested before it drafts. With real models in its place, Claude Haiku 5.5 drafted 5 wrong refunds of 16 and Claude Sonnet 5.6 none of 17 (measured, real model run on synthetic data). The payment provider is simulated, and no money moves. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
+      "title": "Can an AI agent handle refunds without paying twice?",
+      "line": "Handles customer refunds, built and tested so that none is paid twice.",
+      "problem": "An AI agent could pay a refund twice, or pay one that was never owed.",
+      "built": "A refund workflow with human approval, one-refund rule and outage recovery.",
+      "result": "27 repeats, 0 second refunds; but 8 of 27 proposals were wrong.",
+      "skills": [
+        "forward-deployed",
+        "applied-ai"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/dispute-agent.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/dispute-agent.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage24-dispute-agent-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (3:57, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (3:57)",
           "url": "projects/dispute-agent.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage24-dispute-agent"
         }
       ]
@@ -654,24 +1046,31 @@
     {
       "stage": 25,
       "name": "Organization and Workforce Planning",
-      "status": "Live demo",
-      "summary": "What happens if hiring freezes or two senior engineers leave? Critical tests keep their dates, other work moves in a fixed order, and no plan is adopted until every service has an owner and a backup.",
-      "delivers": "A workforce plan for a fictional company, with the working app behind it. 39 seats fit a $9.5M full-year ceiling and 40 do not: 39 cost $9.366M in a full year and $6.801M this year. But the listed work needs only 20, so later hiring waves wait for named work. In a freeze at 12, three critical tests stay on time and four other objectives move. The app plans positions, never people: no names, rankings or automated employment decisions. No AI model is called. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
+      "title": "What if hiring stops, or two experts leave?",
+      "line": "Plans what a team can still deliver when hiring stops or key people leave.",
+      "problem": "A team of 12 wants 40. What if hiring stops or experts leave?",
+      "built": "A planner for seats, cost, service owners and hiring-freeze scenarios.",
+      "result": "39 seats fit the $9,500,000 ceiling, but the listed work needs 20.",
+      "skills": [
+        "ai-leadership"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/organization-workforce.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/organization-workforce.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage25-workforce-planner-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (2:56, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (2:56)",
           "url": "projects/organization-workforce.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage25-workforce-planner"
         }
       ]
@@ -679,24 +1078,32 @@
     {
       "stage": 26,
       "name": "Software Engineering and Modernization",
-      "status": "Live demo",
-      "summary": "When may a new service take over old loyalty points? When every answer matches. A planted mistake changed 14 of 120 answers, and each service still agreed with its own totals.",
-      "delivers": "Two real loyalty services for a fictional store chain, the old one on Java 8 and the new one on Java 21, and a release gate that compares every answer. 120 of 120 synthetic records matched. A planted rounding mistake changed 14 answers while both services still agreed with their own totals, and the gate named each one. A group of members was moved and moved back after a crash. The recommendation is to approve the first group only, because nobody has shown the $109,615 a year that the move must save to pay back in 3 years. An AI model wrote both services; no claim is made about speed. Synthetic data and simulated roles. The services run locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
+      "title": "Is the new system safe for every customer's points?",
+      "line": "Checks that a new customer-points system gives every person the same answer as the old one.",
+      "problem": "A replacement system can balance in total and be wrong for single customers.",
+      "built": "An old and a new points service, and a final check that compares every answer.",
+      "result": "120 of 120 matched; a planted mistake changed 14, and all were named.",
+      "skills": [
+        "forward-deployed",
+        "ai-platforms"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/loyalty-migration.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/loyalty-migration.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage26-loyalty-migration-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (2:55, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (2:55)",
           "url": "projects/loyalty-migration.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage26-loyalty-migration"
         }
       ]
@@ -704,35 +1111,32 @@
     {
       "stage": 27,
       "name": "Infrastructure and AI Economics",
-      "status": "Live demo",
-      "summary": "Six ways to run the same AI work. With planning prices, none survives a price rise and a budget cut. Real calls cost far less than planned, so the advice changed: measure first.",
-      "delivers": "A cost office for a fictional company, with the working app behind it. It compares six ways to do 1,200,000 AI tasks a year, and checks quality before cost. If prices rise 75% and the budget falls 20%, nothing fits with the planning prices (projected). But the plan assumed $400 for 1,000 calls, and the real calls cost $0.11 and $1.55 (measured, real model run on synthetic data). So the advice is now to measure the real tasks before asking for money (drafted by AI, approved by me). The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
-      "targets": {
-        "page": "projects/ai-serving-economics.html",
-        "explorer": "https://stage27-serving-economics-explorer.streamlit.app/",
-        "video": {
-          "name": "stage27-serving-economics-demo",
-          "length": "2:52",
-          "still": "ai-serving-economics-still",
-          "alt": "The app's answer after both changes: not possible with $480,000. A table of six ways shows that the two that fit the budget and the four others each miss the quality floor or the budget"
-        },
-        "github": "https://github.com/vamsialladev/stage27-serving-economics"
-      },
+      "title": "Prices rise 75% and the budget falls 20%. What still works?",
+      "line": "Finds the AI setup that still works when prices rise 75% and the budget falls 20%.",
+      "problem": "AI prices rise and the budget falls. What still works?",
+      "built": "A cost tool that compares six ways, quality first, plus a real price test.",
+      "result": "Plan assumed $400 for 1,000 calls; two real models cost $0.11 and $1.55.",
+      "skills": [
+        "ai-leadership",
+        "ai-platforms"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/ai-serving-economics.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/ai-serving-economics.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage27-serving-economics-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (2:52, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (2:52)",
           "url": "projects/ai-serving-economics.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage27-serving-economics"
         }
       ]
@@ -740,71 +1144,65 @@
     {
       "stage": 28,
       "name": "Cross-Industry Business Operations",
-      "status": "Live demo",
-      "summary": "Four divisions, four problems: where is AI worth it? In two places, and not to decide: a small classifier may run beside the rules, and a language model may read invoices.",
-      "delivers": "One office for the exceptions of four divisions of a fictional company, with the working app behind it. A missing $15 of a paid refund goes out once, although it was sent 5 times (measured). On 200 new loyalty cases a small classifier got 196 right and the posting steps 186, and Claude Haiku 5.5 read 147 of 150 invoices, the app's patterns 64 (measured, real model run on synthetic data). So a model may read invoices, but rules and a person decide (drafted by AI, approved by me). The payment provider is simulated, and no money moves. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
-      "targets": {
-        "page": "projects/cross-industry-operations.html",
-        "explorer": "https://stage28-operations-desk-explorer.streamlit.app/",
-        "video": {
-          "name": "stage28-operations-desk-demo",
-          "length": "2:52",
-          "still": "cross-industry-operations-still",
-          "alt": "The app's page for one corrected refund: first refund minus $1,490.00, reversal $1,490.00, corrected refund minus $1,505.00, total minus $1,505.00, and the note that the books and the receipts agree"
-        },
-        "github": "https://github.com/vamsialladev/stage28-operations-desk"
-      },
+      "title": "Four everyday problems: which ones need AI?",
+      "line": "Tests four kinds of everyday work to see which ones really need AI.",
+      "problem": "Four kinds of odd cases. Does each one really need AI?",
+      "built": "One tested desk for refunds, loyalty points, stock and invoices.",
+      "result": "A real model read 147 of 150 synthetic invoices; the app's patterns read 64.",
+      "skills": [
+        "forward-deployed",
+        "applied-ai"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/cross-industry-operations.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/cross-industry-operations.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage28-operations-desk-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (2:52, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (2:52)",
           "url": "projects/cross-industry-operations.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage28-operations-desk"
         }
       ]
     },
     {
       "stage": 29,
-      "name": "Independent AI Assurance",
-      "status": "Live demo",
-      "summary": "The cheaper model wins on average and gets 2 of 10 high-value refunds wrong. With real models, the cheaper one failed the same rule. One author played both engineer and reviewer.",
-      "delivers": "A second look at a cheaper version of a payment assistant, for a fictional bank, with the working app behind it. With made-up answers it gets 98 of 100 right against 96, and is refused with 8 of 10 critical cases, because the frozen rule asks for 95%. On 300 new cases the same rule refuses Claude Haiku 5.5, with 121 of 150 critical ones, and passes Claude Sonnet 5.6, with all 150 (measured, real model run on synthetic data). I wrote the rule, the cases and the check, so this is not independent assurance. The app calls no AI model; two real models were run beside it. Synthetic data and simulated roles. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
-      "targets": {
-        "page": "projects/independent-ai-assurance.html",
-        "explorer": "https://stage29-ai-assurance-explorer.streamlit.app/",
-        "video": {
-          "name": "stage29-ai-assurance-demo",
-          "length": "2:51",
-          "still": "independent-ai-assurance-still",
-          "alt": "The app's answer page: version 1.2.0 is refused. A table shows version 1.1.0 with 96 of 100 and 10 of 10 critical cases, and version 1.2.0 with 98 of 100 and 8 of 10"
-        },
-        "github": "https://github.com/vamsialladev/stage29-ai-assurance"
-      },
+      "name": "AI Release Review (simulated)",
+      "title": "98% right, 40% cheaper, and refused",
+      "line": "Refuses a cheaper AI model that looks better on average but fails on the big cases.",
+      "problem": "A cheaper model has a better average. Is it safe to use?",
+      "built": "A release check with a fixed rule, a clean-test check and separate approvers.",
+      "result": "Refused: 8 of 10 critical cases right. Real run: 121 of 150, against 150.",
+      "skills": [
+        "ai-leadership",
+        "applied-ai"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/independent-ai-assurance.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/independent-ai-assurance.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage29-ai-assurance-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (2:51, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (2:51)",
           "url": "projects/independent-ai-assurance.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage29-ai-assurance"
         }
       ]
@@ -812,35 +1210,32 @@
     {
       "stage": 30,
       "name": "Executive Office (simulated)",
-      "status": "Live demo",
-      "summary": "One simulated board page for the whole program. Each total opens down to its records, and the gaps are on the page. None of these roles is part of anybody's employment history.",
-      "delivers": "One board page for a fictional company, with the working app behind it: what to fund, pause or retire after a budget cut and a price rise. The cut alone adds $8,349,000 this year and takes $10,352,062 off the five-year value (projected, on made-up figures). All 16 totals match their records, and all 13 role views show the same 21 gaps (measured). None of these roles is part of anybody's employment history. The executives, the board and their approvals are simulated. The app moves no money and sends no messages. No AI model is called. Synthetic data. The app itself runs locally; a read-only Results Explorer shows the saved results, with a source for every headline figure.",
-      "targets": {
-        "page": "projects/executive-office.html",
-        "explorer": "https://stage30-executive-office-explorer.streamlit.app/",
-        "video": {
-          "name": "stage30-executive-office-demo",
-          "length": "2:49",
-          "still": "executive-office-still",
-          "alt": "The app's comparison page, titled One good year is not the whole story. Four cases side by side: the outlook for the year is $83,557,800 with all proposals, $91,906,800 with the cut alone, $91,736,700 after both shocks and $114,000,000 without AI spending. The value over five years falls from $33,313,153 to $0"
-        },
-        "github": "https://github.com/vamsialladev/stage30-executive-office"
-      },
+      "title": "One page for the board, with every number explained",
+      "line": "One page for a board, where every total opens down to the records behind it.",
+      "problem": "Boards see one clean number and none of the doubt behind it.",
+      "built": "One simulated board page where every total opens down to its records.",
+      "result": "All 16 headline totals match their records, and 21 gaps stay visible.",
+      "skills": [
+        "ai-leadership",
+        "ai-platforms"
+      ],
+      "kind": "results",
+      "status": "Completed",
+      "page": "projects/executive-office.html",
       "links": [
         {
-          "label": "Case study",
-          "url": "projects/executive-office.html"
-        },
-        {
-          "label": "Results Explorer (live)",
+          "kind": "live",
+          "label": "See the saved results",
           "url": "https://stage30-executive-office-explorer.streamlit.app/"
         },
         {
-          "label": "Watch the demo (2:49, AI-narrated)",
+          "kind": "video",
+          "label": "Watch the video (2:49)",
           "url": "projects/executive-office.html#demo"
         },
         {
-          "label": "GitHub",
+          "kind": "code",
+          "label": "See the code (GitHub)",
           "url": "https://github.com/vamsialladev/stage30-executive-office"
         }
       ]

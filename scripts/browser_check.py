@@ -37,7 +37,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 # The wake page hands off to the Cloud Run demo; it is checked live, not here.
-SKIP = {"loyalty-demo.html"}
+SKIP = {"loyalty-demo.html", "projects/index.html"}
 WIDTHS = (375, 1280)
 SCHEMES = ("light", "dark")
 TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]

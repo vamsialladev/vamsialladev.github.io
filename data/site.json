@@ -1,5 +1,5 @@
 {
-  "_comment": "The one place to publish or retire a section. nav: main | more | footer | none. A section with published false appears nowhere (nav, More menu, footer, Home cards, sitemap, feed). After editing, run: python scripts/site_sync.py",
+  "_comment": "The one place to publish or retire a section, a note and the closing box. nav: main | more | footer | none. A section with published false appears nowhere (menu, footer, sitemap, feed). After editing, run: python scripts/site_sync.py",
   "url": "https://vamsialla.com",
   "name": "Vamsi Alla",
   "tagline": "Build · Measure · Ship · Share",
@@ -12,20 +12,15 @@
       "url": "index.html",
       "nav": "main",
       "published": true,
-      "description": "Senior Software Engineer building production AI systems (LLM, RAG, agents)."
+      "description": "What I can do, with a project that proves each skill."
     },
     {
-      "id": "experience",
-      "title": "Experience",
-      "url": "experience.html",
+      "id": "start-here",
+      "title": "Start here",
+      "url": "start-here.html",
       "nav": "main",
       "published": true,
-      "description": "Nine years of Java and distributed systems, then three years of production AI.",
-      "card": {
-        "n": 1,
-        "label": "Work",
-        "headline": "Twelve years of systems that have to hold up."
-      }
+      "description": "Three short routes through the projects: for recruiters, engineers and business leaders."
     },
     {
       "id": "projects",
@@ -33,12 +28,15 @@
       "url": "projects.html",
       "nav": "main",
       "published": true,
-      "description": "One independent, simulated hotel engagement with synthetic data, from account research to handoff.",
-      "card": {
-        "n": 2,
-        "label": "Projects",
-        "headline": "A simulated client engagement, from first research to handoff."
-      }
+      "description": "All 32 projects, by skill: the problem, what I built and the result."
+    },
+    {
+      "id": "experience",
+      "title": "Experience",
+      "url": "experience.html",
+      "nav": "main",
+      "published": true,
+      "description": "My jobs since 2014: nine years of Java, then AI systems since 2023."
     },
     {
       "id": "notes",
@@ -46,20 +44,7 @@
       "url": "notes.html",
       "nav": "main",
       "published": true,
-      "description": "Short write-ups on building software and AI that holds up.",
-      "card": {
-        "n": 3,
-        "label": "Notes",
-        "headline": "Thinking in public."
-      }
-    },
-    {
-      "id": "start-here",
-      "title": "Start here",
-      "url": "start-here.html",
-      "nav": "none",
-      "published": true,
-      "description": "The whole engagement in 60 seconds: every stage in one line, four case studies first: product, platform decision, leadership and an honest negative result."
+      "description": "Short write-ups on building software and AI: what worked, what didn't, and the numbers."
     },
     {
       "id": "about",
@@ -67,7 +52,7 @@
       "url": "about.html",
       "nav": "main",
       "published": true,
-      "description": "How I work and what I believe about building software and AI."
+      "description": "Who I am, how I work, and why I chose a hotel project."
     },
     {
       "id": "contact",
@@ -83,25 +68,7 @@
       "url": "now.html",
       "nav": "more",
       "published": true,
-      "description": "What I'm building, learning and looking for this month.",
-      "card": {
-        "n": 4,
-        "label": "Now",
-        "headline": "What I'm building, learning and looking for this month."
-      }
-    },
-    {
-      "id": "life",
-      "title": "Life",
-      "url": "life.html",
-      "nav": "more",
-      "published": true,
-      "description": "Family, travel, cricket, and a good movie.",
-      "card": {
-        "n": 5,
-        "label": "Life",
-        "headline": "Family, travel, cricket, and a good movie."
-      }
+      "description": "What is completed, what is in progress and what is planned."
     },
     {
       "id": "learning",
@@ -109,7 +76,15 @@
       "url": "learning.html",
       "nav": "more",
       "published": true,
-      "description": "I learn by building, measuring and writing it down."
+      "description": "Lessons I learned by building, measuring and writing it down."
+    },
+    {
+      "id": "life",
+      "title": "Life",
+      "url": "life.html",
+      "nav": "more",
+      "published": true,
+      "description": "Family, travel, cricket, and a good movie."
     },
     {
       "id": "uses",
@@ -117,12 +92,7 @@
       "url": "uses.html",
       "nav": "more",
       "published": true,
-      "description": "The tools behind the work, and this site.",
-      "card": {
-        "n": 6,
-        "label": "Uses",
-        "headline": "The tools behind the work, and this site."
-      }
+      "description": "The tools behind the work, and this site."
     },
     {
       "id": "photos",
@@ -131,6 +101,14 @@
       "nav": "more",
       "published": false,
       "description": "Photos I'm happy to share."
+    },
+    {
+      "id": "words",
+      "title": "Words used here",
+      "url": "words.html",
+      "nav": "footer",
+      "published": true,
+      "description": "The special terms on this site, each explained in one plain line."
     },
     {
       "id": "privacy",
@@ -183,6 +161,33 @@
   ],
   "notes": [
     {
+      "slug": "agreement-is-not-evidence",
+      "url": "notes/agreement-is-not-evidence.html",
+      "title": "My LLM judge agreed with me 95% of the time. It proved nothing.",
+      "subtitle": "I checked an AI judge against my own labels. High agreement meant nothing, because almost no answer was wrong.",
+      "date": "2026-10-15",
+      "category": "Evals",
+      "minutes": 4
+    },
+    {
+      "slug": "the-rule-fired",
+      "url": "notes/the-rule-fired.html",
+      "title": "The safety rule fired. The answer was still wrong.",
+      "subtitle": "My hotel assistant noticed the emergency, and still answered with the smoking policy.",
+      "date": "2026-10-15",
+      "category": "Production AI",
+      "minutes": 4
+    },
+    {
+      "slug": "the-model-was-right",
+      "url": "notes/the-model-was-right.html",
+      "title": "My agent failed its checks eight times. The model was right every time.",
+      "subtitle": "Every failure was a fault in my own checks. Test the test first.",
+      "date": "2026-10-14",
+      "category": "Evals",
+      "minutes": 4
+    },
+    {
       "slug": "eval-said-96",
       "url": "notes/eval-said-96.html",
       "title": "My eval said 96%. It was wrong.",
@@ -191,5 +196,10 @@
       "category": "Evals",
       "minutes": 3
     }
-  ]
+  ],
+  "talk": "Let's talk about AI solutions or engineering roles.",
+  "footer_note": "The hotel group, its guests and its bookings are made up. So are the other companies in the projects. A few projects also use public information, and say so.",
+  "email": "vamsialla.dev@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/vamsi-alla/",
+  "github": "https://github.com/vamsialladev"
 }
