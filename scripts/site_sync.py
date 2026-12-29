@@ -255,7 +255,7 @@ def case_links(rel: str) -> str:
         if url in seen:
             continue
         seen.add(url)
-        if several and l["kind"] in ("live", "code"):
+        if several and l["kind"] in ("live", "video", "code"):
             text += f', stage {s["stage"]}'
         if url.startswith("projects/"):
             url = url.removeprefix("projects/")
@@ -371,6 +371,9 @@ def project_problems() -> list[str]:
                      for n in k["order"] if STAGES[str(n)]["skills"][0] != k["id"]]
     if live_projects() != len(STAGES):
         problems.append("data/projects.json: two projects share one live link")
+    videos = {l["url"] for s in STAGES.values() for l in s["links"] if l["kind"] == "video"}
+    if len(videos) != len(STAGES):
+        problems.append("data/projects.json: two projects share one video")
     for n, s in STAGES.items():
         where = f"data/projects.json: stage {n}"
         if s["kind"] not in KINDS:
