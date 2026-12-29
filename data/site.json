@@ -165,6 +165,8 @@
       "url": "notes/agreement-is-not-evidence.html",
       "title": "My LLM judge agreed with me 95% of the time. It proved nothing.",
       "subtitle": "I checked an AI judge against my own labels. High agreement meant nothing, because almost no answer was wrong.",
+      "home_title": "I let one AI grade another. It agreed with me 95% of the time, and that proved nothing.",
+      "home_subtitle": "We both graded the same 40 test replies, from a simulated project. Almost none were wrong, so agreeing was easy.",
       "date": "2026-10-15",
       "category": "Evals",
       "minutes": 4
@@ -174,6 +176,7 @@
       "url": "notes/the-rule-fired.html",
       "title": "The safety rule fired. The answer was still wrong.",
       "subtitle": "My hotel assistant noticed the emergency, and still answered with the smoking policy.",
+      "home_subtitle": "In a test, my assistant for a made-up hotel noticed the emergency. It still answered with the smoking policy.",
       "date": "2026-10-15",
       "category": "Production AI",
       "minutes": 4

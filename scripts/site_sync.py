@@ -34,6 +34,7 @@ SKILLS = {s["id"]: s for s in PROJECTS["skills"]}
 KINDS = {"app": "live app", "results": "results viewer", "server": "live tool server"}
 RESUME = "assets/Vamsi-Alla-Resume.pdf"
 WAKE = "Free hosting: an app that is asleep needs about 30 seconds. If it asks, click “wake up”."
+WAKE_CARD = "Asleep? Give it about 30 seconds."
 CHEVRON = ('<svg class="chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" '
            'stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>')
 # Pages that already are the invitation, or that a visitor sees only for a moment.
@@ -69,7 +70,7 @@ def link(root: str, s: dict, active: str | None) -> str:
 def nav(root: str, active: str | None) -> str:
     main = "".join(f"<li>{link(root, s, active)}</li>" for s in SECTIONS if s["nav"] == "main")
     more = [s for s in SECTIONS if s["nav"] == "more"]
-    resume = (f'<li class="nav-resume"><a href="{root}{RESUME}" download="Vamsi-Alla-Resume.pdf">Résumé</a></li>')
+    resume = (f'<li class="nav-resume"><a href="{root}{RESUME}" download="Vamsi-Alla-Resume.pdf">Résumé</a></li>') if active != "home" else ""  # Home has it in the hero
     if not more:
         return main + resume
     has_current = any(s["id"] == active for s in more)
@@ -80,17 +81,17 @@ def nav(root: str, active: str | None) -> str:
             f'<ul id="more-menu" class="more-menu">{items}</ul></li>{resume}')
 
 
-def footer(root: str) -> str:
+def footer(root: str, active: str | None) -> str:
     pages = "".join(f'<li><a href="{root}{s["url"]}">{esc(s["title"])}</a></li>'
                     for s in SECTIONS if s["nav"] in ("more", "footer"))
+    resume = f'<li><a href="{root}{RESUME}" download="Vamsi-Alla-Resume.pdf">Résumé</a></li>' if active != "home" else ""
     return (f'<p class="footer-line">{esc(DATA["footer_line"])}</p>'
             f'<ul class="footer-pages">{pages}</ul>'
             '<ul><li>© <span data-year>2026</span> Vamsi Alla</li>'
             f'<li><a href="mailto:{DATA["email"]}">Email</a></li>'
             f'<li><a href="{DATA["linkedin"]}" rel="noopener noreferrer">LinkedIn</a></li>'
             f'<li><a href="{DATA["github"]}" rel="noopener noreferrer">GitHub</a></li>'
-            f'<li><a href="{root}{RESUME}" download="Vamsi-Alla-Resume.pdf">Résumé</a></li>'
-            f'<li><a href="{URL}/feed.xml">RSS</a></li></ul>'
+            f'{resume}<li><a href="{URL}/feed.xml">RSS</a></li></ul>'
             f'<p>{esc(DATA["footer_note"])}</p>')
 
 
@@ -111,7 +112,11 @@ def note_card(root: str, n: dict, heading: str = "h3") -> str:
 
 
 def latest_notes(root: str, limit: int = 2) -> str:
-    return "".join(note_card(root, n) for n in NOTES[:limit])
+    """The newest notes on Home, in everyday words: home_title and home_subtitle win, and the category is left out."""
+    return "".join(
+        f'<li><a class="card note-card" href="{root}{n["url"]}"><span class="note-meta">{month_year(n["date"])}</span>'
+        f'<h3>{esc(n.get("home_title", n["title"]))}</h3><p>{esc(n.get("home_subtitle", n["subtitle"]))}</p>'
+        '<span class="arrow-link">Read →</span></a></li>' for n in NOTES[:limit])
 
 
 def notes_list(root: str) -> str:
@@ -147,6 +152,11 @@ def project_card(root: str, s: dict, heading: str = "h3") -> str:
     case = {"label": "Read more", "url": s["page"]}
     links = anchor(root, of_kind(s, "live")) + anchor(root, case) + "".join(
         anchor(root, l) for l in s["links"] if l["kind"] in ("video", "code"))
+    # Free hosting puts these pages to sleep; the note stands right under the button that opens them.
+    sleeps = ".streamlit.app" in of_kind(s, "live")["url"] or "wake" in s
+    live = anchor(root, of_kind(s, "live"))
+    if sleeps:
+        links = links.replace(live, f'<span class="live-link">{live}<small>{WAKE_CARD}</small></span>', 1)
     return (f'<li class="card project" data-skills="{" ".join(s["skills"])}">'
             f'<p class="project-label">{esc(stage_label(s))} · {esc(s["name"])}</p>'
             f'<{heading}><a href="{root}{s["page"]}">{esc(s["title"])}</a></{heading}>'
@@ -187,8 +197,8 @@ def standouts(root: str) -> str:
         s = STAGES[str(x["stage"])]
         links = (anchor(root, of_kind(s, "live"), "btn primary") + anchor(root, {"label": "Read more", "url": s["page"]}, "btn")
                  + anchor(root, of_kind(s, "video"), "arrow-link"))
-        out.append(f'<li class="card standout"><p class="project-label">{esc(stage_label(s))} · {esc(s["name"])}</p>'
-                   f'<h3>{esc(x["hook"])}</h3><p>{esc(x["result"])}</p>'
+        out.append(f'<li class="card standout"><p class="project-label">{esc(x["name"])}</p>'
+                   f'<h3>{esc(x["hook"])}</h3><p>{esc(x["result"])}</p><p class="small">{esc(x["note"])}</p>'
                    f'<p class="tags"><span class="tag live">{esc(s["status"])} · {KINDS[s["kind"]]}</span></p>'
                    f'<div class="actions">{links}</div></li>')
     return "".join(out)
@@ -264,7 +274,7 @@ def live_projects() -> int:
 
 BLOCKS = {
     "nav": lambda root, active: nav(root, active),
-    "footer": lambda root, active: footer(root),
+    "footer": lambda root, active: footer(root, active),
     "talk": lambda root, active: talk(root),
     "latest-notes": lambda root, active: latest_notes(root),
     "notes-list": lambda root, active: notes_list(root),
@@ -277,7 +287,6 @@ BLOCKS = {
     "route-engineer": lambda root, active: route("engineer")(root),
     "route-leader": lambda root, active: route("leader")(root),
     "n-projects": lambda root, active: str(len(STAGES)),
-    "n-live": lambda root, active: str(live_projects()),
 }
 
 
@@ -396,13 +405,29 @@ def page_problems() -> list[str]:
     return problems
 
 
+HOME_JARGON = r"\bevals?\b|LLM|harness|caching|synthetic|held-out"
+
+
+def home_problems() -> list[str]:
+    """Home is for readers from any field: no stage numbers without the one line that explains them, no jargon."""
+    text = (ROOT / "index.html").read_text(encoding="utf-8")
+    text = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<!--.*?-->", "", text[text.index("<main"):text.index("</main>")])))
+    problems = [f"index.html: jargon {w!r}" for w in re.findall(HOME_JARGON, text, re.I)]
+    if len(re.findall(r"\bStage \d+", text)) > 1:
+        problems.append("index.html: a stage number outside the line that explains the numbers")
+    for x in PROJECTS["standouts"]:
+        problems += [f"data/projects.json: a standout has a sentence of more than {MAX_WORDS} words: {s}"
+                     for key in ("name", "hook", "result", "note") for s in long_sentences(x[key])]
+    return problems
+
+
 def validate() -> list[str]:
     """Problems with sitemap.xml and feed.xml (well-formed XML, required RSS 2.0 fields, absolute URLs, every
     sitemap URL exists), unpublished sections that a page links to, and the project data and pages."""
     import xml.etree.ElementTree as ET
     from email.utils import parsedate_to_datetime
 
-    problems = project_problems() + page_problems()
+    problems = project_problems() + page_problems() + home_problems()
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     tree = ET.parse(ROOT / "sitemap.xml").getroot()
     if tree.tag != "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset":

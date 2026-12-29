@@ -35,7 +35,7 @@
     {
       "id": "forward-deployed",
       "name": "Forward Deployed",
-      "line": "Find out what people need, build it with them, and hand it over. The customers here are simulated.",
+      "line": "Work directly with a customer: find out what they need, build it and hand it over. The customers here are simulated.",
       "order": [
         24,
         28,
@@ -84,18 +84,24 @@
   "standouts": [
     {
       "stage": 8,
+      "name": "Database questions in plain English",
       "hook": "Ask a hotel's data a question in plain English. It answers, and shows you how it got there.",
-      "result": "Right in 99% of practice runs. All 9 unseen questions were right in three runs."
+      "result": "It got 99% right on 56 practice questions about made-up hotel data, asked three times each. It got all 9 unseen questions right in three runs.",
+      "note": "Simulated project, made-up data, real AI model."
     },
     {
       "stage": 24,
-      "hook": "Can an AI agent handle refunds without paying twice? In my tests, yes. Were all its refunds right? No.",
-      "result": "27 repeated requests, 0 second refunds. But 8 of its 27 proposals were wrong, so a person approves each one."
+      "name": "A refund helper that needs a person's approval",
+      "hook": "Can software handle refunds by itself without paying twice? In my simulated test, yes. Were all its refunds right? No.",
+      "result": "In the test, 27 repeated requests led to 0 second refunds. But 8 of its 27 refund proposals were wrong, so a person must approve each one.",
+      "note": "Simulated payments, made-up data. The program was ordinary code, not an AI model."
     },
     {
       "stage": 29,
-      "hook": "98% right, 40% cheaper, and I still said no.",
-      "result": "That story uses made-up answers. Then a real model run agreed. On 150 critical cases, the cheaper model got 121 right. The other one got all 150."
+      "name": "Is the cheaper AI model safe to use?",
+      "hook": "A cheaper AI model had the better average. It got big refunds wrong, so I said no.",
+      "result": "On 100 made-up cases it was 98% right and cost 40% less. But it got 2 of 10 large refunds wrong ($2,000 or more).",
+      "note": "Simulated project: these cases and answers are made up. Then I tested real AI models on 150 made-up critical cases. The cheaper one got 121 right, the other all 150."
     }
   ],
   "resume": [

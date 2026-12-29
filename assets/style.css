@@ -341,7 +341,10 @@ h5 { font-family: var(--font-body); font-size: var(--text-base); font-weight: 70
 .facts li { margin: 0; }
 .results { margin-top: var(--s3); }
 .standout { border-top: 4px solid var(--brass-decor); }
-.standouts + .small { margin-top: var(--s2); }
+.results .small, .standout .small { font-size: .95rem; }
+.project .links { align-items: flex-start; }
+.project .live-link { display: inline-flex; flex-direction: column; }
+.project .live-link small { font-weight: 400; color: var(--muted); margin-top: -8px; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 var(--s2); }
 .project h3, .project h4 { font-family: var(--font-head); font-weight: 500; font-size: var(--text-lg); line-height: 1.25; margin-bottom: var(--s2); }
 .project h4 a, .route h3 a { color: var(--ink); }
