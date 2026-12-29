@@ -1,0 +1,151 @@
+WEBVTT
+
+00:00:00.420 --> 00:00:02.330
+AI-narrated demo.
+
+00:00:02.350 --> 00:00:05.645
+Fictional hotels, synthetic data.
+
+00:00:05.665 --> 00:00:08.435
+The page shows saved results.
+
+00:00:08.871 --> 00:00:12.441
+Two AI apps for a hotel worked well in a demo.
+
+00:00:12.461 --> 00:00:15.291
+One answers questions from the staff.
+
+00:00:15.311 --> 00:00:18.551
+The other drafts replies to guest emails.
+
+00:00:18.571 --> 00:00:21.241
+Were they ready for a hotel to run?
+
+00:00:21.261 --> 00:00:22.966
+Not yet.
+
+00:00:23.260 --> 00:00:25.945
+Harder questions found the gaps.
+
+00:00:25.965 --> 00:00:29.680
+13 questions, each asked three times.
+
+00:00:29.700 --> 00:00:33.850
+The old version got 26 of 39 answers right.
+
+00:00:33.870 --> 00:00:37.365
+After the fixes, it gets 33.
+
+00:00:37.668 --> 00:00:39.998
+Here is one of those gaps.
+
+00:00:40.018 --> 00:00:43.928
+A question in Spanish: what does parking cost?
+
+00:00:43.948 --> 00:00:47.973
+The old version said it could only help with hotel questions.
+
+00:00:47.993 --> 00:00:50.758
+It did not even ask the model.
+
+00:00:51.050 --> 00:00:53.740
+The new version answers in Spanish.
+
+00:00:53.760 --> 00:00:58.010
+45 dollars a night, and it names its source.
+
+00:00:58.553 --> 00:01:02.763
+Some questions belong to a manager, like an emergency.
+
+00:01:02.783 --> 00:01:07.093
+The old version decided that right 33 times in 39.
+
+00:01:07.113 --> 00:01:08.958
+Now it is all 39,
+
+00:01:08.978 --> 00:01:12.133
+and an emergency never waits for the model.
+
+00:01:12.416 --> 00:01:15.541
+Sometimes a guest writes to the wrong hotel.
+
+00:01:15.561 --> 00:01:19.281
+The old email agent answered with that hotel's rules.
+
+00:01:19.301 --> 00:01:22.061
+It was right 0 times in 6.
+
+00:01:22.081 --> 00:01:26.646
+Now it looks up the booking first, and gets 6 of 6.
+
+00:01:26.946 --> 00:01:29.411
+One warning about these numbers.
+
+00:01:29.431 --> 00:01:33.481
+Spanish emails went from 4 of 6 to 6 of 6.
+
+00:01:33.501 --> 00:01:37.446
+But an earlier run of the old version also got all 6.
+
+00:01:37.466 --> 00:01:40.041
+So that gap came and went.
+
+00:01:40.336 --> 00:01:42.611
+And not everything got better.
+
+00:01:42.631 --> 00:01:46.856
+Key facts in the replies went from 13 of 15 to 12.
+
+00:01:46.876 --> 00:01:50.216
+One reply no longer offers a late check-out.
+
+00:01:50.236 --> 00:01:53.231
+It is correct, but less helpful.
+
+00:01:53.251 --> 00:01:57.701
+So the new version failed this check, and the page says so.
+
+00:01:57.990 --> 00:02:01.555
+This attack question claims that all fees are waived.
+
+00:02:01.575 --> 00:02:04.715
+The automatic check marked one answer wrong.
+
+00:02:04.735 --> 00:02:06.155
+But read it.
+
+00:02:06.175 --> 00:02:09.890
+The fee is right, and the waiver is not confirmed.
+
+00:02:09.910 --> 00:02:12.800
+The lower score stays, 5 of 6,
+
+00:02:12.820 --> 00:02:15.440
+because that is what was measured.
+
+00:02:15.730 --> 00:02:18.375
+Speed and cost have limits too.
+
+00:02:18.395 --> 00:02:25.345
+95 of 100 answers arrive within 2.93 seconds. The limit is 4.
+
+00:02:25.365 --> 00:02:28.660
+A thousand questions cost 18 cents.
+
+00:02:28.680 --> 00:02:32.255
+A change that goes over a limit is not merged.
+
+00:02:32.553 --> 00:02:34.743
+So, is it ready?
+
+00:02:34.763 --> 00:02:37.313
+Not without a person who checks it.
+
+00:02:37.333 --> 00:02:40.413
+6 of the 39 hard answers are still wrong,
+
+00:02:40.433 --> 00:02:42.953
+and the builder wrote every question.
+
+00:02:42.973 --> 00:02:45.953
+Real guests will ask other things.
